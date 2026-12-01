@@ -1,0 +1,96 @@
+[
+  {
+    "code": "000636.SZ",
+    "name": "风华高科",
+    "d1": "20261123",
+    "zone": [
+      26.413999999999998,
+      27.058
+    ],
+    "S": 25.77,
+    "T": null,
+    "strict": false,
+    "quote": {
+      "code": "000636.SZ",
+      "name": "风华高科",
+      "price": 27.48,
+      "prev": 28.25,
+      "open": 27.82,
+      "high": 28.36,
+      "low": 27.45,
+      "pct": -2.73,
+      "amount": 105533.0,
+      "time": "20261125131418"
+    },
+    "discovered_at": "2026-11-25T13:14:22.651134+08:00",
+    "frozen_at": "2026-11-25T13:14:48.986277+08:00",
+    "expiry": "2026-11-25 15:00:00",
+    "history_reject": [
+      "no_prior30_up"
+    ],
+    "status": "reject_history",
+    "provisional": true
+  },
+  {
+    "code": "002289.SZ",
+    "name": "宇顺电子",
+    "d1": "20261123",
+    "zone": [
+      27.881999999999998,
+      28.654
+    ],
+    "S": 27.11,
+    "T": null,
+    "strict": false,
+    "quote": {
+      "code": "002289.SZ",
+      "name": "宇顺电子",
+      "price": 30.44,
+      "prev": 30.96,
+      "open": 30.81,
+      "high": 31.7,
+      "low": 30.42,
+      "pct": -1.68,
+      "amount": 9007.0,
+      "time": "20261125131418"
+    },
+    "discovered_at": "2026-11-25T13:14:22.651134+08:00",
+    "frozen_at": "2026-11-25T13:14:48.986654+08:00",
+    "expiry": "2026-11-25 15:00:00",
+    "history_reject": [
+      "no_prior30_up"
+    ],
+    "status": "reject_history",
+    "provisional": true
+  },
+  {
+    "code": "603127.SH",
+    "name": "昭衍新药",
+    "d1": "20261123",
+    "zone": [
+      32.288,
+      33.076
+    ],
+    "S": 31.5,
+    "T": null,
+    "strict": false,
+    "quote": {
+      "code": "603127.SH",
+      "name": "昭衍新药",
+      "price": 34.07,
+      "prev": 34.94,
+      "open": 35.11,
+      "high": 35.82,
+      "low": 33.94,
+      "pct": -2.49,
+      "amount": 58593.0,
+      "time": "20261125131417"
+    },
+    "discovered_at": "2026-11-25T13:14:22.651134+08:00",
+    "frozen_at": "2026-11-25T13:14:48.986725+08:00",
+    "expiry": "2026-11-25 15:00:00",
+    "history_reject": [],
+    "status": "observe_no_execution_approval",
+    "provisional": true
+  }
+]

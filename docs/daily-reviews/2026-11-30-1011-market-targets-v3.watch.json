@@ -1,0 +1,22 @@
+{
+  "source": "docs/daily-reviews/2026-11-30-1011-market-targets-v3.md",
+  "as_of": "2026-11-30T10:11:50+08:00",
+  "cards": [
+    {
+      "code": "603236.SH",
+      "name": "移远通信",
+      "low": 90.92,
+      "high": 91.02,
+      "review_below": 90.41,
+      "condition": "放量跌破90.41且不能收复，取消这次回踩假设。"
+    },
+    {
+      "code": "688378.SH",
+      "name": "奥来德",
+      "low": 35.69,
+      "high": 35.86,
+      "review_below": 35.69,
+      "condition": "跌破35.69且不能收复，取消这次回踩假设。"
+    }
+  ]
+}

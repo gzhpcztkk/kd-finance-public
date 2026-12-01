@@ -1,0 +1,44 @@
+[
+  {
+    "id": "20261126-1351-688316.SH-20261118",
+    "frozen_at": "2026-11-26T13:55:29.637312+08:00",
+    "first_observed_this_round": "2026-11-26T13:52:55.627496+08:00",
+    "code": "688316.SH",
+    "name": "青云科技-U",
+    "d1": "20261118",
+    "zone": [
+      43.372,
+      45.234
+    ],
+    "S": 41.51,
+    "T": null,
+    "max_buy_price": null,
+    "expiry": null,
+    "trigger": null,
+    "status": "rejected_history",
+    "history_reject": [
+      "market_cap_below_3bn"
+    ],
+    "reason": "no finalized executable confirmation/first supply/front-row evidence; old plans not revived"
+  },
+  {
+    "id": "20261126-1351-000607.SZ-20261120",
+    "frozen_at": "2026-11-26T13:55:29.637312+08:00",
+    "first_observed_this_round": "2026-11-26T13:52:55.627504+08:00",
+    "code": "000607.SZ",
+    "name": "华媒控股",
+    "d1": "20261120",
+    "zone": [
+      3.274,
+      3.388
+    ],
+    "S": 3.16,
+    "T": null,
+    "max_buy_price": null,
+    "expiry": null,
+    "trigger": null,
+    "status": "observe_only_not_approved",
+    "history_reject": [],
+    "reason": "no finalized executable confirmation/first supply/front-row evidence; old plans not revived"
+  }
+]

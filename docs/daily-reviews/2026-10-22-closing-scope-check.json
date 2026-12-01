@@ -1,0 +1,184 @@
+{
+  "extra_codes": [
+    "002591.SZ",
+    "688121.SH",
+    "000838.SZ",
+    "603058.SH",
+    "301227.SZ",
+    "002667.SZ",
+    "603843.SH",
+    "600363.SH",
+    "605303.SH",
+    "002549.SZ",
+    "002748.SZ",
+    "600745.SH",
+    "600537.SH"
+  ],
+  "quote_checks": [
+    {
+      "code": "002591.SZ",
+      "name": "恒大高新",
+      "stock_basic_name": "恒大高新",
+      "close": 6.19,
+      "tencent_limitup": "7.57",
+      "tencent_limitdown": "6.19",
+      "tushare_up": 7.57,
+      "tushare_down": 6.19,
+      "source_time": "20261022161430"
+    },
+    {
+      "code": "688121.SH",
+      "name": "*ST卓然",
+      "stock_basic_name": "*ST卓然",
+      "close": 0.54,
+      "tencent_limitup": "0.80",
+      "tencent_limitdown": "0.54",
+      "tushare_up": 0.8,
+      "tushare_down": 0.54,
+      "source_time": "20261022161458"
+    },
+    {
+      "code": "000838.SZ",
+      "name": "*ST发展",
+      "stock_basic_name": "*ST发展",
+      "close": 1.69,
+      "tencent_limitup": "2.07",
+      "tencent_limitdown": "1.69",
+      "tushare_up": 2.07,
+      "tushare_down": 1.69,
+      "source_time": "20261022161433"
+    },
+    {
+      "code": "603058.SH",
+      "name": "永吉股份",
+      "stock_basic_name": "永吉股份",
+      "close": 9,
+      "tencent_limitup": "11.00",
+      "tencent_limitdown": "9.00",
+      "tushare_up": 11,
+      "tushare_down": 9,
+      "source_time": "20261022161440"
+    },
+    {
+      "code": "301227.SZ",
+      "name": "森鹰窗业",
+      "stock_basic_name": "森鹰窗业",
+      "close": 26.24,
+      "tencent_limitup": "39.36",
+      "tencent_limitdown": "26.24",
+      "tushare_up": 39.36,
+      "tushare_down": 26.24,
+      "source_time": "20261022161430"
+    },
+    {
+      "code": "002667.SZ",
+      "name": "*ST威领",
+      "stock_basic_name": "*ST威领",
+      "close": 21.11,
+      "tencent_limitup": "25.80",
+      "tencent_limitdown": "21.11",
+      "tushare_up": 25.8,
+      "tushare_down": 21.11,
+      "source_time": "20261022161442"
+    },
+    {
+      "code": "603843.SH",
+      "name": "*ST正平",
+      "stock_basic_name": "*ST正平",
+      "close": 4.85,
+      "tencent_limitup": "5.93",
+      "tencent_limitdown": "4.85",
+      "tushare_up": 5.93,
+      "tushare_down": 4.85,
+      "source_time": "20261022161455"
+    },
+    {
+      "code": "600363.SH",
+      "name": "ST联光",
+      "stock_basic_name": "ST联光",
+      "close": 8.67,
+      "tencent_limitup": "10.59",
+      "tencent_limitdown": "8.67",
+      "tushare_up": 10.59,
+      "tushare_down": 8.67,
+      "source_time": "20261022161459"
+    },
+    {
+      "code": "605303.SH",
+      "name": "园林股份",
+      "stock_basic_name": "园林股份",
+      "close": 22.14,
+      "tencent_limitup": "27.06",
+      "tencent_limitdown": "22.14",
+      "tushare_up": 27.06,
+      "tushare_down": 22.14,
+      "source_time": "20261022161451"
+    },
+    {
+      "code": "002549.SZ",
+      "name": "凯美特气",
+      "stock_basic_name": "凯美特气",
+      "close": 12.08,
+      "tencent_limitup": "14.76",
+      "tencent_limitdown": "12.08",
+      "tushare_up": 14.76,
+      "tushare_down": 12.08,
+      "source_time": "20261022161409"
+    },
+    {
+      "code": "002748.SZ",
+      "name": "世龙实业",
+      "stock_basic_name": "世龙实业",
+      "close": 11.23,
+      "tencent_limitup": "13.73",
+      "tencent_limitdown": "11.23",
+      "tushare_up": 13.73,
+      "tushare_down": 11.23,
+      "source_time": "20261022161415"
+    },
+    {
+      "code": "600745.SH",
+      "name": "*ST闻泰",
+      "stock_basic_name": "*ST闻泰",
+      "close": 10.53,
+      "tencent_limitup": "12.87",
+      "tencent_limitdown": "10.53",
+      "tushare_up": 12.87,
+      "tushare_down": 10.53,
+      "source_time": "20261022161441"
+    },
+    {
+      "code": "600537.SH",
+      "name": "*ST亿晶",
+      "stock_basic_name": "*ST亿晶",
+      "close": 1.52,
+      "tencent_limitup": "1.86",
+      "tencent_limitdown": "1.52",
+      "tushare_up": 1.86,
+      "tushare_down": 1.52,
+      "source_time": "20261022161435"
+    },
+    {
+      "code": "600843.SH",
+      "name": "上工申贝",
+      "stock_basic_name": "上工申贝",
+      "close": 8.01,
+      "tencent_limitup": "9.79",
+      "tencent_limitdown": "8.01",
+      "tushare_up": 9.79,
+      "tushare_down": 8.01,
+      "source_time": "20261022161500"
+    },
+    {
+      "code": "600178.SH",
+      "name": "东安动力",
+      "stock_basic_name": "东安动力",
+      "close": 12.29,
+      "tencent_limitup": "15.02",
+      "tencent_limitdown": "12.29",
+      "tushare_up": 15.02,
+      "tushare_down": 12.29,
+      "source_time": "20261022161458"
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "source": "https://raw.githubusercontent.com/akfamily/akshare/master/akshare/stock/stock_intraday_em.py",
+  "mapping": {
+    "1": "sell",
+    "2": "buy",
+    "4": "neutral"
+  },
+  "corrected_previous_windows": [
+    {
+      "code": "002315.SZ",
+      "windows": [
+        {
+          "st": "10:30:00",
+          "en": "10:35:00",
+          "n": 100,
+          "first": "10:30:00",
+          "last": "10:34:57",
+          "net_wan": -1999.7840999999999,
+          "original_wrong_net_wan": 1999.7840999999999
+        },
+        {
+          "st": "10:35:00",
+          "en": "10:40:00",
+          "n": 95,
+          "first": "10:35:00",
+          "last": "10:39:57",
+          "net_wan": 178.3303,
+          "original_wrong_net_wan": -178.3303
+        },
+        {
+          "st": "10:40:00",
+          "en": "10:45:00",
+          "n": 87,
+          "first": "10:40:00",
+          "last": "10:44:57",
+          "net_wan": 123.67950000000003,
+          "original_wrong_net_wan": -123.67950000000003
+        }
+      ],
+      "tail": [
+        "10:47:15",
+        "25.81",
+        "18",
+        "8",
+        "1"
+      ],
+      "encoding_correction": "2 buy,1 sell; original signs invalid"
+    },
+    {
+      "code": "301171.SZ",
+      "windows": [
+        {
+          "st": "10:30:00",
+          "en": "10:35:00",
+          "n": 100,
+          "first": "10:30:00",
+          "last": "10:34:57",
+          "net_wan": -7260.3016,
+          "original_wrong_net_wan": 7260.3016
+        },
+        {
+          "st": "10:35:00",
+          "en": "10:40:00",
+          "n": 100,
+          "first": "10:35:00",
+          "last": "10:39:57",
+          "net_wan": 458.6500000000006,
+          "original_wrong_net_wan": -458.6500000000006
+        },
+        {
+          "st": "10:40:00",
+          "en": "10:45:00",
+          "n": 100,
+          "first": "10:40:00",
+          "last": "10:44:57",
+          "net_wan": 963.9324999999995,
+          "original_wrong_net_wan": -963.9324999999995
+        }
+      ],
+      "tail": [
+        "10:47:15",
+        "36.78",
+        "89",
+        "17",
+        "2"
+      ],
+      "encoding_correction": "2 buy,1 sell; original signs invalid"
+    },
+    {
+      "code": "600986.SH",
+      "windows": [
+        {
+          "st": "10:30:00",
+          "en": "10:35:00",
+          "n": 100,
+          "first": "10:30:01",
+          "last": "10:34:58",
+          "net_wan": -66.33269999999999,
+          "original_wrong_net_wan": 66.33269999999999
+        },
+        {
+          "st": "10:35:00",
+          "en": "10:40:00",
+          "n": 99,
+          "first": "10:35:01",
+          "last": "10:39:58",
+          "net_wan": 491.8254999999999,
+          "original_wrong_net_wan": -491.8254999999999
+        },
+        {
+          "st": "10:40:00",
+          "en": "10:45:00",
+          "n": 95,
+          "first": "10:40:01",
+          "last": "10:44:58",
+          "net_wan": 387.86260000000004,
+          "original_wrong_net_wan": -387.86260000000004
+        }
+      ],
+      "tail": [
+        "10:47:10",
+        "7.48",
+        "1",
+        "1",
+        "1"
+      ],
+      "encoding_correction": "2 buy,1 sell; original signs invalid"
+    },
+    {
+      "code": "002156.SZ",
+      "windows": [
+        {
+          "st": "10:30:00",
+          "en": "10:35:00",
+          "n": 100,
+          "first": "10:30:00",
+          "last": "10:34:57",
+          "net_wan": -1251.6760999999997,
+          "original_wrong_net_wan": 1251.6760999999997
+        },
+        {
+          "st": "10:35:00",
+          "en": "10:40:00",
+          "n": 100,
+          "first": "10:35:00",
+          "last": "10:39:57",
+          "net_wan": -10271.9224,
+          "original_wrong_net_wan": 10271.9224
+        },
+        {
+          "st": "10:40:00",
+          "en": "10:45:00",
+          "n": 100,
+          "first": "10:40:00",
+          "last": "10:44:57",
+          "net_wan": -1476.9364999999998,
+          "original_wrong_net_wan": 1476.9364999999998
+        }
+      ],
+      "tail": [
+        "10:47:15",
+        "65.30",
+        "66",
+        "26",
+        "1"
+      ],
+      "encoding_correction": "2 buy,1 sell; original signs invalid"
+    },
+    {
+      "code": "300017.SZ",
+      "windows": [
+        {
+          "st": "10:30:00",
+          "en": "10:35:00",
+          "n": 100,
+          "first": "10:30:00",
+          "last": "10:34:57",
+          "net_wan": -610.9797,
+          "original_wrong_net_wan": 610.9797
+        },
+        {
+          "st": "10:35:00",
+          "en": "10:40:00",
+          "n": 99,
+          "first": "10:35:00",
+          "last": "10:39:57",
+          "net_wan": -1129.1238999999996,
+          "original_wrong_net_wan": 1129.1238999999996
+        },
+        {
+          "st": "10:40:00",
+          "en": "10:45:00",
+          "n": 100,
+          "first": "10:40:00",
+          "last": "10:44:57",
+          "net_wan": 532.5149,
+          "original_wrong_net_wan": -532.5149
+        }
+      ],
+      "tail": [
+        "10:47:15",
+        "15.82",
+        "58",
+        "11",
+        "2"
+      ],
+      "encoding_correction": "2 buy,1 sell; original signs invalid"
+    }
+  ]
+}

@@ -1,0 +1,4268 @@
+[
+  {
+    "code": "000026.SZ",
+    "name": "飞亚达",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      18.413999999999998,
+      18.948
+    ],
+    "S": 17.88,
+    "quote": {
+      "code": "000026.SZ",
+      "name": "飞亚达",
+      "price": 20.6,
+      "prev": 20.12,
+      "open": 20.71,
+      "high": 20.88,
+      "low": 19.72,
+      "pct": 2.39,
+      "amount": 32119.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.471894+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "000559.SZ",
+    "name": "万向钱潮",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      9.554,
+      9.798
+    ],
+    "S": 9.31,
+    "quote": {
+      "code": "000559.SZ",
+      "name": "万向钱潮",
+      "price": 9.55,
+      "prev": 9.77,
+      "open": 9.95,
+      "high": 10.0,
+      "low": 9.47,
+      "pct": -2.25,
+      "amount": 39900.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.471943+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "000636.SZ",
+    "name": "风华高科",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": false,
+    "zone": [
+      26.413999999999998,
+      27.058
+    ],
+    "S": 25.77,
+    "quote": {
+      "code": "000636.SZ",
+      "name": "风华高科",
+      "price": 26.97,
+      "prev": 26.51,
+      "open": 27.02,
+      "high": 27.62,
+      "low": 26.72,
+      "pct": 1.74,
+      "amount": 101682.0,
+      "time": "20261126112624"
+    },
+    "broken_since_D1": false,
+    "in_zone": true,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.471960+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "000678.SZ",
+    "name": "襄阳轴承",
+    "d1": "20261123",
+    "fail": [
+      "D3_above_D2",
+      "D3_shadow_not_shorter"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      17.168,
+      17.546
+    ],
+    "S": 16.79,
+    "quote": {
+      "code": "000678.SZ",
+      "name": "襄阳轴承",
+      "price": 21.96,
+      "prev": 19.96,
+      "open": 19.59,
+      "high": 21.96,
+      "low": 18.76,
+      "pct": 10.02,
+      "amount": 229273.0,
+      "time": "20261126112624"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.471975+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "000700.SZ",
+    "name": "模塑科技",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      13.164,
+      13.478
+    ],
+    "S": 12.85,
+    "quote": {
+      "code": "000700.SZ",
+      "name": "模塑科技",
+      "price": 13.73,
+      "prev": 14.2,
+      "open": 14.48,
+      "high": 14.65,
+      "low": 13.65,
+      "pct": -3.31,
+      "amount": 52775.0,
+      "time": "20261126112624"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.471986+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "000711.SZ",
+    "name": "京蓝科技",
+    "d1": "20261123",
+    "fail": [
+      "D3_above_D2",
+      "D3_shadow_not_shorter"
+    ],
+    "execution_status": "research_only",
+    "strict": false,
+    "zone": [
+      3.794,
+      3.908
+    ],
+    "S": 3.68,
+    "quote": {
+      "code": "000711.SZ",
+      "name": "京蓝科技",
+      "price": 4.19,
+      "prev": 4.52,
+      "open": 4.4,
+      "high": 4.43,
+      "low": 4.07,
+      "pct": -7.3,
+      "amount": 84128.0,
+      "time": "20261126112624"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.471997+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "000766.SZ",
+    "name": "通化金马",
+    "d1": "20261123",
+    "fail": [
+      "D3_shadow_not_shorter"
+    ],
+    "execution_status": "research_only",
+    "strict": false,
+    "zone": [
+      9.616,
+      9.952
+    ],
+    "S": 9.28,
+    "quote": {
+      "code": "000766.SZ",
+      "name": "通化金马",
+      "price": 9.67,
+      "prev": 9.49,
+      "open": 9.45,
+      "high": 9.94,
+      "low": 9.24,
+      "pct": 1.9,
+      "amount": 24874.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": true,
+    "in_zone": true,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472011+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": true
+  },
+  {
+    "code": "000819.SZ",
+    "name": "岳阳兴长",
+    "d1": "20261123",
+    "fail": [
+      "D3_above_D2",
+      "D3_shadow_not_shorter"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      12.76,
+      13.09
+    ],
+    "S": 12.43,
+    "quote": {
+      "code": "000819.SZ",
+      "name": "岳阳兴长",
+      "price": 14.35,
+      "prev": 14.94,
+      "open": 13.72,
+      "high": 14.52,
+      "low": 13.72,
+      "pct": -3.95,
+      "amount": 45041.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472024+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "001229.SZ",
+    "name": "魅视科技",
+    "d1": "20261123",
+    "fail": [
+      "D3_shadow_not_shorter",
+      "D3_amount_2x"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      27.118,
+      27.266
+    ],
+    "S": 26.97,
+    "quote": {
+      "code": "001229.SZ",
+      "name": "魅视科技",
+      "price": 26.25,
+      "prev": 27.43,
+      "open": 27.42,
+      "high": 27.7,
+      "low": 26.13,
+      "pct": -4.3,
+      "amount": 7427.0,
+      "time": "20261126112630"
+    },
+    "broken_since_D1": true,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472040+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": true
+  },
+  {
+    "code": "001266.SZ",
+    "name": "宏英智能",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      26.412,
+      27.174
+    ],
+    "S": 25.65,
+    "quote": {
+      "code": "001266.SZ",
+      "name": "宏英智能",
+      "price": 28.49,
+      "prev": 27.68,
+      "open": 27.98,
+      "high": 28.81,
+      "low": 27.33,
+      "pct": 2.93,
+      "amount": 6073.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472057+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "001278.SZ",
+    "name": "一彬科技",
+    "d1": "20261123",
+    "fail": [
+      "D3_shadow_not_shorter",
+      "D3_amount_2x"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      11.942,
+      12.314
+    ],
+    "S": 11.57,
+    "quote": {
+      "code": "001278.SZ",
+      "name": "一彬科技",
+      "price": 12.76,
+      "prev": 14.18,
+      "open": 13.34,
+      "high": 13.36,
+      "low": 12.76,
+      "pct": -10.01,
+      "amount": 13147.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472074+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "001283.SZ",
+    "name": "豪鹏科技",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      44.826,
+      45.772
+    ],
+    "S": 43.88,
+    "quote": {
+      "code": "001283.SZ",
+      "name": "豪鹏科技",
+      "price": 48.01,
+      "prev": 48.02,
+      "open": 48.67,
+      "high": 49.99,
+      "low": 47.84,
+      "pct": -0.02,
+      "amount": 16627.0,
+      "time": "20261126112624"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472087+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "001326.SZ",
+    "name": "联域股份",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": false,
+    "zone": [
+      51.448,
+      52.886
+    ],
+    "S": 50.01,
+    "quote": {
+      "code": "001326.SZ",
+      "name": "联域股份",
+      "price": 51.82,
+      "prev": 52.94,
+      "open": 53.37,
+      "high": 53.96,
+      "low": 51.3,
+      "pct": -2.12,
+      "amount": 5668.0,
+      "time": "20261126112630"
+    },
+    "broken_since_D1": false,
+    "in_zone": true,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472101+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "001330.SZ",
+    "name": "博纳影业",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": false,
+    "zone": [
+      4.894,
+      5.028
+    ],
+    "S": 4.76,
+    "quote": {
+      "code": "001330.SZ",
+      "name": "博纳影业",
+      "price": 5.1,
+      "prev": 5.14,
+      "open": 5.24,
+      "high": 5.27,
+      "low": 5.05,
+      "pct": -0.78,
+      "amount": 17873.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472114+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "001331.SZ",
+    "name": "胜通能源",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": false,
+    "zone": [
+      25.226,
+      25.932
+    ],
+    "S": 24.52,
+    "quote": {
+      "code": "001331.SZ",
+      "name": "胜通能源",
+      "price": 25.01,
+      "prev": 25.08,
+      "open": 25.08,
+      "high": 25.95,
+      "low": 24.62,
+      "pct": -0.28,
+      "amount": 11556.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472124+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "001358.SZ",
+    "name": "兴欣新材",
+    "d1": "20261123",
+    "fail": [
+      "D3_above_D2",
+      "D3_shadow_not_shorter"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      25.288,
+      26.186
+    ],
+    "S": 24.39,
+    "quote": {
+      "code": "001358.SZ",
+      "name": "兴欣新材",
+      "price": 31.24,
+      "prev": 33.54,
+      "open": 33.28,
+      "high": 33.41,
+      "low": 30.19,
+      "pct": -6.86,
+      "amount": 31691.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472137+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "001360.SZ",
+    "name": "南矿集团",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      15.985999999999999,
+      16.362
+    ],
+    "S": 15.61,
+    "quote": {
+      "code": "001360.SZ",
+      "name": "南矿集团",
+      "price": 16.7,
+      "prev": 16.19,
+      "open": 16.68,
+      "high": 17.81,
+      "low": 16.68,
+      "pct": 3.15,
+      "amount": 11679.0,
+      "time": "20261126112630"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472147+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "001400.SZ",
+    "name": "江顺科技",
+    "d1": "20261123",
+    "fail": [
+      "D3_above_D2",
+      "D3_shadow_not_shorter"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      60.1,
+      61.74
+    ],
+    "S": 58.46,
+    "quote": {
+      "code": "001400.SZ",
+      "name": "江顺科技",
+      "price": 76.5,
+      "prev": 71.5,
+      "open": 71.69,
+      "high": 78.29,
+      "low": 71.69,
+      "pct": 6.99,
+      "amount": 27658.0,
+      "time": "20261126112630"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472160+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "002009.SZ",
+    "name": "天奇股份",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      13.334,
+      13.648
+    ],
+    "S": 13.02,
+    "quote": {
+      "code": "002009.SZ",
+      "name": "天奇股份",
+      "price": 13.91,
+      "prev": 13.99,
+      "open": 14.27,
+      "high": 14.31,
+      "low": 13.69,
+      "pct": -0.57,
+      "amount": 16191.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472176+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "002036.SZ",
+    "name": "联创电子",
+    "d1": "20261123",
+    "fail": [
+      "D3_shadow_not_shorter",
+      "D3_amount_2x"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      4.87,
+      4.87
+    ],
+    "S": 4.87,
+    "quote": {
+      "code": "002036.SZ",
+      "name": "联创电子",
+      "price": 4.79,
+      "prev": 5.1,
+      "open": 5.09,
+      "high": 5.1,
+      "low": 4.7,
+      "pct": -6.08,
+      "amount": 32653.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": true,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472189+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": true
+  },
+  {
+    "code": "002045.SZ",
+    "name": "国光电器",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      7.91,
+      8.14
+    ],
+    "S": 7.68,
+    "quote": {
+      "code": "002045.SZ",
+      "name": "国光电器",
+      "price": 8.56,
+      "prev": 8.7,
+      "open": 8.97,
+      "high": 8.97,
+      "low": 8.55,
+      "pct": -1.61,
+      "amount": 13868.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472199+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "002046.SZ",
+    "name": "国机精工",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": false,
+    "zone": [
+      26.912,
+      27.823999999999998
+    ],
+    "S": 26.0,
+    "quote": {
+      "code": "002046.SZ",
+      "name": "国机精工",
+      "price": 27.77,
+      "prev": 27.45,
+      "open": 28.0,
+      "high": 28.64,
+      "low": 27.36,
+      "pct": 1.17,
+      "amount": 33295.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": true,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472208+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "002122.SZ",
+    "name": "汇洲智能",
+    "d1": "20261123",
+    "fail": [
+      "D3_above_D2",
+      "D3_shadow_not_shorter",
+      "D3_amount_2x"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      2.7680000000000002,
+      2.8160000000000003
+    ],
+    "S": 2.72,
+    "quote": {
+      "code": "002122.SZ",
+      "name": "汇洲智能",
+      "price": 3.72,
+      "prev": 3.59,
+      "open": 3.8,
+      "high": 3.86,
+      "low": 3.33,
+      "pct": 3.62,
+      "amount": 127602.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472224+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "002148.SZ",
+    "name": "北纬科技",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      10.302,
+      10.494
+    ],
+    "S": 10.11,
+    "quote": {
+      "code": "002148.SZ",
+      "name": "北纬科技",
+      "price": 9.24,
+      "prev": 10.27,
+      "open": 9.24,
+      "high": 9.24,
+      "low": 9.24,
+      "pct": -10.03,
+      "amount": 6904.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": true,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472238+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": true
+  },
+  {
+    "code": "002164.SZ",
+    "name": "宁波东力",
+    "d1": "20261123",
+    "fail": [
+      "D3_above_D2",
+      "D3_shadow_not_shorter",
+      "D3_amount_2x"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      16.740000000000002,
+      17.040000000000003
+    ],
+    "S": 16.44,
+    "quote": {
+      "code": "002164.SZ",
+      "name": "宁波东力",
+      "price": 20.8,
+      "prev": 21.7,
+      "open": 22.16,
+      "high": 22.37,
+      "low": 20.32,
+      "pct": -4.15,
+      "amount": 131939.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472249+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "002172.SZ",
+    "name": "澳洋健康",
+    "d1": "20261123",
+    "fail": [
+      "D3_shadow_not_shorter"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      4.6979999999999995,
+      4.806
+    ],
+    "S": 4.59,
+    "quote": {
+      "code": "002172.SZ",
+      "name": "澳洋健康",
+      "price": 5.14,
+      "prev": 5.05,
+      "open": 5.09,
+      "high": 5.35,
+      "low": 4.95,
+      "pct": 1.78,
+      "amount": 54826.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472259+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "002173.SZ",
+    "name": "创新医疗",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      13.022,
+      13.364
+    ],
+    "S": 12.68,
+    "quote": {
+      "code": "002173.SZ",
+      "name": "创新医疗",
+      "price": 14.27,
+      "prev": 14.01,
+      "open": 14.63,
+      "high": 14.91,
+      "low": 14.13,
+      "pct": 1.86,
+      "amount": 30394.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472269+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "002242.SZ",
+    "name": "九阳股份",
+    "d1": "20261123",
+    "fail": [
+      "D3_above_D2",
+      "D3_shadow_not_shorter",
+      "D3_amount_2x"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      29.588,
+      30.156
+    ],
+    "S": 29.02,
+    "quote": {
+      "code": "002242.SZ",
+      "name": "九阳股份",
+      "price": 41.31,
+      "prev": 38.56,
+      "open": 38.56,
+      "high": 41.8,
+      "low": 37.66,
+      "pct": 7.13,
+      "amount": 364341.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472286+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "002248.SZ",
+    "name": "华东数控",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      7.6,
+      7.81
+    ],
+    "S": 7.39,
+    "quote": {
+      "code": "002248.SZ",
+      "name": "华东数控",
+      "price": 7.87,
+      "prev": 7.99,
+      "open": 8.13,
+      "high": 8.18,
+      "low": 7.76,
+      "pct": -1.5,
+      "amount": 5395.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472299+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "002249.SZ",
+    "name": "大洋电机",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": false,
+    "zone": [
+      5.986,
+      6.122
+    ],
+    "S": 5.85,
+    "quote": {
+      "code": "002249.SZ",
+      "name": "大洋电机",
+      "price": 6.22,
+      "prev": 6.25,
+      "open": 6.33,
+      "high": 6.39,
+      "low": 6.13,
+      "pct": -0.48,
+      "amount": 24518.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472311+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "002289.SZ",
+    "name": "宇顺电子",
+    "d1": "20261123",
+    "fail": [
+      "D3_shadow_not_shorter"
+    ],
+    "execution_status": "research_only",
+    "strict": false,
+    "zone": [
+      27.881999999999998,
+      28.654
+    ],
+    "S": 27.11,
+    "quote": {
+      "code": "002289.SZ",
+      "name": "宇顺电子",
+      "price": 29.36,
+      "prev": 29.81,
+      "open": 30.24,
+      "high": 30.5,
+      "low": 29.2,
+      "pct": -1.51,
+      "amount": 5385.0,
+      "time": "20261126112621"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472325+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "002343.SZ",
+    "name": "慈文传媒",
+    "d1": "20261123",
+    "fail": [
+      "D3_shadow_not_shorter"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      6.57,
+      6.7700000000000005
+    ],
+    "S": 6.37,
+    "quote": {
+      "code": "002343.SZ",
+      "name": "慈文传媒",
+      "price": 7.02,
+      "prev": 6.92,
+      "open": 7.04,
+      "high": 7.19,
+      "low": 6.8,
+      "pct": 1.45,
+      "amount": 41833.0,
+      "time": "20261126112624"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472340+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "002414.SZ",
+    "name": "高德红外",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      9.61,
+      9.81
+    ],
+    "S": 9.41,
+    "quote": {
+      "code": "002414.SZ",
+      "name": "高德红外",
+      "price": 10.33,
+      "prev": 10.19,
+      "open": 10.31,
+      "high": 10.55,
+      "low": 10.25,
+      "pct": 1.37,
+      "amount": 45793.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472354+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "002527.SZ",
+    "name": "新时达",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      8.61,
+      8.82
+    ],
+    "S": 8.4,
+    "quote": {
+      "code": "002527.SZ",
+      "name": "新时达",
+      "price": 8.78,
+      "prev": 8.95,
+      "open": 9.18,
+      "high": 9.18,
+      "low": 8.72,
+      "pct": -1.9,
+      "amount": 5626.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": true,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472370+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "002565.SZ",
+    "name": "顺灏股份",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      7.314,
+      7.508
+    ],
+    "S": 7.12,
+    "quote": {
+      "code": "002565.SZ",
+      "name": "顺灏股份",
+      "price": 8.43,
+      "prev": 7.66,
+      "open": 8.43,
+      "high": 8.43,
+      "low": 8.43,
+      "pct": 10.05,
+      "amount": 18387.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472385+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "002584.SZ",
+    "name": "西陇科学",
+    "d1": "20261123",
+    "fail": [
+      "D3_above_D2"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      7.604,
+      7.828
+    ],
+    "S": 7.38,
+    "quote": {
+      "code": "002584.SZ",
+      "name": "西陇科学",
+      "price": 8.43,
+      "prev": 8.79,
+      "open": 8.63,
+      "high": 8.8,
+      "low": 8.2,
+      "pct": -4.1,
+      "amount": 65490.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472398+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "002623.SZ",
+    "name": "亚玛顿",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": false,
+    "zone": [
+      16.674,
+      17.148
+    ],
+    "S": 16.2,
+    "quote": {
+      "code": "002623.SZ",
+      "name": "亚玛顿",
+      "price": 18.08,
+      "prev": 17.69,
+      "open": 18.01,
+      "high": 18.34,
+      "low": 17.17,
+      "pct": 2.2,
+      "amount": 13356.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472412+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "002655.SZ",
+    "name": "共达电声",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      21.682,
+      22.304
+    ],
+    "S": 21.06,
+    "quote": {
+      "code": "002655.SZ",
+      "name": "共达电声",
+      "price": 24.53,
+      "prev": 24.36,
+      "open": 24.86,
+      "high": 25.0,
+      "low": 24.11,
+      "pct": 0.7,
+      "amount": 27075.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472426+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "002685.SZ",
+    "name": "华东重机",
+    "d1": "20261123",
+    "fail": [
+      "D3_above_D2",
+      "D3_shadow_not_shorter"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      7.82,
+      7.9
+    ],
+    "S": 7.74,
+    "quote": {
+      "code": "002685.SZ",
+      "name": "华东重机",
+      "price": 8.09,
+      "prev": 8.99,
+      "open": 8.09,
+      "high": 8.09,
+      "low": 8.09,
+      "pct": -10.01,
+      "amount": 6176.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472440+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "002687.SZ",
+    "name": "乔治白",
+    "d1": "20261123",
+    "fail": [
+      "D3_shadow_not_shorter"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      5.08,
+      5.22
+    ],
+    "S": 4.94,
+    "quote": {
+      "code": "002687.SZ",
+      "name": "乔治白",
+      "price": 5.56,
+      "prev": 5.63,
+      "open": 5.63,
+      "high": 5.69,
+      "low": 5.53,
+      "pct": -1.24,
+      "amount": 2512.0,
+      "time": "20261126112612"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472451+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "002696.SZ",
+    "name": "百洋股份",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      6.852,
+      6.974
+    ],
+    "S": 6.73,
+    "quote": {
+      "code": "002696.SZ",
+      "name": "百洋股份",
+      "price": 7.29,
+      "prev": 7.01,
+      "open": 7.06,
+      "high": 7.48,
+      "low": 6.8,
+      "pct": 3.99,
+      "amount": 42046.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472461+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "002703.SZ",
+    "name": "浙江世宝",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": false,
+    "zone": [
+      13.218,
+      13.436
+    ],
+    "S": 13.0,
+    "quote": {
+      "code": "002703.SZ",
+      "name": "浙江世宝",
+      "price": 13.03,
+      "prev": 12.96,
+      "open": 13.2,
+      "high": 13.36,
+      "low": 12.81,
+      "pct": 0.54,
+      "amount": 28535.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": true,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472473+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": true
+  },
+  {
+    "code": "002708.SZ",
+    "name": "光洋股份",
+    "d1": "20261123",
+    "fail": [
+      "D3_shadow_not_shorter",
+      "D3_amount_2x"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      19.214,
+      19.657999999999998
+    ],
+    "S": 18.77,
+    "quote": {
+      "code": "002708.SZ",
+      "name": "光洋股份",
+      "price": 23.68,
+      "prev": 22.8,
+      "open": 22.76,
+      "high": 24.71,
+      "low": 22.4,
+      "pct": 3.86,
+      "amount": 158144.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472483+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "002724.SZ",
+    "name": "海洋王",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      8.68,
+      8.91
+    ],
+    "S": 8.45,
+    "quote": {
+      "code": "002724.SZ",
+      "name": "海洋王",
+      "price": 9.52,
+      "prev": 9.54,
+      "open": 9.46,
+      "high": 9.83,
+      "low": 8.86,
+      "pct": -0.21,
+      "amount": 47854.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472493+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "002747.SZ",
+    "name": "埃斯顿",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      24.352,
+      24.934
+    ],
+    "S": 23.77,
+    "quote": {
+      "code": "002747.SZ",
+      "name": "埃斯顿",
+      "price": 25.55,
+      "prev": 26.0,
+      "open": 26.27,
+      "high": 26.45,
+      "low": 25.27,
+      "pct": -1.73,
+      "amount": 50254.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472510+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "002815.SZ",
+    "name": "崇达技术",
+    "d1": "20261123",
+    "fail": [
+      "D3_shadow_not_shorter"
+    ],
+    "execution_status": "research_only",
+    "strict": false,
+    "zone": [
+      13.8,
+      14.09
+    ],
+    "S": 13.51,
+    "quote": {
+      "code": "002815.SZ",
+      "name": "崇达技术",
+      "price": 15.26,
+      "prev": 13.87,
+      "open": 14.09,
+      "high": 15.26,
+      "low": 13.74,
+      "pct": 10.02,
+      "amount": 189001.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472523+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "002896.SZ",
+    "name": "中大力德",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      48.647999999999996,
+      49.786
+    ],
+    "S": 47.51,
+    "quote": {
+      "code": "002896.SZ",
+      "name": "中大力德",
+      "price": 50.22,
+      "prev": 51.48,
+      "open": 52.28,
+      "high": 52.48,
+      "low": 49.75,
+      "pct": -2.45,
+      "amount": 16056.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472538+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "002913.SZ",
+    "name": "奥士康",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": false,
+    "zone": [
+      54.854,
+      56.288000000000004
+    ],
+    "S": 53.42,
+    "quote": {
+      "code": "002913.SZ",
+      "name": "奥士康",
+      "price": 61.34,
+      "prev": 57.29,
+      "open": 58.49,
+      "high": 63.02,
+      "low": 56.58,
+      "pct": 7.07,
+      "amount": 74181.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472550+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "002931.SZ",
+    "name": "锋龙股份",
+    "d1": "20261123",
+    "fail": [
+      "D3_amount_2x"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      39.988,
+      40.606
+    ],
+    "S": 39.37,
+    "quote": {
+      "code": "002931.SZ",
+      "name": "锋龙股份",
+      "price": 44.36,
+      "prev": 43.9,
+      "open": 45.32,
+      "high": 45.77,
+      "low": 42.5,
+      "pct": 1.05,
+      "amount": 70733.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472564+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "002983.SZ",
+    "name": "芯瑞达",
+    "d1": "20261123",
+    "fail": [
+      "D3_above_D2"
+    ],
+    "execution_status": "research_only",
+    "strict": false,
+    "zone": [
+      22.476,
+      23.102
+    ],
+    "S": 21.85,
+    "quote": {
+      "code": "002983.SZ",
+      "name": "芯瑞达",
+      "price": 24.28,
+      "prev": 25.83,
+      "open": 25.0,
+      "high": 25.57,
+      "low": 23.7,
+      "pct": -6.0,
+      "amount": 17696.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472578+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "003021.SZ",
+    "name": "兆威机电",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      77.702,
+      79.404
+    ],
+    "S": 76.0,
+    "quote": {
+      "code": "003021.SZ",
+      "name": "兆威机电",
+      "price": 77.01,
+      "prev": 80.14,
+      "open": 81.8,
+      "high": 81.97,
+      "low": 76.9,
+      "pct": -3.91,
+      "amount": 37067.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472592+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "003028.SZ",
+    "name": "振邦智能",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      19.768,
+      20.326
+    ],
+    "S": 19.21,
+    "quote": {
+      "code": "003028.SZ",
+      "name": "振邦智能",
+      "price": 20.74,
+      "prev": 21.19,
+      "open": 21.32,
+      "high": 21.64,
+      "low": 20.6,
+      "pct": -2.12,
+      "amount": 4124.0,
+      "time": "20261126112624"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472605+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "003032.SZ",
+    "name": "传智教育",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      7.998,
+      8.216
+    ],
+    "S": 7.78,
+    "quote": {
+      "code": "003032.SZ",
+      "name": "传智教育",
+      "price": 8.94,
+      "prev": 8.75,
+      "open": 8.75,
+      "high": 9.04,
+      "low": 8.6,
+      "pct": 2.17,
+      "amount": 14413.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472615+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "003033.SZ",
+    "name": "征和工业",
+    "d1": "20261123",
+    "fail": [
+      "D3_above_D2"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      51.482,
+      52.954
+    ],
+    "S": 50.01,
+    "quote": {
+      "code": "003033.SZ",
+      "name": "征和工业",
+      "price": 61.88,
+      "prev": 63.93,
+      "open": 63.08,
+      "high": 63.31,
+      "low": 58.6,
+      "pct": -3.21,
+      "amount": 15007.0,
+      "time": "20261126112621"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472626+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "003041.SZ",
+    "name": "真爱美家",
+    "d1": "20261123",
+    "fail": [
+      "D3_shadow_not_shorter"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      28.299999999999997,
+      29.2
+    ],
+    "S": 27.4,
+    "quote": {
+      "code": "003041.SZ",
+      "name": "真爱美家",
+      "price": 32.17,
+      "prev": 31.41,
+      "open": 31.49,
+      "high": 32.71,
+      "low": 30.85,
+      "pct": 2.42,
+      "amount": 4190.0,
+      "time": "20261126112624"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472640+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "300006.SZ",
+    "name": "莱美药业",
+    "d1": "20261123",
+    "fail": [
+      "D3_shadow_not_shorter"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      7.46,
+      7.78
+    ],
+    "S": 7.14,
+    "quote": {
+      "code": "300006.SZ",
+      "name": "莱美药业",
+      "price": 8.11,
+      "prev": 8.69,
+      "open": 8.37,
+      "high": 8.49,
+      "low": 8.05,
+      "pct": -6.67,
+      "amount": 104890.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472656+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "300007.SZ",
+    "name": "汉威科技",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      30.516000000000002,
+      31.912000000000003
+    ],
+    "S": 29.12,
+    "quote": {
+      "code": "300007.SZ",
+      "name": "汉威科技",
+      "price": 35.99,
+      "prev": 36.94,
+      "open": 37.8,
+      "high": 38.3,
+      "low": 35.51,
+      "pct": -2.57,
+      "amount": 68231.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472665+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "300243.SZ",
+    "name": "瑞丰高材",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      11.852,
+      12.384
+    ],
+    "S": 11.32,
+    "quote": {
+      "code": "300243.SZ",
+      "name": "瑞丰高材",
+      "price": 14.46,
+      "prev": 13.74,
+      "open": 14.4,
+      "high": 14.8,
+      "low": 13.94,
+      "pct": 5.24,
+      "amount": 34830.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472678+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "300508.SZ",
+    "name": "维宏股份",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      32.812,
+      34.224
+    ],
+    "S": 31.4,
+    "quote": {
+      "code": "300508.SZ",
+      "name": "维宏股份",
+      "price": 38.59,
+      "prev": 40.09,
+      "open": 40.88,
+      "high": 41.98,
+      "low": 38.55,
+      "pct": -3.74,
+      "amount": 16967.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472693+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "300703.SZ",
+    "name": "创源股份",
+    "d1": "20261123",
+    "fail": [
+      "D3_above_D2",
+      "D3_shadow_not_shorter",
+      "D3_amount_2x"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      10.352,
+      10.854
+    ],
+    "S": 9.85,
+    "quote": {
+      "code": "300703.SZ",
+      "name": "创源股份",
+      "price": 15.11,
+      "prev": 17.8,
+      "open": 16.13,
+      "high": 16.5,
+      "low": 14.84,
+      "pct": -15.11,
+      "amount": 59093.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472709+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "300721.SZ",
+    "name": "怡达股份",
+    "d1": "20261123",
+    "fail": [
+      "D3_shadow_not_shorter"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      18.288,
+      18.936
+    ],
+    "S": 17.64,
+    "quote": {
+      "code": "300721.SZ",
+      "name": "怡达股份",
+      "price": 19.53,
+      "prev": 20.73,
+      "open": 20.7,
+      "high": 20.91,
+      "low": 18.97,
+      "pct": -5.79,
+      "amount": 33454.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472720+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "300829.SZ",
+    "name": "金丹科技",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      27.944,
+      28.818
+    ],
+    "S": 27.07,
+    "quote": {
+      "code": "300829.SZ",
+      "name": "金丹科技",
+      "price": 30.26,
+      "prev": 29.14,
+      "open": 29.77,
+      "high": 31.18,
+      "low": 28.76,
+      "pct": 3.84,
+      "amount": 76216.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472734+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "301000.SZ",
+    "name": "肇民科技",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      25.936,
+      27.072
+    ],
+    "S": 24.8,
+    "quote": {
+      "code": "301000.SZ",
+      "name": "肇民科技",
+      "price": 29.44,
+      "prev": 30.08,
+      "open": 30.4,
+      "high": 30.87,
+      "low": 29.33,
+      "pct": -2.13,
+      "amount": 21622.0,
+      "time": "20261126112624"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472749+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "301010.SZ",
+    "name": "晶雪节能",
+    "d1": "20261123",
+    "fail": [
+      "D3_shadow_not_shorter"
+    ],
+    "execution_status": "research_only",
+    "strict": false,
+    "zone": [
+      19.075999999999997,
+      20.072
+    ],
+    "S": 18.08,
+    "quote": {
+      "code": "301010.SZ",
+      "name": "晶雪节能",
+      "price": 22.09,
+      "prev": 20.31,
+      "open": 20.57,
+      "high": 22.38,
+      "low": 19.91,
+      "pct": 8.76,
+      "amount": 27631.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472762+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "301052.SZ",
+    "name": "果麦文化",
+    "d1": "20261123",
+    "fail": [
+      "D3_above_D2"
+    ],
+    "execution_status": "research_only",
+    "strict": false,
+    "zone": [
+      37.488,
+      39.156
+    ],
+    "S": 35.82,
+    "quote": {
+      "code": "301052.SZ",
+      "name": "果麦文化",
+      "price": 46.27,
+      "prev": 45.34,
+      "open": 44.73,
+      "high": 47.41,
+      "low": 43.15,
+      "pct": 2.05,
+      "amount": 100383.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472778+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "301218.SZ",
+    "name": "华是科技",
+    "d1": "20261123",
+    "fail": [
+      "D3_shadow_not_shorter"
+    ],
+    "execution_status": "research_only",
+    "strict": false,
+    "zone": [
+      70.92,
+      74.94
+    ],
+    "S": 66.9,
+    "quote": {
+      "code": "301218.SZ",
+      "name": "华是科技",
+      "price": 72.64,
+      "prev": 73.55,
+      "open": 74.75,
+      "high": 76.16,
+      "low": 72.0,
+      "pct": -1.24,
+      "amount": 45809.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": true,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472792+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "301252.SZ",
+    "name": "同星科技",
+    "d1": "20261123",
+    "fail": [
+      "D3_amount_2x"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      30.128,
+      31.445999999999998
+    ],
+    "S": 28.81,
+    "quote": {
+      "code": "301252.SZ",
+      "name": "同星科技",
+      "price": 41.63,
+      "prev": 42.12,
+      "open": 42.0,
+      "high": 44.38,
+      "low": 40.78,
+      "pct": -1.16,
+      "amount": 33012.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472805+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "301261.SZ",
+    "name": "恒工精密",
+    "d1": "20261123",
+    "fail": [
+      "D3_above_D2"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      56.244,
+      58.848
+    ],
+    "S": 53.64,
+    "quote": {
+      "code": "301261.SZ",
+      "name": "恒工精密",
+      "price": 75.5,
+      "prev": 76.28,
+      "open": 79.3,
+      "high": 80.84,
+      "low": 74.4,
+      "pct": -1.02,
+      "amount": 37342.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472815+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "301265.SZ",
+    "name": "华新科技",
+    "d1": "20261123",
+    "fail": [
+      "D3_shadow_not_shorter"
+    ],
+    "execution_status": "research_only",
+    "strict": false,
+    "zone": [
+      20.758,
+      21.766
+    ],
+    "S": 19.75,
+    "quote": {
+      "code": "301265.SZ",
+      "name": "华新科技",
+      "price": 23.2,
+      "prev": 22.83,
+      "open": 23.1,
+      "high": 23.69,
+      "low": 22.3,
+      "pct": 1.62,
+      "amount": 14150.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472828+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "301318.SZ",
+    "name": "维海德",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      18.05,
+      18.92
+    ],
+    "S": 17.18,
+    "quote": {
+      "code": "301318.SZ",
+      "name": "维海德",
+      "price": 19.85,
+      "prev": 21.35,
+      "open": 21.2,
+      "high": 21.59,
+      "low": 19.51,
+      "pct": -7.03,
+      "amount": 9861.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472844+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "301413.SZ",
+    "name": "安培龙",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      63.552,
+      66.354
+    ],
+    "S": 60.75,
+    "quote": {
+      "code": "301413.SZ",
+      "name": "安培龙",
+      "price": 80.55,
+      "prev": 82.0,
+      "open": 85.4,
+      "high": 86.5,
+      "low": 80.0,
+      "pct": -1.77,
+      "amount": 91378.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472857+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "301502.SZ",
+    "name": "华阳智能",
+    "d1": "20261123",
+    "fail": [
+      "D3_above_D2"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      47.544,
+      49.577999999999996
+    ],
+    "S": 45.51,
+    "quote": {
+      "code": "301502.SZ",
+      "name": "华阳智能",
+      "price": 54.61,
+      "prev": 57.2,
+      "open": 56.49,
+      "high": 56.49,
+      "low": 52.0,
+      "pct": -4.53,
+      "amount": 16657.0,
+      "time": "20261126112624"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472868+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "301529.SZ",
+    "name": "福赛科技",
+    "d1": "20261123",
+    "fail": [
+      "D3_shadow_not_shorter"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      132.56,
+      138.12
+    ],
+    "S": 127.0,
+    "quote": {
+      "code": "301529.SZ",
+      "name": "福赛科技",
+      "price": 143.31,
+      "prev": 145.2,
+      "open": 148.8,
+      "high": 152.99,
+      "low": 140.0,
+      "pct": -1.3,
+      "amount": 32374.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472882+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "301575.SZ",
+    "name": "艾芬达",
+    "d1": "20261123",
+    "fail": [
+      "D3_shadow_not_shorter",
+      "D3_amount_2x"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      24.776,
+      25.752
+    ],
+    "S": 23.8,
+    "quote": {
+      "code": "301575.SZ",
+      "name": "艾芬达",
+      "price": 31.36,
+      "prev": 30.89,
+      "open": 31.49,
+      "high": 31.88,
+      "low": 28.2,
+      "pct": 1.52,
+      "amount": 56167.0,
+      "time": "20261126112624"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472895+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "600103.SH",
+    "name": "青山纸业",
+    "d1": "20261123",
+    "fail": [
+      "D3_above_D2"
+    ],
+    "execution_status": "research_only",
+    "strict": false,
+    "zone": [
+      3.21,
+      3.29
+    ],
+    "S": 3.13,
+    "quote": {
+      "code": "600103.SH",
+      "name": "青山纸业",
+      "price": 4.08,
+      "prev": 3.78,
+      "open": 3.83,
+      "high": 4.16,
+      "low": 3.67,
+      "pct": 7.94,
+      "amount": 269177.0,
+      "time": "20261126112625"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472909+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "600156.SH",
+    "name": "华升股份",
+    "d1": "20261123",
+    "fail": [
+      "D3_above_D2",
+      "D3_shadow_not_shorter"
+    ],
+    "execution_status": "research_only",
+    "strict": false,
+    "zone": [
+      7.548,
+      7.8660000000000005
+    ],
+    "S": 7.23,
+    "quote": {
+      "code": "600156.SH",
+      "name": "华升股份",
+      "price": 9.03,
+      "prev": 9.32,
+      "open": 8.97,
+      "high": 9.67,
+      "low": 8.4,
+      "pct": -3.11,
+      "amount": 56452.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472923+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "600814.SH",
+    "name": "杭州解百",
+    "d1": "20261123",
+    "fail": [
+      "D3_above_D2"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      6.268000000000001,
+      6.426
+    ],
+    "S": 6.11,
+    "quote": {
+      "code": "600814.SH",
+      "name": "杭州解百",
+      "price": 8.8,
+      "prev": 8.35,
+      "open": 9.19,
+      "high": 9.19,
+      "low": 8.6,
+      "pct": 5.39,
+      "amount": 129112.0,
+      "time": "20261126112625"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472938+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "600838.SH",
+    "name": "上海九百",
+    "d1": "20261123",
+    "fail": [
+      "D3_above_D2",
+      "D3_shadow_not_shorter"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      7.572,
+      7.764
+    ],
+    "S": 7.38,
+    "quote": {
+      "code": "600838.SH",
+      "name": "上海九百",
+      "price": 8.52,
+      "prev": 8.75,
+      "open": 8.56,
+      "high": 8.76,
+      "low": 8.12,
+      "pct": -2.63,
+      "amount": 36868.0,
+      "time": "20261126112626"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472955+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "600980.SH",
+    "name": "北矿科技",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": false,
+    "zone": [
+      14.922,
+      15.324
+    ],
+    "S": 14.52,
+    "quote": {
+      "code": "600980.SH",
+      "name": "北矿科技",
+      "price": 15.04,
+      "prev": 15.05,
+      "open": 15.15,
+      "high": 15.24,
+      "low": 14.93,
+      "pct": -0.07,
+      "amount": 3017.0,
+      "time": "20261126112628"
+    },
+    "broken_since_D1": false,
+    "in_zone": true,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472969+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "601177.SH",
+    "name": "杭齿前进",
+    "d1": "20261123",
+    "fail": [
+      "D3_shadow_not_shorter"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      11.126,
+      11.422
+    ],
+    "S": 10.83,
+    "quote": {
+      "code": "601177.SH",
+      "name": "杭齿前进",
+      "price": 12.45,
+      "prev": 12.16,
+      "open": 12.49,
+      "high": 13.38,
+      "low": 12.23,
+      "pct": 2.38,
+      "amount": 29476.0,
+      "time": "20261126112626"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472982+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "601188.SH",
+    "name": "龙江交通",
+    "d1": "20261123",
+    "fail": [
+      "D3_shadow_not_shorter"
+    ],
+    "execution_status": "research_only",
+    "strict": false,
+    "zone": [
+      4.002,
+      4.154
+    ],
+    "S": 3.85,
+    "quote": {
+      "code": "601188.SH",
+      "name": "龙江交通",
+      "price": 4.43,
+      "prev": 4.21,
+      "open": 4.18,
+      "high": 4.52,
+      "low": 3.97,
+      "pct": 5.23,
+      "amount": 97961.0,
+      "time": "20261126112626"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.472993+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "601595.SH",
+    "name": "上海电影",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      29.72,
+      30.42
+    ],
+    "S": 29.02,
+    "quote": {
+      "code": "601595.SH",
+      "name": "上海电影",
+      "price": 29.55,
+      "prev": 30.74,
+      "open": 31.04,
+      "high": 31.49,
+      "low": 29.41,
+      "pct": -3.87,
+      "amount": 38125.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473006+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "601599.SH",
+    "name": "浙文影业",
+    "d1": "20261123",
+    "fail": [
+      "D3_shadow_not_shorter"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      3.41,
+      3.47
+    ],
+    "S": 3.35,
+    "quote": {
+      "code": "601599.SH",
+      "name": "浙文影业",
+      "price": 3.69,
+      "prev": 3.76,
+      "open": 3.8,
+      "high": 3.88,
+      "low": 3.65,
+      "pct": -1.86,
+      "amount": 61481.0,
+      "time": "20261126112626"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473016+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "601689.SH",
+    "name": "拓普集团",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      48.784,
+      49.818
+    ],
+    "S": 47.75,
+    "quote": {
+      "code": "601689.SH",
+      "name": "拓普集团",
+      "price": 46.16,
+      "prev": 49.15,
+      "open": 49.91,
+      "high": 50.0,
+      "low": 46.0,
+      "pct": -6.08,
+      "amount": 136388.0,
+      "time": "20261126112626"
+    },
+    "broken_since_D1": true,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473028+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": true
+  },
+  {
+    "code": "603009.SH",
+    "name": "北特科技",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      40.986,
+      42.042
+    ],
+    "S": 39.93,
+    "quote": {
+      "code": "603009.SH",
+      "name": "北特科技",
+      "price": 41.14,
+      "prev": 43.02,
+      "open": 43.5,
+      "high": 43.54,
+      "low": 41.12,
+      "pct": -4.37,
+      "amount": 22994.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": true,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473041+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "603037.SH",
+    "name": "凯众股份",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      9.408000000000001,
+      9.686
+    ],
+    "S": 9.13,
+    "quote": {
+      "code": "603037.SH",
+      "name": "凯众股份",
+      "price": 9.59,
+      "prev": 9.75,
+      "open": 9.75,
+      "high": 9.97,
+      "low": 9.44,
+      "pct": -1.64,
+      "amount": 8135.0,
+      "time": "20261126112628"
+    },
+    "broken_since_D1": false,
+    "in_zone": true,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473054+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "603040.SH",
+    "name": "XD新坐标",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      29.936,
+      30.721999999999998
+    ],
+    "S": 29.15,
+    "quote": {
+      "code": "603040.SH",
+      "name": "新坐标",
+      "price": 32.35,
+      "prev": 32.75,
+      "open": 32.9,
+      "high": 33.72,
+      "low": 31.97,
+      "pct": -1.22,
+      "amount": 8016.0,
+      "time": "20261126112626"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473064+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "603048.SH",
+    "name": "浙江黎明",
+    "d1": "20261123",
+    "fail": [
+      "D3_shadow_not_shorter"
+    ],
+    "execution_status": "research_only",
+    "strict": false,
+    "zone": [
+      16.712,
+      17.264
+    ],
+    "S": 16.16,
+    "quote": {
+      "code": "603048.SH",
+      "name": "浙江黎明",
+      "price": 17.31,
+      "prev": 17.3,
+      "open": 17.43,
+      "high": 17.79,
+      "low": 17.16,
+      "pct": 0.06,
+      "amount": 2512.0,
+      "time": "20261126112628"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473074+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "603051.SH",
+    "name": "鹿山新材",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      19.236,
+      19.652
+    ],
+    "S": 18.82,
+    "quote": {
+      "code": "603051.SH",
+      "name": "鹿山新材",
+      "price": 21.78,
+      "prev": 19.8,
+      "open": 20.1,
+      "high": 21.78,
+      "low": 20.1,
+      "pct": 10.0,
+      "amount": 18050.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473084+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "603103.SH",
+    "name": "横店影视",
+    "d1": "20261123",
+    "fail": [
+      "D3_shadow_not_shorter"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      15.08,
+      15.46
+    ],
+    "S": 14.7,
+    "quote": {
+      "code": "603103.SH",
+      "name": "横店影视",
+      "price": 16.2,
+      "prev": 16.69,
+      "open": 16.91,
+      "high": 17.5,
+      "low": 16.14,
+      "pct": -2.94,
+      "amount": 20338.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473097+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "603119.SH",
+    "name": "浙江荣泰",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      46.324000000000005,
+      47.448
+    ],
+    "S": 45.2,
+    "quote": {
+      "code": "603119.SH",
+      "name": "浙江荣泰",
+      "price": 47.45,
+      "prev": 49.47,
+      "open": 50.36,
+      "high": 50.9,
+      "low": 47.35,
+      "pct": -4.08,
+      "amount": 40689.0,
+      "time": "20261126112628"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473107+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "603127.SH",
+    "name": "昭衍新药",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": false,
+    "zone": [
+      32.288,
+      33.076
+    ],
+    "S": 31.5,
+    "quote": {
+      "code": "603127.SH",
+      "name": "昭衍新药",
+      "price": 33.98,
+      "prev": 33.25,
+      "open": 33.48,
+      "high": 35.09,
+      "low": 32.96,
+      "pct": 2.2,
+      "amount": 62897.0,
+      "time": "20261126112628"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473120+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "603131.SH",
+    "name": "上海沪工",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      11.778,
+      12.086
+    ],
+    "S": 11.47,
+    "quote": {
+      "code": "603131.SH",
+      "name": "上海沪工",
+      "price": 13.26,
+      "prev": 13.04,
+      "open": 14.34,
+      "high": 14.34,
+      "low": 13.12,
+      "pct": 1.69,
+      "amount": 44275.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473133+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "603151.SH",
+    "name": "邦基科技",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": false,
+    "zone": [
+      17.356,
+      18.052
+    ],
+    "S": 16.66,
+    "quote": {
+      "code": "603151.SH",
+      "name": "邦基科技",
+      "price": 18.39,
+      "prev": 17.8,
+      "open": 17.78,
+      "high": 18.8,
+      "low": 17.78,
+      "pct": 3.31,
+      "amount": 4828.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473144+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "603166.SH",
+    "name": "福达股份",
+    "d1": "20261123",
+    "fail": [
+      "D3_shadow_not_shorter"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      8.924,
+      9.148
+    ],
+    "S": 8.7,
+    "quote": {
+      "code": "603166.SH",
+      "name": "福达股份",
+      "price": 10.1,
+      "prev": 9.65,
+      "open": 9.76,
+      "high": 10.36,
+      "low": 9.5,
+      "pct": 4.66,
+      "amount": 16747.0,
+      "time": "20261126112628"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473154+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "603175.SH",
+    "name": "超颖电子",
+    "d1": "20261123",
+    "fail": [
+      "D3_shadow_not_shorter"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      80.976,
+      83.062
+    ],
+    "S": 78.89,
+    "quote": {
+      "code": "603175.SH",
+      "name": "超颖电子",
+      "price": 92.49,
+      "prev": 90.49,
+      "open": 92.0,
+      "high": 96.28,
+      "low": 91.5,
+      "pct": 2.21,
+      "amount": 31035.0,
+      "time": "20261126112628"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473168+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "603179.SH",
+    "name": "新泉股份",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      38.938,
+      39.636
+    ],
+    "S": 38.24,
+    "quote": {
+      "code": "603179.SH",
+      "name": "新泉股份",
+      "price": 39.97,
+      "prev": 40.83,
+      "open": 42.24,
+      "high": 42.5,
+      "low": 39.41,
+      "pct": -2.11,
+      "amount": 58234.0,
+      "time": "20261126112628"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473178+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "603236.SH",
+    "name": "移远通信",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      74.25800000000001,
+      76.006
+    ],
+    "S": 72.51,
+    "quote": {
+      "code": "603236.SH",
+      "name": "移远通信",
+      "price": 79.05,
+      "prev": 77.64,
+      "open": 78.8,
+      "high": 82.06,
+      "low": 77.77,
+      "pct": 1.82,
+      "amount": 111281.0,
+      "time": "20261126112625"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473192+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "603278.SH",
+    "name": "大业股份",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      10.622,
+      10.884
+    ],
+    "S": 10.36,
+    "quote": {
+      "code": "603278.SH",
+      "name": "大业股份",
+      "price": 11.98,
+      "prev": 10.89,
+      "open": 10.9,
+      "high": 11.98,
+      "low": 10.86,
+      "pct": 10.01,
+      "amount": 48421.0,
+      "time": "20261126112629"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473204+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "603283.SH",
+    "name": "赛腾股份",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      34.547999999999995,
+      35.436
+    ],
+    "S": 33.66,
+    "quote": {
+      "code": "603283.SH",
+      "name": "赛腾股份",
+      "price": 35.06,
+      "prev": 35.17,
+      "open": 35.25,
+      "high": 36.25,
+      "low": 34.38,
+      "pct": -0.31,
+      "amount": 47256.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": true,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473217+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "603286.SH",
+    "name": "日盈电子",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      44.268,
+      45.436
+    ],
+    "S": 43.1,
+    "quote": {
+      "code": "603286.SH",
+      "name": "日盈电子",
+      "price": 47.23,
+      "prev": 48.4,
+      "open": 49.27,
+      "high": 49.55,
+      "low": 46.5,
+      "pct": -2.42,
+      "amount": 15900.0,
+      "time": "20261126112629"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473227+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "603305.SH",
+    "name": "旭升集团",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      10.392,
+      10.634
+    ],
+    "S": 10.15,
+    "quote": {
+      "code": "603305.SH",
+      "name": "旭升集团",
+      "price": 10.39,
+      "prev": 10.68,
+      "open": 10.77,
+      "high": 10.89,
+      "low": 10.38,
+      "pct": -2.72,
+      "amount": 19450.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473237+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "603337.SH",
+    "name": "杰克科技",
+    "d1": "20261123",
+    "fail": [
+      "D3_shadow_not_shorter"
+    ],
+    "execution_status": "research_only",
+    "strict": false,
+    "zone": [
+      35.748000000000005,
+      36.546
+    ],
+    "S": 34.95,
+    "quote": {
+      "code": "603337.SH",
+      "name": "杰克科技",
+      "price": 34.74,
+      "prev": 35.29,
+      "open": 35.51,
+      "high": 35.68,
+      "low": 34.01,
+      "pct": -1.56,
+      "amount": 14752.0,
+      "time": "20261126112628"
+    },
+    "broken_since_D1": true,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473248+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": true
+  },
+  {
+    "code": "603516.SH",
+    "name": "淳中科技",
+    "d1": "20261123",
+    "fail": [
+      "D3_shadow_not_shorter",
+      "D3_amount_2x"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      41.083999999999996,
+      42.158
+    ],
+    "S": 40.01,
+    "quote": {
+      "code": "603516.SH",
+      "name": "淳中科技",
+      "price": 44.58,
+      "prev": 44.93,
+      "open": 45.74,
+      "high": 49.22,
+      "low": 44.5,
+      "pct": -0.78,
+      "amount": 45158.0,
+      "time": "20261126112626"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473261+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "603528.SH",
+    "name": "多伦科技",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": false,
+    "zone": [
+      5.744,
+      5.858
+    ],
+    "S": 5.63,
+    "quote": {
+      "code": "603528.SH",
+      "name": "多伦科技",
+      "price": 5.9,
+      "prev": 5.86,
+      "open": 5.88,
+      "high": 5.97,
+      "low": 5.78,
+      "pct": 0.68,
+      "amount": 8481.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473271+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "603533.SH",
+    "name": "掌阅科技",
+    "d1": "20261123",
+    "fail": [
+      "D3_shadow_not_shorter"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      22.484,
+      23.098000000000003
+    ],
+    "S": 21.87,
+    "quote": {
+      "code": "603533.SH",
+      "name": "掌阅科技",
+      "price": 23.66,
+      "prev": 23.93,
+      "open": 24.3,
+      "high": 24.45,
+      "low": 23.47,
+      "pct": -1.13,
+      "amount": 49572.0,
+      "time": "20261126112629"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473281+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "603598.SH",
+    "name": "引力传媒",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      16.608,
+      17.016
+    ],
+    "S": 16.2,
+    "quote": {
+      "code": "603598.SH",
+      "name": "引力传媒",
+      "price": 17.82,
+      "prev": 18.04,
+      "open": 18.12,
+      "high": 18.5,
+      "low": 17.69,
+      "pct": -1.22,
+      "amount": 19630.0,
+      "time": "20261126112626"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473292+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "603626.SH",
+    "name": "科森科技",
+    "d1": "20261123",
+    "fail": [
+      "D3_amount_2x"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      21.4,
+      22.009999999999998
+    ],
+    "S": 20.79,
+    "quote": {
+      "code": "603626.SH",
+      "name": "科森科技",
+      "price": 23.85,
+      "prev": 24.73,
+      "open": 25.0,
+      "high": 25.36,
+      "low": 23.61,
+      "pct": -3.56,
+      "amount": 61097.0,
+      "time": "20261126112626"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473304+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "603662.SH",
+    "name": "柯力传感",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      44.286,
+      45.262
+    ],
+    "S": 43.31,
+    "quote": {
+      "code": "603662.SH",
+      "name": "柯力传感",
+      "price": 49.29,
+      "prev": 50.51,
+      "open": 51.28,
+      "high": 51.77,
+      "low": 48.8,
+      "pct": -2.42,
+      "amount": 37254.0,
+      "time": "20261126112626"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473314+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "603666.SH",
+    "name": "亿嘉和",
+    "d1": "20261123",
+    "fail": [
+      "D3_amount_2x"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      22.880000000000003,
+      23.5
+    ],
+    "S": 22.26,
+    "quote": {
+      "code": "603666.SH",
+      "name": "亿嘉和",
+      "price": 26.07,
+      "prev": 26.23,
+      "open": 27.4,
+      "high": 28.16,
+      "low": 25.75,
+      "pct": -0.61,
+      "amount": 19855.0,
+      "time": "20261126112626"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473324+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "603667.SH",
+    "name": "五洲新春",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      41.592,
+      42.634
+    ],
+    "S": 40.55,
+    "quote": {
+      "code": "603667.SH",
+      "name": "五洲新春",
+      "price": 43.93,
+      "prev": 44.89,
+      "open": 45.78,
+      "high": 46.4,
+      "low": 43.7,
+      "pct": -2.14,
+      "amount": 52159.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473334+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "603706.SH",
+    "name": "东方环宇",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": false,
+    "zone": [
+      21.426,
+      21.992
+    ],
+    "S": 20.86,
+    "quote": {
+      "code": "603706.SH",
+      "name": "东方环宇",
+      "price": 20.87,
+      "prev": 20.48,
+      "open": 20.2,
+      "high": 21.88,
+      "low": 19.87,
+      "pct": 1.9,
+      "amount": 19224.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": true,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473346+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": true
+  },
+  {
+    "code": "603728.SH",
+    "name": "鸣志电器",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      44.538,
+      45.646
+    ],
+    "S": 43.43,
+    "quote": {
+      "code": "603728.SH",
+      "name": "鸣志电器",
+      "price": 46.83,
+      "prev": 48.38,
+      "open": 49.25,
+      "high": 49.6,
+      "low": 46.7,
+      "pct": -3.2,
+      "amount": 22488.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473358+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "603893.SH",
+    "name": "瑞芯微",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      184.656,
+      189.212
+    ],
+    "S": 180.1,
+    "quote": {
+      "code": "603893.SH",
+      "name": "瑞芯微",
+      "price": 191.8,
+      "prev": 193.69,
+      "open": 196.9,
+      "high": 198.72,
+      "low": 191.27,
+      "pct": -0.98,
+      "amount": 189619.0,
+      "time": "20261126112628"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473372+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "603901.SH",
+    "name": "永创智能",
+    "d1": "20261123",
+    "fail": [
+      "D3_shadow_not_shorter"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      8.808,
+      9.026
+    ],
+    "S": 8.59,
+    "quote": {
+      "code": "603901.SH",
+      "name": "永创智能",
+      "price": 9.15,
+      "prev": 9.23,
+      "open": 9.33,
+      "high": 9.45,
+      "low": 9.1,
+      "pct": -0.87,
+      "amount": 8046.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473382+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "603920.SH",
+    "name": "世运电路",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      31.752,
+      32.504
+    ],
+    "S": 31.0,
+    "quote": {
+      "code": "603920.SH",
+      "name": "世运电路",
+      "price": 34.72,
+      "prev": 33.91,
+      "open": 35.36,
+      "high": 36.18,
+      "low": 34.29,
+      "pct": 2.39,
+      "amount": 73099.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473395+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "603926.SH",
+    "name": "铁流股份",
+    "d1": "20261123",
+    "fail": [
+      "D3_above_D2",
+      "D3_shadow_not_shorter",
+      "D3_amount_2x"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      13.466,
+      13.812
+    ],
+    "S": 13.12,
+    "quote": {
+      "code": "603926.SH",
+      "name": "铁流股份",
+      "price": 19.08,
+      "prev": 17.97,
+      "open": 17.5,
+      "high": 19.58,
+      "low": 17.5,
+      "pct": 6.18,
+      "amount": 42589.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473405+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "605287.SH",
+    "name": "德才股份",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      31.082,
+      32.054
+    ],
+    "S": 30.11,
+    "quote": {
+      "code": "605287.SH",
+      "name": "德才股份",
+      "price": 32.68,
+      "prev": 32.46,
+      "open": 32.78,
+      "high": 33.58,
+      "low": 32.23,
+      "pct": 0.68,
+      "amount": 13271.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473420+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "605288.SH",
+    "name": "凯迪股份",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      52.873999999999995,
+      54.248
+    ],
+    "S": 51.5,
+    "quote": {
+      "code": "605288.SH",
+      "name": "凯迪股份",
+      "price": 52.87,
+      "prev": 54.9,
+      "open": 54.9,
+      "high": 55.98,
+      "low": 52.6,
+      "pct": -3.7,
+      "amount": 7227.0,
+      "time": "20261126112628"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473430+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "605398.SH",
+    "name": "新炬网络",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      18.09,
+      18.63
+    ],
+    "S": 17.55,
+    "quote": {
+      "code": "605398.SH",
+      "name": "新炬网络",
+      "price": 20.74,
+      "prev": 20.7,
+      "open": 20.46,
+      "high": 21.45,
+      "low": 20.44,
+      "pct": 0.19,
+      "amount": 5828.0,
+      "time": "20261126112629"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473440+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "605488.SH",
+    "name": "福莱新材",
+    "d1": "20261123",
+    "fail": [
+      "D3_amount_2x"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      43.282,
+      44.153999999999996
+    ],
+    "S": 42.41,
+    "quote": {
+      "code": "605488.SH",
+      "name": "福莱新材",
+      "price": 50.41,
+      "prev": 49.61,
+      "open": 52.0,
+      "high": 52.49,
+      "low": 47.58,
+      "pct": 1.61,
+      "amount": 175587.0,
+      "time": "20261126112628"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473453+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "688004.SH",
+    "name": "博汇科技",
+    "d1": "20261123",
+    "fail": [
+      "D3_shadow_not_shorter"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      26.959999999999997,
+      28.02
+    ],
+    "S": 25.9,
+    "quote": {
+      "code": "688004.SH",
+      "name": "博汇科技",
+      "price": 27.65,
+      "prev": 28.22,
+      "open": 28.51,
+      "high": 28.73,
+      "low": 27.14,
+      "pct": -2.02,
+      "amount": 9057.0,
+      "time": "20261126112625"
+    },
+    "broken_since_D1": false,
+    "in_zone": true,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473464+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "688069.SH",
+    "name": "德林海",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": false,
+    "zone": [
+      23.73,
+      24.7
+    ],
+    "S": 22.76,
+    "quote": {
+      "code": "688069.SH",
+      "name": "德林海",
+      "price": 24.55,
+      "prev": 23.58,
+      "open": 24.37,
+      "high": 24.82,
+      "low": 23.3,
+      "pct": 4.11,
+      "amount": 6467.0,
+      "time": "20261126112628"
+    },
+    "broken_since_D1": false,
+    "in_zone": true,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473477+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "688203.SH",
+    "name": "海正生材",
+    "d1": "20261123",
+    "fail": [
+      "D3_shadow_not_shorter"
+    ],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      12.04,
+      12.5
+    ],
+    "S": 11.58,
+    "quote": {
+      "code": "688203.SH",
+      "name": "海正生材",
+      "price": 13.68,
+      "prev": 13.62,
+      "open": 13.62,
+      "high": 14.31,
+      "low": 13.43,
+      "pct": 0.44,
+      "amount": 11073.0,
+      "time": "20261126112627"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473493+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "688286.SH",
+    "name": "敏芯股份",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      45.495999999999995,
+      47.492
+    ],
+    "S": 43.5,
+    "quote": {
+      "code": "688286.SH",
+      "name": "敏芯股份",
+      "price": 49.79,
+      "prev": 52.4,
+      "open": 54.78,
+      "high": 54.8,
+      "low": 49.51,
+      "pct": -4.98,
+      "amount": 32094.0,
+      "time": "20261126112626"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473505+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "688585.SH",
+    "name": "上纬新材",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      154.086,
+      160.312
+    ],
+    "S": 147.86,
+    "quote": {
+      "code": "688585.SH",
+      "name": "上纬新材",
+      "price": 161.8,
+      "prev": 167.5,
+      "open": 172.04,
+      "high": 174.99,
+      "low": 158.2,
+      "pct": -3.4,
+      "amount": 101937.0,
+      "time": "20261126112628"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473518+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "688611.SH",
+    "name": "杭州柯林",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      52.604,
+      54.908
+    ],
+    "S": 50.3,
+    "quote": {
+      "code": "688611.SH",
+      "name": "杭州柯林",
+      "price": 55.42,
+      "prev": 54.91,
+      "open": 57.0,
+      "high": 57.86,
+      "low": 54.28,
+      "pct": 0.93,
+      "amount": 10831.0,
+      "time": "20261126112622"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473533+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "688667.SH",
+    "name": "菱电电控",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      81.432,
+      84.834
+    ],
+    "S": 78.03,
+    "quote": {
+      "code": "688667.SH",
+      "name": "菱电电控",
+      "price": 95.6,
+      "prev": 89.28,
+      "open": 90.88,
+      "high": 99.37,
+      "low": 90.88,
+      "pct": 7.08,
+      "amount": 4839.0,
+      "time": "20261126112624"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": true,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473543+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  },
+  {
+    "code": "688836.SH",
+    "name": "宇树科技-W",
+    "d1": "20261123",
+    "fail": [],
+    "execution_status": "research_only",
+    "strict": true,
+    "zone": [
+      607.2,
+      632.4
+    ],
+    "S": 582.0,
+    "quote": {
+      "code": "688836.SH",
+      "name": "宇树科技-W",
+      "price": 674.8,
+      "prev": 688.01,
+      "open": 706.0,
+      "high": 710.0,
+      "low": 656.47,
+      "pct": -1.92,
+      "amount": 196839.0,
+      "time": "20261126112628"
+    },
+    "broken_since_D1": false,
+    "in_zone": false,
+    "known_in_old": false,
+    "T": null,
+    "discovered_at": "2026-11-26T11:22:29.473557+08:00",
+    "history_and_quality_pending": true,
+    "broken_today": false
+  }
+]

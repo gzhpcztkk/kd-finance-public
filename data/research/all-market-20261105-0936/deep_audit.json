@@ -1,0 +1,146 @@
+[
+  {
+    "code": "002156.SZ",
+    "status": "ok",
+    "data_mode": "live",
+    "asof": "2026-11-05T09:36:45+08:00",
+    "net": 100653360.0,
+    "classification": "observe_only_or_reject_current"
+  },
+  {
+    "code": "002428.SZ",
+    "status": "ok",
+    "data_mode": "live",
+    "asof": "2026-11-05T09:36:45+08:00",
+    "net": -283185792.0,
+    "classification": "observe_only_or_reject_current"
+  },
+  {
+    "code": "300408.SZ",
+    "status": "ok",
+    "data_mode": "live",
+    "asof": "2026-11-05T09:36:42+08:00",
+    "net": -82179974.0,
+    "classification": "observe_only_or_reject_current"
+  },
+  {
+    "code": "300502.SZ",
+    "status": "ok",
+    "data_mode": "live",
+    "asof": "2026-11-05T09:36:45+08:00",
+    "net": -606988528.0,
+    "classification": "observe_only_or_reject_current"
+  },
+  {
+    "code": "300058.SZ",
+    "status": "ok",
+    "data_mode": "live",
+    "asof": "2026-11-05T09:36:45+08:00",
+    "net": 114384809.0,
+    "classification": "observe_only_or_reject_current"
+  },
+  {
+    "code": "002241.SZ",
+    "status": "ok",
+    "data_mode": "historical",
+    "asof": "2026-11-04",
+    "net": 247791600.0,
+    "classification": "observe_only_or_reject_current"
+  },
+  {
+    "code": "688041.SH",
+    "status": "ok",
+    "data_mode": "live",
+    "asof": "2026-11-05T09:36:44+08:00",
+    "net": -10234451.0,
+    "classification": "observe_only_or_reject_current"
+  },
+  {
+    "code": "002353.SZ",
+    "status": "ok",
+    "data_mode": "live",
+    "asof": "2026-11-05T09:36:42+08:00",
+    "net": -66952069.0,
+    "classification": "observe_only_or_reject_current"
+  },
+  {
+    "code": "301127.SZ",
+    "status": "ok",
+    "data_mode": "live",
+    "asof": "2026-11-05T09:36:42+08:00",
+    "net": -414783.0,
+    "classification": "observe_only_or_reject_current"
+  },
+  {
+    "code": "300795.SZ",
+    "status": "ok",
+    "data_mode": "live",
+    "asof": "2026-11-05T09:37:33+08:00",
+    "net": 11240436.0,
+    "classification": "observe_only_or_reject_current"
+  },
+  {
+    "code": "600183.SH",
+    "status": "ok",
+    "data_mode": "live",
+    "asof": "2026-11-05T09:36:45+08:00",
+    "net": -288646199.0,
+    "classification": "observe_only_or_reject_current"
+  },
+  {
+    "code": "600547.SH",
+    "status": "ok",
+    "data_mode": "live",
+    "asof": "2026-11-05T09:36:45+08:00",
+    "net": 61025455.0,
+    "classification": "observe_only_or_reject_current"
+  },
+  {
+    "code": "300274.SZ",
+    "status": "ok",
+    "data_mode": "live",
+    "asof": "2026-11-05T09:36:42+08:00",
+    "net": 79196720.0,
+    "classification": "observe_only_or_reject_current"
+  },
+  {
+    "code": "600487.SH",
+    "status": "ok",
+    "data_mode": "live",
+    "asof": "2026-11-05T09:36:42+08:00",
+    "net": -19724581.0,
+    "classification": "observe_only_or_reject_current"
+  },
+  {
+    "code": "002371.SZ",
+    "status": "ok",
+    "data_mode": "live",
+    "asof": "2026-11-05T09:36:45+08:00",
+    "net": 178883136.0,
+    "classification": "observe_only_or_reject_current"
+  },
+  {
+    "code": "600584.SH",
+    "status": "ok",
+    "data_mode": "live",
+    "asof": "2026-11-05T09:36:44+08:00",
+    "net": 34114000.0,
+    "classification": "observe_only_or_reject_current"
+  },
+  {
+    "code": "300071.SZ",
+    "status": "ok",
+    "data_mode": "historical",
+    "asof": "2026-11-04",
+    "net": 3132000.0,
+    "classification": "observe_only_or_reject_current"
+  },
+  {
+    "code": "300493.SZ",
+    "status": "ok",
+    "data_mode": "live",
+    "asof": "2026-11-05T09:37:33+08:00",
+    "net": 31788519.0,
+    "classification": "observe_only_or_reject_current"
+  }
+]

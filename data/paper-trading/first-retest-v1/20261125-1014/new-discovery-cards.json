@@ -1,0 +1,62 @@
+[
+  {
+    "code": "603598.SH",
+    "name": "引力传媒",
+    "discovered_at": "2026-11-25T10:14:50.759407+08:00",
+    "frozen_at": "2026-11-25T10:15:18.680372+08:00",
+    "quote": {
+      "code": "603598.SH",
+      "name": "引力传媒",
+      "price": 18.78,
+      "prev": 19.22,
+      "open": 18.82,
+      "high": 19.24,
+      "low": 18.74,
+      "pct": -2.29,
+      "amount": 20577.0,
+      "time": "20261125101445"
+    },
+    "zone": [
+      16.608,
+      17.016
+    ],
+    "S": 16.2,
+    "T": null,
+    "strict": true,
+    "d1": "20261123",
+    "expiry": "2026-11-25 15:00:00",
+    "status": "observe_no_execution_approval",
+    "history_reject": []
+  },
+  {
+    "code": "603666.SH",
+    "name": "亿嘉和",
+    "discovered_at": "2026-11-25T10:14:50.759407+08:00",
+    "frozen_at": "2026-11-25T10:15:18.680542+08:00",
+    "quote": {
+      "code": "603666.SH",
+      "name": "亿嘉和",
+      "price": 27.11,
+      "prev": 27.9,
+      "open": 27.63,
+      "high": 28.0,
+      "low": 26.88,
+      "pct": -2.83,
+      "amount": 19185.0,
+      "time": "20261125101449"
+    },
+    "zone": [
+      22.880000000000003,
+      23.5
+    ],
+    "S": 22.26,
+    "T": null,
+    "strict": true,
+    "d1": "20261123",
+    "expiry": "2026-11-25 15:00:00",
+    "status": "reject_history",
+    "history_reject": [
+      "prior7_down"
+    ]
+  }
+]

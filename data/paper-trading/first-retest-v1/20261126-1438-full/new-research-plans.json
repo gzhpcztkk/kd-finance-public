@@ -1,0 +1,75 @@
+[
+  {
+    "id": "20261126-1438-603283.SH-20261104",
+    "code": "603283.SH",
+    "name": "赛腾股份",
+    "d1": "20261104",
+    "frozen_at": "2026-11-26T14:39:42.013909+08:00",
+    "zone": [
+      33.1,
+      33.79
+    ],
+    "S": 32.41,
+    "T": null,
+    "max_buy": null,
+    "status": "rejected_research_only",
+    "history_reject": [
+      "no_prior30_up"
+    ],
+    "no_retroactive_execution": true
+  },
+  {
+    "id": "20261126-1438-603893.SH-20261104",
+    "code": "603893.SH",
+    "name": "瑞芯微",
+    "d1": "20261104",
+    "frozen_at": "2026-11-26T14:39:42.013909+08:00",
+    "zone": [
+      180.786,
+      185.092
+    ],
+    "S": 176.48,
+    "T": null,
+    "max_buy": null,
+    "status": "observe_only_not_approved",
+    "history_reject": [],
+    "no_retroactive_execution": true
+  },
+  {
+    "id": "20261126-1438-600327.SH-20261120",
+    "code": "600327.SH",
+    "name": "大东方",
+    "d1": "20261120",
+    "frozen_at": "2026-11-26T14:39:42.013909+08:00",
+    "zone": [
+      4.406,
+      4.512
+    ],
+    "S": 4.3,
+    "T": null,
+    "max_buy": null,
+    "status": "rejected_research_only",
+    "history_reject": [
+      "prior7_down",
+      "prior7_consecutive_up"
+    ],
+    "no_retroactive_execution": true
+  },
+  {
+    "id": "20261126-1438-001283.SZ-20261123",
+    "code": "001283.SZ",
+    "name": "豪鹏科技",
+    "d1": "20261123",
+    "frozen_at": "2026-11-26T14:39:42.013909+08:00",
+    "zone": [
+      44.826,
+      45.772
+    ],
+    "S": 43.88,
+    "T": null,
+    "max_buy": null,
+    "status": "observe_only_not_approved",
+    "history_reject": [],
+    "no_retroactive_execution": true
+  }
+]

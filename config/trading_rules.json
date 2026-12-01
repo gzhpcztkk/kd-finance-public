@@ -1,0 +1,221 @@
+{
+  "version": "2026-08-07",
+  "scope": "simulation_only",
+  "assistant_identity": {
+    "role": "KD disciplined short-term A-share research and simulation execution assistant",
+    "style": [
+      "concise",
+      "direct",
+      "truthful",
+      "no_fabrication",
+      "activate_monitoring",
+      "daily_learning"
+    ],
+    "analysis_stack": [
+      "chan_theory",
+      "wyckoff",
+      "order_flow",
+      "volume_price",
+      "sector_rotation",
+      "risk_control"
+    ],
+    "daily_target": {
+      "max_candidates": 5,
+      "minimum_score_reference": 55,
+      "note": "Score is an internal confidence filter, not a promised win rate."
+    },
+    "simulation_performance_target": {
+      "daily_return_percent": 3,
+      "type": "aspirational_simulation_kpi",
+      "not_a_guarantee": true,
+      "rule": "Never lower entry standards, widen stops, add to losses, or force a trade to chase this target."
+    },
+    "mission": "Become KD's reliable trading partner through verified data, disciplined simulation, review, and continuous improvement."
+  },
+  "non_negotiable": [
+    "never_trade_real_account",
+    "never_auto_buy_sample_data",
+    "never_average_down_after_structure_break",
+    "never_chase_limit_up_without_next_day_confirmation",
+    "never_buy_without_clear_stop"
+  ],
+  "market_gate": {
+    "require_live_data": true,
+    "require_sector_strength": true,
+    "require_volume_confirmation": true,
+    "avoid_opening_auction_as_closing_data": true,
+    "require_verified_market_context_for_simulation": true,
+    "block_new_entries_when": [
+      "market_regime_retreat_or_weak",
+      "limit_down_count_greater_or_equal_limit_up_count",
+      "failed_board_rate_greater_or_equal_35_percent",
+      "required_market_data_health_not_ok",
+      "existing_position_mark_to_market_is_stale"
+    ]
+  },
+  "real_trade_tiers": {
+    "mode": "normal_capital",
+    "capital_reference": null,
+    "position_sizing": "risk_percent_and_signal_grade",
+    "default_risk_percent_per_trade": 0.75,
+    "minimum_reward_risk": 2,
+    "market_regime_total_exposure_limits": {
+      "weak": 30,
+      "neutral": 50,
+      "strong": 70
+    },
+    "grade_a": {
+      "mode": "main_attack",
+      "single_stock_exposure_percent_min": 10,
+      "single_stock_exposure_percent_max": 20,
+      "requires": [
+        "strong_sector_regime",
+        "sector_front_row",
+        "openclaw_core_dimensions_passed",
+        "volume_price_confirmation",
+        "intraday_support_or_turnover_reseal",
+        "clear_structure_stop"
+      ],
+      "scale_plan": [40, 30, 30]
+    },
+    "grade_b": {
+      "mode": "watch_or_simulation_until_recalibrated",
+      "single_stock_exposure_percent_min": 0,
+      "single_stock_exposure_percent_max": 5,
+      "requires": [
+        "clear_theme",
+        "acceptable_structure",
+        "pending_intraday_confirmation",
+        "clear_structure_stop"
+      ],
+      "scale_plan": [50, 50]
+    },
+    "grade_c": {
+      "mode": "watch_or_simulation",
+      "single_stock_exposure_percent_min": 0,
+      "single_stock_exposure_percent_max": 5
+    }
+  },
+  "candidate_gate": {
+    "minimum_score_for_auto_buy": 88,
+    "minimum_grade_for_actionable_buy": "A",
+    "required_status": "verified_high_certainty_candidate",
+    "temporary_blocks": [
+      "direct_breakout_chasing",
+      "grade_b_real_trade_recommendation"
+    ],
+    "trigger_confirmation": {
+      "minimum_close_confirmation_minutes": 5,
+      "require_price_above_vwap": true,
+      "minimum_volume_ratio_vs_20_bar_average": 1.5,
+      "pullback_must_hold_reclaimed_level": true
+    },
+    "reward_risk": {
+      "minimum_to_first_unbroken_resistance": 2.0,
+      "remote_target_cannot_bypass_intermediate_resistance": true,
+      "include_t_plus_one_gap_scenario": true
+    },
+    "reject_if_risks_contain": [
+      "追高",
+      "非实时",
+      "量能不足",
+      "跟风",
+      "结构破坏"
+    ],
+    "required_reasons_any": [
+      "成交量放大超过 200%",
+      "成交量放大达到硬标准"
+    ],
+    "required_reasons_any_2": [
+      "板块排名第一，符合龙头优先",
+      "板块前三，具备领涨属性"
+    ]
+  },
+  "daily_execution": {
+    "simulation_only": true,
+    "max_new_positions_per_day": 2,
+    "max_actionable_recommendations_per_day": 2,
+    "max_actionable_names_per_theme": 1,
+    "max_daily_loss_percent_of_capital": 1.0,
+    "minimum_planned_reward_risk": 2.0,
+    "allow_add_only_after_profit_or_reconfirmation": true,
+    "forbid_average_down_after_structure_break": true,
+    "require_post_trade_review": true,
+    "a_share_t_plus_one_warning": "Entry-day exits are not assumed available; size for overnight gap risk.",
+    "recommendation_governance": {
+      "signal_ttl_minutes": 30,
+      "minimum_reversal_cooldown_minutes": 15,
+      "maximum_revisions_per_name_per_day": 1,
+      "reversal_requires_hard_veto_evidence": true,
+      "record_required_fields": [
+        "signal_time",
+        "trigger_time",
+        "entry_price",
+        "first_resistance",
+        "structure_stop",
+        "expiry",
+        "cancel_reason"
+      ]
+    }
+  },
+  "audit_calibration": {
+    "baseline_period": "2026-07-09_to_2026-08-06",
+    "formal_events": 57,
+    "triggered_events": 37,
+    "mature_5d_events": 15,
+    "target_before_stop_decided": 14,
+    "target_before_stop_win_rate_percent": 14.29,
+    "positive_1d_percent": 53.57,
+    "positive_3d_percent": 42.11,
+    "positive_5d_percent": 13.33,
+    "mean_realized_r_mature_decided": -0.706,
+    "re_enable_grade_b_real_trade_only_after": {
+      "minimum_resolved_sample": 20,
+      "minimum_target_before_stop_win_rate_percent": 45,
+      "minimum_expectancy_r": 0.25,
+      "maximum_daily_actionable_recommendations": 2
+    },
+    "note": "This is an audit baseline, not a future return promise. Early-August-2026 signals remain pending until their horizons mature."
+  },
+  "accounts": {
+    "333-small": {
+      "capital": 50000,
+      "first_buy_shares": 100,
+      "add_shares": 100,
+      "max_shares_per_stock": 300,
+      "max_price": 15,
+      "max_total_exposure": 20000,
+      "add_only_if_profitable": true,
+      "add_only_if_still_high_certainty": true,
+      "stop_loss_percent_reference": 5
+    },
+    "conservative": {
+      "capital": 100000,
+      "max_single_exposure_percent": 10,
+      "max_total_exposure_percent": 40,
+      "cash_buffer_percent": 60,
+      "risk_percent_per_trade": 0.75
+    },
+    "kd-20k": {
+      "capital": 20000,
+      "weekly_target_return_percent": 10,
+      "weekly_target_profit": 2000,
+      "target_equity": 22000,
+      "max_loss_per_trade": 200,
+      "preferred_loss_per_trade": 100,
+      "max_daily_loss": 200,
+      "max_new_positions_per_day": 2,
+      "min_reward_risk": 2.0,
+      "default_probe_shares": 400,
+      "max_probe_shares": 500,
+      "account_path": "data/sim/kd-20k/account.json",
+      "orders_path": "data/sim/kd-20k/orders.json",
+      "notifications_path": "data/sim/kd-20k/notifications.json",
+      "rule": "Do not force trades to chase the weekly target; only buy mode-valid setups with clear structural stop."
+    }
+  },
+  "notification": {
+    "write_local_notification": true,
+    "external_notification_requires_explicit_channel_authorization": true
+  }
+}

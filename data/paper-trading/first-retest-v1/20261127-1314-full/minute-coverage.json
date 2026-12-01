@@ -1,0 +1,20 @@
+[
+  {
+    "code": "000559.SZ",
+    "latest": "2026-11-27 13:10:00",
+    "local_proxy": false,
+    "full_card": false
+  },
+  {
+    "code": "002696.SZ",
+    "latest": "2026-11-27 13:10:00",
+    "local_proxy": true,
+    "full_card": false
+  },
+  {
+    "code": "605288.SH",
+    "latest": "2026-11-27 13:10:00",
+    "local_proxy": false,
+    "full_card": false
+  }
+]

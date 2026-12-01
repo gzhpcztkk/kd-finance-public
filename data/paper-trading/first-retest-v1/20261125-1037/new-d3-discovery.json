@@ -1,0 +1,1019 @@
+[
+  {
+    "code": "000026.SZ",
+    "name": "飞亚达",
+    "fail": [
+      "open_times"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "000559.SZ",
+    "name": "万向钱潮",
+    "fail": [],
+    "in_existing": true
+  },
+  {
+    "code": "000636.SZ",
+    "name": "风华高科",
+    "fail": [
+      "shadow"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "000678.SZ",
+    "name": "襄阳轴承",
+    "fail": [
+      "shadow"
+    ],
+    "in_existing": true
+  },
+  {
+    "code": "000700.SZ",
+    "name": "模塑科技",
+    "fail": [
+      "shadow"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "000711.SZ",
+    "name": "京蓝科技",
+    "fail": [
+      "d3_above",
+      "shadow"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "000766.SZ",
+    "name": "通化金马",
+    "fail": [
+      "open_times",
+      "shadow"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "000819.SZ",
+    "name": "岳阳兴长",
+    "fail": [
+      "shadow"
+    ],
+    "in_existing": true
+  },
+  {
+    "code": "001229.SZ",
+    "name": "魅视科技",
+    "fail": [
+      "shadow",
+      "amount"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "001266.SZ",
+    "name": "宏英智能",
+    "fail": [],
+    "in_existing": true
+  },
+  {
+    "code": "001278.SZ",
+    "name": "一彬科技",
+    "fail": [
+      "cap",
+      "shadow",
+      "amount"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "001283.SZ",
+    "name": "豪鹏科技",
+    "fail": [
+      "shadow"
+    ],
+    "in_existing": true
+  },
+  {
+    "code": "001326.SZ",
+    "name": "联域股份",
+    "fail": [
+      "shadow"
+    ],
+    "in_existing": true
+  },
+  {
+    "code": "001330.SZ",
+    "name": "博纳影业",
+    "fail": [],
+    "in_existing": true
+  },
+  {
+    "code": "001331.SZ",
+    "name": "胜通能源",
+    "fail": [],
+    "in_existing": true
+  },
+  {
+    "code": "001358.SZ",
+    "name": "兴欣新材",
+    "fail": [
+      "d3_above",
+      "shadow"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "001360.SZ",
+    "name": "南矿集团",
+    "fail": [
+      "shadow"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "001400.SZ",
+    "name": "江顺科技",
+    "fail": [
+      "d3_above",
+      "shadow"
+    ],
+    "in_existing": true
+  },
+  {
+    "code": "002009.SZ",
+    "name": "天奇股份",
+    "fail": [],
+    "in_existing": true
+  },
+  {
+    "code": "002036.SZ",
+    "name": "联创电子",
+    "fail": [
+      "d3_above",
+      "shadow",
+      "amount"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "002045.SZ",
+    "name": "国光电器",
+    "fail": [
+      "open_times",
+      "d3_above"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "002046.SZ",
+    "name": "国机精工",
+    "fail": [
+      "shadow"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "002122.SZ",
+    "name": "汇洲智能",
+    "fail": [
+      "d3_above",
+      "shadow",
+      "amount",
+      "flat_pending"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "002148.SZ",
+    "name": "北纬科技",
+    "fail": [
+      "flat_pending"
+    ],
+    "in_existing": true
+  },
+  {
+    "code": "002164.SZ",
+    "name": "宁波东力",
+    "fail": [
+      "d3_above",
+      "shadow",
+      "amount"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "002172.SZ",
+    "name": "澳洋健康",
+    "fail": [
+      "d3_above",
+      "shadow"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "002173.SZ",
+    "name": "创新医疗",
+    "fail": [
+      "open_times",
+      "d3_above"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "002242.SZ",
+    "name": "九阳股份",
+    "fail": [
+      "d3_above",
+      "shadow",
+      "amount"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "002248.SZ",
+    "name": "华东数控",
+    "fail": [
+      "cap",
+      "open_times",
+      "shadow"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "002249.SZ",
+    "name": "大洋电机",
+    "fail": [
+      "d3_above"
+    ],
+    "in_existing": true
+  },
+  {
+    "code": "002289.SZ",
+    "name": "宇顺电子",
+    "fail": [
+      "shadow"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "002343.SZ",
+    "name": "慈文传媒",
+    "fail": [
+      "shadow"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "002414.SZ",
+    "name": "高德红外",
+    "fail": [],
+    "in_existing": true
+  },
+  {
+    "code": "002527.SZ",
+    "name": "新时达",
+    "fail": [
+      "open_times"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "002565.SZ",
+    "name": "顺灏股份",
+    "fail": [],
+    "in_existing": true
+  },
+  {
+    "code": "002584.SZ",
+    "name": "西陇科学",
+    "fail": [
+      "d3_above"
+    ],
+    "in_existing": true
+  },
+  {
+    "code": "002623.SZ",
+    "name": "亚玛顿",
+    "fail": [
+      "d3_above",
+      "shadow"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "002655.SZ",
+    "name": "共达电声",
+    "fail": [
+      "d3_above"
+    ],
+    "in_existing": true
+  },
+  {
+    "code": "002685.SZ",
+    "name": "华东重机",
+    "fail": [
+      "shadow"
+    ],
+    "in_existing": true
+  },
+  {
+    "code": "002687.SZ",
+    "name": "乔治白",
+    "fail": [
+      "cap",
+      "d3_above"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "002696.SZ",
+    "name": "百洋股份",
+    "fail": [
+      "cap",
+      "d3_above",
+      "shadow"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "002703.SZ",
+    "name": "浙江世宝",
+    "fail": [
+      "open_times",
+      "d3_above"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "002708.SZ",
+    "name": "光洋股份",
+    "fail": [
+      "open_times",
+      "d3_above",
+      "shadow",
+      "amount"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "002724.SZ",
+    "name": "海洋王",
+    "fail": [],
+    "in_existing": true
+  },
+  {
+    "code": "002747.SZ",
+    "name": "埃斯顿",
+    "fail": [],
+    "in_existing": true
+  },
+  {
+    "code": "002815.SZ",
+    "name": "崇达技术",
+    "fail": [
+      "d3_above",
+      "shadow"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "002896.SZ",
+    "name": "中大力德",
+    "fail": [],
+    "in_existing": true
+  },
+  {
+    "code": "002913.SZ",
+    "name": "奥士康",
+    "fail": [
+      "d3_above",
+      "shadow"
+    ],
+    "in_existing": true
+  },
+  {
+    "code": "002931.SZ",
+    "name": "锋龙股份",
+    "fail": [
+      "amount"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "002983.SZ",
+    "name": "芯瑞达",
+    "fail": [
+      "d3_above"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "003021.SZ",
+    "name": "兆威机电",
+    "fail": [],
+    "in_existing": true
+  },
+  {
+    "code": "003028.SZ",
+    "name": "振邦智能",
+    "fail": [],
+    "in_existing": true
+  },
+  {
+    "code": "003032.SZ",
+    "name": "传智教育",
+    "fail": [
+      "d3_above",
+      "shadow"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "003033.SZ",
+    "name": "征和工业",
+    "fail": [
+      "d3_above"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "003041.SZ",
+    "name": "真爱美家",
+    "fail": [],
+    "in_existing": true
+  },
+  {
+    "code": "300006.SZ",
+    "name": "莱美药业",
+    "fail": [
+      "shadow"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "300007.SZ",
+    "name": "汉威科技",
+    "fail": [
+      "open_times"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "300243.SZ",
+    "name": "瑞丰高材",
+    "fail": [
+      "d3_above",
+      "shadow"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "300508.SZ",
+    "name": "维宏股份",
+    "fail": [],
+    "in_existing": true
+  },
+  {
+    "code": "300703.SZ",
+    "name": "创源股份",
+    "fail": [
+      "cap",
+      "d3_above",
+      "shadow",
+      "amount"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "300721.SZ",
+    "name": "怡达股份",
+    "fail": [
+      "shadow"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "300829.SZ",
+    "name": "金丹科技",
+    "fail": [
+      "open_times"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "301000.SZ",
+    "name": "肇民科技",
+    "fail": [],
+    "in_existing": true
+  },
+  {
+    "code": "301010.SZ",
+    "name": "晶雪节能",
+    "fail": [
+      "cap",
+      "d3_above",
+      "shadow"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "301052.SZ",
+    "name": "果麦文化",
+    "fail": [
+      "open_times",
+      "d3_above"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "301218.SZ",
+    "name": "华是科技",
+    "fail": [
+      "open_times"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "301252.SZ",
+    "name": "同星科技",
+    "fail": [
+      "open_times",
+      "d3_above",
+      "shadow"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "301261.SZ",
+    "name": "恒工精密",
+    "fail": [
+      "d3_above"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "301265.SZ",
+    "name": "华新科技",
+    "fail": [
+      "open_times",
+      "shadow"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "301318.SZ",
+    "name": "维海德",
+    "fail": [
+      "cap"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "301413.SZ",
+    "name": "安培龙",
+    "fail": [],
+    "in_existing": true
+  },
+  {
+    "code": "301502.SZ",
+    "name": "华阳智能",
+    "fail": [
+      "d3_above"
+    ],
+    "in_existing": true
+  },
+  {
+    "code": "301529.SZ",
+    "name": "福赛科技",
+    "fail": [
+      "open_times",
+      "shadow"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "301575.SZ",
+    "name": "艾芬达",
+    "fail": [
+      "open_times",
+      "shadow",
+      "amount"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "600103.SH",
+    "name": "青山纸业",
+    "fail": [
+      "d3_above"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "600156.SH",
+    "name": "华升股份",
+    "fail": [
+      "d3_above",
+      "shadow"
+    ],
+    "in_existing": true
+  },
+  {
+    "code": "600814.SH",
+    "name": "杭州解百",
+    "fail": [
+      "d3_above"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "600838.SH",
+    "name": "上海九百",
+    "fail": [
+      "d3_above",
+      "shadow"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "600980.SH",
+    "name": "北矿科技",
+    "fail": [],
+    "in_existing": true
+  },
+  {
+    "code": "601177.SH",
+    "name": "杭齿前进",
+    "fail": [
+      "shadow"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "601188.SH",
+    "name": "龙江交通",
+    "fail": [
+      "shadow"
+    ],
+    "in_existing": true
+  },
+  {
+    "code": "601595.SH",
+    "name": "上海电影",
+    "fail": [
+      "shadow"
+    ],
+    "in_existing": true
+  },
+  {
+    "code": "601599.SH",
+    "name": "浙文影业",
+    "fail": [
+      "shadow"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "601689.SH",
+    "name": "拓普集团",
+    "fail": [],
+    "in_existing": true
+  },
+  {
+    "code": "603009.SH",
+    "name": "北特科技",
+    "fail": [],
+    "in_existing": true
+  },
+  {
+    "code": "603037.SH",
+    "name": "凯众股份",
+    "fail": [
+      "cap"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "603040.SH",
+    "name": "XD新坐标",
+    "fail": [],
+    "in_existing": true
+  },
+  {
+    "code": "603048.SH",
+    "name": "浙江黎明",
+    "fail": [
+      "cap",
+      "d3_above",
+      "shadow"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "603051.SH",
+    "name": "鹿山新材",
+    "fail": [],
+    "in_existing": true
+  },
+  {
+    "code": "603103.SH",
+    "name": "横店影视",
+    "fail": [
+      "open_times",
+      "shadow"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "603119.SH",
+    "name": "浙江荣泰",
+    "fail": [],
+    "in_existing": true
+  },
+  {
+    "code": "603127.SH",
+    "name": "昭衍新药",
+    "fail": [
+      "shadow"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "603131.SH",
+    "name": "上海沪工",
+    "fail": [
+      "d3_above"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "603151.SH",
+    "name": "邦基科技",
+    "fail": [
+      "shadow"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "603166.SH",
+    "name": "福达股份",
+    "fail": [
+      "shadow"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "603175.SH",
+    "name": "超颖电子",
+    "fail": [
+      "shadow"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "603179.SH",
+    "name": "新泉股份",
+    "fail": [],
+    "in_existing": true
+  },
+  {
+    "code": "603236.SH",
+    "name": "移远通信",
+    "fail": [],
+    "in_existing": true
+  },
+  {
+    "code": "603278.SH",
+    "name": "大业股份",
+    "fail": [],
+    "in_existing": true
+  },
+  {
+    "code": "603283.SH",
+    "name": "赛腾股份",
+    "fail": [
+      "shadow"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "603286.SH",
+    "name": "日盈电子",
+    "fail": [
+      "shadow"
+    ],
+    "in_existing": true
+  },
+  {
+    "code": "603305.SH",
+    "name": "旭升集团",
+    "fail": [],
+    "in_existing": true
+  },
+  {
+    "code": "603337.SH",
+    "name": "杰克科技",
+    "fail": [
+      "shadow"
+    ],
+    "in_existing": true
+  },
+  {
+    "code": "603516.SH",
+    "name": "淳中科技",
+    "fail": [
+      "shadow",
+      "amount"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "603528.SH",
+    "name": "多伦科技",
+    "fail": [],
+    "in_existing": true
+  },
+  {
+    "code": "603533.SH",
+    "name": "掌阅科技",
+    "fail": [
+      "open_times",
+      "shadow"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "603598.SH",
+    "name": "引力传媒",
+    "fail": [
+      "shadow"
+    ],
+    "in_existing": true
+  },
+  {
+    "code": "603626.SH",
+    "name": "科森科技",
+    "fail": [
+      "amount"
+    ],
+    "in_existing": true
+  },
+  {
+    "code": "603662.SH",
+    "name": "柯力传感",
+    "fail": [],
+    "in_existing": true
+  },
+  {
+    "code": "603666.SH",
+    "name": "亿嘉和",
+    "fail": [
+      "amount"
+    ],
+    "in_existing": true
+  },
+  {
+    "code": "603667.SH",
+    "name": "五洲新春",
+    "fail": [],
+    "in_existing": true
+  },
+  {
+    "code": "603706.SH",
+    "name": "东方环宇",
+    "fail": [
+      "shadow"
+    ],
+    "in_existing": true
+  },
+  {
+    "code": "603728.SH",
+    "name": "鸣志电器",
+    "fail": [],
+    "in_existing": true
+  },
+  {
+    "code": "603893.SH",
+    "name": "瑞芯微",
+    "fail": [],
+    "in_existing": true
+  },
+  {
+    "code": "603901.SH",
+    "name": "永创智能",
+    "fail": [],
+    "in_existing": true
+  },
+  {
+    "code": "603920.SH",
+    "name": "世运电路",
+    "fail": [],
+    "in_existing": true
+  },
+  {
+    "code": "603926.SH",
+    "name": "铁流股份",
+    "fail": [
+      "open_times",
+      "d3_above",
+      "shadow",
+      "amount"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "605287.SH",
+    "name": "德才股份",
+    "fail": [
+      "shadow"
+    ],
+    "in_existing": true
+  },
+  {
+    "code": "605288.SH",
+    "name": "凯迪股份",
+    "fail": [
+      "shadow"
+    ],
+    "in_existing": true
+  },
+  {
+    "code": "605398.SH",
+    "name": "新炬网络",
+    "fail": [
+      "d3_above",
+      "shadow"
+    ],
+    "in_existing": true
+  },
+  {
+    "code": "605488.SH",
+    "name": "福莱新材",
+    "fail": [
+      "d3_above",
+      "shadow"
+    ],
+    "in_existing": true
+  },
+  {
+    "code": "688004.SH",
+    "name": "博汇科技",
+    "fail": [
+      "cap",
+      "shadow"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "688069.SH",
+    "name": "德林海",
+    "fail": [
+      "open_times"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "688203.SH",
+    "name": "海正生材",
+    "fail": [
+      "cap",
+      "shadow"
+    ],
+    "in_existing": false
+  },
+  {
+    "code": "688286.SH",
+    "name": "敏芯股份",
+    "fail": [],
+    "in_existing": true
+  },
+  {
+    "code": "688585.SH",
+    "name": "上纬新材",
+    "fail": [],
+    "in_existing": true
+  },
+  {
+    "code": "688611.SH",
+    "name": "杭州柯林",
+    "fail": [],
+    "in_existing": true
+  },
+  {
+    "code": "688667.SH",
+    "name": "菱电电控",
+    "fail": [],
+    "in_existing": true
+  },
+  {
+    "code": "688836.SH",
+    "name": "宇树科技-W",
+    "fail": [
+      "cap"
+    ],
+    "in_existing": false
+  }
+]

@@ -1,0 +1,63 @@
+[
+  {
+    "id": "20261126-1416-688316.SH-20261118",
+    "frozen_at": "2026-11-26T14:18:25.818224+08:00",
+    "first_observed_this_round": "2026-11-26T14:16:34.514006+08:00",
+    "code": "688316.SH",
+    "name": "青云科技-U",
+    "d1": "20261118",
+    "zone": [
+      43.372,
+      45.234
+    ],
+    "S": 41.51,
+    "T": null,
+    "max_buy_price": null,
+    "trigger": null,
+    "expiry": null,
+    "status": "rejected_history",
+    "history_reject": [
+      "market_cap_below_3bn"
+    ]
+  },
+  {
+    "id": "20261126-1416-603667.SH-20261123",
+    "frozen_at": "2026-11-26T14:18:25.818224+08:00",
+    "first_observed_this_round": "2026-11-26T14:16:34.514053+08:00",
+    "code": "603667.SH",
+    "name": "五洲新春",
+    "d1": "20261123",
+    "zone": [
+      41.592,
+      42.634
+    ],
+    "S": 40.55,
+    "T": null,
+    "max_buy_price": null,
+    "trigger": null,
+    "expiry": null,
+    "status": "observe_only_not_approved",
+    "history_reject": []
+  },
+  {
+    "id": "20261126-1416-600400.SH-20261124",
+    "frozen_at": "2026-11-26T14:18:25.818224+08:00",
+    "first_observed_this_round": "2026-11-26T14:16:34.514072+08:00",
+    "code": "600400.SH",
+    "name": "红豆股份",
+    "d1": "20261124",
+    "zone": [
+      3.388,
+      3.446
+    ],
+    "S": 3.33,
+    "T": null,
+    "max_buy_price": null,
+    "trigger": null,
+    "expiry": null,
+    "status": "rejected_history",
+    "history_reject": [
+      "no_prior30_up"
+    ]
+  }
+]

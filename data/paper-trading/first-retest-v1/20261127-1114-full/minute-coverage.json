@@ -1,0 +1,80 @@
+[
+  {
+    "code": "301513.SZ",
+    "latest_time": "2026-11-27 11:15:00",
+    "local_pair_proxy": true,
+    "not_full_card": true
+  },
+  {
+    "code": "000607.SZ",
+    "latest_time": "2026-11-27 11:15:00",
+    "local_pair_proxy": false,
+    "not_full_card": true
+  },
+  {
+    "code": "000559.SZ",
+    "latest_time": "2026-11-27 11:15:00",
+    "local_pair_proxy": true,
+    "not_full_card": true
+  },
+  {
+    "code": "001330.SZ",
+    "latest_time": "2026-11-27 11:15:00",
+    "local_pair_proxy": true,
+    "not_full_card": true
+  },
+  {
+    "code": "002249.SZ",
+    "latest_time": "2026-11-27 11:15:00",
+    "local_pair_proxy": true,
+    "not_full_card": true
+  },
+  {
+    "code": "002623.SZ",
+    "latest_time": "2026-11-27 11:15:00",
+    "local_pair_proxy": true,
+    "not_full_card": true
+  },
+  {
+    "code": "002724.SZ",
+    "latest_time": "2026-11-27 11:15:00",
+    "local_pair_proxy": true,
+    "not_full_card": true
+  },
+  {
+    "code": "002896.SZ",
+    "latest_time": "2026-11-27 11:15:00",
+    "local_pair_proxy": true,
+    "not_full_card": true
+  },
+  {
+    "code": "003028.SZ",
+    "latest_time": "2026-11-27 11:15:00",
+    "local_pair_proxy": false,
+    "not_full_card": true
+  },
+  {
+    "code": "600980.SH",
+    "latest_time": "2026-11-27 11:15:00",
+    "local_pair_proxy": false,
+    "not_full_card": true
+  },
+  {
+    "code": "603037.SH",
+    "latest_time": "2026-11-27 11:15:00",
+    "local_pair_proxy": false,
+    "not_full_card": true
+  },
+  {
+    "code": "603151.SH",
+    "latest_time": "2026-11-27 11:15:00",
+    "local_pair_proxy": true,
+    "not_full_card": true
+  },
+  {
+    "code": "603179.SH",
+    "latest_time": "2026-11-27 11:15:00",
+    "local_pair_proxy": true,
+    "not_full_card": true
+  }
+]

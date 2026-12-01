@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>KD 实时选股台</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div>
+          <h1>KD 实时选股台</h1>
+          <p id="subtitle">OpenClaw 规则：龙头优先、量价确认、不追高、结构止损。</p>
+        </div>
+        <button id="scanButton" type="button" title="刷新扫描">刷新扫描</button>
+      </header>
+
+      <section class="status-band" aria-label="扫描状态">
+        <div>
+          <span class="label">数据模式</span>
+          <strong id="dataMode">加载中</strong>
+        </div>
+        <div>
+          <span class="label">数据源</span>
+          <strong id="source">-</strong>
+        </div>
+        <div>
+          <span class="label">生成时间</span>
+          <strong id="generatedAt">-</strong>
+        </div>
+        <div>
+          <span class="label">记录</span>
+          <strong id="recordPath">-</strong>
+        </div>
+        <div>
+          <span class="label">自动扫描</span>
+          <strong id="scannerStatus">-</strong>
+        </div>
+        <div>
+          <span class="label">下次扫描</span>
+          <strong id="nextScanAt">-</strong>
+        </div>
+      </section>
+
+      <section class="summary-grid" aria-label="扫描摘要">
+        <div class="metric">
+          <span>候选总数</span>
+          <strong id="totalCount">0</strong>
+        </div>
+        <div class="metric">
+          <span>高确定性</span>
+          <strong id="highCount">0</strong>
+        </div>
+        <div class="metric">
+          <span>观察</span>
+          <strong id="watchCount">0</strong>
+        </div>
+        <div class="metric">
+          <span>需验证</span>
+          <strong id="verifyCount">0</strong>
+        </div>
+      </section>
+
+      <section id="warnings" class="warnings" hidden></section>
+
+      <section class="tool-grid" aria-label="工作台工具">
+        <form id="watchlistForm" class="tool-panel">
+          <div class="panel-head">
+            <h2>观察池</h2>
+            <button type="submit" title="保存观察池">保存</button>
+          </div>
+          <textarea id="watchlistText" spellcheck="false" aria-label="观察池文本"></textarea>
+          <p class="hint">每行：代码,名称,板块。例如：600111.SH,北方稀土,稀土</p>
+        </form>
+
+        <form id="riskForm" class="tool-panel">
+          <div class="panel-head">
+            <h2>以损定仓</h2>
+            <button type="submit" title="计算仓位">计算</button>
+          </div>
+          <div class="risk-inputs">
+            <label>资金<input id="capitalInput" type="number" min="0" step="1000" value="100000"></label>
+            <label>风险%<input id="riskPercentInput" type="number" min="0.1" max="5" step="0.1" value="2"></label>
+            <label>买入价<input id="entryInput" type="number" min="0" step="0.01" value="20"></label>
+            <label>结构止损<input id="stopInput" type="number" min="0" step="0.01" value="18"></label>
+          </div>
+          <div id="riskResult" class="risk-result">等待计算</div>
+        </form>
+
+        <section class="tool-panel">
+          <div class="panel-head">
+            <h2>最近记录</h2>
+            <button id="recordsButton" type="button" title="刷新记录">刷新</button>
+          </div>
+          <div id="recordsList" class="records-list">等待加载</div>
+        </section>
+
+        <section class="tool-panel">
+          <div class="panel-head">
+            <h2>模拟盘</h2>
+            <button id="simButton" type="button" title="刷新模拟盘">刷新</button>
+          </div>
+          <div id="simAccount" class="records-list">等待加载</div>
+        </section>
+      </section>
+
+      <section class="table-wrap" aria-label="候选股票">
+        <table>
+          <thead>
+            <tr>
+              <th>股票</th>
+              <th>板块</th>
+              <th>价格</th>
+              <th>涨幅</th>
+              <th>量比</th>
+              <th>评分</th>
+              <th>状态</th>
+              <th>触发原因</th>
+              <th>风险</th>
+              <th>下一步验证</th>
+            </tr>
+          </thead>
+          <tbody id="candidateBody">
+            <tr>
+              <td colspan="10" class="empty">正在加载扫描结果</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>

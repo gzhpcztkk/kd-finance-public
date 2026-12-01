@@ -1,0 +1,1081 @@
+{
+  "coverage": "all current near candidates, both newly completed bars since14:40",
+  "price_comparison": "rounded to stock tick 0.01",
+  "checks": [
+    {
+      "code": "301513.SZ",
+      "d1": "20261103",
+      "name": "尚水智能",
+      "time": "2026-11-26 14:45:00",
+      "flags": {
+        "bull": true,
+        "break_prev_high": true,
+        "volume_greater": true
+      },
+      "all_proxy_pass": true,
+      "close": 48.23,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "301513.SZ",
+      "d1": "20261103",
+      "name": "尚水智能",
+      "time": "2026-11-26 14:50:00",
+      "flags": {
+        "bull": true,
+        "break_prev_high": true,
+        "volume_greater": false
+      },
+      "all_proxy_pass": false,
+      "close": 48.28,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "000635.SZ",
+      "d1": "20261105",
+      "name": "英 力 特",
+      "time": "2026-11-26 14:45:00",
+      "flags": {
+        "bull": false,
+        "break_prev_high": false,
+        "volume_greater": true
+      },
+      "all_proxy_pass": false,
+      "close": 8.05,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "000635.SZ",
+      "d1": "20261105",
+      "name": "英 力 特",
+      "time": "2026-11-26 14:50:00",
+      "flags": {
+        "bull": true,
+        "break_prev_high": true,
+        "volume_greater": true
+      },
+      "all_proxy_pass": true,
+      "close": 8.12,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "002739.SZ",
+      "d1": "20261113",
+      "name": "儒意电影",
+      "time": "2026-11-26 14:45:00",
+      "flags": {
+        "bull": false,
+        "break_prev_high": false,
+        "volume_greater": false
+      },
+      "all_proxy_pass": false,
+      "close": 9.67,
+      "historical_reject": [
+        "no_prior30_up"
+      ],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "002739.SZ",
+      "d1": "20261113",
+      "name": "儒意电影",
+      "time": "2026-11-26 14:50:00",
+      "flags": {
+        "bull": false,
+        "break_prev_high": false,
+        "volume_greater": true
+      },
+      "all_proxy_pass": false,
+      "close": 9.65,
+      "historical_reject": [
+        "no_prior30_up"
+      ],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "603928.SH",
+      "d1": "20261113",
+      "name": "兴业股份",
+      "time": "2026-11-26 14:45:00",
+      "flags": {
+        "bull": false,
+        "break_prev_high": false,
+        "volume_greater": true
+      },
+      "all_proxy_pass": false,
+      "close": 11.24,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "603928.SH",
+      "d1": "20261113",
+      "name": "兴业股份",
+      "time": "2026-11-26 14:50:00",
+      "flags": {
+        "bull": true,
+        "break_prev_high": false,
+        "volume_greater": true
+      },
+      "all_proxy_pass": false,
+      "close": 11.28,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "600206.SH",
+      "d1": "20261117",
+      "name": "有研新材",
+      "time": "2026-11-26 14:45:00",
+      "flags": {
+        "bull": true,
+        "break_prev_high": false,
+        "volume_greater": true
+      },
+      "all_proxy_pass": false,
+      "close": 36.7,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "600206.SH",
+      "d1": "20261117",
+      "name": "有研新材",
+      "time": "2026-11-26 14:50:00",
+      "flags": {
+        "bull": true,
+        "break_prev_high": true,
+        "volume_greater": true
+      },
+      "all_proxy_pass": true,
+      "close": 36.79,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "000607.SZ",
+      "d1": "20261120",
+      "name": "华媒控股",
+      "time": "2026-11-26 14:45:00",
+      "flags": {
+        "bull": true,
+        "break_prev_high": true,
+        "volume_greater": true
+      },
+      "all_proxy_pass": true,
+      "close": 3.48,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "000607.SZ",
+      "d1": "20261120",
+      "name": "华媒控股",
+      "time": "2026-11-26 14:50:00",
+      "flags": {
+        "bull": false,
+        "break_prev_high": false,
+        "volume_greater": false
+      },
+      "all_proxy_pass": false,
+      "close": 3.48,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "000636.SZ",
+      "d1": "20261123",
+      "name": "风华高科",
+      "time": "2026-11-26 14:45:00",
+      "flags": {
+        "bull": true,
+        "break_prev_high": true,
+        "volume_greater": true
+      },
+      "all_proxy_pass": true,
+      "close": 26.83,
+      "historical_reject": [
+        "no_prior30_up"
+      ],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "000636.SZ",
+      "d1": "20261123",
+      "name": "风华高科",
+      "time": "2026-11-26 14:50:00",
+      "flags": {
+        "bull": false,
+        "break_prev_high": false,
+        "volume_greater": true
+      },
+      "all_proxy_pass": false,
+      "close": 26.8,
+      "historical_reject": [
+        "no_prior30_up"
+      ],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "000700.SZ",
+      "d1": "20261123",
+      "name": "模塑科技",
+      "time": "2026-11-26 14:45:00",
+      "flags": {
+        "bull": false,
+        "break_prev_high": false,
+        "volume_greater": true
+      },
+      "all_proxy_pass": false,
+      "close": 13.41,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "000700.SZ",
+      "d1": "20261123",
+      "name": "模塑科技",
+      "time": "2026-11-26 14:50:00",
+      "flags": {
+        "bull": true,
+        "break_prev_high": true,
+        "volume_greater": true
+      },
+      "all_proxy_pass": true,
+      "close": 13.48,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "001330.SZ",
+      "d1": "20261123",
+      "name": "博纳影业",
+      "time": "2026-11-26 14:45:00",
+      "flags": {
+        "bull": true,
+        "break_prev_high": true,
+        "volume_greater": true
+      },
+      "all_proxy_pass": true,
+      "close": 5.05,
+      "historical_reject": [
+        "prior7_down"
+      ],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "001330.SZ",
+      "d1": "20261123",
+      "name": "博纳影业",
+      "time": "2026-11-26 14:50:00",
+      "flags": {
+        "bull": true,
+        "break_prev_high": false,
+        "volume_greater": true
+      },
+      "all_proxy_pass": false,
+      "close": 5.05,
+      "historical_reject": [
+        "prior7_down"
+      ],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "001360.SZ",
+      "d1": "20261123",
+      "name": "南矿集团",
+      "time": "2026-11-26 14:45:00",
+      "flags": {
+        "bull": true,
+        "break_prev_high": false,
+        "volume_greater": false
+      },
+      "all_proxy_pass": false,
+      "close": 16.24,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "001360.SZ",
+      "d1": "20261123",
+      "name": "南矿集团",
+      "time": "2026-11-26 14:50:00",
+      "flags": {
+        "bull": false,
+        "break_prev_high": false,
+        "volume_greater": true
+      },
+      "all_proxy_pass": false,
+      "close": 16.23,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "002009.SZ",
+      "d1": "20261123",
+      "name": "天奇股份",
+      "time": "2026-11-26 14:45:00",
+      "flags": {
+        "bull": true,
+        "break_prev_high": true,
+        "volume_greater": true
+      },
+      "all_proxy_pass": true,
+      "close": 13.9,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "002009.SZ",
+      "d1": "20261123",
+      "name": "天奇股份",
+      "time": "2026-11-26 14:50:00",
+      "flags": {
+        "bull": false,
+        "break_prev_high": false,
+        "volume_greater": true
+      },
+      "all_proxy_pass": false,
+      "close": 13.9,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "002046.SZ",
+      "d1": "20261123",
+      "name": "国机精工",
+      "time": "2026-11-26 14:45:00",
+      "flags": {
+        "bull": true,
+        "break_prev_high": true,
+        "volume_greater": true
+      },
+      "all_proxy_pass": true,
+      "close": 27.36,
+      "historical_reject": [
+        "no_prior30_up",
+        "prior7_down"
+      ],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "002046.SZ",
+      "d1": "20261123",
+      "name": "国机精工",
+      "time": "2026-11-26 14:50:00",
+      "flags": {
+        "bull": false,
+        "break_prev_high": false,
+        "volume_greater": true
+      },
+      "all_proxy_pass": false,
+      "close": 27.32,
+      "historical_reject": [
+        "no_prior30_up",
+        "prior7_down"
+      ],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "002249.SZ",
+      "d1": "20261123",
+      "name": "大洋电机",
+      "time": "2026-11-26 14:45:00",
+      "flags": {
+        "bull": true,
+        "break_prev_high": true,
+        "volume_greater": true
+      },
+      "all_proxy_pass": true,
+      "close": 6.24,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "002249.SZ",
+      "d1": "20261123",
+      "name": "大洋电机",
+      "time": "2026-11-26 14:50:00",
+      "flags": {
+        "bull": false,
+        "break_prev_high": false,
+        "volume_greater": true
+      },
+      "all_proxy_pass": false,
+      "close": 6.23,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "002527.SZ",
+      "d1": "20261123",
+      "name": "新时达",
+      "time": "2026-11-26 14:45:00",
+      "flags": {
+        "bull": true,
+        "break_prev_high": true,
+        "volume_greater": true
+      },
+      "all_proxy_pass": true,
+      "close": 8.79,
+      "historical_reject": [
+        "no_prior30_up"
+      ],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "002527.SZ",
+      "d1": "20261123",
+      "name": "新时达",
+      "time": "2026-11-26 14:50:00",
+      "flags": {
+        "bull": false,
+        "break_prev_high": false,
+        "volume_greater": true
+      },
+      "all_proxy_pass": false,
+      "close": 8.78,
+      "historical_reject": [
+        "no_prior30_up"
+      ],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "002747.SZ",
+      "d1": "20261123",
+      "name": "埃斯顿",
+      "time": "2026-11-26 14:45:00",
+      "flags": {
+        "bull": true,
+        "break_prev_high": true,
+        "volume_greater": true
+      },
+      "all_proxy_pass": true,
+      "close": 25.38,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "002747.SZ",
+      "d1": "20261123",
+      "name": "埃斯顿",
+      "time": "2026-11-26 14:50:00",
+      "flags": {
+        "bull": false,
+        "break_prev_high": false,
+        "volume_greater": true
+      },
+      "all_proxy_pass": false,
+      "close": 25.36,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "002896.SZ",
+      "d1": "20261123",
+      "name": "中大力德",
+      "time": "2026-11-26 14:45:00",
+      "flags": {
+        "bull": true,
+        "break_prev_high": true,
+        "volume_greater": true
+      },
+      "all_proxy_pass": true,
+      "close": 50.1,
+      "historical_reject": [
+        "no_prior30_up"
+      ],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "002896.SZ",
+      "d1": "20261123",
+      "name": "中大力德",
+      "time": "2026-11-26 14:50:00",
+      "flags": {
+        "bull": false,
+        "break_prev_high": false,
+        "volume_greater": false
+      },
+      "all_proxy_pass": false,
+      "close": 50.08,
+      "historical_reject": [
+        "no_prior30_up"
+      ],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "003028.SZ",
+      "d1": "20261123",
+      "name": "振邦智能",
+      "time": "2026-11-26 14:45:00",
+      "flags": {
+        "bull": true,
+        "break_prev_high": false,
+        "volume_greater": false
+      },
+      "all_proxy_pass": false,
+      "close": 20.44,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "003028.SZ",
+      "d1": "20261123",
+      "name": "振邦智能",
+      "time": "2026-11-26 14:50:00",
+      "flags": {
+        "bull": false,
+        "break_prev_high": false,
+        "volume_greater": true
+      },
+      "all_proxy_pass": false,
+      "close": 20.43,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "600980.SH",
+      "d1": "20261123",
+      "name": "北矿科技",
+      "time": "2026-11-26 14:45:00",
+      "flags": {
+        "bull": true,
+        "break_prev_high": true,
+        "volume_greater": true
+      },
+      "all_proxy_pass": true,
+      "close": 15.3,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "600980.SH",
+      "d1": "20261123",
+      "name": "北矿科技",
+      "time": "2026-11-26 14:50:00",
+      "flags": {
+        "bull": true,
+        "break_prev_high": true,
+        "volume_greater": true
+      },
+      "all_proxy_pass": true,
+      "close": 15.35,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "603037.SH",
+      "d1": "20261123",
+      "name": "凯众股份",
+      "time": "2026-11-26 14:45:00",
+      "flags": {
+        "bull": true,
+        "break_prev_high": false,
+        "volume_greater": false
+      },
+      "all_proxy_pass": false,
+      "close": 9.43,
+      "historical_reject": [
+        "prior7_down",
+        "market_cap_below_3bn"
+      ],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "603037.SH",
+      "d1": "20261123",
+      "name": "凯众股份",
+      "time": "2026-11-26 14:50:00",
+      "flags": {
+        "bull": false,
+        "break_prev_high": false,
+        "volume_greater": true
+      },
+      "all_proxy_pass": false,
+      "close": 9.43,
+      "historical_reject": [
+        "prior7_down",
+        "market_cap_below_3bn"
+      ],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "603119.SH",
+      "d1": "20261123",
+      "name": "浙江荣泰",
+      "time": "2026-11-26 14:45:00",
+      "flags": {
+        "bull": true,
+        "break_prev_high": false,
+        "volume_greater": true
+      },
+      "all_proxy_pass": false,
+      "close": 48.06,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "603119.SH",
+      "d1": "20261123",
+      "name": "浙江荣泰",
+      "time": "2026-11-26 14:50:00",
+      "flags": {
+        "bull": false,
+        "break_prev_high": false,
+        "volume_greater": true
+      },
+      "all_proxy_pass": false,
+      "close": 48.01,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "603127.SH",
+      "d1": "20261123",
+      "name": "昭衍新药",
+      "time": "2026-11-26 14:45:00",
+      "flags": {
+        "bull": true,
+        "break_prev_high": true,
+        "volume_greater": true
+      },
+      "all_proxy_pass": true,
+      "close": 33.46,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "603127.SH",
+      "d1": "20261123",
+      "name": "昭衍新药",
+      "time": "2026-11-26 14:50:00",
+      "flags": {
+        "bull": false,
+        "break_prev_high": true,
+        "volume_greater": true
+      },
+      "all_proxy_pass": false,
+      "close": 33.48,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "603151.SH",
+      "d1": "20261123",
+      "name": "邦基科技",
+      "time": "2026-11-26 14:45:00",
+      "flags": {
+        "bull": true,
+        "break_prev_high": false,
+        "volume_greater": false
+      },
+      "all_proxy_pass": false,
+      "close": 18.25,
+      "historical_reject": [
+        "prior7_down"
+      ],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "603151.SH",
+      "d1": "20261123",
+      "name": "邦基科技",
+      "time": "2026-11-26 14:50:00",
+      "flags": {
+        "bull": false,
+        "break_prev_high": false,
+        "volume_greater": false
+      },
+      "all_proxy_pass": false,
+      "close": 18.23,
+      "historical_reject": [
+        "prior7_down"
+      ],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "603179.SH",
+      "d1": "20261123",
+      "name": "新泉股份",
+      "time": "2026-11-26 14:45:00",
+      "flags": {
+        "bull": true,
+        "break_prev_high": true,
+        "volume_greater": true
+      },
+      "all_proxy_pass": true,
+      "close": 39.33,
+      "historical_reject": [
+        "no_prior30_up",
+        "prior7_down"
+      ],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "603179.SH",
+      "d1": "20261123",
+      "name": "新泉股份",
+      "time": "2026-11-26 14:50:00",
+      "flags": {
+        "bull": false,
+        "break_prev_high": false,
+        "volume_greater": true
+      },
+      "all_proxy_pass": false,
+      "close": 39.29,
+      "historical_reject": [
+        "no_prior30_up",
+        "prior7_down"
+      ],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "603236.SH",
+      "d1": "20261123",
+      "name": "移远通信",
+      "time": "2026-11-26 14:45:00",
+      "flags": {
+        "bull": true,
+        "break_prev_high": true,
+        "volume_greater": true
+      },
+      "all_proxy_pass": true,
+      "close": 77.88,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "603236.SH",
+      "d1": "20261123",
+      "name": "移远通信",
+      "time": "2026-11-26 14:50:00",
+      "flags": {
+        "bull": false,
+        "break_prev_high": false,
+        "volume_greater": true
+      },
+      "all_proxy_pass": false,
+      "close": 77.64,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "603283.SH",
+      "d1": "20261123",
+      "name": "赛腾股份",
+      "time": "2026-11-26 14:45:00",
+      "flags": {
+        "bull": true,
+        "break_prev_high": true,
+        "volume_greater": false
+      },
+      "all_proxy_pass": false,
+      "close": 35.1,
+      "historical_reject": [
+        "prior7_down"
+      ],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "603283.SH",
+      "d1": "20261123",
+      "name": "赛腾股份",
+      "time": "2026-11-26 14:50:00",
+      "flags": {
+        "bull": false,
+        "break_prev_high": false,
+        "volume_greater": true
+      },
+      "all_proxy_pass": false,
+      "close": 34.96,
+      "historical_reject": [
+        "prior7_down"
+      ],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "603528.SH",
+      "d1": "20261123",
+      "name": "多伦科技",
+      "time": "2026-11-26 14:45:00",
+      "flags": {
+        "bull": true,
+        "break_prev_high": false,
+        "volume_greater": true
+      },
+      "all_proxy_pass": false,
+      "close": 5.87,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "603528.SH",
+      "d1": "20261123",
+      "name": "多伦科技",
+      "time": "2026-11-26 14:50:00",
+      "flags": {
+        "bull": false,
+        "break_prev_high": false,
+        "volume_greater": true
+      },
+      "all_proxy_pass": false,
+      "close": 5.88,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "603728.SH",
+      "d1": "20261123",
+      "name": "鸣志电器",
+      "time": "2026-11-26 14:45:00",
+      "flags": {
+        "bull": true,
+        "break_prev_high": true,
+        "volume_greater": false
+      },
+      "all_proxy_pass": false,
+      "close": 46.5,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "603728.SH",
+      "d1": "20261123",
+      "name": "鸣志电器",
+      "time": "2026-11-26 14:50:00",
+      "flags": {
+        "bull": false,
+        "break_prev_high": false,
+        "volume_greater": true
+      },
+      "all_proxy_pass": false,
+      "close": 46.39,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "603893.SH",
+      "d1": "20261123",
+      "name": "瑞芯微",
+      "time": "2026-11-26 14:45:00",
+      "flags": {
+        "bull": true,
+        "break_prev_high": true,
+        "volume_greater": true
+      },
+      "all_proxy_pass": true,
+      "close": 191.79,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "603893.SH",
+      "d1": "20261123",
+      "name": "瑞芯微",
+      "time": "2026-11-26 14:50:00",
+      "flags": {
+        "bull": false,
+        "break_prev_high": false,
+        "volume_greater": true
+      },
+      "all_proxy_pass": false,
+      "close": 191.32,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "605287.SH",
+      "d1": "20261123",
+      "name": "德才股份",
+      "time": "2026-11-26 14:45:00",
+      "flags": {
+        "bull": true,
+        "break_prev_high": true,
+        "volume_greater": true
+      },
+      "all_proxy_pass": true,
+      "close": 32.58,
+      "historical_reject": [
+        "prior7_down"
+      ],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "605287.SH",
+      "d1": "20261123",
+      "name": "德才股份",
+      "time": "2026-11-26 14:50:00",
+      "flags": {
+        "bull": true,
+        "break_prev_high": true,
+        "volume_greater": true
+      },
+      "all_proxy_pass": true,
+      "close": 33.06,
+      "historical_reject": [
+        "prior7_down"
+      ],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "605288.SH",
+      "d1": "20261123",
+      "name": "凯迪股份",
+      "time": "2026-11-26 14:45:00",
+      "flags": {
+        "bull": true,
+        "break_prev_high": true,
+        "volume_greater": true
+      },
+      "all_proxy_pass": true,
+      "close": 52.78,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "605288.SH",
+      "d1": "20261123",
+      "name": "凯迪股份",
+      "time": "2026-11-26 14:50:00",
+      "flags": {
+        "bull": true,
+        "break_prev_high": true,
+        "volume_greater": true
+      },
+      "all_proxy_pass": true,
+      "close": 52.98,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "688069.SH",
+      "d1": "20261123",
+      "name": "德林海",
+      "time": "2026-11-26 14:45:00",
+      "flags": {
+        "bull": false,
+        "break_prev_high": false,
+        "volume_greater": true
+      },
+      "all_proxy_pass": false,
+      "close": 25.3,
+      "historical_reject": [
+        "no_prior30_up"
+      ],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "688069.SH",
+      "d1": "20261123",
+      "name": "德林海",
+      "time": "2026-11-26 14:50:00",
+      "flags": {
+        "bull": true,
+        "break_prev_high": true,
+        "volume_greater": true
+      },
+      "all_proxy_pass": true,
+      "close": 25.44,
+      "historical_reject": [
+        "no_prior30_up"
+      ],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "688286.SH",
+      "d1": "20261123",
+      "name": "敏芯股份",
+      "time": "2026-11-26 14:45:00",
+      "flags": {
+        "bull": true,
+        "break_prev_high": true,
+        "volume_greater": false
+      },
+      "all_proxy_pass": false,
+      "close": 49.08,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "688286.SH",
+      "d1": "20261123",
+      "name": "敏芯股份",
+      "time": "2026-11-26 14:50:00",
+      "flags": {
+        "bull": false,
+        "break_prev_high": false,
+        "volume_greater": true
+      },
+      "all_proxy_pass": false,
+      "close": 48.9,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "688585.SH",
+      "d1": "20261123",
+      "name": "上纬新材",
+      "time": "2026-11-26 14:45:00",
+      "flags": {
+        "bull": true,
+        "break_prev_high": true,
+        "volume_greater": false
+      },
+      "all_proxy_pass": false,
+      "close": 157.7,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "688585.SH",
+      "d1": "20261123",
+      "name": "上纬新材",
+      "time": "2026-11-26 14:50:00",
+      "flags": {
+        "bull": true,
+        "break_prev_high": true,
+        "volume_greater": true
+      },
+      "all_proxy_pass": true,
+      "close": 158.29,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "688611.SH",
+      "d1": "20261123",
+      "name": "杭州柯林",
+      "time": "2026-11-26 14:45:00",
+      "flags": {
+        "bull": true,
+        "break_prev_high": true,
+        "volume_greater": true
+      },
+      "all_proxy_pass": true,
+      "close": 54.56,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    },
+    {
+      "code": "688611.SH",
+      "d1": "20261123",
+      "name": "杭州柯林",
+      "time": "2026-11-26 14:50:00",
+      "flags": {
+        "bull": true,
+        "break_prev_high": true,
+        "volume_greater": true
+      },
+      "all_proxy_pass": true,
+      "close": 54.86,
+      "historical_reject": [],
+      "not_an_execution_signal": true
+    }
+  ],
+  "does_not_revive_failed_first_retest": true
+}

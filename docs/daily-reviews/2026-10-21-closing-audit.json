@@ -1,0 +1,270 @@
+{
+  "review_date": "2026-10-21",
+  "market_as_of": "2026-10-21 15:00:00 Asia/Shanghai",
+  "market_regime": "repair failed at index level; concentrated leadership and rotation, not all-market panic",
+  "full_market": {
+    "rows": 5576,
+    "active": 5568,
+    "no_trade": 8,
+    "up": 1981,
+    "down": 3364,
+    "flat": 231,
+    "tencent_full_universe_same_counts": true,
+    "new_listing_in_universe": true,
+    "sh_sz_amount_yi": 14293.4848,
+    "sh_sz_change_yi": -267.6375,
+    "all_a_amount_yi": 14420.561783375799,
+    "all_a_change_yi": -294.73680853530095
+  },
+  "pools": {
+    "eastmoney": {
+      "up": 50,
+      "down": 5,
+      "failed": 19,
+      "failed_rate_pct": 27.536231884057973
+    },
+    "tushare_limit_list_d": {
+      "rows": 74,
+      "U": 50,
+      "D": 5,
+      "Z": 19
+    },
+    "recheck": {
+      "zt": 50,
+      "dt": 5,
+      "zb": 19
+    },
+    "official_exchange_complete_pool_available": false
+  },
+  "strict_N_C": {
+    "model": "N-C-R189 v1.0+H1 unchanged",
+    "for_session": "20261022",
+    "M": {
+      "up": 1941,
+      "nonflat": 4996,
+      "pct": 38.85108086469175,
+      "pass": false
+    },
+    "E": {
+      "up": 50,
+      "down": 5,
+      "failed": 25,
+      "rate_pct": 33.33333333333333,
+      "previous_down": 7,
+      "pass": true
+    },
+    "C": false,
+    "H1_does_not_automatically_inherit_C": true
+  },
+  "H1_settlement": {
+    "source": "2026-10-21-1405-h1-screen-v18",
+    "original_mature": 6,
+    "eligible_day_open": 0,
+    "approved_signals": 0,
+    "new_fills": 0,
+    "closed_after_D8": [
+      "20261012_600192.SH"
+    ],
+    "new_D3_pass": [
+      "20261019_605258.SH"
+    ],
+    "D2_zero_shadow_reject": [
+      "20261020_002313.SZ",
+      "20261020_002347.SZ",
+      "20261020_603068.SH"
+    ],
+    "D2_zero_shadow_basis": "strict shadow(D2) > shadow(D3)+1e-8; valid OHLC lower shadows cannot be negative",
+    "not_a_new_parameter": true,
+    "pending_event_outcomes": {
+      "reject_D2_close": 5,
+      "reject_D3": 4,
+      "strict_D3_pass": 1,
+      "D2_close_pass_but_zero_shadow_reject_strict_H1": 3,
+      "D2_pass_wait_D3": 4
+    }
+  },
+  "next_price_accessibility_estimate": [
+    {
+      "code": "000576.SZ",
+      "close": 9.73,
+      "next_down_limit_estimate": 8.76,
+      "original_shape_zone": [
+        8.13,
+        8.29
+      ],
+      "formal_net2R_zone": [
+        8.13,
+        8.15
+      ],
+      "legal_intersection": false
+    },
+    {
+      "code": "600802.SH",
+      "close": 7.04,
+      "next_down_limit_estimate": 6.34,
+      "original_shape_zone": [
+        6.156,
+        6.312
+      ],
+      "legal_intersection": false
+    }
+  ],
+  "prior_general_plans": [
+    {
+      "id": "20261020-close-003021-v1",
+      "status": "local hypothesis invalidated first; later rally not a fill",
+      "I": 71.6,
+      "first_two_5min_closes_below": "09:40",
+      "close": 75.81
+    },
+    {
+      "id": "20261021-1340-300687-v1",
+      "status": "zone touched at 14:50 bar, no approved new S/net2R",
+      "zone": [
+        26.1,
+        26.22
+      ],
+      "bar_low": 26.13,
+      "close": 26.27
+    },
+    {
+      "id": "20261021-1340-002881-v1",
+      "status": "not touched after plan",
+      "zone": [
+        39.6,
+        39.85
+      ],
+      "pm_low": 39.95000000000006,
+      "close": 41.24
+    },
+    {
+      "id": "20261021-1340-000034-v1",
+      "status": "zone touched at 14:50 bar, no approved new S/net2R",
+      "zone": [
+        21,
+        21.12
+      ],
+      "bar_low": 21.09,
+      "close": 21.17
+    }
+  ],
+  "focus_observe_only": [
+    {
+      "event": "20261016_600843.SH",
+      "code": "600843.SH",
+      "zone": [
+        8.244,
+        8.418
+      ],
+      "rounded_zone": [
+        8.25,
+        8.41
+      ],
+      "S": 8.07,
+      "D8": "20261027",
+      "approved": false,
+      "blockers": [
+        "day open failed today",
+        "sector weak",
+        "minimum-fee assumption best net R<2",
+        "full 18D/next-session orderflow pending"
+      ]
+    },
+    {
+      "event": "20261014_001299.SZ",
+      "code": "001299.SZ",
+      "zone": [
+        10.04,
+        10.26
+      ],
+      "S": 9.82,
+      "D8": "20261023",
+      "approved": false,
+      "blockers": [
+        "day open failed today",
+        "gas flow negative",
+        "minimum-fee assumption best net R<2"
+      ]
+    },
+    {
+      "event": "20261019_605258.SH",
+      "code": "605258.SH",
+      "zone": [
+        38.572,
+        39.654
+      ],
+      "rounded_zone": [
+        38.58,
+        39.65
+      ],
+      "S": 37.49,
+      "D4": "20261022",
+      "D8": "20261028",
+      "approved": false,
+      "blockers": [
+        "100 shares exceeds 3000 CNY test exposure cap",
+        "negative classified fund flow and close below VWAP",
+        "full 18D/first supply pending"
+      ]
+    }
+  ],
+  "conditional_holdings": [
+    {
+      "code": "000753.SZ",
+      "cost": 5.1,
+      "qty": 2100,
+      "close": 4.9,
+      "pnl_if_unchanged": -420
+    },
+    {
+      "code": "002178.SZ",
+      "cost": 5.0126,
+      "qty": 2100,
+      "close": 5.1,
+      "pnl_if_unchanged": 183.54
+    },
+    {
+      "code": "603093.SH",
+      "cost": 13.5669,
+      "qty": 800,
+      "close": 13.39,
+      "pnl_if_unchanged": -141.52
+    }
+  ],
+  "coverage": {
+    "core_stock_snapshots": 21,
+    "core_5min_series": 20,
+    "additional_pending_snapshots": 13,
+    "indices_1min_series": 7,
+    "core_fund_sources": {
+      "direct": 14,
+      "daily_fallback": 7
+    },
+    "industry_date_matched": 90,
+    "official_announcement_counts": [
+      {
+        "code": "600843",
+        "count": 1,
+        "complete": true
+      },
+      {
+        "code": "001299",
+        "count": 0,
+        "complete": true
+      },
+      {
+        "code": "605258",
+        "count": 0,
+        "complete": true
+      }
+    ],
+    "real_L2_CVD": false,
+    "minimum_commission_unknown": true,
+    "limits_for_20261022_estimated": true
+  },
+  "account_read": false,
+  "real_orders": 0,
+  "simulated_fills": 0,
+  "new_schedules": 0,
+  "performance_improvement_proven": false
+}

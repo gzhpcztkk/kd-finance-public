@@ -1,0 +1,19 @@
+{
+  "quote": {
+    "code": "605288.SH",
+    "name": "凯迪股份",
+    "price": 56.26,
+    "prev": 52.96,
+    "open": 53.5,
+    "high": 57.27,
+    "low": 51.65,
+    "pct": 6.23,
+    "time": "20261127141511"
+  },
+  "R_sensitivity": {
+    "57.27": 0.18419216339799643,
+    "57.67": 0.2662852076543563
+  },
+  "approved_T": null,
+  "original_confirmation_failed": true
+}

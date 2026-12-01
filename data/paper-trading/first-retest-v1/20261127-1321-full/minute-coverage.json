@@ -1,0 +1,46 @@
+[
+  {
+    "code": "000559.SZ",
+    "latest": "2026-11-27 13:20:00",
+    "low": 9.96,
+    "high": 10.04,
+    "close": 9.99,
+    "latest_bar_intersects_zone": false,
+    "latest_close_in_zone": false,
+    "local_proxy": false,
+    "full_card": false
+  },
+  {
+    "code": "002623.SZ",
+    "latest": "2026-11-27 13:20:00",
+    "low": 17.5,
+    "high": 17.68,
+    "close": 17.5,
+    "latest_bar_intersects_zone": false,
+    "latest_close_in_zone": false,
+    "local_proxy": false,
+    "full_card": false
+  },
+  {
+    "code": "002696.SZ",
+    "latest": "2026-11-27 13:20:00",
+    "low": 6.83,
+    "high": 6.91,
+    "close": 6.85,
+    "latest_bar_intersects_zone": true,
+    "latest_close_in_zone": false,
+    "local_proxy": false,
+    "full_card": false
+  },
+  {
+    "code": "605288.SH",
+    "latest": "2026-11-27 13:20:00",
+    "low": 54.05,
+    "high": 55.19,
+    "close": 54.15,
+    "latest_bar_intersects_zone": true,
+    "latest_close_in_zone": true,
+    "local_proxy": false,
+    "full_card": false
+  }
+]

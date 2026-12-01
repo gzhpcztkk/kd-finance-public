@@ -1,0 +1,95 @@
+[
+  {
+    "code": "600980.SH",
+    "frozen": "2026-11-26 11:57:52.429538",
+    "cutoff": "2026-11-26 13:25:00",
+    "zone": [
+      "14.922",
+      "15.324"
+    ],
+    "matched_bars": [
+      {
+        "end": "2026-11-26 13:05:00",
+        "low": "15.01",
+        "high": "15.14",
+        "close": "15.02",
+        "volume": 71100
+      },
+      {
+        "end": "2026-11-26 13:10:00",
+        "low": "14.98",
+        "high": "15.06",
+        "close": "15.02",
+        "volume": 77300
+      },
+      {
+        "end": "2026-11-26 13:15:00",
+        "low": "14.99",
+        "high": "15.04",
+        "close": "15.04",
+        "volume": 34800
+      },
+      {
+        "end": "2026-11-26 13:20:00",
+        "low": "15.04",
+        "high": "15.11",
+        "close": "15.11",
+        "volume": 51300
+      },
+      {
+        "end": "2026-11-26 13:25:00",
+        "low": "14.98",
+        "high": "15.12",
+        "close": "14.99",
+        "volume": 45000
+      }
+    ],
+    "missing_bars": [],
+    "straddling_bars": [],
+    "interpretation": "bar_range_only",
+    "execution_status": "not_approved_T_missing"
+  },
+  {
+    "code": "001360.SZ",
+    "frozen": "2026-11-26 11:57:52.429538",
+    "cutoff": "2026-11-26 13:25:00",
+    "zone": [
+      "15.986",
+      "16.362"
+    ],
+    "matched_bars": [],
+    "missing_bars": [],
+    "straddling_bars": [],
+    "interpretation": "bar_range_only",
+    "execution_status": "not_approved_T_missing"
+  },
+  {
+    "code": "301513.SZ",
+    "frozen": "2026-11-26 11:57:52.429538",
+    "cutoff": "2026-11-26 13:25:00",
+    "zone": [
+      "46.476",
+      "48.552"
+    ],
+    "matched_bars": [
+      {
+        "end": "2026-11-26 13:05:00",
+        "low": "48.32",
+        "high": "48.64",
+        "close": "48.53",
+        "volume": 34800
+      },
+      {
+        "end": "2026-11-26 13:10:00",
+        "low": "48.22",
+        "high": "49.40",
+        "close": "48.73",
+        "volume": 87200
+      }
+    ],
+    "missing_bars": [],
+    "straddling_bars": [],
+    "interpretation": "bar_range_only",
+    "execution_status": "not_approved_T_missing"
+  }
+]

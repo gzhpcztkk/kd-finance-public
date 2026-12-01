@@ -1,0 +1,40 @@
+[
+  {
+    "id": "20261126-1457-002724.SZ-20261123",
+    "code": "002724.SZ",
+    "name": "海洋王",
+    "d1": "20261123",
+    "frozen_at": "2026-11-26T14:58:43.137173+08:00",
+    "zone": [
+      8.68,
+      8.91
+    ],
+    "S": 8.45,
+    "T": null,
+    "status": "rejected_research_only",
+    "history_reject": [
+      "prior7_down"
+    ],
+    "no_retroactive_execution": true,
+    "auction_stage": true
+  },
+  {
+    "id": "20261126-1457-603009.SH-20261123",
+    "code": "603009.SH",
+    "name": "北特科技",
+    "d1": "20261123",
+    "frozen_at": "2026-11-26T14:58:43.137173+08:00",
+    "zone": [
+      40.986,
+      42.042
+    ],
+    "S": 39.93,
+    "T": null,
+    "status": "rejected_research_only",
+    "history_reject": [
+      "no_prior30_up"
+    ],
+    "no_retroactive_execution": true,
+    "auction_stage": true
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "snapshot_at": "2026-11-27T14:57:31.854468+08:00",
+  "market_mode": "closing_auction_snapshot_not_final_close",
+  "prior_snapshot_at": "2026-11-27T14:48:53.437918+08:00",
+  "gap_seconds": 518.41655,
+  "minute_bars_through": "14:55",
+  "approved_cards": [],
+  "paper_fills": [],
+  "limitations": [
+    "非连续监控",
+    "竞价时段接口报价不等于可执行卖一或最终成交价",
+    "全市场报价覆盖不等于18维全部核完",
+    "净盈亏比为费用假设下敏感性，未批准压力目标"
+  ]
+}

@@ -1,0 +1,397 @@
+[
+  {
+    "code": "001283.SZ",
+    "frozen": "2026-11-25 09:47:10.073468",
+    "cutoff": "2026-11-25 14:00:00",
+    "zone": [
+      "44.826",
+      "45.772"
+    ],
+    "matched_bars": [],
+    "missing_bars": [],
+    "straddling_bars": [
+      "2026-11-25 09:50:00"
+    ],
+    "interpretation": "bar_range_only"
+  },
+  {
+    "code": "301000.SZ",
+    "frozen": "2026-11-25 09:47:10.073635",
+    "cutoff": "2026-11-25 14:00:00",
+    "zone": [
+      "25.936",
+      "27.072"
+    ],
+    "matched_bars": [],
+    "missing_bars": [],
+    "straddling_bars": [
+      "2026-11-25 09:50:00"
+    ],
+    "interpretation": "bar_range_only"
+  },
+  {
+    "code": "603667.SH",
+    "frozen": "2026-11-25 09:47:10.073640",
+    "cutoff": "2026-11-25 14:00:00",
+    "zone": [
+      "41.592",
+      "42.634"
+    ],
+    "matched_bars": [],
+    "missing_bars": [],
+    "straddling_bars": [
+      "2026-11-25 09:50:00"
+    ],
+    "interpretation": "bar_range_only"
+  },
+  {
+    "code": "001331.SZ",
+    "frozen": "2026-11-25 09:52:13.018115",
+    "cutoff": "2026-11-25 14:00:00",
+    "zone": [
+      "25.226",
+      "25.932"
+    ],
+    "matched_bars": [
+      {
+        "end": "2026-11-25 13:30:00",
+        "low": "25.85",
+        "high": "26.22",
+        "close": "25.86",
+        "volume": 319800
+      },
+      {
+        "end": "2026-11-25 13:35:00",
+        "low": "25.64",
+        "high": "25.86",
+        "close": "25.74",
+        "volume": 175100
+      },
+      {
+        "end": "2026-11-25 13:40:00",
+        "low": "25.55",
+        "high": "25.75",
+        "close": "25.63",
+        "volume": 283200
+      },
+      {
+        "end": "2026-11-25 13:45:00",
+        "low": "25.62",
+        "high": "25.80",
+        "close": "25.80",
+        "volume": 168900
+      },
+      {
+        "end": "2026-11-25 13:50:00",
+        "low": "25.70",
+        "high": "25.83",
+        "close": "25.71",
+        "volume": 93400
+      },
+      {
+        "end": "2026-11-25 13:55:00",
+        "low": "25.64",
+        "high": "25.88",
+        "close": "25.66",
+        "volume": 170100
+      },
+      {
+        "end": "2026-11-25 14:00:00",
+        "low": "25.50",
+        "high": "25.72",
+        "close": "25.55",
+        "volume": 211300
+      }
+    ],
+    "missing_bars": [],
+    "straddling_bars": [
+      "2026-11-25 09:55:00"
+    ],
+    "interpretation": "bar_range_only"
+  },
+  {
+    "code": "002009.SZ",
+    "frozen": "2026-11-25 09:52:13.018120",
+    "cutoff": "2026-11-25 14:00:00",
+    "zone": [
+      "13.334",
+      "13.648"
+    ],
+    "matched_bars": [],
+    "missing_bars": [],
+    "straddling_bars": [
+      "2026-11-25 09:55:00"
+    ],
+    "interpretation": "bar_range_only"
+  },
+  {
+    "code": "600980.SH",
+    "frozen": "2026-11-25 09:52:13.018125",
+    "cutoff": "2026-11-25 14:00:00",
+    "zone": [
+      "14.922",
+      "15.324"
+    ],
+    "matched_bars": [
+      {
+        "end": "2026-11-25 13:55:00",
+        "low": "15.30",
+        "high": "15.34",
+        "close": "15.31",
+        "volume": 46000
+      },
+      {
+        "end": "2026-11-25 14:00:00",
+        "low": "15.25",
+        "high": "15.31",
+        "close": "15.25",
+        "volume": 113800
+      }
+    ],
+    "missing_bars": [],
+    "straddling_bars": [
+      "2026-11-25 09:55:00"
+    ],
+    "interpretation": "bar_range_only"
+  },
+  {
+    "code": "603119.SH",
+    "frozen": "2026-11-25 09:52:13.018133",
+    "cutoff": "2026-11-25 14:00:00",
+    "zone": [
+      "46.324000000000005",
+      "47.448"
+    ],
+    "matched_bars": [],
+    "missing_bars": [],
+    "straddling_bars": [
+      "2026-11-25 09:55:00"
+    ],
+    "interpretation": "bar_range_only"
+  },
+  {
+    "code": "603305.SH",
+    "frozen": "2026-11-25 09:52:13.018138",
+    "cutoff": "2026-11-25 14:00:00",
+    "zone": [
+      "10.392",
+      "10.634"
+    ],
+    "matched_bars": [],
+    "missing_bars": [],
+    "straddling_bars": [
+      "2026-11-25 09:55:00"
+    ],
+    "interpretation": "bar_range_only"
+  },
+  {
+    "code": "603662.SH",
+    "frozen": "2026-11-25 09:52:13.018145",
+    "cutoff": "2026-11-25 14:00:00",
+    "zone": [
+      "44.286",
+      "45.262"
+    ],
+    "matched_bars": [],
+    "missing_bars": [],
+    "straddling_bars": [
+      "2026-11-25 09:55:00"
+    ],
+    "interpretation": "bar_range_only"
+  },
+  {
+    "code": "603728.SH",
+    "frozen": "2026-11-25 09:52:13.018149",
+    "cutoff": "2026-11-25 14:00:00",
+    "zone": [
+      "44.538",
+      "45.646"
+    ],
+    "matched_bars": [],
+    "missing_bars": [],
+    "straddling_bars": [
+      "2026-11-25 09:55:00"
+    ],
+    "interpretation": "bar_range_only"
+  },
+  {
+    "code": "603901.SH",
+    "frozen": "2026-11-25 09:52:13.018151",
+    "cutoff": "2026-11-25 14:00:00",
+    "zone": [
+      "8.808",
+      "9.026"
+    ],
+    "matched_bars": [],
+    "missing_bars": [],
+    "straddling_bars": [
+      "2026-11-25 09:55:00"
+    ],
+    "interpretation": "bar_range_only"
+  },
+  {
+    "code": "688286.SH",
+    "frozen": "2026-11-25 09:52:13.018155",
+    "cutoff": "2026-11-25 14:00:00",
+    "zone": [
+      "45.495999999999995",
+      "47.492"
+    ],
+    "matched_bars": [],
+    "missing_bars": [],
+    "straddling_bars": [
+      "2026-11-25 09:55:00"
+    ],
+    "interpretation": "bar_range_only"
+  },
+  {
+    "code": "002249.SZ",
+    "frozen": "2026-11-25 09:56:49.542756",
+    "cutoff": "2026-11-25 14:00:00",
+    "zone": [
+      "5.986",
+      "6.122"
+    ],
+    "matched_bars": [],
+    "missing_bars": [],
+    "straddling_bars": [
+      "2026-11-25 10:00:00"
+    ],
+    "interpretation": "bar_range_only"
+  },
+  {
+    "code": "301502.SZ",
+    "frozen": "2026-11-25 09:56:49.542935",
+    "cutoff": "2026-11-25 14:00:00",
+    "zone": [
+      "47.544",
+      "49.577999999999996"
+    ],
+    "matched_bars": [],
+    "missing_bars": [],
+    "straddling_bars": [
+      "2026-11-25 10:00:00"
+    ],
+    "interpretation": "bar_range_only"
+  },
+  {
+    "code": "603598.SH",
+    "frozen": "2026-11-25 10:15:18.680372",
+    "cutoff": "2026-11-25 14:00:00",
+    "zone": [
+      "16.608",
+      "17.016"
+    ],
+    "matched_bars": [],
+    "missing_bars": [],
+    "straddling_bars": [
+      "2026-11-25 10:20:00"
+    ],
+    "interpretation": "bar_range_only"
+  },
+  {
+    "code": "000559.SZ",
+    "frozen": "2026-11-25 10:22:42.269158",
+    "cutoff": "2026-11-25 14:00:00",
+    "zone": [
+      "9.554",
+      "9.798"
+    ],
+    "matched_bars": [],
+    "missing_bars": [],
+    "straddling_bars": [
+      "2026-11-25 10:25:00"
+    ],
+    "interpretation": "bar_range_only"
+  },
+  {
+    "code": "301261.SZ",
+    "frozen": "2026-11-25 10:53:17.929933",
+    "cutoff": "2026-11-25 14:00:00",
+    "zone": [
+      "56.244",
+      "58.848"
+    ],
+    "matched_bars": [],
+    "missing_bars": [],
+    "straddling_bars": [
+      "2026-11-25 10:55:00"
+    ],
+    "interpretation": "bar_range_only"
+  },
+  {
+    "code": "603127.SH",
+    "frozen": "2026-11-25 13:14:48.986725",
+    "cutoff": "2026-11-25 14:00:00",
+    "zone": [
+      "32.288",
+      "33.076"
+    ],
+    "matched_bars": [],
+    "missing_bars": [],
+    "straddling_bars": [
+      "2026-11-25 13:15:00"
+    ],
+    "interpretation": "bar_range_only"
+  },
+  {
+    "code": "001360.SZ",
+    "frozen": "2026-11-25 13:23:17.504957",
+    "cutoff": "2026-11-25 14:00:00",
+    "zone": [
+      "15.985999999999999",
+      "16.362"
+    ],
+    "matched_bars": [],
+    "missing_bars": [],
+    "straddling_bars": [
+      "2026-11-25 13:25:00"
+    ],
+    "interpretation": "bar_range_only"
+  },
+  {
+    "code": "000700.SZ",
+    "frozen": "2026-11-25 13:27:45.850195",
+    "cutoff": "2026-11-25 14:00:00",
+    "zone": [
+      "13.164",
+      "13.478"
+    ],
+    "matched_bars": [],
+    "missing_bars": [],
+    "straddling_bars": [
+      "2026-11-25 13:30:00"
+    ],
+    "interpretation": "bar_range_only"
+  },
+  {
+    "code": "003032.SZ",
+    "frozen": "2026-11-25 13:27:45.851283",
+    "cutoff": "2026-11-25 14:00:00",
+    "zone": [
+      "7.998",
+      "8.216"
+    ],
+    "matched_bars": [],
+    "missing_bars": [],
+    "straddling_bars": [
+      "2026-11-25 13:30:00"
+    ],
+    "interpretation": "bar_range_only"
+  },
+  {
+    "code": "603131.SH",
+    "frozen": "2026-11-25 13:31:20.473900",
+    "cutoff": "2026-11-25 14:00:00",
+    "zone": [
+      "11.778",
+      "12.086"
+    ],
+    "matched_bars": [],
+    "missing_bars": [],
+    "straddling_bars": [
+      "2026-11-25 13:35:00"
+    ],
+    "interpretation": "bar_range_only"
+  }
+]

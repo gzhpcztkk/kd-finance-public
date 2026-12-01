@@ -1,0 +1,19 @@
+{
+  "quote": 56.1,
+  "quote_time": "13:52:47",
+  "completed_bar": "13:50 close57.11 high57.27 volume97500",
+  "retracement_from_bar_close": 1.01,
+  "superseded_reference": 55.98,
+  "reference_only_R": {
+    "56.5": 0.0611,
+    "57.27": 0.2245,
+    "57.67": 0.3094
+  },
+  "approved_T": null,
+  "interpretation": "13:50完成柱确认越过55.98，但报价已回吐；不等于稳定站稳，不修复13:25失败；仍超原区间",
+  "original_zone": [
+    52.88,
+    54.24
+  ],
+  "S": 51.5
+}

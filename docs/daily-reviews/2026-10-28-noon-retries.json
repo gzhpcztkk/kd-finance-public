@@ -1,0 +1,59 @@
+{
+  "source": "same-turn stock/get alternate; returned tool output inspected",
+  "stock_get": {
+    "603501.SH": {
+      "status": "unavailable",
+      "attempts": [
+        "push2.eastmoney.com:ConnectionError",
+        "82.push2.eastmoney.com:ConnectionError"
+      ]
+    },
+    "603986.SH": {
+      "status": "unavailable",
+      "attempts": [
+        "push2.eastmoney.com:ConnectionError",
+        "82.push2.eastmoney.com:ConnectionError"
+      ]
+    },
+    "002031.SZ": {
+      "status": "unavailable",
+      "attempts": [
+        "push2.eastmoney.com:ConnectionError",
+        "82.push2.eastmoney.com:ConnectionError"
+      ]
+    },
+    "300031.SZ": {
+      "status": "unavailable",
+      "attempts": [
+        "push2.eastmoney.com:ConnectionError",
+        "82.push2.eastmoney.com:ConnectionError"
+      ]
+    },
+    "300223.SZ": {
+      "status": "unavailable",
+      "attempts": [
+        "push2.eastmoney.com:ConnectionError",
+        "82.push2.eastmoney.com:ConnectionError"
+      ]
+    },
+    "688536.SH": {
+      "status": "unavailable",
+      "attempts": [
+        "push2.eastmoney.com:ConnectionError",
+        "82.push2.eastmoney.com:ConnectionError"
+      ]
+    }
+  },
+  "pool_ts": [],
+  "industry_dated": [],
+  "dt_repeat": {
+    "date": "20261028",
+    "total": 0,
+    "rows": []
+  },
+  "suspension_605258": {
+    "trade_date": "20261028",
+    "ts_code": "605258.SH",
+    "suspend_type": "S"
+  }
+}

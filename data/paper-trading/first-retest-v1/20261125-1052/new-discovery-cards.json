@@ -1,0 +1,65 @@
+[
+  {
+    "code": "002046.SZ",
+    "name": "国机精工",
+    "d1": "20261123",
+    "zone": [
+      26.912,
+      27.823999999999998
+    ],
+    "S": 26.0,
+    "T": null,
+    "strict": false,
+    "quote": {
+      "code": "002046.SZ",
+      "name": "国机精工",
+      "price": 29.06,
+      "prev": 30.19,
+      "open": 29.99,
+      "high": 30.23,
+      "low": 29.0,
+      "pct": -3.74,
+      "amount": 26282.0,
+      "time": "20261125105242"
+    },
+    "discovered_at": "2026-11-25T10:52:48.055747+08:00",
+    "frozen_at": "2026-11-25T10:53:16.242720+08:00",
+    "expiry": "2026-11-25 15:00:00",
+    "history_reject": [
+      "no_prior30_up",
+      "prior7_down"
+    ],
+    "status": "reject_history",
+    "provisional": true
+  },
+  {
+    "code": "301261.SZ",
+    "name": "恒工精密",
+    "d1": "20261123",
+    "zone": [
+      56.244,
+      58.848
+    ],
+    "S": 53.64,
+    "T": null,
+    "strict": true,
+    "quote": {
+      "code": "301261.SZ",
+      "name": "恒工精密",
+      "price": 75.49,
+      "prev": 76.01,
+      "open": 75.8,
+      "high": 81.5,
+      "low": 75.31,
+      "pct": -0.68,
+      "amount": 55959.0,
+      "time": "20261125105245"
+    },
+    "discovered_at": "2026-11-25T10:52:48.055747+08:00",
+    "frozen_at": "2026-11-25T10:53:17.929933+08:00",
+    "expiry": "2026-11-25 15:00:00",
+    "history_reject": [],
+    "status": "observe_no_execution_approval",
+    "provisional": true
+  }
+]

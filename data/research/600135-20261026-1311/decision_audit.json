@@ -1,0 +1,76 @@
+{
+  "stock": "600135.SH",
+  "quote": {
+    "code": "600135",
+    "name": "乐凯胶片",
+    "price": 7.12,
+    "prev": 7.1,
+    "open": 7.07,
+    "asof": "20261026131024",
+    "pct": 0.28,
+    "high": 7.13,
+    "low": 6.96
+  },
+  "last_limit_up_in_fetched_window": "20260916",
+  "history_range": [
+    "20260801",
+    "20261023"
+  ],
+  "H1_eligible": false,
+  "reason": "no recent D1 within D4-D8 entry window",
+  "classification": "observe_only_rebound_not_H1",
+  "approved_entry": null,
+  "passed_partial": [
+    "intraday recovery from6.96",
+    "price above minute-derived VWAP"
+  ],
+  "failed": [
+    "H1 event window",
+    "no complete firstboardN setup",
+    "no verified2R"
+  ],
+  "pending": [
+    "sector frontrow and theme strength",
+    "full18D and CVD",
+    "full latest announcements",
+    "actual commissions"
+  ],
+  "reference_levels": {
+    "intraday_low": 6.96,
+    "prior_swing_low": 6.57,
+    "near_highs": [
+      7.13,
+      7.19
+    ],
+    "MA10_lastclose": 7.258,
+    "MA25_lastclose": 7.4928,
+    "minute_vwap": 7.03736690885985
+  },
+  "hypothetical_not_tradeplan": {
+    "entry": 7.12,
+    "stop_reference": 6.57,
+    "gross_target_pct": 0.05,
+    "gross_R_before_cost": 0.6472727272727276
+  },
+  "main_net": {
+    "ts_code": "600135.SH",
+    "name": "乐凯胶片",
+    "price": 7.12,
+    "main_net_yuan": -1604161,
+    "large_net_yuan": -2783661,
+    "extra_large_net_yuan": 1179500,
+    "main_net_pct": -6.3,
+    "turnover_yuan": 25473157,
+    "as_of": "2026-10-26T13:10:06+08:00",
+    "fetched_at": "2026-10-26T13:10:07+08:00",
+    "data_mode": "live",
+    "stale": false,
+    "source": "Eastmoney ulist.np",
+    "unit": "CNY",
+    "definition": "supplier-classified large + extra-large net; not institutional accounts or CVD",
+    "endpoint": "https://push2.eastmoney.com/api/qt/ulist.np/get",
+    "warnings": []
+  },
+  "improvement": "Do not relabel long lower-shadow bounce as a current firstboard N; historical windows and alternative setups separated",
+  "performance_claimed": false
+}

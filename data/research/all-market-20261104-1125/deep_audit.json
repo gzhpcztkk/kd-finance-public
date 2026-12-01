@@ -1,0 +1,200 @@
+[
+  {
+    "code": "300413.SZ",
+    "name": "芒果超媒",
+    "status": "observe_only",
+    "reason": "快速上行后震荡，分类资金净流出；承接/净R未过",
+    "daily_asof": "2026-11-03",
+    "daily_count": 180,
+    "flow_asof": "2026-11-04T11:25:03+08:00",
+    "flow_mode": "live",
+    "flow_net": -52231488.0
+  },
+  {
+    "code": "002241.SZ",
+    "name": "歌尔股份",
+    "status": "observe_only",
+    "reason": "局部修复，当前净R不足2；隔夜S/量能/订单流待核",
+    "daily_asof": "2026-11-03",
+    "daily_count": 180,
+    "flow_asof": "2026-11-04T11:25:03+08:00",
+    "flow_mode": "live",
+    "flow_net": 204625285.0
+  },
+  {
+    "code": "603533.SH",
+    "name": "掌阅科技",
+    "status": "observe_only",
+    "reason": "分类资金净流出且平台反复，非获准买点",
+    "daily_asof": "2026-11-03",
+    "daily_count": 180,
+    "flow_asof": "2026-11-04T11:25:01+08:00",
+    "flow_mode": "live",
+    "flow_net": -82138069.0
+  },
+  {
+    "code": "300085.SZ",
+    "name": "银之杰",
+    "status": "observe_only",
+    "reason": "急拉修复但分类资金净流出，不追；结构未稳",
+    "daily_asof": "2026-11-03",
+    "daily_count": 180,
+    "flow_asof": "2026-11-04T11:25:03+08:00",
+    "flow_mode": "live",
+    "flow_net": -65904877.0
+  },
+  {
+    "code": "002371.SZ",
+    "name": "北方华创",
+    "status": "observe_only",
+    "reason": "半导体强、资金正，但当前近供给净R不足2",
+    "daily_asof": "2026-11-03",
+    "daily_count": 180,
+    "flow_asof": "2026-11-04T11:25:03+08:00",
+    "flow_mode": "live",
+    "flow_net": 351929888.0
+  },
+  {
+    "code": "688019.SH",
+    "name": "安集科技",
+    "status": "observe_only",
+    "reason": "快速反抽近当日高，持有结构与净R未过",
+    "daily_asof": "2026-11-03",
+    "daily_count": 180,
+    "flow_asof": "2026-11-04T11:25:06+08:00",
+    "flow_mode": "live",
+    "flow_net": 100625274.0
+  },
+  {
+    "code": "603259.SH",
+    "name": "药明康德",
+    "status": "observe_only",
+    "reason": "资金正但急拉近当日高，回踩确认未形成",
+    "daily_asof": "2026-11-03",
+    "daily_count": 180,
+    "flow_asof": "2026-11-04T11:25:05+08:00",
+    "flow_mode": "live",
+    "flow_net": 532059104.0
+  },
+  {
+    "code": "300502.SZ",
+    "name": "新易盛",
+    "status": "observe_only",
+    "reason": "回购属实、资金正；日线下降未逆转，净R不足2",
+    "daily_asof": "2026-11-03",
+    "daily_count": 180,
+    "flow_asof": "2026-11-04T11:25:03+08:00",
+    "flow_mode": "live",
+    "flow_net": 759219216.0
+  },
+  {
+    "code": "002747.SZ",
+    "name": "埃斯顿",
+    "status": "observe_only",
+    "reason": "前排未确认、局部反抽后回落，不能跳过28.65近压",
+    "daily_asof": "2026-11-03",
+    "daily_count": 180,
+    "flow_asof": "2026-11-04T11:25:06+08:00",
+    "flow_mode": "live",
+    "flow_net": 135380447.0
+  },
+  {
+    "code": "300274.SZ",
+    "name": "阳光电源",
+    "status": "reject_old_plan",
+    "reason": "旧76.60局部防守失效，旧卡撤销",
+    "daily_asof": "2026-11-03",
+    "daily_count": 180,
+    "flow_asof": "2026-11-04T11:25:06+08:00",
+    "flow_mode": "live",
+    "flow_net": 160904480.0
+  },
+  {
+    "code": "300058.SZ",
+    "name": "蓝色光标",
+    "status": "reject_old_plan",
+    "reason": "旧12.28局部防守失效且资金转负",
+    "daily_asof": "2026-11-03",
+    "daily_count": 180,
+    "flow_asof": "2026-11-04T11:25:06+08:00",
+    "flow_mode": "live",
+    "flow_net": -3617324.0
+  },
+  {
+    "code": "002795.SZ",
+    "name": "永和智控",
+    "status": "reject_old_plan",
+    "reason": "H1区间之外，D8末日，当前模型不获准",
+    "daily_asof": "2026-11-03",
+    "daily_count": 180,
+    "flow_asof": "2026-11-04T11:25:09+08:00",
+    "flow_mode": "live",
+    "flow_net": 1511953.0
+  },
+  {
+    "code": "301262.SZ",
+    "name": "海看股份",
+    "status": "observe_only",
+    "reason": "前日大幅冲高回落；局部23.73支撑/24.00近压，承接及净R未过",
+    "daily_asof": "2026-11-03",
+    "daily_count": 180,
+    "flow_asof": "2026-11-04T11:25:54+08:00",
+    "flow_mode": "live",
+    "flow_net": 11710665.0
+  },
+  {
+    "code": "300790.SZ",
+    "name": "宇瞳光学",
+    "status": "observe_only",
+    "reason": "16.27附近局部支撑，16.45—16.56供给，净R/前排未过",
+    "daily_asof": "2026-11-03",
+    "daily_count": 180,
+    "flow_asof": "2026-11-04T11:25:54+08:00",
+    "flow_mode": "live",
+    "flow_net": 19458936.0
+  },
+  {
+    "code": "300189.SZ",
+    "name": "神农种业",
+    "status": "observe_only",
+    "reason": "涨后震荡，5.18近压、5.03局部防守，当前赔率不足",
+    "daily_asof": "2026-11-03",
+    "daily_count": 180,
+    "flow_asof": "2026-11-04T11:25:54+08:00",
+    "flow_mode": "live",
+    "flow_net": 41224023.0
+  },
+  {
+    "code": "603061.SH",
+    "name": "金海通",
+    "status": "observe_only",
+    "reason": "急拉近217.18，资金无明显正向，回踩确认不足",
+    "daily_asof": "2026-11-03",
+    "daily_count": 180,
+    "flow_asof": "2026-11-04T11:25:53+08:00",
+    "flow_mode": "live",
+    "flow_net": -27135.0
+  },
+  {
+    "code": "688411.SH",
+    "name": "海博思创",
+    "status": "observe_only",
+    "reason": "趋势强但当前S157.95至近供给163.33净R不足2",
+    "daily_asof": "2026-11-03",
+    "daily_count": 180,
+    "flow_asof": "2026-11-04T11:25:53+08:00",
+    "flow_mode": "live",
+    "flow_net": 21636349.0
+  },
+  {
+    "code": "688809.SH",
+    "name": "强一股份",
+    "status": "observe_only",
+    "reason": "反抽197.60后回落，局部持有结构未确认",
+    "daily_asof": "2026-11-03",
+    "daily_count": 180,
+    "flow_asof": "2026-11-04T11:25:54+08:00",
+    "flow_mode": "live",
+    "flow_net": 2896974.0
+  }
+]

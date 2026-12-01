@@ -1,0 +1,168 @@
+{
+  "retrieved": "2026-09-23T11:31:36.615974+08:00",
+  "mode": "midday",
+  "source": "Tencent quote batches, universe reused from 0957 evidence",
+  "universe": 5570,
+  "parsed": 5570,
+  "valid": 5556,
+  "up": 1874,
+  "down": 3557,
+  "flat": 125,
+  "amount_yi": 11710.839749,
+  "provider_timestamp_range": [
+    "11:30:00",
+    "11:31:35"
+  ],
+  "timestamp_warning": "Lunch refresh timestamps are not proof of trades after 11:30",
+  "screen_count": 318,
+  "archive_scope": "Compact statistics and focus only; full raw 5570 rows and complete 318 screen list not retained in this artifact",
+  "indices": [
+    [
+      "上证",
+      3938.08,
+      -0.36
+    ],
+    [
+      "深成",
+      13644.72,
+      -0.58
+    ],
+    [
+      "创业",
+      3385.3,
+      -0.43
+    ],
+    [
+      "沪深300",
+      4521.75,
+      -0.5
+    ],
+    [
+      "中证500",
+      7799.35,
+      -0.38
+    ],
+    [
+      "中证1000",
+      7743.43,
+      -0.2
+    ]
+  ],
+  "industry_total_up": [
+    [
+      "全国地产",
+      26,
+      15
+    ],
+    [
+      "房产服务",
+      13,
+      11
+    ],
+    [
+      "水泥",
+      22,
+      16
+    ],
+    [
+      "元器件",
+      311,
+      160
+    ],
+    [
+      "半导体",
+      198,
+      129
+    ],
+    [
+      "生物制药",
+      82,
+      51
+    ],
+    [
+      "电器仪表",
+      109,
+      58
+    ],
+    [
+      "软件服务",
+      280,
+      39
+    ],
+    [
+      "通信",
+      136,
+      29
+    ],
+    [
+      "煤炭",
+      25,
+      0
+    ],
+    [
+      "船舶",
+      11,
+      0
+    ],
+    [
+      "白酒",
+      19,
+      10
+    ]
+  ],
+  "pools": {
+    "zt": 37,
+    "dt": 8,
+    "zb": 22,
+    "failed_pool_ratio": 0.3728813559322034
+  },
+  "focus": [
+    [
+      "002636",
+      88.2,
+      639.66
+    ],
+    [
+      "002335",
+      31.62,
+      208.61
+    ],
+    [
+      "300862",
+      60.63,
+      91.84
+    ],
+    [
+      "300814",
+      151.25,
+      289.54
+    ],
+    [
+      "301678",
+      53.76,
+      74.71
+    ]
+  ],
+  "final_quote_refresh": [
+    "002636 11:36:39",
+    "002335 11:36:57",
+    "300862 11:37:03",
+    "300814 11:36:42",
+    "301678 11:37:03",
+    "000852 11:37:00"
+  ],
+  "final_prices_unchanged": true,
+  "coverage_failures": {
+    "fund_flow_client": "5/5 ResearchDataUnavailable",
+    "direction_default_push2delay": "5/5 ProxyError",
+    "sector_default_push2delay": "ProxyError",
+    "curl_no_proxy_fallback": "stock flow, sector, four missing minute series CalledProcessError",
+    "missing_minute_codes": [
+      "002568",
+      "300917",
+      "600326",
+      "002757"
+    ],
+    "industry_ths": "90 rows, as_of unavailable; not current flow ranking"
+  }
+}

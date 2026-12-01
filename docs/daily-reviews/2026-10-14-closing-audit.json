@@ -1,0 +1,124 @@
+{
+  "review_date": "2026-10-14",
+  "version": "closing-v1",
+  "data_cutoff": "2026-10-14T15:00:00+08:00",
+  "m_e_source": "Tushare daily + stk_limit; SH/SZ code prefixes 0/3/6 and vol>0; M excludes flat",
+  "environment": {
+    "20261013": {
+      "active": 5212,
+      "up_nonflat": 2791,
+      "nonflat": 5058,
+      "M": 0.5517991300909451,
+      "up_limit": 70,
+      "down_limit": 10,
+      "touch_unsealed": 22,
+      "unsealed_rate": 0.2391304347826087,
+      "missing_limit": 0
+    },
+    "20261014": {
+      "active": 5214,
+      "up_nonflat": 918,
+      "nonflat": 5131,
+      "M": 0.17891249269148315,
+      "up_limit": 39,
+      "down_limit": 13,
+      "touch_unsealed": 32,
+      "unsealed_rate": 0.4507042253521127,
+      "missing_limit": 0
+    }
+  },
+  "next_session_N_C": false,
+  "n_v11": {
+    "600192.SH": "D3_shape_pass_next_session_environment_fail",
+    "000833.SZ": "D2_fail_C20.64_not_above_H1_20.65",
+    "002886.SZ": "D1_not_sealed_cancel_provisional",
+    "002585.SZ": "D1_not_sealed_cancel_provisional",
+    "001299.SZ": "D1_confirmed_D2_D3_pending"
+  },
+  "midday_observe_window": "2026-10-14 13:00-13:30 Asia/Shanghai",
+  "midday_settlement": {
+    "300182.SZ": {
+      "first_5m_close_below_I": "13:10",
+      "I": 5.99,
+      "S": 5.9,
+      "close": 5.89,
+      "pm_high": 6.12,
+      "first_low_below_S": "14:05",
+      "state": "original_observation_invalidated_no_trade"
+    },
+    "300418.SZ": {
+      "first_5m_close_below_I": "13:10",
+      "I": 42.76,
+      "S": 42.15,
+      "close": 42.1,
+      "pm_high": 43.42,
+      "first_low_below_S": "14:03",
+      "state": "original_observation_invalidated_no_trade"
+    },
+    "300058.SZ": {
+      "first_5m_close_below_I": "13:05",
+      "I": 13.16,
+      "S": 13.06,
+      "close": 12.85,
+      "first_low_below_S": "13:07",
+      "state": "original_observation_invalidated_no_trade"
+    },
+    "300364.SZ": {
+      "first_5m_close_below_I": "13:05",
+      "I": 27.34,
+      "S": 26.85,
+      "close": 26.58,
+      "state": "rejected_control_retained"
+    },
+    "002181.SZ": {
+      "first_5m_close_below_I": "13:10",
+      "I": 10.44,
+      "S": 10.11,
+      "close": 10.29,
+      "pm_low": 10.22,
+      "state": "rejected_control_local_I_failed_S_not_broken"
+    }
+  },
+  "holdings_conditional": {
+    "000753.SZ": {
+      "record_date": "2026-10-12",
+      "cost": 5.1,
+      "shares": 2100,
+      "close": 5.02,
+      "hypothetical_price_diff": -168,
+      "warning_confirmed": "14:20 close 5.02;14:25 close5.03 below5.04"
+    },
+    "002178.SZ": {
+      "record_date": "2026-10-09",
+      "cost": 5.0126,
+      "shares": 2100,
+      "close": 4.87,
+      "hypothetical_book_diff": -299.46
+    },
+    "603093.SH": {
+      "record_date": "2026-10-09",
+      "cost": 13.5669,
+      "shares": 800,
+      "close": 13.02,
+      "hypothetical_book_diff": -437.52
+    }
+  },
+  "holdings_note": "Current account and continued holdings unverified; no actual realized return is inferred.",
+  "turnover": {
+    "tencent_SH_yi": 6624.9184,
+    "tencent_SZ_yi": 7519.1056,
+    "tencent_SHSZ_yi": 14144.024,
+    "Tushare_SZ_index_daily_amount_yi": 3555.4776984822,
+    "discrepancy_action": "Do not use SZ index_daily amount as full SZ market amount; scope unverified",
+    "allA_daily_yi": 14263.9973062956,
+    "allA_previous_yi": 16889.0939270652
+  },
+  "data_gaps": [
+    "No exchange official unified limit pools; Eastmoney third-party fallback used",
+    "Primary individual flow hosts and selected stock/get fallback failed; no current CVD/Level2",
+    "Current real-account holdings/exposure unknown",
+    "No complete intraday executable-fill proof; rejected controls retained"
+  ],
+  "approved_new_targets": 0,
+  "new_simulated_fills": 0
+}

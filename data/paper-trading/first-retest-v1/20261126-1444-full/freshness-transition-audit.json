@@ -1,0 +1,21 @@
+{
+  "industry": {
+    "mode": "live",
+    "as_of": "2026-11-26T14:44:36+08:00",
+    "recovered_this_round": true
+  },
+  "stock_flows": [
+    {
+      "code": "301513.SZ",
+      "as_of": "2026-11-25",
+      "mode": "historical",
+      "excluded_from_intraday_confirmation": true
+    },
+    {
+      "code": "600980.SH",
+      "as_of": "2026-11-25",
+      "mode": "historical",
+      "excluded_from_intraday_confirmation": true
+    }
+  ]
+}

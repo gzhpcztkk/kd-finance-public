@@ -1,0 +1,772 @@
+[
+  {
+    "code": "600113.SH",
+    "name": "浙江东日",
+    "industry": "区域地产",
+    "d1": "20261030",
+    "fail": [
+      "后续已破D1低点"
+    ],
+    "pending": [],
+    "open_times": 0,
+    "cap_d1_yi": 101.29,
+    "strict": true,
+    "zone": [
+      22.052,
+      22.694
+    ],
+    "stop": 21.41,
+    "price": 20.82,
+    "broken": true,
+    "near": false,
+    "quote": {
+      "code": "600113.SH",
+      "name": "浙江东日",
+      "price": 22.43,
+      "prev": 20.82,
+      "open": 20.75,
+      "high": 22.47,
+      "low": 20.54,
+      "pct": 7.73,
+      "time": "20261127143620"
+    },
+    "discovered_for_branch_at": "2026-11-27T14:21:23.736643+08:00",
+    "observed_at": "2026-11-27T14:36:25.190893+08:00",
+    "approved": false
+  },
+  {
+    "code": "002156.SZ",
+    "name": "通富微电",
+    "industry": "半导体",
+    "d1": "20261104",
+    "fail": [
+      "后续已破D1低点"
+    ],
+    "pending": [],
+    "open_times": 0,
+    "cap_d1_yi": 674.65,
+    "strict": true,
+    "zone": [
+      40.066,
+      40.632
+    ],
+    "stop": 39.5,
+    "price": 36.48,
+    "broken": true,
+    "near": false,
+    "quote": {
+      "code": "002156.SZ",
+      "name": "通富微电",
+      "price": 40.13,
+      "prev": 36.48,
+      "open": 36.73,
+      "high": 40.13,
+      "low": 36.62,
+      "pct": 10.01,
+      "time": "20261127143621"
+    },
+    "discovered_for_branch_at": "2026-11-27T14:21:23.736643+08:00",
+    "observed_at": "2026-11-27T14:36:25.190893+08:00",
+    "approved": false
+  },
+  {
+    "code": "002436.SZ",
+    "name": "兴森科技",
+    "industry": "元器件",
+    "d1": "20261104",
+    "fail": [
+      "后续已破D1低点"
+    ],
+    "pending": [],
+    "open_times": 0,
+    "cap_d1_yi": 475.57,
+    "strict": false,
+    "zone": [
+      25.1,
+      25.82
+    ],
+    "stop": 24.38,
+    "price": 24.01,
+    "broken": true,
+    "near": false,
+    "quote": {
+      "code": "002436.SZ",
+      "name": "兴森科技",
+      "price": 26.41,
+      "prev": 24.01,
+      "open": 24.14,
+      "high": 26.41,
+      "low": 24.12,
+      "pct": 10.0,
+      "time": "20261127143621"
+    },
+    "discovered_for_branch_at": "2026-11-27T14:21:23.736643+08:00",
+    "observed_at": "2026-11-27T14:36:25.190893+08:00",
+    "approved": false
+  },
+  {
+    "code": "300788.SZ",
+    "name": "中信出版",
+    "industry": "出版业",
+    "d1": "20261104",
+    "fail": [
+      "后续已破D1低点"
+    ],
+    "pending": [],
+    "open_times": 1,
+    "cap_d1_yi": 68.57,
+    "strict": false,
+    "zone": [
+      31.132,
+      32.364
+    ],
+    "stop": 29.9,
+    "price": 29.77,
+    "broken": true,
+    "near": false,
+    "quote": {
+      "code": "300788.SZ",
+      "name": "中信出版",
+      "price": 31.68,
+      "prev": 29.77,
+      "open": 30.52,
+      "high": 32.09,
+      "low": 27.96,
+      "pct": 6.42,
+      "time": "20261127143621"
+    },
+    "discovered_for_branch_at": "2026-11-27T14:21:23.736643+08:00",
+    "observed_at": "2026-11-27T14:36:25.190893+08:00",
+    "approved": false
+  },
+  {
+    "code": "600547.SH",
+    "name": "山东黄金",
+    "industry": "黄金",
+    "d1": "20261104",
+    "fail": [
+      "后续已破D1低点"
+    ],
+    "pending": [],
+    "open_times": 0,
+    "cap_d1_yi": 1175.99,
+    "strict": true,
+    "zone": [
+      23.662,
+      24.124
+    ],
+    "stop": 23.2,
+    "price": 23.3,
+    "broken": true,
+    "near": false,
+    "quote": {
+      "code": "600547.SH",
+      "name": "山东黄金",
+      "price": 24.26,
+      "prev": 23.3,
+      "open": 23.5,
+      "high": 24.31,
+      "low": 22.84,
+      "pct": 4.12,
+      "time": "20261127143621"
+    },
+    "discovered_for_branch_at": "2026-11-27T14:21:23.736643+08:00",
+    "observed_at": "2026-11-27T14:36:25.190893+08:00",
+    "approved": false
+  },
+  {
+    "code": "603256.SH",
+    "name": "宏和科技",
+    "industry": "玻璃",
+    "d1": "20261104",
+    "fail": [
+      "后续已破D1低点"
+    ],
+    "pending": [],
+    "open_times": 2,
+    "cap_d1_yi": 705.03,
+    "strict": true,
+    "zone": [
+      69.924,
+      71.928
+    ],
+    "stop": 67.92,
+    "price": 64.06,
+    "broken": true,
+    "near": false,
+    "quote": {
+      "code": "603256.SH",
+      "name": "宏和科技",
+      "price": 70.47,
+      "prev": 64.06,
+      "open": 64.06,
+      "high": 70.47,
+      "low": 63.74,
+      "pct": 10.01,
+      "time": "20261127143621"
+    },
+    "discovered_for_branch_at": "2026-11-27T14:21:23.736643+08:00",
+    "observed_at": "2026-11-27T14:36:25.190893+08:00",
+    "approved": false
+  },
+  {
+    "code": "688536.SH",
+    "name": "思瑞浦  ",
+    "industry": "半导体",
+    "d1": "20261104",
+    "fail": [
+      "后续已破D1低点"
+    ],
+    "pending": [],
+    "open_times": 0,
+    "cap_d1_yi": 371.75,
+    "strict": false,
+    "zone": [
+      232.888,
+      241.976
+    ],
+    "stop": 223.8,
+    "price": 207.75,
+    "broken": true,
+    "near": false,
+    "quote": {
+      "code": "688536.SH",
+      "name": "思瑞浦",
+      "price": 234.96,
+      "prev": 207.75,
+      "open": 210.0,
+      "high": 236.36,
+      "low": 209.51,
+      "pct": 13.1,
+      "time": "20261127143621"
+    },
+    "discovered_for_branch_at": "2026-11-27T14:29:54.340813+08:00",
+    "observed_at": "2026-11-27T14:36:25.190893+08:00",
+    "approved": false
+  },
+  {
+    "code": "002318.SZ",
+    "name": "久立特材",
+    "industry": "特种钢",
+    "d1": "20261105",
+    "fail": [
+      "后续已破D1低点"
+    ],
+    "pending": [],
+    "open_times": 0,
+    "cap_d1_yi": 179.7,
+    "strict": true,
+    "zone": [
+      17.206,
+      17.502
+    ],
+    "stop": 16.91,
+    "price": 16.62,
+    "broken": true,
+    "near": false,
+    "quote": {
+      "code": "002318.SZ",
+      "name": "久立特材",
+      "price": 17.28,
+      "prev": 16.62,
+      "open": 16.61,
+      "high": 17.46,
+      "low": 16.33,
+      "pct": 3.97,
+      "time": "20261127143621"
+    },
+    "discovered_for_branch_at": "2026-11-27T14:21:23.736643+08:00",
+    "observed_at": "2026-11-27T14:36:25.190893+08:00",
+    "approved": false
+  },
+  {
+    "code": "300493.SZ",
+    "name": "润欣科技",
+    "industry": "元器件",
+    "d1": "20261105",
+    "fail": [
+      "后续已破D1低点"
+    ],
+    "pending": [],
+    "open_times": 1,
+    "cap_d1_yi": 71.45,
+    "strict": false,
+    "zone": [
+      11.876,
+      12.392
+    ],
+    "stop": 11.36,
+    "price": 10.46,
+    "broken": true,
+    "near": false,
+    "quote": {
+      "code": "300493.SZ",
+      "name": "润欣科技",
+      "price": 12.06,
+      "prev": 10.46,
+      "open": 10.52,
+      "high": 12.09,
+      "low": 10.47,
+      "pct": 15.3,
+      "time": "20261127143621"
+    },
+    "discovered_for_branch_at": "2026-11-27T14:21:23.736643+08:00",
+    "observed_at": "2026-11-27T14:36:25.190893+08:00",
+    "approved": false
+  },
+  {
+    "code": "603699.SH",
+    "name": "纽威股份",
+    "industry": "机械基件",
+    "d1": "20261105",
+    "fail": [
+      "后续已破D1低点"
+    ],
+    "pending": [],
+    "open_times": 2,
+    "cap_d1_yi": 307.03,
+    "strict": true,
+    "zone": [
+      37.078,
+      37.656
+    ],
+    "stop": 36.5,
+    "price": 34.72,
+    "broken": true,
+    "near": false,
+    "quote": {
+      "code": "603699.SH",
+      "name": "纽威股份",
+      "price": 37.09,
+      "prev": 34.72,
+      "open": 35.11,
+      "high": 37.15,
+      "low": 34.41,
+      "pct": 6.83,
+      "time": "20261127143620"
+    },
+    "discovered_for_branch_at": "2026-11-27T14:36:25.190893+08:00",
+    "observed_at": "2026-11-27T14:36:25.190893+08:00",
+    "approved": false
+  },
+  {
+    "code": "002124.SZ",
+    "name": "天邦食品",
+    "industry": "农业综合",
+    "d1": "20261109",
+    "fail": [
+      "后续已破D1低点"
+    ],
+    "pending": [],
+    "open_times": 0,
+    "cap_d1_yi": 48.88,
+    "strict": false,
+    "zone": [
+      2.064,
+      2.098
+    ],
+    "stop": 2.03,
+    "price": 2.14,
+    "broken": true,
+    "near": true,
+    "quote": {
+      "code": "002124.SZ",
+      "name": "天邦食品",
+      "price": 2.15,
+      "prev": 2.14,
+      "open": 2.14,
+      "high": 2.16,
+      "low": 2.07,
+      "pct": 0.47,
+      "time": "20261127143621"
+    },
+    "discovered_for_branch_at": "2026-11-27T14:21:23.736643+08:00",
+    "observed_at": "2026-11-27T14:36:25.190893+08:00",
+    "approved": false
+  },
+  {
+    "code": "300264.SZ",
+    "name": "佳创视讯",
+    "industry": "软件服务",
+    "d1": "20261110",
+    "fail": [
+      "后续已破D1低点"
+    ],
+    "pending": [],
+    "open_times": 0,
+    "cap_d1_yi": 28.35,
+    "strict": true,
+    "zone": [
+      5.748,
+      5.956
+    ],
+    "stop": 5.54,
+    "price": 5.13,
+    "broken": true,
+    "near": false,
+    "quote": {
+      "code": "300264.SZ",
+      "name": "佳创视讯",
+      "price": 5.84,
+      "prev": 5.13,
+      "open": 5.17,
+      "high": 5.97,
+      "low": 5.12,
+      "pct": 13.84,
+      "time": "20261127143618"
+    },
+    "discovered_for_branch_at": "2026-11-27T14:21:23.736643+08:00",
+    "observed_at": "2026-11-27T14:36:25.190893+08:00",
+    "approved": false
+  },
+  {
+    "code": "601595.SH",
+    "name": "上海电影",
+    "industry": "影视音像",
+    "d1": "20261123",
+    "fail": [
+      "后续已破D1低点"
+    ],
+    "pending": [],
+    "open_times": 0,
+    "cap_d1_yi": 145.75,
+    "strict": true,
+    "zone": [
+      29.72,
+      30.42
+    ],
+    "stop": 29.02,
+    "price": 29.36,
+    "broken": true,
+    "near": false,
+    "quote": {
+      "code": "601595.SH",
+      "name": "上海电影",
+      "price": 31.13,
+      "prev": 29.36,
+      "open": 29.64,
+      "high": 31.4,
+      "low": 27.37,
+      "pct": 6.03,
+      "time": "20261127143621"
+    },
+    "discovered_for_branch_at": "2026-11-27T14:21:23.736643+08:00",
+    "observed_at": "2026-11-27T14:36:25.190893+08:00",
+    "approved": false
+  },
+  {
+    "code": "300990.SZ",
+    "name": "同飞股份",
+    "industry": "专用机械",
+    "d1": "20261111",
+    "fail": [
+      "后续已破D1低点"
+    ],
+    "pending": [],
+    "open_times": 2,
+    "cap_d1_yi": 149.61,
+    "strict": true,
+    "zone": [
+      75.38,
+      78.38
+    ],
+    "stop": 72.38,
+    "price": 67.41,
+    "broken": true,
+    "near": false,
+    "quote": {
+      "code": "300990.SZ",
+      "name": "同飞股份",
+      "price": 76.77,
+      "prev": 67.41,
+      "open": 67.44,
+      "high": 76.98,
+      "low": 66.6,
+      "pct": 13.89,
+      "time": "20261127143621"
+    },
+    "discovered_for_branch_at": "2026-11-27T14:21:23.736643+08:00",
+    "observed_at": "2026-11-27T14:36:25.190893+08:00",
+    "approved": false
+  },
+  {
+    "code": "603166.SH",
+    "name": "福达股份",
+    "industry": "汽车配件",
+    "d1": "20261113",
+    "fail": [
+      "后续已破D1低点"
+    ],
+    "pending": [],
+    "open_times": 0,
+    "cap_d1_yi": 76.36,
+    "strict": false,
+    "zone": [
+      11.008,
+      11.216
+    ],
+    "stop": 10.8,
+    "price": 10.62,
+    "broken": true,
+    "near": false,
+    "quote": {
+      "code": "603166.SH",
+      "name": "福达股份",
+      "price": 11.24,
+      "prev": 10.62,
+      "open": 10.73,
+      "high": 11.33,
+      "low": 10.43,
+      "pct": 5.84,
+      "time": "20261127143622"
+    },
+    "discovered_for_branch_at": "2026-11-27T14:21:23.736643+08:00",
+    "observed_at": "2026-11-27T14:36:25.190893+08:00",
+    "approved": false
+  },
+  {
+    "code": "000533.SZ",
+    "name": "顺钠股份",
+    "industry": "电气设备",
+    "d1": "20261116",
+    "fail": [
+      "后续已破D1低点"
+    ],
+    "pending": [],
+    "open_times": 0,
+    "cap_d1_yi": 67.84,
+    "strict": true,
+    "zone": [
+      8.964,
+      9.178
+    ],
+    "stop": 8.75,
+    "price": 8.82,
+    "broken": true,
+    "near": false,
+    "quote": {
+      "code": "000533.SZ",
+      "name": "顺钠股份",
+      "price": 9.22,
+      "prev": 8.82,
+      "open": 8.69,
+      "high": 9.27,
+      "low": 8.65,
+      "pct": 4.54,
+      "time": "20261127143621"
+    },
+    "discovered_for_branch_at": "2026-11-27T14:21:23.736643+08:00",
+    "observed_at": "2026-11-27T14:36:25.190893+08:00",
+    "approved": false
+  },
+  {
+    "code": "002194.SZ",
+    "name": "武汉凡谷",
+    "industry": "通信设备",
+    "d1": "20261118",
+    "fail": [
+      "后续已破D1低点"
+    ],
+    "pending": [],
+    "open_times": 0,
+    "cap_d1_yi": 63.61,
+    "strict": false,
+    "zone": [
+      9.302,
+      9.304
+    ],
+    "stop": 9.3,
+    "price": 9.19,
+    "broken": true,
+    "near": false,
+    "quote": {
+      "code": "002194.SZ",
+      "name": "武汉凡谷",
+      "price": 9.55,
+      "prev": 9.19,
+      "open": 9.05,
+      "high": 9.69,
+      "low": 8.9,
+      "pct": 3.92,
+      "time": "20261127143621"
+    },
+    "discovered_for_branch_at": "2026-11-27T14:21:23.736643+08:00",
+    "observed_at": "2026-11-27T14:36:25.190893+08:00",
+    "approved": false
+  },
+  {
+    "code": "002955.SZ",
+    "name": "鸿合科技",
+    "industry": "IT设备",
+    "d1": "20261118",
+    "fail": [
+      "后续已破D1低点"
+    ],
+    "pending": [],
+    "open_times": 0,
+    "cap_d1_yi": 64.82,
+    "strict": false,
+    "zone": [
+      25.382,
+      25.884
+    ],
+    "stop": 24.88,
+    "price": 24.18,
+    "broken": true,
+    "near": false,
+    "quote": {
+      "code": "002955.SZ",
+      "name": "鸿合科技",
+      "price": 26.19,
+      "prev": 24.18,
+      "open": 24.23,
+      "high": 26.19,
+      "low": 24.12,
+      "pct": 8.31,
+      "time": "20261127143621"
+    },
+    "discovered_for_branch_at": "2026-11-27T14:21:23.736643+08:00",
+    "observed_at": "2026-11-27T14:36:25.190893+08:00",
+    "approved": false
+  },
+  {
+    "code": "603985.SH",
+    "name": "恒润股份",
+    "industry": "电气设备",
+    "d1": "20261118",
+    "fail": [
+      "后续已破D1低点"
+    ],
+    "pending": [],
+    "open_times": 0,
+    "cap_d1_yi": 64.94,
+    "strict": true,
+    "zone": [
+      13.586,
+      13.872
+    ],
+    "stop": 13.3,
+    "price": 12.72,
+    "broken": true,
+    "near": false,
+    "quote": {
+      "code": "603985.SH",
+      "name": "恒润股份",
+      "price": 13.77,
+      "prev": 12.72,
+      "open": 12.67,
+      "high": 13.8,
+      "low": 12.67,
+      "pct": 8.25,
+      "time": "20261127143620"
+    },
+    "discovered_for_branch_at": "2026-11-27T14:21:23.736643+08:00",
+    "observed_at": "2026-11-27T14:36:25.190893+08:00",
+    "approved": false
+  },
+  {
+    "code": "002741.SZ",
+    "name": "光华科技",
+    "industry": "化工原料",
+    "d1": "20261120",
+    "fail": [
+      "后续已破D1低点"
+    ],
+    "pending": [],
+    "open_times": 0,
+    "cap_d1_yi": 87.91,
+    "strict": true,
+    "zone": [
+      17.64,
+      17.92
+    ],
+    "stop": 17.36,
+    "price": 17.08,
+    "broken": true,
+    "near": false,
+    "quote": {
+      "code": "002741.SZ",
+      "name": "光华科技",
+      "price": 18.32,
+      "prev": 17.08,
+      "open": 17.11,
+      "high": 18.5,
+      "low": 16.8,
+      "pct": 7.26,
+      "time": "20261127143621"
+    },
+    "discovered_for_branch_at": "2026-11-27T14:21:23.736643+08:00",
+    "observed_at": "2026-11-27T14:36:25.190893+08:00",
+    "approved": false
+  },
+  {
+    "code": "002148.SZ",
+    "name": "北纬科技",
+    "industry": "互联网",
+    "d1": "20261123",
+    "fail": [
+      "后续已破D1低点"
+    ],
+    "pending": [],
+    "open_times": 1,
+    "cap_d1_yi": 61.85,
+    "strict": true,
+    "zone": [
+      10.302,
+      10.494
+    ],
+    "stop": 10.11,
+    "price": 11.3,
+    "broken": true,
+    "near": false,
+    "quote": {
+      "code": "002148.SZ",
+      "name": "北纬科技",
+      "price": 10.72,
+      "prev": 11.3,
+      "open": 10.5,
+      "high": 11.9,
+      "low": 10.2,
+      "pct": -5.13,
+      "time": "20261127143621"
+    },
+    "discovered_for_branch_at": "2026-11-27T14:29:54.340813+08:00",
+    "observed_at": "2026-11-27T14:36:25.190893+08:00",
+    "approved": false
+  },
+  {
+    "code": "601689.SH",
+    "name": "拓普集团",
+    "industry": "汽车配件",
+    "d1": "20261123",
+    "fail": [
+      "后续已破D1低点"
+    ],
+    "pending": [],
+    "open_times": 1,
+    "cap_d1_yi": 919.66,
+    "strict": true,
+    "zone": [
+      48.784,
+      49.818
+    ],
+    "stop": 47.75,
+    "price": 45.59,
+    "broken": true,
+    "near": false,
+    "quote": {
+      "code": "601689.SH",
+      "name": "拓普集团",
+      "price": 50.1,
+      "prev": 45.59,
+      "open": 45.5,
+      "high": 50.14,
+      "low": 44.59,
+      "pct": 9.89,
+      "time": "20261127143621"
+    },
+    "discovered_for_branch_at": "2026-11-27T14:21:23.736643+08:00",
+    "observed_at": "2026-11-27T14:36:25.190893+08:00",
+    "approved": false
+  }
+]

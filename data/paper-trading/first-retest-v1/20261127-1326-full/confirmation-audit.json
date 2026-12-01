@@ -1,0 +1,28 @@
+[
+  {
+    "code": "002696.SZ",
+    "touch_or_prior_bar": "2026-11-27 13:20:00",
+    "next_bar": "2026-11-27 13:25:00",
+    "next_bullish": true,
+    "close_exceeds_prior_high": true,
+    "volume_increases": false,
+    "prior_high": 6.91,
+    "next_close": 6.94,
+    "prior_volume": 1401700,
+    "next_volume": 820400,
+    "full_card": false
+  },
+  {
+    "code": "605288.SH",
+    "touch_or_prior_bar": "2026-11-27 13:20:00",
+    "next_bar": "2026-11-27 13:25:00",
+    "next_bullish": true,
+    "close_exceeds_prior_high": false,
+    "volume_increases": false,
+    "prior_high": 55.19,
+    "next_close": 54.42,
+    "prior_volume": 109900,
+    "next_volume": 99400,
+    "full_card": false
+  }
+]

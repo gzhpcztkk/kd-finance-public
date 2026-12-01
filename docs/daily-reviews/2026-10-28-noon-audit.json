@@ -1,0 +1,1272 @@
+{
+  "date": "2026-10-28",
+  "session": "midday; not final close",
+  "market_time": "2026-10-28 11:30:00",
+  "quote_maintenance_time_range": [
+    "20261028120457",
+    "20261028120559"
+  ],
+  "breadth": {
+    "requested": 5576,
+    "returned": 5576,
+    "failed_batches": 0,
+    "up": 4498,
+    "down": 916,
+    "flat": 162,
+    "up5": 704,
+    "down5": 51,
+    "zero_amount": 6,
+    "time_min": "20261028120457",
+    "time_max": "20261028120559",
+    "quote_day_counts": {
+      "20261028": 5576
+    },
+    "sha256": "22344e8cd07e336d5246f86da80e03ec6c8bfa993a02126269114c9011bb346b"
+  },
+  "SH_SZ_amount_yi": 10136.4533,
+  "previous_morning_amount_yi": 8699.94,
+  "previous_morning_source": "https://finance.eastmoney.com/a/202610273909506491.html",
+  "amount_change_pct": 16.511761000650573,
+  "emotion": "strong repair after retreat; reversal unconfirmed",
+  "pools": {
+    "scope": "Eastmoney topical, not official all-market",
+    "up": 79,
+    "down": 0,
+    "failed": 21,
+    "failed_ratio": 0.21,
+    "fallback_limit_list_d": "empty; cannot independently cross-check current session",
+    "down_repeated_same_date": true
+  },
+  "sector_fund_mode": "midday page snapshot; fetched_at is not exchange as_of; date-anchor moneyflow_ind_ths unavailable",
+  "stocks": {
+    "603501.SH": {
+      "quote": {
+        "code": "603501.SH",
+        "name": "豪威集团",
+        "close": 84.91,
+        "pre_close": 82.29,
+        "open": 84.4,
+        "vol_raw": 104946,
+        "source_time": "20261028120554",
+        "pct": 3.18,
+        "high": 85.42,
+        "low": 82.78,
+        "amount_wan": 88514,
+        "turnover_pct": 0.87,
+        "market_value_yi": 1068.5
+      },
+      "prior_close": {
+        "ts_code": "603501.SH",
+        "trade_date": "20261027",
+        "open": 84.26,
+        "high": 84.75,
+        "low": 82.21,
+        "close": 82.29,
+        "pre_close": 84.65,
+        "change": -2.36,
+        "pct_chg": -2.788,
+        "vol": 145274.8,
+        "amount": 1215568.797
+      },
+      "fund_current_available": false,
+      "fund_state": {
+        "status": "ok",
+        "error": null,
+        "as_of": "2026-10-27",
+        "data_mode": "historical",
+        "stale": true,
+        "source": "Eastmoney daily via Tushare moneyflow_dc"
+      },
+      "minutes": {
+        "n": 24,
+        "end": "2026-10-28 11:30:00",
+        "vwap": 84.34202913879518,
+        "vol_shares": 10494600,
+        "amount_yuan": 885135859
+      }
+    },
+    "603986.SH": {
+      "quote": {
+        "code": "603986.SH",
+        "name": "兆易创新",
+        "close": 282.92,
+        "pre_close": 268.98,
+        "open": 279,
+        "vol_raw": 258967,
+        "source_time": "20261028120539",
+        "pct": 5.18,
+        "high": 284.66,
+        "low": 276.72,
+        "amount_wan": 726392,
+        "turnover_pct": 3.86,
+        "market_value_yi": 1991.68
+      },
+      "prior_close": {
+        "ts_code": "603986.SH",
+        "trade_date": "20261027",
+        "open": 282.21,
+        "high": 283.39,
+        "low": 268.88,
+        "close": 268.98,
+        "pre_close": 276.45,
+        "change": -7.47,
+        "pct_chg": -2.7021,
+        "vol": 238968.3,
+        "amount": 6637676.949
+      },
+      "fund_current_available": false,
+      "fund_state": {
+        "status": "ok",
+        "error": null,
+        "as_of": "2026-10-27",
+        "data_mode": "historical",
+        "stale": true,
+        "source": "Eastmoney daily via Tushare moneyflow_dc"
+      },
+      "minutes": {
+        "n": 24,
+        "end": "2026-10-28 11:30:00",
+        "vwap": 280.49599871798335,
+        "vol_shares": 25896700,
+        "amount_yuan": 7263920730
+      }
+    },
+    "300031.SZ": {
+      "quote": {
+        "code": "300031.SZ",
+        "name": "宝通科技",
+        "close": 26.14,
+        "pre_close": 23.9,
+        "open": 23.9,
+        "vol_raw": 454698,
+        "source_time": "20261028120557",
+        "pct": 9.37,
+        "high": 27.38,
+        "low": 23.9,
+        "amount_wan": 117547,
+        "turnover_pct": 12.68,
+        "market_value_yi": 109.46
+      },
+      "prior_close": {
+        "ts_code": "300031.SZ",
+        "trade_date": "20261027",
+        "open": 26,
+        "high": 26.17,
+        "low": 23.89,
+        "close": 23.9,
+        "pre_close": 26.28,
+        "change": -2.38,
+        "pct_chg": -9.0563,
+        "vol": 583598.01,
+        "amount": 1449509.14745
+      },
+      "fund_current_available": false,
+      "fund_state": {
+        "status": "ok",
+        "error": null,
+        "as_of": "2026-10-27",
+        "data_mode": "historical",
+        "stale": true,
+        "source": "Eastmoney daily via Tushare moneyflow_dc"
+      },
+      "minutes": {
+        "n": 24,
+        "end": "2026-10-28 11:30:00",
+        "vwap": 25.851702276895875,
+        "vol_shares": 45469800,
+        "amount_yuan": 1175471732.19
+      }
+    },
+    "002031.SZ": {
+      "quote": {
+        "code": "002031.SZ",
+        "name": "巨轮智能",
+        "close": 5.52,
+        "pre_close": 5.25,
+        "open": 5.2,
+        "vol_raw": 1330142,
+        "source_time": "20261028120524",
+        "pct": 5.14,
+        "high": 5.61,
+        "low": 5.18,
+        "amount_wan": 71998,
+        "turnover_pct": 6.05,
+        "market_value_yi": 121.41
+      },
+      "prior_close": {
+        "ts_code": "002031.SZ",
+        "trade_date": "20261027",
+        "open": 5.23,
+        "high": 5.45,
+        "low": 5.2,
+        "close": 5.25,
+        "pre_close": 5.21,
+        "change": 0.04,
+        "pct_chg": 0.7678,
+        "vol": 1219826.13,
+        "amount": 649044.12498
+      },
+      "fund_current_available": false,
+      "fund_state": {
+        "status": "ok",
+        "error": null,
+        "as_of": "2026-10-27",
+        "data_mode": "historical",
+        "stale": true,
+        "source": "Eastmoney daily via Tushare moneyflow_dc"
+      },
+      "minutes": {
+        "n": 24,
+        "end": "2026-10-28 11:30:00",
+        "vwap": 5.412826592799874,
+        "vol_shares": 133014200,
+        "amount_yuan": 719982798.980001
+      }
+    },
+    "002196.SZ": {
+      "quote": {
+        "code": "002196.SZ",
+        "name": "方正电机",
+        "close": 11.22,
+        "pre_close": 10.97,
+        "open": 10.55,
+        "vol_raw": 772757,
+        "source_time": "20261028120527",
+        "pct": 2.28,
+        "high": 11.41,
+        "low": 10.5,
+        "amount_wan": 84726,
+        "turnover_pct": 15.76,
+        "market_value_yi": 55.64
+      },
+      "prior_close": {
+        "ts_code": "002196.SZ",
+        "trade_date": "20261027",
+        "open": 9.96,
+        "high": 11.07,
+        "low": 9.93,
+        "close": 10.97,
+        "pre_close": 10.06,
+        "change": 0.91,
+        "pct_chg": 9.0457,
+        "vol": 1051462.06,
+        "amount": 1143069.98218
+      },
+      "fund_current_available": false,
+      "fund_state": {
+        "status": "ok",
+        "error": null,
+        "as_of": "2026-10-27",
+        "data_mode": "historical",
+        "stale": true,
+        "source": "Eastmoney daily via Tushare moneyflow_dc"
+      },
+      "minutes": {
+        "n": 24,
+        "end": "2026-10-28 11:30:00",
+        "vwap": 10.964091250936583,
+        "vol_shares": 77275700,
+        "amount_yuan": 847257826.2800001
+      }
+    },
+    "600580.SH": {
+      "quote": {
+        "code": "600580.SH",
+        "name": "卧龙电驱",
+        "close": 26.71,
+        "pre_close": 25.25,
+        "open": 24.88,
+        "vol_raw": 508437,
+        "source_time": "20261028120552",
+        "pct": 5.78,
+        "high": 27.2,
+        "low": 24.86,
+        "amount_wan": 133381,
+        "turnover_pct": 3.26,
+        "market_value_yi": 417.24
+      },
+      "prior_close": {
+        "ts_code": "600580.SH",
+        "trade_date": "20261027",
+        "open": 25.46,
+        "high": 26.55,
+        "low": 25.24,
+        "close": 25.25,
+        "pre_close": 25.81,
+        "change": -0.56,
+        "pct_chg": -2.1697,
+        "vol": 480840.96,
+        "amount": 1245382.379
+      },
+      "fund_current_available": false,
+      "fund_state": {
+        "status": "ok",
+        "error": null,
+        "as_of": "2026-10-27",
+        "data_mode": "historical",
+        "stale": true,
+        "source": "Eastmoney daily via Tushare moneyflow_dc"
+      },
+      "minutes": {
+        "n": 24,
+        "end": "2026-10-28 11:30:00",
+        "vwap": 26.233491760041066,
+        "vol_shares": 50843700,
+        "amount_yuan": 1333807785
+      }
+    },
+    "601825.SH": {
+      "quote": {
+        "code": "601825.SH",
+        "name": "沪农商行",
+        "close": 8.96,
+        "pre_close": 9.13,
+        "open": 9.11,
+        "vol_raw": 168748,
+        "source_time": "20261028120528",
+        "pct": -1.86,
+        "high": 9.19,
+        "low": 8.93,
+        "amount_wan": 15258,
+        "turnover_pct": 0.18,
+        "market_value_yi": 864.14
+      },
+      "prior_close": {
+        "ts_code": "601825.SH",
+        "trade_date": "20261027",
+        "open": 8.72,
+        "high": 9.21,
+        "low": 8.67,
+        "close": 9.13,
+        "pre_close": 8.76,
+        "change": 0.37,
+        "pct_chg": 4.2237,
+        "vol": 531899.98,
+        "amount": 480905.757
+      },
+      "fund_current_available": false,
+      "fund_state": {
+        "status": "ok",
+        "error": null,
+        "as_of": "2026-10-27",
+        "data_mode": "historical",
+        "stale": true,
+        "source": "Eastmoney daily via Tushare moneyflow_dc"
+      },
+      "minutes": {
+        "n": 24,
+        "end": "2026-10-28 11:30:00",
+        "vwap": 9.041986393912817,
+        "vol_shares": 16874800,
+        "amount_yuan": 152581712
+      }
+    },
+    "600309.SH": {
+      "quote": {
+        "code": "600309.SH",
+        "name": "万华化学",
+        "close": 70.59,
+        "pre_close": 70.33,
+        "open": 71.09,
+        "vol_raw": 136235,
+        "source_time": "20261028120539",
+        "pct": 0.37,
+        "high": 71.1,
+        "low": 69.77,
+        "amount_wan": 95928,
+        "turnover_pct": 0.44,
+        "market_value_yi": 2209.8
+      },
+      "prior_close": {
+        "ts_code": "600309.SH",
+        "trade_date": "20261027",
+        "open": 69,
+        "high": 70.94,
+        "low": 68.69,
+        "close": 70.33,
+        "pre_close": 67.65,
+        "change": 2.68,
+        "pct_chg": 3.9616,
+        "vol": 455456.16,
+        "amount": 3198190.127
+      },
+      "fund_current_available": false,
+      "fund_state": {
+        "status": "ok",
+        "error": null,
+        "as_of": "2026-10-27",
+        "data_mode": "historical",
+        "stale": true,
+        "source": "Eastmoney daily via Tushare moneyflow_dc"
+      },
+      "minutes": {
+        "n": 24,
+        "end": "2026-10-28 11:30:00",
+        "vwap": 70.41356934708408,
+        "vol_shares": 13623500,
+        "amount_yuan": 959279262
+      }
+    },
+    "300223.SZ": {
+      "quote": {
+        "code": "300223.SZ",
+        "name": "君正股份",
+        "close": 109.52,
+        "pre_close": 94.6,
+        "open": 105.24,
+        "vol_raw": 416071,
+        "source_time": "20261028120512",
+        "pct": 15.77,
+        "high": 113.5,
+        "low": 104,
+        "amount_wan": 448315,
+        "turnover_pct": 9.84,
+        "market_value_yi": 563.98
+      },
+      "prior_close": {
+        "ts_code": "300223.SZ",
+        "trade_date": "20261027",
+        "open": 101.68,
+        "high": 102.4,
+        "low": 94.45,
+        "close": 94.6,
+        "pre_close": 99.15,
+        "change": -4.55,
+        "pct_chg": -4.589,
+        "vol": 189380.32,
+        "amount": 1869752.09321
+      },
+      "fund_current_available": false,
+      "fund_state": {
+        "status": "ok",
+        "error": null,
+        "as_of": "2026-10-27",
+        "data_mode": "historical",
+        "stale": true,
+        "source": "Eastmoney daily via Tushare moneyflow_dc"
+      },
+      "minutes": {
+        "n": 24,
+        "end": "2026-10-28 11:30:00",
+        "vwap": 107.74974723328492,
+        "vol_shares": 41607100,
+        "amount_yuan": 4483154508.110009
+      }
+    },
+    "688536.SH": {
+      "quote": {
+        "code": "688536.SH",
+        "name": "思瑞浦",
+        "close": 295.4,
+        "pre_close": 259,
+        "open": 273.53,
+        "vol_raw": 5497194,
+        "source_time": "20261028120530",
+        "pct": 14.05,
+        "high": 298.88,
+        "low": 268,
+        "amount_wan": 156561,
+        "turnover_pct": 4.05,
+        "market_value_yi": 407.87
+      },
+      "prior_close": {
+        "ts_code": "688536.SH",
+        "trade_date": "20261027",
+        "open": 275,
+        "high": 279.27,
+        "low": 256.28,
+        "close": 259,
+        "pre_close": 271.39,
+        "change": -12.39,
+        "pct_chg": -4.5654,
+        "vol": 33476.75,
+        "amount": 891644.145
+      },
+      "fund_current_available": false,
+      "fund_state": {
+        "status": "ok",
+        "error": null,
+        "as_of": "2026-10-27",
+        "data_mode": "historical",
+        "stale": true,
+        "source": "Eastmoney daily via Tushare moneyflow_dc"
+      },
+      "minutes": {
+        "n": 24,
+        "end": "2026-10-28 11:30:00",
+        "vwap": 284.80160863712433,
+        "vol_shares": 5497200,
+        "amount_yuan": 1565611403
+      }
+    },
+    "002636.SZ": {
+      "quote": {
+        "code": "002636.SZ",
+        "name": "金安国纪",
+        "close": 58.59,
+        "pre_close": 53.26,
+        "open": 58.59,
+        "vol_raw": 259332,
+        "source_time": "20261028120503",
+        "pct": 10.01,
+        "high": 58.59,
+        "low": 57.67,
+        "amount_wan": 151815,
+        "turnover_pct": 3.58,
+        "market_value_yi": 426.54
+      },
+      "prior_close": {
+        "ts_code": "002636.SZ",
+        "trade_date": "20261027",
+        "open": 55.49,
+        "high": 57.15,
+        "low": 53.11,
+        "close": 53.26,
+        "pre_close": 54.4,
+        "change": -1.14,
+        "pct_chg": -2.0956,
+        "vol": 354506.86,
+        "amount": 1953151.97736
+      },
+      "fund_current_available": false,
+      "fund_state": {
+        "status": "ok",
+        "error": null,
+        "as_of": "2026-10-27",
+        "data_mode": "historical",
+        "stale": true,
+        "source": "Eastmoney daily via Tushare moneyflow_dc"
+      },
+      "minutes": {
+        "n": 24,
+        "end": "2026-10-28 11:30:00",
+        "vwap": 58.540839477195334,
+        "vol_shares": 25933200,
+        "amount_yuan": 1518151298.330002
+      }
+    },
+    "000651.SZ": {
+      "quote": {
+        "code": "000651.SZ",
+        "name": "格力电器",
+        "close": 37.11,
+        "pre_close": 36.6,
+        "open": 36.6,
+        "vol_raw": 275966,
+        "source_time": "20261028120503",
+        "pct": 1.39,
+        "high": 37.2,
+        "low": 36.4,
+        "amount_wan": 101991,
+        "turnover_pct": 0.5,
+        "market_value_yi": 2078.68
+      },
+      "prior_close": {
+        "ts_code": "000651.SZ",
+        "trade_date": "20261027",
+        "open": 36.04,
+        "high": 37.05,
+        "low": 36.01,
+        "close": 36.6,
+        "pre_close": 37.18,
+        "change": -0.58,
+        "pct_chg": -1.56,
+        "vol": 840371.92,
+        "amount": 3078278.36157
+      },
+      "fund_current_available": false,
+      "fund_state": {
+        "status": "ok",
+        "error": null,
+        "as_of": "2026-10-27",
+        "data_mode": "historical",
+        "stale": true,
+        "source": "Eastmoney daily via Tushare moneyflow_dc"
+      },
+      "minutes": {
+        "n": 24,
+        "end": "2026-10-28 11:30:00",
+        "vwap": 36.95782792590401,
+        "vol_shares": 27596600,
+        "amount_yuan": 1019910394.1400026
+      }
+    },
+    "300369.SZ": {
+      "quote": {
+        "code": "300369.SZ",
+        "name": "绿盟科技",
+        "close": 11.77,
+        "pre_close": 11.1,
+        "open": 11.09,
+        "vol_raw": 901041,
+        "source_time": "20261028120518",
+        "pct": 6.04,
+        "high": 11.98,
+        "low": 10.66,
+        "amount_wan": 100589,
+        "turnover_pct": 11,
+        "market_value_yi": 96.71
+      },
+      "prior_close": {
+        "ts_code": "300369.SZ",
+        "trade_date": "20261027",
+        "open": 11.91,
+        "high": 12.27,
+        "low": 11.06,
+        "close": 11.1,
+        "pre_close": 11.85,
+        "change": -0.75,
+        "pct_chg": -6.3291,
+        "vol": 1325427.6,
+        "amount": 1550295.48429
+      },
+      "fund_current_available": false,
+      "fund_state": {
+        "status": "ok",
+        "error": null,
+        "as_of": "2026-10-27",
+        "data_mode": "historical",
+        "stale": true,
+        "source": "Eastmoney daily via Tushare moneyflow_dc"
+      },
+      "minutes": null
+    },
+    "601519.SH": {
+      "quote": {
+        "code": "601519.SH",
+        "name": "大智慧",
+        "close": 8.94,
+        "pre_close": 8.76,
+        "open": 8.97,
+        "vol_raw": 389029,
+        "source_time": "20261028120541",
+        "pct": 2.05,
+        "high": 9,
+        "low": 8.68,
+        "amount_wan": 34559,
+        "turnover_pct": 1.96,
+        "market_value_yi": 177.83
+      },
+      "prior_close": {
+        "ts_code": "601519.SH",
+        "trade_date": "20261027",
+        "open": 9.25,
+        "high": 9.29,
+        "low": 8.76,
+        "close": 8.76,
+        "pre_close": 9.3,
+        "change": -0.54,
+        "pct_chg": -5.8065,
+        "vol": 772910.23,
+        "amount": 698805.81
+      },
+      "fund_current_available": false,
+      "fund_state": {
+        "status": "ok",
+        "error": null,
+        "as_of": "2026-10-27",
+        "data_mode": "historical",
+        "stale": true,
+        "source": "Eastmoney daily via Tushare moneyflow_dc"
+      },
+      "minutes": null
+    },
+    "603466.SH": {
+      "quote": {
+        "code": "603466.SH",
+        "name": "风语筑",
+        "close": 14.6,
+        "pre_close": 13.82,
+        "open": 14,
+        "vol_raw": 955438,
+        "source_time": "20261028120528",
+        "pct": 5.64,
+        "high": 15.2,
+        "low": 14,
+        "amount_wan": 139558,
+        "turnover_pct": 16.06,
+        "market_value_yi": 86.85
+      },
+      "prior_close": {
+        "ts_code": "603466.SH",
+        "trade_date": "20261027",
+        "open": 14.59,
+        "high": 14.81,
+        "low": 13.81,
+        "close": 13.82,
+        "pre_close": 14.73,
+        "change": -0.91,
+        "pct_chg": -6.1779,
+        "vol": 995962.45,
+        "amount": 1426446.154
+      },
+      "fund_current_available": false,
+      "fund_state": {
+        "status": "ok",
+        "error": null,
+        "as_of": "2026-10-27",
+        "data_mode": "historical",
+        "stale": true,
+        "source": "Eastmoney daily via Tushare moneyflow_dc"
+      },
+      "minutes": null
+    },
+    "603859.SH": {
+      "quote": {
+        "code": "603859.SH",
+        "name": "能科科技",
+        "close": 43.6,
+        "pre_close": 41.94,
+        "open": 41.94,
+        "vol_raw": 167026,
+        "source_time": "20261028120543",
+        "pct": 3.96,
+        "high": 43.91,
+        "low": 40.33,
+        "amount_wan": 70968,
+        "turnover_pct": 6.83,
+        "market_value_yi": 116.15
+      },
+      "prior_close": {
+        "ts_code": "603859.SH",
+        "trade_date": "20261027",
+        "open": 44.7,
+        "high": 44.75,
+        "low": 41.91,
+        "close": 41.94,
+        "pre_close": 45.06,
+        "change": -3.12,
+        "pct_chg": -6.9241,
+        "vol": 235953.7,
+        "amount": 1023691.194
+      },
+      "fund_current_available": false,
+      "fund_state": {
+        "status": "ok",
+        "error": null,
+        "as_of": "2026-10-27",
+        "data_mode": "historical",
+        "stale": true,
+        "source": "Eastmoney daily via Tushare moneyflow_dc"
+      },
+      "minutes": null
+    },
+    "002086.SZ": {
+      "quote": {
+        "code": "002086.SZ",
+        "name": "东方海洋",
+        "close": 2.31,
+        "pre_close": 2.39,
+        "open": 2.4,
+        "vol_raw": 2239224,
+        "source_time": "20261028120545",
+        "pct": -3.35,
+        "high": 2.42,
+        "low": 2.25,
+        "amount_wan": 51694,
+        "turnover_pct": 14.16,
+        "market_value_yi": 45.25
+      },
+      "prior_close": {
+        "ts_code": "002086.SZ",
+        "trade_date": "20261027",
+        "open": 2.41,
+        "high": 2.53,
+        "low": 2.33,
+        "close": 2.39,
+        "pre_close": 2.3,
+        "change": 0.09,
+        "pct_chg": 3.913,
+        "vol": 4278885.44,
+        "amount": 1060121.08764
+      },
+      "fund_current_available": false,
+      "fund_state": {
+        "status": "ok",
+        "error": null,
+        "as_of": "2026-10-27",
+        "data_mode": "historical",
+        "stale": true,
+        "source": "Eastmoney daily via Tushare moneyflow_dc"
+      },
+      "minutes": null
+    },
+    "002795.SZ": {
+      "quote": {
+        "code": "002795.SZ",
+        "name": "永和智控",
+        "close": 7,
+        "pre_close": 7.27,
+        "open": 7.03,
+        "vol_raw": 194839,
+        "source_time": "20261028120500",
+        "pct": -3.71,
+        "high": 7.08,
+        "low": 6.81,
+        "amount_wan": 13515,
+        "turnover_pct": 4.49,
+        "market_value_yi": 30.92
+      },
+      "prior_close": {
+        "ts_code": "002795.SZ",
+        "trade_date": "20261027",
+        "open": 6.86,
+        "high": 7.59,
+        "low": 6.69,
+        "close": 7.27,
+        "pre_close": 6.9,
+        "change": 0.37,
+        "pct_chg": 5.3623,
+        "vol": 560004.53,
+        "amount": 396936.22335
+      },
+      "fund_current_available": false,
+      "fund_state": {
+        "status": "ok",
+        "error": null,
+        "as_of": "2026-10-27",
+        "data_mode": "historical",
+        "stale": true,
+        "source": "Eastmoney daily via Tushare moneyflow_dc"
+      },
+      "minutes": null
+    },
+    "002093.SZ": {
+      "quote": {
+        "code": "002093.SZ",
+        "name": "国脉科技",
+        "close": 8.16,
+        "pre_close": 7.93,
+        "open": 7.79,
+        "vol_raw": 859147,
+        "source_time": "20261028120536",
+        "pct": 2.9,
+        "high": 8.26,
+        "low": 7.35,
+        "amount_wan": 67514,
+        "turnover_pct": 8.53,
+        "market_value_yi": 82.21
+      },
+      "prior_close": {
+        "ts_code": "002093.SZ",
+        "trade_date": "20261027",
+        "open": 7.64,
+        "high": 7.93,
+        "low": 7.57,
+        "close": 7.93,
+        "pre_close": 7.21,
+        "change": 0.72,
+        "pct_chg": 9.9861,
+        "vol": 667736.87,
+        "amount": 525082.75908
+      },
+      "fund_current_available": false,
+      "fund_state": {
+        "status": "ok",
+        "error": null,
+        "as_of": "2026-10-27",
+        "data_mode": "historical",
+        "stale": true,
+        "source": "Eastmoney daily via Tushare moneyflow_dc"
+      },
+      "minutes": null
+    },
+    "603683.SH": {
+      "quote": {
+        "code": "603683.SH",
+        "name": "晶华新材",
+        "close": 18.28,
+        "pre_close": 17.3,
+        "open": 17.22,
+        "vol_raw": 421780,
+        "source_time": "20261028120535",
+        "pct": 5.66,
+        "high": 18.67,
+        "low": 16.84,
+        "amount_wan": 75420,
+        "turnover_pct": 14.62,
+        "market_value_yi": 53.26
+      },
+      "prior_close": {
+        "ts_code": "603683.SH",
+        "trade_date": "20261027",
+        "open": 17.09,
+        "high": 18.45,
+        "low": 16.92,
+        "close": 17.3,
+        "pre_close": 17.16,
+        "change": 0.14,
+        "pct_chg": 0.8159,
+        "vol": 696638.01,
+        "amount": 1234789.185
+      },
+      "fund_current_available": false,
+      "fund_state": {
+        "status": "ok",
+        "error": null,
+        "as_of": "2026-10-27",
+        "data_mode": "historical",
+        "stale": true,
+        "source": "Eastmoney daily via Tushare moneyflow_dc"
+      },
+      "minutes": null
+    },
+    "603636.SH": {
+      "quote": {
+        "code": "603636.SH",
+        "name": "南威软件",
+        "close": 8.22,
+        "pre_close": 8.19,
+        "open": 8.03,
+        "vol_raw": 370182,
+        "source_time": "20261028120530",
+        "pct": 0.37,
+        "high": 8.28,
+        "low": 7.62,
+        "amount_wan": 29479,
+        "turnover_pct": 6.38,
+        "market_value_yi": 47.71
+      },
+      "prior_close": {
+        "ts_code": "603636.SH",
+        "trade_date": "20261027",
+        "open": 8.61,
+        "high": 8.88,
+        "low": 8.18,
+        "close": 8.19,
+        "pre_close": 8.89,
+        "change": -0.7,
+        "pct_chg": -7.874,
+        "vol": 613082.5,
+        "amount": 520989.837
+      },
+      "fund_current_available": false,
+      "fund_state": {
+        "status": "ok",
+        "error": null,
+        "as_of": "2026-10-27",
+        "data_mode": "historical",
+        "stale": true,
+        "source": "Eastmoney daily via Tushare moneyflow_dc"
+      },
+      "minutes": null
+    },
+    "603696.SH": {
+      "quote": {
+        "code": "603696.SH",
+        "name": "安记食品",
+        "close": 14.68,
+        "pre_close": 15.9,
+        "open": 14.88,
+        "vol_raw": 254335,
+        "source_time": "20261028120538",
+        "pct": -7.67,
+        "high": 15.23,
+        "low": 14.31,
+        "amount_wan": 37133,
+        "turnover_pct": 10.81,
+        "market_value_yi": 34.53
+      },
+      "prior_close": {
+        "ts_code": "603696.SH",
+        "trade_date": "20261027",
+        "open": 14.59,
+        "high": 16.48,
+        "low": 14.4,
+        "close": 15.9,
+        "pre_close": 15.45,
+        "change": 0.45,
+        "pct_chg": 2.9126,
+        "vol": 470119.07,
+        "amount": 722634.376
+      },
+      "fund_current_available": false,
+      "fund_state": {
+        "status": "ok",
+        "error": null,
+        "as_of": "2026-10-27",
+        "data_mode": "historical",
+        "stale": true,
+        "source": "Eastmoney daily via Tushare moneyflow_dc"
+      },
+      "minutes": null
+    }
+  },
+  "mature_H1": [
+    {
+      "id": "20261023_300369.SZ",
+      "code": "300369.SZ",
+      "quote": {
+        "code": "300369.SZ",
+        "name": "绿盟科技",
+        "close": 11.77,
+        "pre_close": 11.1,
+        "open": 11.09,
+        "vol_raw": 901041,
+        "source_time": "20261028120518",
+        "pct": 6.04,
+        "high": 11.98,
+        "low": 10.66,
+        "amount_wan": 100589,
+        "turnover_pct": 11,
+        "market_value_yi": 96.71
+      },
+      "zone": [
+        10.014,
+        10.438
+      ],
+      "S": 9.59,
+      "opening_eligible": false,
+      "D4": "20261028",
+      "D8": "20261103",
+      "approved_entry": null
+    },
+    {
+      "id": "20261023_601519.SH",
+      "code": "601519.SH",
+      "quote": {
+        "code": "601519.SH",
+        "name": "大智慧",
+        "close": 8.94,
+        "pre_close": 8.76,
+        "open": 8.97,
+        "vol_raw": 389029,
+        "source_time": "20261028120541",
+        "pct": 2.05,
+        "high": 9,
+        "low": 8.68,
+        "amount_wan": 34559,
+        "turnover_pct": 1.96,
+        "market_value_yi": 177.83
+      },
+      "zone": [
+        8.418,
+        8.626
+      ],
+      "S": 8.21,
+      "opening_eligible": false,
+      "D4": "20261028",
+      "D8": "20261103",
+      "approved_entry": null
+    },
+    {
+      "id": "20261023_603466.SH",
+      "code": "603466.SH",
+      "quote": {
+        "code": "603466.SH",
+        "name": "风语筑",
+        "close": 14.6,
+        "pre_close": 13.82,
+        "open": 14,
+        "vol_raw": 955438,
+        "source_time": "20261028120528",
+        "pct": 5.64,
+        "high": 15.2,
+        "low": 14,
+        "amount_wan": 139558,
+        "turnover_pct": 16.06,
+        "market_value_yi": 86.85
+      },
+      "zone": [
+        13.01,
+        13.43
+      ],
+      "S": 12.59,
+      "opening_eligible": false,
+      "D4": "20261028",
+      "D8": "20261103",
+      "approved_entry": null
+    },
+    {
+      "id": "20261023_603859.SH",
+      "code": "603859.SH",
+      "quote": {
+        "code": "603859.SH",
+        "name": "能科科技",
+        "close": 43.6,
+        "pre_close": 41.94,
+        "open": 41.94,
+        "vol_raw": 167026,
+        "source_time": "20261028120543",
+        "pct": 3.96,
+        "high": 43.91,
+        "low": 40.33,
+        "amount_wan": 70968,
+        "turnover_pct": 6.83,
+        "market_value_yi": 116.15
+      },
+      "zone": [
+        39.928,
+        40.836
+      ],
+      "S": 39.02,
+      "opening_eligible": false,
+      "D4": "20261028",
+      "D8": "20261103",
+      "approved_entry": null
+    }
+  ],
+  "new_D3": [
+    {
+      "id": "20261026_002086.SZ",
+      "code": "002086.SZ",
+      "name": "东方海洋",
+      "D2_close": 2.39,
+      "D2_shadow": 0.06000000000000005,
+      "as_of": "20261028120545",
+      "midday_close": 2.31,
+      "D3_shadow_provisional": 0.06000000000000005,
+      "price_pass": true,
+      "shadow_pass": false,
+      "S": 2.04,
+      "S_intact": true,
+      "zone": [
+        2.092,
+        2.144
+      ],
+      "final": false,
+      "earliest_D4": "20261029",
+      "approved_entry": null
+    },
+    {
+      "id": "20261026_002795.SZ",
+      "code": "002795.SZ",
+      "name": "永和智控",
+      "D2_close": 7.27,
+      "D2_shadow": 0.16999999999999993,
+      "as_of": "20261028120500",
+      "midday_close": 7,
+      "D3_shadow_provisional": 0.1900000000000004,
+      "price_pass": true,
+      "shadow_pass": false,
+      "S": 6.1,
+      "S_intact": true,
+      "zone": [
+        6.26,
+        6.42
+      ],
+      "final": false,
+      "earliest_D4": "20261029",
+      "approved_entry": null
+    },
+    {
+      "id": "20261026_002093.SZ",
+      "code": "002093.SZ",
+      "name": "国脉科技",
+      "D2_close": 7.93,
+      "D2_shadow": 0.0699999999999994,
+      "as_of": "20261028120536",
+      "midday_close": 8.16,
+      "D3_shadow_provisional": 0.4400000000000004,
+      "price_pass": false,
+      "shadow_pass": false,
+      "S": 6.47,
+      "S_intact": true,
+      "zone": [
+        6.617999999999999,
+        6.766
+      ],
+      "final": false,
+      "earliest_D4": "20261029",
+      "approved_entry": null
+    },
+    {
+      "id": "20261026_603683.SH",
+      "code": "603683.SH",
+      "name": "晶华新材",
+      "D2_close": 17.3,
+      "D2_shadow": 0.16999999999999815,
+      "as_of": "20261028120535",
+      "midday_close": 18.28,
+      "D3_shadow_provisional": 0.379999999999999,
+      "price_pass": false,
+      "shadow_pass": false,
+      "S": 15.03,
+      "S_intact": true,
+      "zone": [
+        15.456,
+        15.882
+      ],
+      "final": false,
+      "earliest_D4": "20261029",
+      "approved_entry": null
+    }
+  ],
+  "candidate_status": {
+    "main_attack": [],
+    "executable_backup": [],
+    "observe_only": [
+      {
+        "id": "20261028-1017-603501-v2 + noon-v3 audit",
+        "code": "603501.SH",
+        "type": "B repair research,5min,1-2sessions",
+        "old_conditional_zone": [
+          82.7,
+          82.85
+        ],
+        "old_S": 82.21,
+        "old_T": 84.75,
+        "fee_per_share_assumption": 0.15,
+        "worst_old_conditional_net_R": 2.215189873417727,
+        "after_publication_zone_touch": false,
+        "current": 84.91,
+        "new_supply_reference": 85.42,
+        "current_gross_R_using_new_supply": 0.18888888888889058,
+        "approved_entry": null
+      },
+      {
+        "id": "20261028-noon-603986-v3",
+        "code": "603986.SH",
+        "type": "repair/new-structure research,5min,1-3sessions",
+        "S": 268.3,
+        "old_supply": 283.39,
+        "current_day_supply": 284.66,
+        "current": 282.92,
+        "current_gross_R": 0.11901504787961754,
+        "approved_entry": null
+      }
+    ],
+    "rejected_current_price": [
+      "002031.SZ",
+      "300031.SZ",
+      "002196.SZ",
+      "300223.SZ",
+      "688536.SH",
+      "002636.SZ"
+    ]
+  },
+  "prior_tests": {
+    "howei_old_zone_touch_only_before_card": [
+      "2026-10-28 09:35:00"
+    ],
+    "julun_old_zone_invalidated_morning": true,
+    "julun_supply_545_548_crossed": true,
+    "julun_current_gross_R_using_S484_T561": 0.13235294117647173,
+    "jinhui_kaien_not_reanalyzed_individual_today": true,
+    "nanwei_S792_broken": true
+  },
+  "coverage": {
+    "first_fetch_snapshot": 22,
+    "current_quote": 22,
+    "history_to27": 22,
+    "core_5min": 12,
+    "core_each_bars": 24,
+    "indices_1min": 7,
+    "index_each_bars": 121,
+    "current_individual_flow": 0,
+    "stale_flows_rejected": 22,
+    "direct_stock_get_failed": 6,
+    "industry_rows": 90,
+    "industry_dated_backup": "empty",
+    "official_limit_pool": "not available; named Eastmoney topical",
+    "L2_CVD": "unavailable",
+    "current_holdings": "unknown"
+  },
+  "actions": {
+    "real_orders": false,
+    "simulated_orders": false,
+    "account_changes": false,
+    "new_schedules": false,
+    "strategy_parameter_changes": false
+  }
+}

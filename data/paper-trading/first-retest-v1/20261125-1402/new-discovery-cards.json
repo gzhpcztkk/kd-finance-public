@@ -1,0 +1,64 @@
+[
+  {
+    "code": "002815.SZ",
+    "name": "崇达技术",
+    "d1": "20261123",
+    "zone": [
+      13.8,
+      14.09
+    ],
+    "S": 13.51,
+    "T": null,
+    "strict": false,
+    "quote": {
+      "code": "002815.SZ",
+      "name": "崇达技术",
+      "price": 14.02,
+      "prev": 14.38,
+      "open": 14.1,
+      "high": 14.97,
+      "low": 14.0,
+      "pct": -2.5,
+      "amount": 140781.0,
+      "time": "20261125140251"
+    },
+    "discovered_at": "2026-11-25T14:02:57.770222+08:00",
+    "frozen_at": "2026-11-25T14:03:34.321384+08:00",
+    "expiry": "2026-11-25 15:00:00",
+    "history_reject": [],
+    "status": "observe_no_execution_approval",
+    "provisional": true
+  },
+  {
+    "code": "300243.SZ",
+    "name": "瑞丰高材",
+    "d1": "20261123",
+    "zone": [
+      11.852,
+      12.384
+    ],
+    "S": 11.32,
+    "T": null,
+    "strict": true,
+    "quote": {
+      "code": "300243.SZ",
+      "name": "瑞丰高材",
+      "price": 13.94,
+      "prev": 14.18,
+      "open": 14.0,
+      "high": 14.95,
+      "low": 13.81,
+      "pct": -1.69,
+      "amount": 44136.0,
+      "time": "20261125140254"
+    },
+    "discovered_at": "2026-11-25T14:02:57.770222+08:00",
+    "frozen_at": "2026-11-25T14:03:34.322135+08:00",
+    "expiry": "2026-11-25 15:00:00",
+    "history_reject": [
+      "no_prior30_up"
+    ],
+    "status": "reject_history",
+    "provisional": true
+  }
+]

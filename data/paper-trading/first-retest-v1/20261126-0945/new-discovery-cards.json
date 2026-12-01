@@ -1,0 +1,108 @@
+[
+  {
+    "code": "300652.SZ",
+    "name": "雷迪克",
+    "fail": [],
+    "strict": false,
+    "zone": [
+      25.396,
+      26.312
+    ],
+    "S": 24.48,
+    "quote": {
+      "code": "300652.SZ",
+      "name": "雷迪克",
+      "price": 26.18,
+      "prev": 26.18,
+      "open": 26.65,
+      "high": 28.64,
+      "low": 26.08,
+      "pct": 0.0,
+      "amount": 9718.0,
+      "time": "20261126094621"
+    },
+    "d1": "20261124",
+    "open_times": 0,
+    "total_mv": 3876330022.32,
+    "history_reject": [
+      "no_prior30_up"
+    ],
+    "broken": false,
+    "T": null,
+    "discovered_at": "2026-11-26T09:46:26.395473+08:00",
+    "frozen_at": "2026-11-26T09:46:48.853057+08:00",
+    "expiry": "2026-11-26 15:00:00",
+    "execution_status": "not_approved",
+    "provisional": true
+  },
+  {
+    "code": "603206.SH",
+    "name": "嘉环科技",
+    "fail": [],
+    "strict": true,
+    "zone": [
+      13.484,
+      13.718
+    ],
+    "S": 13.25,
+    "quote": {
+      "code": "603206.SH",
+      "name": "嘉环科技",
+      "price": 14.5,
+      "prev": 14.63,
+      "open": 14.49,
+      "high": 14.89,
+      "low": 14.42,
+      "pct": -0.89,
+      "amount": 14198.0,
+      "time": "20261126094621"
+    },
+    "d1": "20261124",
+    "open_times": 0,
+    "total_mv": 4400983769.28,
+    "history_reject": [
+      "prior7_down"
+    ],
+    "broken": false,
+    "T": null,
+    "discovered_at": "2026-11-26T09:46:26.395473+08:00",
+    "frozen_at": "2026-11-26T09:46:48.854288+08:00",
+    "expiry": "2026-11-26 15:00:00",
+    "execution_status": "not_approved",
+    "provisional": true
+  },
+  {
+    "code": "605222.SH",
+    "name": "起帆电缆",
+    "fail": [],
+    "strict": false,
+    "zone": [
+      18.424,
+      18.668
+    ],
+    "S": 18.18,
+    "quote": {
+      "code": "605222.SH",
+      "name": "起帆电缆",
+      "price": 18.08,
+      "prev": 18.17,
+      "open": 18.46,
+      "high": 18.51,
+      "low": 18.07,
+      "pct": -0.5,
+      "amount": 2679.0,
+      "time": "20261126094624"
+    },
+    "d1": "20261124",
+    "open_times": 1,
+    "total_mv": 8010444067.2,
+    "history_reject": [],
+    "broken": true,
+    "T": null,
+    "discovered_at": "2026-11-26T09:46:26.395473+08:00",
+    "frozen_at": "2026-11-26T09:46:48.854857+08:00",
+    "expiry": "2026-11-26 15:00:00",
+    "execution_status": "not_approved",
+    "provisional": true
+  }
+]

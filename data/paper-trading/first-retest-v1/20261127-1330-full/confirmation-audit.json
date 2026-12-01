@@ -1,0 +1,24 @@
+[
+  {
+    "code": "002696.SZ",
+    "prior": "2026-11-27 13:25:00",
+    "latest": "2026-11-27 13:30:00",
+    "close": 7.01,
+    "prior_high": 6.94,
+    "volume": 1307400,
+    "prior_volume": 820400,
+    "local_proxy": true,
+    "full_card": false
+  },
+  {
+    "code": "605288.SH",
+    "prior": "2026-11-27 13:25:00",
+    "latest": "2026-11-27 13:30:00",
+    "close": 55.25,
+    "prior_high": 54.7,
+    "volume": 132200,
+    "prior_volume": 99400,
+    "local_proxy": true,
+    "full_card": false
+  }
+]

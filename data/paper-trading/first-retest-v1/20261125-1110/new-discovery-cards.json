@@ -1,0 +1,34 @@
+[
+  {
+    "code": "601599.SH",
+    "name": "浙文影业",
+    "d1": "20261123",
+    "zone": [
+      3.41,
+      3.47
+    ],
+    "S": 3.35,
+    "T": null,
+    "strict": true,
+    "quote": {
+      "code": "601599.SH",
+      "name": "浙文影业",
+      "price": 3.89,
+      "prev": 4.02,
+      "open": 4.0,
+      "high": 4.09,
+      "low": 3.88,
+      "pct": -3.23,
+      "amount": 77386.0,
+      "time": "20261125111108"
+    },
+    "discovered_at": "2026-11-25T11:11:14.534899+08:00",
+    "frozen_at": "2026-11-25T11:11:39.017268+08:00",
+    "expiry": "2026-11-25 15:00:00",
+    "history_reject": [
+      "prior7_down"
+    ],
+    "status": "reject_history",
+    "provisional": true
+  }
+]

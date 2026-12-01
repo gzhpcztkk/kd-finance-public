@@ -1,0 +1,788 @@
+{
+  "stock_000576_limit_today": [
+    {
+      "trade_date": "20261021",
+      "ts_code": "000576.SZ",
+      "up_limit": 10.09,
+      "down_limit": 8.25
+    }
+  ],
+  "calendar": [
+    {
+      "exchange": "SSE",
+      "cal_date": "20261030",
+      "is_open": 1,
+      "pretrade_date": "20261029"
+    },
+    {
+      "exchange": "SSE",
+      "cal_date": "20261029",
+      "is_open": 1,
+      "pretrade_date": "20261028"
+    },
+    {
+      "exchange": "SSE",
+      "cal_date": "20261028",
+      "is_open": 1,
+      "pretrade_date": "20261027"
+    },
+    {
+      "exchange": "SSE",
+      "cal_date": "20261027",
+      "is_open": 1,
+      "pretrade_date": "20261026"
+    },
+    {
+      "exchange": "SSE",
+      "cal_date": "20261026",
+      "is_open": 1,
+      "pretrade_date": "20261023"
+    },
+    {
+      "exchange": "SSE",
+      "cal_date": "20261025",
+      "is_open": 0,
+      "pretrade_date": "20261023"
+    },
+    {
+      "exchange": "SSE",
+      "cal_date": "20261024",
+      "is_open": 0,
+      "pretrade_date": "20261023"
+    },
+    {
+      "exchange": "SSE",
+      "cal_date": "20261023",
+      "is_open": 1,
+      "pretrade_date": "20261022"
+    },
+    {
+      "exchange": "SSE",
+      "cal_date": "20261022",
+      "is_open": 1,
+      "pretrade_date": "20261021"
+    },
+    {
+      "exchange": "SSE",
+      "cal_date": "20261021",
+      "is_open": 1,
+      "pretrade_date": "20261020"
+    },
+    {
+      "exchange": "SSE",
+      "cal_date": "20261020",
+      "is_open": 1,
+      "pretrade_date": "20261019"
+    },
+    {
+      "exchange": "SSE",
+      "cal_date": "20261019",
+      "is_open": 1,
+      "pretrade_date": "20261016"
+    },
+    {
+      "exchange": "SSE",
+      "cal_date": "20261018",
+      "is_open": 0,
+      "pretrade_date": "20261016"
+    },
+    {
+      "exchange": "SSE",
+      "cal_date": "20261017",
+      "is_open": 0,
+      "pretrade_date": "20261016"
+    },
+    {
+      "exchange": "SSE",
+      "cal_date": "20261016",
+      "is_open": 1,
+      "pretrade_date": "20261015"
+    },
+    {
+      "exchange": "SSE",
+      "cal_date": "20261015",
+      "is_open": 1,
+      "pretrade_date": "20261014"
+    },
+    {
+      "exchange": "SSE",
+      "cal_date": "20261014",
+      "is_open": 1,
+      "pretrade_date": "20261013"
+    },
+    {
+      "exchange": "SSE",
+      "cal_date": "20261013",
+      "is_open": 1,
+      "pretrade_date": "20261012"
+    },
+    {
+      "exchange": "SSE",
+      "cal_date": "20261012",
+      "is_open": 1,
+      "pretrade_date": "20261009"
+    }
+  ],
+  "index_tencent": {
+    "v_sh000001": {
+      "name": "上证指数",
+      "close": "3713.03",
+      "source_time": "20261021161500",
+      "pct": "-0.60",
+      "amount_wan": "64275156"
+    },
+    "v_sz399001": {
+      "name": "深证成指",
+      "close": "11704.35",
+      "source_time": "20261021161445",
+      "pct": "-0.82",
+      "amount_wan": "78659692"
+    },
+    "v_sz399006": {
+      "name": "创业板指",
+      "close": "2694.71",
+      "source_time": "20261021161400",
+      "pct": "-1.62",
+      "amount_wan": "39796403"
+    }
+  },
+  "stock_605258_daily": [
+    {
+      "ts_code": "605258.SH",
+      "trade_date": "20261021",
+      "open": 45.6,
+      "high": 45.83,
+      "low": 41.88,
+      "close": 42.36,
+      "pre_close": 46.06,
+      "change": -3.7,
+      "pct_chg": -8.033,
+      "vol": 128364.79,
+      "amount": 551053.32
+    },
+    {
+      "ts_code": "605258.SH",
+      "trade_date": "20261020",
+      "open": 42.75,
+      "high": 47.19,
+      "low": 41.21,
+      "close": 46.06,
+      "pre_close": 42.9,
+      "change": 3.16,
+      "pct_chg": 7.366,
+      "vol": 148979,
+      "amount": 678017.888
+    },
+    {
+      "ts_code": "605258.SH",
+      "trade_date": "20261019",
+      "open": 38.73,
+      "high": 42.9,
+      "low": 37.49,
+      "close": 42.9,
+      "pre_close": 39,
+      "change": 3.9,
+      "pct_chg": 10,
+      "vol": 98140.79,
+      "amount": 395237.984
+    }
+  ],
+  "pool_recheck": {
+    "zt": 50,
+    "dt": 5,
+    "zb": 19
+  },
+  "industry_date_anchor": {
+    "matched": 90,
+    "unmatched": [],
+    "matches": [
+      {
+        "industry": "贵金属",
+        "trade_date": "20261021",
+        "page_close": 4844.8,
+        "dated_close": 4844.8
+      },
+      {
+        "industry": "生物制品",
+        "trade_date": "20261021",
+        "page_close": 6009.55,
+        "dated_close": 6009.55
+      },
+      {
+        "industry": "煤炭开采加工",
+        "trade_date": "20261021",
+        "page_close": 2898.69,
+        "dated_close": 2898.69
+      },
+      {
+        "industry": "军工装备",
+        "trade_date": "20261021",
+        "page_close": 2075.59,
+        "dated_close": 2075.59
+      },
+      {
+        "industry": "种植业与林业",
+        "trade_date": "20261021",
+        "page_close": 4327.1,
+        "dated_close": 4327.1
+      },
+      {
+        "industry": "综合",
+        "trade_date": "20261021",
+        "page_close": 2153.22,
+        "dated_close": 2153.22
+      },
+      {
+        "industry": "贸易",
+        "trade_date": "20261021",
+        "page_close": 2435.59,
+        "dated_close": 2435.59
+      },
+      {
+        "industry": "农化制品",
+        "trade_date": "20261021",
+        "page_close": 4512.57,
+        "dated_close": 4512.57
+      },
+      {
+        "industry": "白酒",
+        "trade_date": "20261021",
+        "page_close": 1972.1,
+        "dated_close": 1972.1
+      },
+      {
+        "industry": "电力",
+        "trade_date": "20261021",
+        "page_close": 1853.84,
+        "dated_close": 1853.84
+      },
+      {
+        "industry": "养殖业",
+        "trade_date": "20261021",
+        "page_close": 2775.37,
+        "dated_close": 2775.37
+      },
+      {
+        "industry": "家居用品",
+        "trade_date": "20261021",
+        "page_close": 3851.48,
+        "dated_close": 3851.48
+      },
+      {
+        "industry": "工程机械",
+        "trade_date": "20261021",
+        "page_close": 2809.23,
+        "dated_close": 2809.23
+      },
+      {
+        "industry": "能源金属",
+        "trade_date": "20261021",
+        "page_close": 24095,
+        "dated_close": 24095
+      },
+      {
+        "industry": "燃气",
+        "trade_date": "20261021",
+        "page_close": 1789.01,
+        "dated_close": 1789.01
+      },
+      {
+        "industry": "物流",
+        "trade_date": "20261021",
+        "page_close": 5006.95,
+        "dated_close": 5006.95
+      },
+      {
+        "industry": "非金属材料",
+        "trade_date": "20261021",
+        "page_close": 27097.1,
+        "dated_close": 27097.1
+      },
+      {
+        "industry": "橡胶制品",
+        "trade_date": "20261021",
+        "page_close": 12799.3,
+        "dated_close": 12799.3
+      },
+      {
+        "industry": "农产品加工",
+        "trade_date": "20261021",
+        "page_close": 3701.6,
+        "dated_close": 3701.6
+      },
+      {
+        "industry": "电网设备",
+        "trade_date": "20261021",
+        "page_close": 5846.16,
+        "dated_close": 5846.16
+      },
+      {
+        "industry": "元件",
+        "trade_date": "20261021",
+        "page_close": 24795.6,
+        "dated_close": 24795.6
+      },
+      {
+        "industry": "油气开采及服务",
+        "trade_date": "20261021",
+        "page_close": 1635.04,
+        "dated_close": 1635.04
+      },
+      {
+        "industry": "小家电",
+        "trade_date": "20261021",
+        "page_close": 4126.66,
+        "dated_close": 4126.66
+      },
+      {
+        "industry": "公路铁路运输",
+        "trade_date": "20261021",
+        "page_close": 1323.69,
+        "dated_close": 1323.69
+      },
+      {
+        "industry": "小金属",
+        "trade_date": "20261021",
+        "page_close": 7405.04,
+        "dated_close": 7405.04
+      },
+      {
+        "industry": "包装印刷",
+        "trade_date": "20261021",
+        "page_close": 4120.6,
+        "dated_close": 4120.6
+      },
+      {
+        "industry": "化学制品",
+        "trade_date": "20261021",
+        "page_close": 6740.93,
+        "dated_close": 6740.93
+      },
+      {
+        "industry": "其他电源设备",
+        "trade_date": "20261021",
+        "page_close": 5438.76,
+        "dated_close": 5438.76
+      },
+      {
+        "industry": "厨卫电器",
+        "trade_date": "20261021",
+        "page_close": 6046.5,
+        "dated_close": 6046.5
+      },
+      {
+        "industry": "互联网电商",
+        "trade_date": "20261021",
+        "page_close": 8817.01,
+        "dated_close": 8817.01
+      },
+      {
+        "industry": "建筑装饰",
+        "trade_date": "20261021",
+        "page_close": 3926.51,
+        "dated_close": 3926.51
+      },
+      {
+        "industry": "计算机设备",
+        "trade_date": "20261021",
+        "page_close": 3782.23,
+        "dated_close": 3782.23
+      },
+      {
+        "industry": "光伏设备",
+        "trade_date": "20261021",
+        "page_close": 6330.02,
+        "dated_close": 6330.02
+      },
+      {
+        "industry": "通信服务",
+        "trade_date": "20261021",
+        "page_close": 2449.55,
+        "dated_close": 2449.55
+      },
+      {
+        "industry": "电机",
+        "trade_date": "20261021",
+        "page_close": 3011.88,
+        "dated_close": 3011.88
+      },
+      {
+        "industry": "化学制药",
+        "trade_date": "20261021",
+        "page_close": 5992.68,
+        "dated_close": 5992.68
+      },
+      {
+        "industry": "教育",
+        "trade_date": "20261021",
+        "page_close": 4031.75,
+        "dated_close": 4031.75
+      },
+      {
+        "industry": "环保设备",
+        "trade_date": "20261021",
+        "page_close": 1243.67,
+        "dated_close": 1243.67
+      },
+      {
+        "industry": "光学光电子",
+        "trade_date": "20261021",
+        "page_close": 4957.93,
+        "dated_close": 4957.93
+      },
+      {
+        "industry": "专用设备",
+        "trade_date": "20261021",
+        "page_close": 6771.32,
+        "dated_close": 6771.32
+      },
+      {
+        "industry": "游戏",
+        "trade_date": "20261021",
+        "page_close": 8955.76,
+        "dated_close": 8955.76
+      },
+      {
+        "industry": "多元金融",
+        "trade_date": "20261021",
+        "page_close": 1025.56,
+        "dated_close": 1025.56
+      },
+      {
+        "industry": "金属新材料",
+        "trade_date": "20261021",
+        "page_close": 12292.4,
+        "dated_close": 12292.4
+      },
+      {
+        "industry": "石油加工贸易",
+        "trade_date": "20261021",
+        "page_close": 3469.75,
+        "dated_close": 3469.75
+      },
+      {
+        "industry": "风电设备",
+        "trade_date": "20261021",
+        "page_close": 3887.43,
+        "dated_close": 3887.43
+      },
+      {
+        "industry": "文化传媒",
+        "trade_date": "20261021",
+        "page_close": 2902.14,
+        "dated_close": 2902.14
+      },
+      {
+        "industry": "环境治理",
+        "trade_date": "20261021",
+        "page_close": 3772.2,
+        "dated_close": 3772.2
+      },
+      {
+        "industry": "软件开发",
+        "trade_date": "20261021",
+        "page_close": 1869.35,
+        "dated_close": 1869.35
+      },
+      {
+        "industry": "其他社会服务",
+        "trade_date": "20261021",
+        "page_close": 17845.8,
+        "dated_close": 17845.8
+      },
+      {
+        "industry": "医疗器械",
+        "trade_date": "20261021",
+        "page_close": 10498.7,
+        "dated_close": 10498.7
+      },
+      {
+        "industry": "通信设备",
+        "trade_date": "20261021",
+        "page_close": 8468.55,
+        "dated_close": 8468.55
+      },
+      {
+        "industry": "造纸",
+        "trade_date": "20261021",
+        "page_close": 1951.56,
+        "dated_close": 1951.56
+      },
+      {
+        "industry": "电池",
+        "trade_date": "20261021",
+        "page_close": 15825.4,
+        "dated_close": 15825.4
+      },
+      {
+        "industry": "机场航运",
+        "trade_date": "20261021",
+        "page_close": 1656.34,
+        "dated_close": 1656.34
+      },
+      {
+        "industry": "通用设备",
+        "trade_date": "20261021",
+        "page_close": 8464.14,
+        "dated_close": 8464.14
+      },
+      {
+        "industry": "房地产",
+        "trade_date": "20261021",
+        "page_close": 1627.89,
+        "dated_close": 1627.89
+      },
+      {
+        "industry": "中药",
+        "trade_date": "20261021",
+        "page_close": 3055.6,
+        "dated_close": 3055.6
+      },
+      {
+        "industry": "汽车整车",
+        "trade_date": "20261021",
+        "page_close": 2365.98,
+        "dated_close": 2365.98
+      },
+      {
+        "industry": "化学原料",
+        "trade_date": "20261021",
+        "page_close": 3109.73,
+        "dated_close": 3109.73
+      },
+      {
+        "industry": "轨交设备",
+        "trade_date": "20261021",
+        "page_close": 986.584,
+        "dated_close": 986.58
+      },
+      {
+        "industry": "钢铁",
+        "trade_date": "20261021",
+        "page_close": 1428.25,
+        "dated_close": 1428.25
+      },
+      {
+        "industry": "旅游及酒店",
+        "trade_date": "20261021",
+        "page_close": 2578.79,
+        "dated_close": 2578.79
+      },
+      {
+        "industry": "影视院线",
+        "trade_date": "20261021",
+        "page_close": 1494.43,
+        "dated_close": 1494.43
+      },
+      {
+        "industry": "建筑材料",
+        "trade_date": "20261021",
+        "page_close": 5423.98,
+        "dated_close": 5423.98
+      },
+      {
+        "industry": "零售",
+        "trade_date": "20261021",
+        "page_close": 1786.14,
+        "dated_close": 1786.14
+      },
+      {
+        "industry": "工业金属",
+        "trade_date": "20261021",
+        "page_close": 3847.42,
+        "dated_close": 3847.42
+      },
+      {
+        "industry": "证券",
+        "trade_date": "20261021",
+        "page_close": 1374.27,
+        "dated_close": 1374.27
+      },
+      {
+        "industry": "服装家纺",
+        "trade_date": "20261021",
+        "page_close": 2740.23,
+        "dated_close": 2740.23
+      },
+      {
+        "industry": "保险",
+        "trade_date": "20261021",
+        "page_close": 1878.76,
+        "dated_close": 1878.76
+      },
+      {
+        "industry": "银行",
+        "trade_date": "20261021",
+        "page_close": 1388.02,
+        "dated_close": 1388.02
+      },
+      {
+        "industry": "汽车服务及其他",
+        "trade_date": "20261021",
+        "page_close": 1061.6,
+        "dated_close": 1061.6
+      },
+      {
+        "industry": "纺织制造",
+        "trade_date": "20261021",
+        "page_close": 2233.36,
+        "dated_close": 2233.36
+      },
+      {
+        "industry": "港口航运",
+        "trade_date": "20261021",
+        "page_close": 1221.64,
+        "dated_close": 1221.64
+      },
+      {
+        "industry": "塑料制品",
+        "trade_date": "20261021",
+        "page_close": 9952.79,
+        "dated_close": 9952.79
+      },
+      {
+        "industry": "化学纤维",
+        "trade_date": "20261021",
+        "page_close": 3445.84,
+        "dated_close": 3445.84
+      },
+      {
+        "industry": "医药商业",
+        "trade_date": "20261021",
+        "page_close": 4544.71,
+        "dated_close": 4544.71
+      },
+      {
+        "industry": "白色家电",
+        "trade_date": "20261021",
+        "page_close": 7533.47,
+        "dated_close": 7533.47
+      },
+      {
+        "industry": "食品加工制造",
+        "trade_date": "20261021",
+        "page_close": 4570.21,
+        "dated_close": 4570.21
+      },
+      {
+        "industry": "饮料制造",
+        "trade_date": "20261021",
+        "page_close": 4830.34,
+        "dated_close": 4830.34
+      },
+      {
+        "industry": "消费电子",
+        "trade_date": "20261021",
+        "page_close": 11123.4,
+        "dated_close": 11123.4
+      },
+      {
+        "industry": "电子化学品",
+        "trade_date": "20261021",
+        "page_close": 71796,
+        "dated_close": 71796
+      },
+      {
+        "industry": "半导体",
+        "trade_date": "20261021",
+        "page_close": 13948.6,
+        "dated_close": 13948.6
+      },
+      {
+        "industry": "医疗服务",
+        "trade_date": "20261021",
+        "page_close": 19354.8,
+        "dated_close": 19354.8
+      },
+      {
+        "industry": "IT服务",
+        "trade_date": "20261021",
+        "page_close": 11604.1,
+        "dated_close": 11604.1
+      },
+      {
+        "industry": "黑色家电",
+        "trade_date": "20261021",
+        "page_close": 4016.44,
+        "dated_close": 4016.44
+      },
+      {
+        "industry": "其他电子",
+        "trade_date": "20261021",
+        "page_close": 18078.7,
+        "dated_close": 18078.7
+      },
+      {
+        "industry": "汽车零部件",
+        "trade_date": "20261021",
+        "page_close": 5394.31,
+        "dated_close": 5394.31
+      },
+      {
+        "industry": "自动化设备",
+        "trade_date": "20261021",
+        "page_close": 25989.1,
+        "dated_close": 25989.1
+      },
+      {
+        "industry": "军工电子",
+        "trade_date": "20261021",
+        "page_close": 10844.2,
+        "dated_close": 10844.2
+      },
+      {
+        "industry": "美容护理",
+        "trade_date": "20261021",
+        "page_close": 4649.29,
+        "dated_close": 4649.29
+      }
+    ]
+  },
+  "announcements": {
+    "generated_on": "2026-10-21",
+    "source": "CNINFO public disclosure endpoint",
+    "coverage": "official company announcements only",
+    "start": "2026-10-15",
+    "end": "2026-10-21",
+    "results": [
+      {
+        "code": "600843",
+        "status": "official_announcements_found",
+        "coverage_complete": true,
+        "announcement_count": 1,
+        "announcements": [
+          {
+            "id": "1225606729",
+            "code": "600843",
+            "published_at": 1792080000000,
+            "title": "关于现金管理的进展公告",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-16/1225606729.PDF"
+          }
+        ],
+        "pages_fetched": 1,
+        "reported_total": 1,
+        "duplicate_records_removed": 0
+      },
+      {
+        "code": "001299",
+        "status": "verified_no_new_announcement",
+        "coverage_complete": true,
+        "announcement_count": 0,
+        "announcements": [],
+        "pages_fetched": 1,
+        "reported_total": 0,
+        "duplicate_records_removed": 0
+      },
+      {
+        "code": "605258",
+        "status": "verified_no_new_announcement",
+        "coverage_complete": true,
+        "announcement_count": 0,
+        "announcements": [],
+        "pages_fetched": 1,
+        "reported_total": 0,
+        "duplicate_records_removed": 0
+      }
+    ]
+  }
+}

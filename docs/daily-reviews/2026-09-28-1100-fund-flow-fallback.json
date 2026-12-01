@@ -1,0 +1,101 @@
+{
+  "partial": {
+    "retrieved": "2026-09-28T11:00:17.340013",
+    "rows": [
+      {
+        "code": "600418",
+        "data": {
+          "f43": 25.22,
+          "f48": 4022193433,
+          "f57": "600418",
+          "f58": "江淮汽车",
+          "f86": 1790564415,
+          "f137": 443626592,
+          "f193": 11.03
+        },
+        "rc": 0
+      },
+      {
+        "code": "600699",
+        "error": "ConnectionError"
+      },
+      {
+        "code": "600886",
+        "data": {
+          "f43": 15.26,
+          "f48": 485714234,
+          "f57": "600886",
+          "f58": "国投电力",
+          "f86": 1790564414,
+          "f137": 33258682,
+          "f193": 6.85
+        },
+        "rc": 0
+      },
+      {
+        "code": "601091",
+        "error": "ConnectionError"
+      },
+      {
+        "code": "300300",
+        "error": "ConnectionError"
+      }
+    ]
+  },
+  "missing": {
+    "retrieved": "2026-09-28T11:00:28.870275",
+    "rows": [
+      {
+        "code": "600699",
+        "attempts": [
+          {
+            "host": "push2delay.eastmoney.com",
+            "error": "ConnectionError"
+          },
+          {
+            "host": "82.push2.eastmoney.com",
+            "error": "ConnectionError"
+          },
+          {
+            "host": "push2.eastmoney.com",
+            "error": "ConnectionError"
+          }
+        ]
+      },
+      {
+        "code": "601091",
+        "attempts": [
+          {
+            "host": "push2delay.eastmoney.com",
+            "error": "ConnectionError"
+          },
+          {
+            "host": "82.push2.eastmoney.com",
+            "error": "ConnectionError"
+          },
+          {
+            "host": "push2.eastmoney.com",
+            "error": "ConnectionError"
+          }
+        ]
+      },
+      {
+        "code": "300300",
+        "attempts": [
+          {
+            "host": "push2delay.eastmoney.com",
+            "error": "ConnectionError"
+          },
+          {
+            "host": "82.push2.eastmoney.com",
+            "error": "ConnectionError"
+          },
+          {
+            "host": "push2.eastmoney.com",
+            "error": "ConnectionError"
+          }
+        ]
+      }
+    ]
+  }
+}

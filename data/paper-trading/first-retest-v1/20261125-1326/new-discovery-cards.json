@@ -1,0 +1,94 @@
+[
+  {
+    "code": "000700.SZ",
+    "name": "模塑科技",
+    "d1": "20261123",
+    "zone": [
+      13.164,
+      13.478
+    ],
+    "S": 12.85,
+    "T": null,
+    "strict": true,
+    "quote": {
+      "code": "000700.SZ",
+      "name": "模塑科技",
+      "price": 14.66,
+      "prev": 15.73,
+      "open": 15.55,
+      "high": 15.97,
+      "low": 14.65,
+      "pct": -6.8,
+      "amount": 102067.0,
+      "time": "20261125132712"
+    },
+    "discovered_at": "2026-11-25T13:27:16.070284+08:00",
+    "frozen_at": "2026-11-25T13:27:45.850195+08:00",
+    "expiry": "2026-11-25 15:00:00",
+    "history_reject": [],
+    "status": "observe_no_execution_approval",
+    "provisional": true
+  },
+  {
+    "code": "002343.SZ",
+    "name": "慈文传媒",
+    "d1": "20261123",
+    "zone": [
+      6.57,
+      6.7700000000000005
+    ],
+    "S": 6.37,
+    "T": null,
+    "strict": true,
+    "quote": {
+      "code": "002343.SZ",
+      "name": "慈文传媒",
+      "price": 7.27,
+      "prev": 7.65,
+      "open": 7.52,
+      "high": 7.61,
+      "low": 7.26,
+      "pct": -4.97,
+      "amount": 49143.0,
+      "time": "20261125132712"
+    },
+    "discovered_at": "2026-11-25T13:27:16.070284+08:00",
+    "frozen_at": "2026-11-25T13:27:45.851152+08:00",
+    "expiry": "2026-11-25 15:00:00",
+    "history_reject": [
+      "prior7_down"
+    ],
+    "status": "reject_history",
+    "provisional": true
+  },
+  {
+    "code": "003032.SZ",
+    "name": "传智教育",
+    "d1": "20261123",
+    "zone": [
+      7.998,
+      8.216
+    ],
+    "S": 7.78,
+    "T": null,
+    "strict": true,
+    "quote": {
+      "code": "003032.SZ",
+      "name": "传智教育",
+      "price": 8.96,
+      "prev": 9.06,
+      "open": 9.04,
+      "high": 9.5,
+      "low": 8.92,
+      "pct": -1.1,
+      "amount": 21242.0,
+      "time": "20261125132712"
+    },
+    "discovered_at": "2026-11-25T13:27:16.070284+08:00",
+    "frozen_at": "2026-11-25T13:27:45.851283+08:00",
+    "expiry": "2026-11-25 15:00:00",
+    "history_reject": [],
+    "status": "observe_no_execution_approval",
+    "provisional": true
+  }
+]

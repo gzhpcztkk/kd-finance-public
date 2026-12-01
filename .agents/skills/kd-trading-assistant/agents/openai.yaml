@@ -1,0 +1,4 @@
+interface:
+  display_name: "KD 短线交易助手"
+  short_description: "从全市场选出可验证的短线机会，核对实际买点、隔夜风险和扣费后的模拟成绩"
+  default_prompt: "用 $kd-trading-assistant 看盘。按当前交易时段接上上次计划，告诉我优先看谁、发生了什么变化、什么条件确认或失效。"

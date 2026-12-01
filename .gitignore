@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env.local
+.mcp.json
+data/scan_records/*.json
+data/sim/*.json

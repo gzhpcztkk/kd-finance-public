@@ -1,0 +1,25 @@
+{
+  "code": "605288.SH",
+  "quote": 56.33,
+  "time": "20261127134650",
+  "S": 51.5,
+  "superseded_T": 55.98,
+  "superseded_reason": "最新报价越过；13:45完成柱仍未突破，不能宣称站稳",
+  "reference_levels": {
+    "56.50": "20261016 high",
+    "57.67": "20261120 high",
+    "58.37": "20261123 high"
+  },
+  "sensitivity_R": {
+    "56.5": 0.011601040735151058,
+    "57.67": 0.24831568426717676,
+    "58.37": 0.389939829970097
+  },
+  "approved_T": null,
+  "original_zone": [
+    52.88,
+    54.24
+  ],
+  "status": "退出近区，非新买入卡",
+  "confirmation": "13:45 close55.77>prior high55.56 but volume24600<67700 and low55.65 above original zone; original13:25failure remains"
+}

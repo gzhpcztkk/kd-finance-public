@@ -1,0 +1,4925 @@
+{
+  "date": "2026-10-26",
+  "data_mode": "latest_close",
+  "market": {
+    "summary": {
+      "valid_rows": 5574,
+      "up": 2252,
+      "down": 3157,
+      "flat": 165,
+      "up_5pct_or_more": 188,
+      "down_5pct_or_more": 410,
+      "near_limit_up_threshold": 77,
+      "near_limit_down_threshold": 55,
+      "top_codes": [
+        {
+          "ts_code": "688648.SH",
+          "pct_chg": 20.0139
+        },
+        {
+          "ts_code": "301314.SZ",
+          "pct_chg": 20.0086
+        },
+        {
+          "ts_code": "300949.SZ",
+          "pct_chg": 20
+        },
+        {
+          "ts_code": "688386.SH",
+          "pct_chg": 20
+        },
+        {
+          "ts_code": "300976.SZ",
+          "pct_chg": 20
+        },
+        {
+          "ts_code": "301502.SZ",
+          "pct_chg": 20
+        },
+        {
+          "ts_code": "688585.SH",
+          "pct_chg": 19.9984
+        },
+        {
+          "ts_code": "300916.SZ",
+          "pct_chg": 19.993
+        },
+        {
+          "ts_code": "301428.SZ",
+          "pct_chg": 17.739
+        },
+        {
+          "ts_code": "688218.SH",
+          "pct_chg": 15.9838
+        }
+      ],
+      "bottom_codes": [
+        {
+          "ts_code": "920285.BJ",
+          "pct_chg": -29.1903
+        },
+        {
+          "ts_code": "688248.SH",
+          "pct_chg": -16.4179
+        },
+        {
+          "ts_code": "300990.SZ",
+          "pct_chg": -16.4016
+        },
+        {
+          "ts_code": "920157.BJ",
+          "pct_chg": -16.1094
+        },
+        {
+          "ts_code": "301205.SZ",
+          "pct_chg": -15.7102
+        },
+        {
+          "ts_code": "920296.BJ",
+          "pct_chg": -14.7904
+        },
+        {
+          "ts_code": "688500.SH",
+          "pct_chg": -14.5581
+        },
+        {
+          "ts_code": "301716.SZ",
+          "pct_chg": -14.4664
+        },
+        {
+          "ts_code": "688368.SH",
+          "pct_chg": -13.9675
+        },
+        {
+          "ts_code": "301666.SZ",
+          "pct_chg": -13.6562
+        }
+      ]
+    },
+    "quote_summary": {
+      "requested": 5577,
+      "returned": 5577,
+      "failed_batches": 0,
+      "up": 2252,
+      "down": 3157,
+      "flat": 168,
+      "not_in_daily": [
+        "002717.SZ",
+        "301468.SZ",
+        "688496.SH"
+      ],
+      "missing_from_quotes": []
+    },
+    "quote_only_zero_turnover": {
+      "v_sh000001": {
+        "name": "上证指数",
+        "close": "3697.52",
+        "previous": "3690.48",
+        "source_time": "20261026161400",
+        "pct": "0.19",
+        "amount_wan": "74652803"
+      },
+      "v_sz399001": {
+        "name": "深证成指",
+        "close": "11534.38",
+        "previous": "11673.83",
+        "source_time": "20261026161457",
+        "pct": "-1.19",
+        "amount_wan": "86226535"
+      },
+      "v_sz399006": {
+        "name": "创业板指",
+        "close": "2638.23",
+        "previous": "2684.10",
+        "source_time": "20261026161412",
+        "pct": "-1.71",
+        "amount_wan": "42814198"
+      },
+      "v_sz002717": {
+        "name": "*ST岭南",
+        "close": "0.45",
+        "previous": "0.45",
+        "source_time": "20261026161445",
+        "pct": "0.00",
+        "amount_wan": "0"
+      },
+      "v_sz301468": {
+        "name": "博盈特焊",
+        "close": "28.14",
+        "previous": "28.14",
+        "source_time": "20261026161445",
+        "pct": "0.00",
+        "amount_wan": "0"
+      },
+      "v_sh688496": {
+        "name": "*ST清越",
+        "close": "0.58",
+        "previous": "0.58",
+        "source_time": "20261026161433",
+        "pct": "0.00",
+        "amount_wan": "0"
+      }
+    },
+    "full_A_amount_yi": 16230.918746110201,
+    "amount_change_pct": -17.728772206893105,
+    "SH_SZ_amount_yi": 16087.9338,
+    "env_27": {
+      "M": false,
+      "E": false,
+      "C": false,
+      "reason": "M false; E false; no claim that all H1 modes require frozen C"
+    }
+  },
+  "coverage": {
+    "dated_daily": 5574,
+    "quote_universe": 5577,
+    "quote_only_zero_turnover": 3,
+    "indices": 7,
+    "index_minute_counts": 241,
+    "initial_snapshot_quote_ok": 25,
+    "initial_snapshot_quote_failed": [
+      "003021.SZ"
+    ],
+    "dated_daily_repaired_quote": 26,
+    "funds_latest_close": 26,
+    "minutes_48_to_1500": 26,
+    "fund_industry_date_anchor": 90,
+    "level2": "unavailable",
+    "intraday_active_order_flow": "unavailable",
+    "full18D_approved": 0
+  },
+  "stocks": {
+    "600192.SH": {
+      "day": {
+        "ts_code": "600192.SH",
+        "trade_date": "20261026",
+        "open": 8.43,
+        "high": 8.45,
+        "low": 7.97,
+        "close": 8.18,
+        "pre_close": 8.53,
+        "change": -0.35,
+        "pct_chg": -4.1032,
+        "vol": 422804.4,
+        "amount": 345244.503,
+        "name": "长城电工"
+      },
+      "fund": {
+        "ts_code": "600192.SH",
+        "name": "长城电工",
+        "price": 8.18,
+        "main_net_yuan": -7783900,
+        "large_net_yuan": -8985300,
+        "extra_large_net_yuan": 1201400,
+        "main_net_pct": -2.25,
+        "turnover_yuan": 345244503,
+        "as_of": "2026-10-26",
+        "timestamp_precision": "trade_date",
+        "fetched_at": "2026-10-26T23:02:54+08:00",
+        "data_mode": "latest_close",
+        "stale": false,
+        "latest_session_verified": true,
+        "latest_completed_session_verified": true,
+        "intraday_confirmation_available": false,
+        "source": "Eastmoney daily via Tushare moneyflow_dc",
+        "unit": "CNY",
+        "definition": "supplier-classified large + extra-large net; not institutional accounts or CVD",
+        "warnings": [
+          "push2.eastmoney.com: ConnectionError",
+          "82.push2.eastmoney.com: ConnectionError",
+          "daily close only; cannot confirm current-session order flow"
+        ]
+      },
+      "minutes": {
+        "n": 48,
+        "end": "2026-10-26 15:00:00",
+        "volume_shares": 42280400,
+        "vwap": 8.165592165637033,
+        "pm_low": 8.120000000000026,
+        "pm_high": 8.239999999999986,
+        "marks": [
+          {
+            "ts_code": "600192.SH",
+            "time": "2026-10-26 09:35:00",
+            "open": 8.43,
+            "close": 8.050000000000002,
+            "high": 8.45,
+            "low": 7.970000000000006,
+            "vol": 10713700,
+            "amount": 87577928
+          },
+          {
+            "ts_code": "600192.SH",
+            "time": "2026-10-26 10:00:00",
+            "open": 8.120000000000001,
+            "close": 8.100000000000003,
+            "high": 8.13999999999999,
+            "low": 8.090000000000014,
+            "vol": 918000,
+            "amount": 7442109
+          },
+          {
+            "ts_code": "600192.SH",
+            "time": "2026-10-26 11:30:00",
+            "open": 8.200000000000005,
+            "close": 8.150000000000002,
+            "high": 8.209999999999987,
+            "low": 8.150000000000025,
+            "vol": 730400,
+            "amount": 5968949
+          },
+          {
+            "ts_code": "600192.SH",
+            "time": "2026-10-26 13:15:00",
+            "open": 8.180000000000005,
+            "close": 8.180000000000001,
+            "high": 8.229999999999986,
+            "low": 8.180000000000025,
+            "vol": 356500,
+            "amount": 2923258
+          },
+          {
+            "ts_code": "600192.SH",
+            "time": "2026-10-26 13:40:00",
+            "open": 8.210000000000004,
+            "close": 8.23,
+            "high": 8.229999999999986,
+            "low": 8.180000000000025,
+            "vol": 235900,
+            "amount": 1935809
+          },
+          {
+            "ts_code": "600192.SH",
+            "time": "2026-10-26 14:15:00",
+            "open": 8.140000000000006,
+            "close": 8.150000000000002,
+            "high": 8.169999999999987,
+            "low": 8.130000000000026,
+            "vol": 243700,
+            "amount": 1987274
+          },
+          {
+            "ts_code": "600192.SH",
+            "time": "2026-10-26 14:30:00",
+            "open": 8.130000000000006,
+            "close": 8.130000000000003,
+            "high": 8.139999999999988,
+            "low": 8.120000000000026,
+            "vol": 366000,
+            "amount": 2976597
+          },
+          {
+            "ts_code": "600192.SH",
+            "time": "2026-10-26 15:00:00",
+            "open": 8.170000000000005,
+            "close": 8.180000000000001,
+            "high": 8.179999999999987,
+            "low": 8.160000000000025,
+            "vol": 1356700,
+            "amount": 11086867
+          }
+        ]
+      },
+      "volume_check": {
+        "hist_date": "2026-10-23",
+        "dated_day": "20261023",
+        "raw_to_daily_hands_ratio": 0.9999999182884213,
+        "conversion": 1,
+        "day_vs_previous5": 1.1069232775060243
+      },
+      "prior_tests": {}
+    },
+    "601519.SH": {
+      "day": {
+        "ts_code": "601519.SH",
+        "trade_date": "20261026",
+        "open": 9.1,
+        "high": 9.51,
+        "low": 9.09,
+        "close": 9.3,
+        "pre_close": 9.25,
+        "change": 0.05,
+        "pct_chg": 0.5405,
+        "vol": 1173272.29,
+        "amount": 1091407.421,
+        "name": "大智慧"
+      },
+      "fund": {
+        "ts_code": "601519.SH",
+        "name": "大智慧",
+        "price": 9.3,
+        "main_net_yuan": -79129100,
+        "large_net_yuan": -63462400,
+        "extra_large_net_yuan": -15666700,
+        "main_net_pct": -7.25,
+        "turnover_yuan": 1091407421,
+        "as_of": "2026-10-26",
+        "timestamp_precision": "trade_date",
+        "fetched_at": "2026-10-26T23:02:54+08:00",
+        "data_mode": "latest_close",
+        "stale": false,
+        "latest_session_verified": true,
+        "latest_completed_session_verified": true,
+        "intraday_confirmation_available": false,
+        "source": "Eastmoney daily via Tushare moneyflow_dc",
+        "unit": "CNY",
+        "definition": "supplier-classified large + extra-large net; not institutional accounts or CVD",
+        "warnings": [
+          "push2.eastmoney.com: ConnectionError",
+          "82.push2.eastmoney.com: ConnectionError",
+          "daily close only; cannot confirm current-session order flow"
+        ]
+      },
+      "minutes": {
+        "n": 48,
+        "end": "2026-10-26 15:00:00",
+        "volume_shares": 117327200,
+        "vwap": 9.302254046802446,
+        "pm_low": 9.280000000000014,
+        "pm_high": 9.509999999999982,
+        "marks": [
+          {
+            "ts_code": "601519.SH",
+            "time": "2026-10-26 09:35:00",
+            "open": 9.1,
+            "close": 9.229999999999997,
+            "high": 9.299999999999995,
+            "low": 9.09,
+            "vol": 20114400,
+            "amount": 184627531
+          },
+          {
+            "ts_code": "601519.SH",
+            "time": "2026-10-26 10:00:00",
+            "open": 9.309999999999995,
+            "close": 9.299999999999995,
+            "high": 9.369999999999983,
+            "low": 9.290000000000004,
+            "vol": 3029300,
+            "amount": 28264156
+          },
+          {
+            "ts_code": "601519.SH",
+            "time": "2026-10-26 11:30:00",
+            "open": 9.330000000000004,
+            "close": 9.369999999999996,
+            "high": 9.369999999999983,
+            "low": 9.33000000000001,
+            "vol": 1591900,
+            "amount": 14886656
+          },
+          {
+            "ts_code": "601519.SH",
+            "time": "2026-10-26 13:15:00",
+            "open": 9.400000000000002,
+            "close": 9.489999999999997,
+            "high": 9.499999999999982,
+            "low": 9.38000000000001,
+            "vol": 4242200,
+            "amount": 40083920
+          },
+          {
+            "ts_code": "601519.SH",
+            "time": "2026-10-26 13:40:00",
+            "open": 9.340000000000003,
+            "close": 9.32,
+            "high": 9.349999999999984,
+            "low": 9.320000000000013,
+            "vol": 1214300,
+            "amount": 11333021
+          },
+          {
+            "ts_code": "601519.SH",
+            "time": "2026-10-26 14:15:00",
+            "open": 9.300000000000004,
+            "close": 9.339999999999998,
+            "high": 9.339999999999984,
+            "low": 9.290000000000012,
+            "vol": 567000,
+            "amount": 5282945
+          },
+          {
+            "ts_code": "601519.SH",
+            "time": "2026-10-26 14:30:00",
+            "open": 9.310000000000004,
+            "close": 9.32,
+            "high": 9.349999999999984,
+            "low": 9.310000000000011,
+            "vol": 1165500,
+            "amount": 10871869
+          },
+          {
+            "ts_code": "601519.SH",
+            "time": "2026-10-26 15:00:00",
+            "open": 9.300000000000004,
+            "close": 9.3,
+            "high": 9.319999999999984,
+            "low": 9.300000000000011,
+            "vol": 2108400,
+            "amount": 19619095
+          }
+        ]
+      },
+      "volume_check": {
+        "hist_date": "2026-10-23",
+        "dated_day": "20261023",
+        "raw_to_daily_hands_ratio": 0.9999998379278361,
+        "conversion": 1,
+        "day_vs_previous5": 1.4389202851467002
+      },
+      "prior_tests": {}
+    },
+    "600785.SH": {
+      "day": {
+        "ts_code": "600785.SH",
+        "trade_date": "20261026",
+        "open": 12.56,
+        "high": 13.82,
+        "low": 12.23,
+        "close": 12.64,
+        "pre_close": 12.56,
+        "change": 0.08,
+        "pct_chg": 0.6369,
+        "vol": 612090.55,
+        "amount": 798316.853,
+        "name": "新华百货"
+      },
+      "fund": {
+        "ts_code": "600785.SH",
+        "name": "新华百货",
+        "price": 12.64,
+        "main_net_yuan": -67876200,
+        "large_net_yuan": -30869699.999999996,
+        "extra_large_net_yuan": -37006400,
+        "main_net_pct": -8.5,
+        "turnover_yuan": 798316853,
+        "as_of": "2026-10-26",
+        "timestamp_precision": "trade_date",
+        "fetched_at": "2026-10-26T23:02:53+08:00",
+        "data_mode": "latest_close",
+        "stale": false,
+        "latest_session_verified": true,
+        "latest_completed_session_verified": true,
+        "intraday_confirmation_available": false,
+        "source": "Eastmoney daily via Tushare moneyflow_dc",
+        "unit": "CNY",
+        "definition": "supplier-classified large + extra-large net; not institutional accounts or CVD",
+        "warnings": [
+          "push2.eastmoney.com: ConnectionError",
+          "82.push2.eastmoney.com: ConnectionError",
+          "daily close only; cannot confirm current-session order flow"
+        ]
+      },
+      "minutes": {
+        "n": 48,
+        "end": "2026-10-26 15:00:00",
+        "volume_shares": 61209100,
+        "vwap": 13.04245370377934,
+        "pm_low": 12.590000000000122,
+        "pm_high": 13.249999999999917,
+        "marks": [
+          {
+            "ts_code": "600785.SH",
+            "time": "2026-10-26 09:35:00",
+            "open": 12.56,
+            "close": 13.809999999999992,
+            "high": 13.819999999999997,
+            "low": 12.23,
+            "vol": 19710900,
+            "amount": 257862141
+          },
+          {
+            "ts_code": "600785.SH",
+            "time": "2026-10-26 10:00:00",
+            "open": 12.949999999999998,
+            "close": 12.930000000000009,
+            "high": 13.059999999999976,
+            "low": 12.890000000000034,
+            "vol": 1390700,
+            "amount": 17999423
+          },
+          {
+            "ts_code": "600785.SH",
+            "time": "2026-10-26 11:30:00",
+            "open": 12.90999999999999,
+            "close": 12.86,
+            "high": 12.939999999999923,
+            "low": 12.820000000000082,
+            "vol": 311900,
+            "amount": 4019040
+          },
+          {
+            "ts_code": "600785.SH",
+            "time": "2026-10-26 13:15:00",
+            "open": 13.129999999999988,
+            "close": 13.089999999999996,
+            "high": 13.179999999999913,
+            "low": 13.060000000000093,
+            "vol": 362800,
+            "amount": 4753736
+          },
+          {
+            "ts_code": "600785.SH",
+            "time": "2026-10-26 13:40:00",
+            "open": 12.919999999999984,
+            "close": 12.94,
+            "high": 13.049999999999905,
+            "low": 12.920000000000096,
+            "vol": 255500,
+            "amount": 3316249
+          },
+          {
+            "ts_code": "600785.SH",
+            "time": "2026-10-26 14:15:00",
+            "open": 12.919999999999984,
+            "close": 13.099999999999993,
+            "high": 13.199999999999894,
+            "low": 12.9200000000001,
+            "vol": 777000,
+            "amount": 10171310
+          },
+          {
+            "ts_code": "600785.SH",
+            "time": "2026-10-26 14:30:00",
+            "open": 13.00999999999998,
+            "close": 13.049999999999995,
+            "high": 13.14999999999988,
+            "low": 13.010000000000106,
+            "vol": 327300,
+            "amount": 4281818
+          },
+          {
+            "ts_code": "600785.SH",
+            "time": "2026-10-26 15:00:00",
+            "open": 12.719999999999985,
+            "close": 12.640000000000006,
+            "high": 12.719999999999878,
+            "low": 12.590000000000122,
+            "vol": 2210100,
+            "amount": 27948332
+          }
+        ]
+      },
+      "volume_check": {
+        "hist_date": "2026-10-23",
+        "dated_day": "20261023",
+        "raw_to_daily_hands_ratio": 1.0000007847818395,
+        "conversion": 1,
+        "day_vs_previous5": 2.2951507863478233
+      },
+      "prior_tests": {}
+    },
+    "603696.SH": {
+      "day": {
+        "ts_code": "603696.SH",
+        "trade_date": "20261026",
+        "open": 14.26,
+        "high": 15.92,
+        "low": 14.07,
+        "close": 15.45,
+        "pre_close": 14.54,
+        "change": 0.91,
+        "pct_chg": 6.2586,
+        "vol": 458804.16,
+        "amount": 685335.693,
+        "name": "安记食品"
+      },
+      "fund": {
+        "ts_code": "603696.SH",
+        "name": "安记食品",
+        "price": 15.45,
+        "main_net_yuan": 8527300,
+        "large_net_yuan": 1851600,
+        "extra_large_net_yuan": 6675700.000000001,
+        "main_net_pct": 1.24,
+        "turnover_yuan": 685335693,
+        "as_of": "2026-10-26",
+        "timestamp_precision": "trade_date",
+        "fetched_at": "2026-10-26T23:02:55+08:00",
+        "data_mode": "latest_close",
+        "stale": false,
+        "latest_session_verified": true,
+        "latest_completed_session_verified": true,
+        "intraday_confirmation_available": false,
+        "source": "Eastmoney daily via Tushare moneyflow_dc",
+        "unit": "CNY",
+        "definition": "supplier-classified large + extra-large net; not institutional accounts or CVD",
+        "warnings": [
+          "push2.eastmoney.com: ConnectionError",
+          "82.push2.eastmoney.com: ConnectionError",
+          "daily close only; cannot confirm current-session order flow"
+        ]
+      },
+      "minutes": {
+        "n": 48,
+        "end": "2026-10-26 15:00:00",
+        "volume_shares": 45880400,
+        "vwap": 14.937439364085753,
+        "pm_low": 15.210000000000132,
+        "pm_high": 15.80999999999989,
+        "marks": [
+          {
+            "ts_code": "603696.SH",
+            "time": "2026-10-26 09:35:00",
+            "open": 14.26,
+            "close": 14.55,
+            "high": 14.63,
+            "low": 14.22,
+            "vol": 6295600,
+            "amount": 90751453
+          },
+          {
+            "ts_code": "603696.SH",
+            "time": "2026-10-26 10:00:00",
+            "open": 14.219999999999995,
+            "close": 14.240000000000013,
+            "high": 14.299999999999972,
+            "low": 14.070000000000038,
+            "vol": 1351400,
+            "amount": 19167387
+          },
+          {
+            "ts_code": "603696.SH",
+            "time": "2026-10-26 11:30:00",
+            "open": 15.669999999999996,
+            "close": 15.54,
+            "high": 15.689999999999898,
+            "low": 15.380000000000091,
+            "vol": 568300,
+            "amount": 8836335
+          },
+          {
+            "ts_code": "603696.SH",
+            "time": "2026-10-26 13:15:00",
+            "open": 15.449999999999998,
+            "close": 15.780000000000005,
+            "high": 15.80999999999989,
+            "low": 15.4500000000001,
+            "vol": 525000,
+            "amount": 8240876
+          },
+          {
+            "ts_code": "603696.SH",
+            "time": "2026-10-26 13:40:00",
+            "open": 15.509999999999996,
+            "close": 15.62000000000001,
+            "high": 15.61999999999988,
+            "low": 15.400000000000114,
+            "vol": 264600,
+            "amount": 4100578
+          },
+          {
+            "ts_code": "603696.SH",
+            "time": "2026-10-26 14:15:00",
+            "open": 15.429999999999996,
+            "close": 15.430000000000016,
+            "high": 15.489999999999874,
+            "low": 15.430000000000124,
+            "vol": 178100,
+            "amount": 2752926
+          },
+          {
+            "ts_code": "603696.SH",
+            "time": "2026-10-26 14:30:00",
+            "open": 15.489999999999997,
+            "close": 15.380000000000017,
+            "high": 15.489999999999874,
+            "low": 15.370000000000127,
+            "vol": 283200,
+            "amount": 4370508
+          },
+          {
+            "ts_code": "603696.SH",
+            "time": "2026-10-26 15:00:00",
+            "open": 15.33,
+            "close": 15.450000000000015,
+            "high": 15.449999999999868,
+            "low": 15.320000000000135,
+            "vol": 1120300,
+            "amount": 17250200
+          }
+        ]
+      },
+      "volume_check": {
+        "hist_date": "2026-10-23",
+        "dated_day": "20261023",
+        "raw_to_daily_hands_ratio": 0.9999996366866221,
+        "conversion": 1,
+        "day_vs_previous5": 1.7216316477156317
+      }
+    },
+    "000576.SZ": {
+      "day": {
+        "ts_code": "000576.SZ",
+        "trade_date": "20261026",
+        "open": 9.15,
+        "high": 9.49,
+        "low": 8.64,
+        "close": 8.69,
+        "pre_close": 9.57,
+        "change": -0.88,
+        "pct_chg": -9.1954,
+        "vol": 657184.31,
+        "amount": 585547.69309,
+        "name": "甘化科工"
+      },
+      "fund": {
+        "ts_code": "000576.SZ",
+        "price": 8.69,
+        "main_net_yuan": -42676000,
+        "large_net_yuan": -22314600,
+        "extra_large_net_yuan": -20361400,
+        "main_net_pct": -7.29,
+        "turnover_yuan": 585547693.0899999,
+        "as_of": "2026-10-26",
+        "data_mode": "latest_close",
+        "stale": false,
+        "source": "Eastmoney daily via Tushare moneyflow_dc, bounded low-concurrency retry",
+        "intraday_confirmation_available": false
+      },
+      "minutes": {
+        "n": 48,
+        "end": "2026-10-26 15:00:00",
+        "volume_shares": 65718400,
+        "vwap": 8.909950532727517,
+        "pm_low": 8.670000000000071,
+        "pm_high": 9.099999999999962,
+        "marks": [
+          {
+            "ts_code": "000576.SZ",
+            "time": "2026-10-26 09:35:00",
+            "open": 9.15,
+            "close": 9.000000000000007,
+            "high": 9.28,
+            "low": 8.850000000000007,
+            "vol": 11190400,
+            "amount": 101375944
+          },
+          {
+            "ts_code": "000576.SZ",
+            "time": "2026-10-26 10:00:00",
+            "open": 9.03,
+            "close": 8.810000000000027,
+            "high": 9.029999999999992,
+            "low": 8.81000000000003,
+            "vol": 2685300,
+            "amount": 23856790
+          },
+          {
+            "ts_code": "000576.SZ",
+            "time": "2026-10-26 11:30:00",
+            "open": 8.890000000000002,
+            "close": 8.840000000000025,
+            "high": 8.919999999999968,
+            "low": 8.830000000000055,
+            "vol": 412300,
+            "amount": 3656480.83
+          },
+          {
+            "ts_code": "000576.SZ",
+            "time": "2026-10-26 13:15:00",
+            "open": 8.920000000000002,
+            "close": 9.000000000000023,
+            "high": 9.099999999999962,
+            "low": 8.920000000000059,
+            "vol": 848700,
+            "amount": 7670143
+          },
+          {
+            "ts_code": "000576.SZ",
+            "time": "2026-10-26 13:40:00",
+            "open": 8.940000000000005,
+            "close": 8.920000000000025,
+            "high": 8.95999999999996,
+            "low": 8.920000000000062,
+            "vol": 682500,
+            "amount": 6097816
+          },
+          {
+            "ts_code": "000576.SZ",
+            "time": "2026-10-26 14:15:00",
+            "open": 8.750000000000009,
+            "close": 8.790000000000028,
+            "high": 8.81999999999996,
+            "low": 8.750000000000068,
+            "vol": 546700,
+            "amount": 4800693.999999998
+          },
+          {
+            "ts_code": "000576.SZ",
+            "time": "2026-10-26 14:30:00",
+            "open": 8.710000000000012,
+            "close": 8.740000000000029,
+            "high": 8.75999999999996,
+            "low": 8.71000000000007,
+            "vol": 661700,
+            "amount": 5777641.119999997
+          },
+          {
+            "ts_code": "000576.SZ",
+            "time": "2026-10-26 15:00:00",
+            "open": 8.680000000000012,
+            "close": 8.69000000000003,
+            "high": 8.699999999999962,
+            "low": 8.68000000000007,
+            "vol": 2913000,
+            "amount": 25314610
+          }
+        ]
+      },
+      "volume_check": {
+        "hist_date": "2026-10-23",
+        "dated_day": "20261023",
+        "raw_to_daily_hands_ratio": 1.0000004802940228,
+        "conversion": 1,
+        "day_vs_previous5": 0.7676993980915463
+      }
+    },
+    "603636.SH": {
+      "day": {
+        "ts_code": "603636.SH",
+        "trade_date": "20261026",
+        "open": 8.45,
+        "high": 8.96,
+        "low": 8.15,
+        "close": 8.89,
+        "pre_close": 8.54,
+        "change": 0.35,
+        "pct_chg": 4.0984,
+        "vol": 742912.28,
+        "amount": 648267.678,
+        "name": "南威软件"
+      },
+      "fund": {
+        "ts_code": "603636.SH",
+        "name": "南威软件",
+        "price": 8.89,
+        "main_net_yuan": 5307900,
+        "large_net_yuan": -10227600,
+        "extra_large_net_yuan": 15535400,
+        "main_net_pct": 0.82,
+        "turnover_yuan": 648267678,
+        "as_of": "2026-10-26",
+        "timestamp_precision": "trade_date",
+        "fetched_at": "2026-10-26T23:02:55+08:00",
+        "data_mode": "latest_close",
+        "stale": false,
+        "latest_session_verified": true,
+        "latest_completed_session_verified": true,
+        "intraday_confirmation_available": false,
+        "source": "Eastmoney daily via Tushare moneyflow_dc",
+        "unit": "CNY",
+        "definition": "supplier-classified large + extra-large net; not institutional accounts or CVD",
+        "warnings": [
+          "push2.eastmoney.com: ConnectionError",
+          "82.push2.eastmoney.com: ConnectionError",
+          "daily close only; cannot confirm current-session order flow"
+        ]
+      },
+      "minutes": {
+        "n": 48,
+        "end": "2026-10-26 15:00:00",
+        "volume_shares": 74291200,
+        "vwap": 8.726035896579944,
+        "pm_low": 8.72000000000004,
+        "pm_high": 8.889999999999963,
+        "marks": [
+          {
+            "ts_code": "603636.SH",
+            "time": "2026-10-26 09:35:00",
+            "open": 8.45,
+            "close": 8.410000000000002,
+            "high": 8.45,
+            "low": 8.150000000000006,
+            "vol": 8823300,
+            "amount": 73295975
+          },
+          {
+            "ts_code": "603636.SH",
+            "time": "2026-10-26 10:00:00",
+            "open": 8.780000000000003,
+            "close": 8.820000000000006,
+            "high": 8.939999999999976,
+            "low": 8.780000000000028,
+            "vol": 3961600,
+            "amount": 35212644
+          },
+          {
+            "ts_code": "603636.SH",
+            "time": "2026-10-26 11:30:00",
+            "open": 8.799999999999997,
+            "close": 8.800000000000006,
+            "high": 8.829999999999965,
+            "low": 8.790000000000038,
+            "vol": 406400,
+            "amount": 3579041
+          },
+          {
+            "ts_code": "603636.SH",
+            "time": "2026-10-26 13:15:00",
+            "open": 8.819999999999999,
+            "close": 8.810000000000006,
+            "high": 8.849999999999964,
+            "low": 8.81000000000004,
+            "vol": 647500,
+            "amount": 5713176
+          },
+          {
+            "ts_code": "603636.SH",
+            "time": "2026-10-26 13:40:00",
+            "open": 8.79,
+            "close": 8.800000000000006,
+            "high": 8.809999999999965,
+            "low": 8.75000000000004,
+            "vol": 522900,
+            "amount": 4591046
+          },
+          {
+            "ts_code": "603636.SH",
+            "time": "2026-10-26 14:15:00",
+            "open": 8.77,
+            "close": 8.800000000000006,
+            "high": 8.799999999999965,
+            "low": 8.77000000000004,
+            "vol": 406900,
+            "amount": 3577122
+          },
+          {
+            "ts_code": "603636.SH",
+            "time": "2026-10-26 14:30:00",
+            "open": 8.79,
+            "close": 8.790000000000006,
+            "high": 8.799999999999965,
+            "low": 8.78000000000004,
+            "vol": 586600,
+            "amount": 5157348
+          },
+          {
+            "ts_code": "603636.SH",
+            "time": "2026-10-26 15:00:00",
+            "open": 8.839999999999998,
+            "close": 8.890000000000004,
+            "high": 8.889999999999963,
+            "low": 8.83000000000004,
+            "vol": 3320100,
+            "amount": 29411041
+          }
+        ]
+      },
+      "volume_check": {
+        "hist_date": "2026-10-23",
+        "dated_day": "20261023",
+        "raw_to_daily_hands_ratio": 0.9999995859451971,
+        "conversion": 1,
+        "day_vs_previous5": 0.8740037533658411
+      },
+      "prior_tests": {}
+    },
+    "603138.SH": {
+      "day": {
+        "ts_code": "603138.SH",
+        "trade_date": "20261026",
+        "open": 15.36,
+        "high": 17,
+        "low": 14.54,
+        "close": 17,
+        "pre_close": 15.45,
+        "change": 1.55,
+        "pct_chg": 10.0324,
+        "vol": 436805.23,
+        "amount": 704565.297,
+        "name": "海量数据"
+      },
+      "fund": {
+        "ts_code": "603138.SH",
+        "price": 17,
+        "main_net_yuan": 123551400,
+        "large_net_yuan": 14950000,
+        "extra_large_net_yuan": 108601400,
+        "main_net_pct": 17.54,
+        "turnover_yuan": 704565297,
+        "as_of": "2026-10-26",
+        "data_mode": "latest_close",
+        "stale": false,
+        "source": "Eastmoney daily via Tushare moneyflow_dc, bounded low-concurrency retry",
+        "intraday_confirmation_available": false
+      },
+      "minutes": {
+        "n": 48,
+        "end": "2026-10-26 15:00:00",
+        "volume_shares": 43680500,
+        "vwap": 16.129973260379344,
+        "pm_low": 16.999999999999954,
+        "pm_high": 17.00000000000008,
+        "marks": [
+          {
+            "ts_code": "603138.SH",
+            "time": "2026-10-26 09:35:00",
+            "open": 15.36,
+            "close": 15.32,
+            "high": 15.43,
+            "low": 14.540000000000004,
+            "vol": 8058600,
+            "amount": 121599822
+          },
+          {
+            "ts_code": "603138.SH",
+            "time": "2026-10-26 10:00:00",
+            "open": 15.850000000000003,
+            "close": 16.460000000000033,
+            "high": 16.62000000000001,
+            "low": 15.850000000000026,
+            "vol": 5367400,
+            "amount": 87955685
+          },
+          {
+            "ts_code": "603138.SH",
+            "time": "2026-10-26 11:30:00",
+            "open": 17,
+            "close": 17.000000000000007,
+            "high": 17.00000000000008,
+            "low": 16.999999999999954,
+            "vol": 49300,
+            "amount": 839052
+          },
+          {
+            "ts_code": "603138.SH",
+            "time": "2026-10-26 13:15:00",
+            "open": 17,
+            "close": 17.000000000000007,
+            "high": 17.00000000000008,
+            "low": 16.999999999999954,
+            "vol": 151000,
+            "amount": 2567000
+          },
+          {
+            "ts_code": "603138.SH",
+            "time": "2026-10-26 13:40:00",
+            "open": 17,
+            "close": 17.000000000000007,
+            "high": 17.00000000000008,
+            "low": 16.999999999999954,
+            "vol": 54600,
+            "amount": 928200
+          },
+          {
+            "ts_code": "603138.SH",
+            "time": "2026-10-26 14:15:00",
+            "open": 17,
+            "close": 17.000000000000007,
+            "high": 17.00000000000008,
+            "low": 16.999999999999954,
+            "vol": 46900,
+            "amount": 797300
+          },
+          {
+            "ts_code": "603138.SH",
+            "time": "2026-10-26 14:30:00",
+            "open": 17,
+            "close": 17.000000000000007,
+            "high": 17.00000000000008,
+            "low": 16.999999999999954,
+            "vol": 57900,
+            "amount": 984300
+          },
+          {
+            "ts_code": "603138.SH",
+            "time": "2026-10-26 15:00:00",
+            "open": 17,
+            "close": 17.000000000000007,
+            "high": 17.00000000000008,
+            "low": 16.999999999999954,
+            "vol": 93300,
+            "amount": 1586100
+          }
+        ]
+      },
+      "volume_check": {
+        "hist_date": "2026-10-23",
+        "dated_day": "20261023",
+        "raw_to_daily_hands_ratio": 1.000000187631377,
+        "conversion": 1,
+        "day_vs_previous5": 1.394489756305617
+      },
+      "prior_tests": {
+        "S": {
+          "value": 14.9,
+          "first_touch": "2026-10-26 09:35:00",
+          "first_low_below": "2026-10-26 09:35:00",
+          "first_close_below": null,
+          "first_touch_after_1415": null
+        }
+      }
+    },
+    "600135.SH": {
+      "day": {
+        "ts_code": "600135.SH",
+        "trade_date": "20261026",
+        "open": 7.07,
+        "high": 7.13,
+        "low": 6.96,
+        "close": 7.07,
+        "pre_close": 7.1,
+        "change": -0.03,
+        "pct_chg": -0.4225,
+        "vol": 55068.72,
+        "amount": 38845.109,
+        "name": "乐凯胶片"
+      },
+      "fund": {
+        "ts_code": "600135.SH",
+        "price": 7.07,
+        "main_net_yuan": -2770200,
+        "large_net_yuan": -2501300,
+        "extra_large_net_yuan": -268900,
+        "main_net_pct": -7.13,
+        "turnover_yuan": 38845109,
+        "as_of": "2026-10-26",
+        "data_mode": "latest_close",
+        "stale": false,
+        "source": "Eastmoney daily via Tushare moneyflow_dc, bounded low-concurrency retry",
+        "intraday_confirmation_available": false
+      },
+      "minutes": {
+        "n": 48,
+        "end": "2026-10-26 15:00:00",
+        "volume_shares": 5506900,
+        "vwap": 7.053897655668344,
+        "pm_low": 7.040000000000004,
+        "pm_high": 7.129999999999996,
+        "marks": [
+          {
+            "ts_code": "600135.SH",
+            "time": "2026-10-26 09:35:00",
+            "open": 7.069999999999999,
+            "close": 7.09,
+            "high": 7.129999999999998,
+            "low": 6.999999999999999,
+            "vol": 453300,
+            "amount": 3207557
+          },
+          {
+            "ts_code": "600135.SH",
+            "time": "2026-10-26 10:00:00",
+            "open": 7.0200000000000005,
+            "close": 7.0200000000000005,
+            "high": 7.0299999999999985,
+            "low": 7.010000000000004,
+            "vol": 298300,
+            "amount": 2093359
+          },
+          {
+            "ts_code": "600135.SH",
+            "time": "2026-10-26 11:30:00",
+            "open": 7.05,
+            "close": 7.06,
+            "high": 7.069999999999998,
+            "low": 7.050000000000003,
+            "vol": 51500,
+            "amount": 363251
+          },
+          {
+            "ts_code": "600135.SH",
+            "time": "2026-10-26 13:15:00",
+            "open": 7.12,
+            "close": 7.1099999999999985,
+            "high": 7.1199999999999966,
+            "low": 7.090000000000004,
+            "vol": 73400,
+            "amount": 522093
+          },
+          {
+            "ts_code": "600135.SH",
+            "time": "2026-10-26 13:40:00",
+            "open": 7.100000000000002,
+            "close": 7.089999999999999,
+            "high": 7.109999999999997,
+            "low": 7.080000000000006,
+            "vol": 114600,
+            "amount": 813391
+          },
+          {
+            "ts_code": "600135.SH",
+            "time": "2026-10-26 14:15:00",
+            "open": 7.080000000000003,
+            "close": 7.079999999999999,
+            "high": 7.099999999999997,
+            "low": 7.080000000000006,
+            "vol": 35800,
+            "amount": 253710
+          },
+          {
+            "ts_code": "600135.SH",
+            "time": "2026-10-26 14:30:00",
+            "open": 7.070000000000003,
+            "close": 7.06,
+            "high": 7.069999999999998,
+            "low": 7.050000000000007,
+            "vol": 115400,
+            "amount": 815195
+          },
+          {
+            "ts_code": "600135.SH",
+            "time": "2026-10-26 15:00:00",
+            "open": 7.080000000000003,
+            "close": 7.069999999999999,
+            "high": 7.079999999999997,
+            "low": 7.050000000000008,
+            "vol": 146400,
+            "amount": 1034435
+          }
+        ]
+      },
+      "volume_check": {
+        "hist_date": "2026-10-23",
+        "dated_day": "20261023",
+        "raw_to_daily_hands_ratio": 0.9999995675378328,
+        "conversion": 1,
+        "day_vs_previous5": 0.7935568659323177
+      },
+      "prior_tests": {
+        "I": {
+          "value": 7.19,
+          "first_touch": null,
+          "first_low_below": "2026-10-26 09:35:00",
+          "first_close_below": "2026-10-26 09:35:00",
+          "first_touch_after_1415": null
+        },
+        "S": {
+          "value": 6.57,
+          "first_touch": null,
+          "first_low_below": null,
+          "first_close_below": null,
+          "first_touch_after_1415": null
+        }
+      }
+    },
+    "600802.SH": {
+      "day": {
+        "ts_code": "600802.SH",
+        "trade_date": "20261026",
+        "open": 6.87,
+        "high": 7.28,
+        "low": 6.55,
+        "close": 6.8,
+        "pre_close": 7.2,
+        "change": -0.4,
+        "pct_chg": -5.5556,
+        "vol": 740058.55,
+        "amount": 503457.31,
+        "name": "福建水泥"
+      },
+      "fund": {
+        "ts_code": "600802.SH",
+        "name": "福建水泥",
+        "price": 6.8,
+        "main_net_yuan": 12245600,
+        "large_net_yuan": 8541300,
+        "extra_large_net_yuan": 3704300,
+        "main_net_pct": 2.43,
+        "turnover_yuan": 503457310,
+        "as_of": "2026-10-26",
+        "timestamp_precision": "trade_date",
+        "fetched_at": "2026-10-26T23:02:56+08:00",
+        "data_mode": "latest_close",
+        "stale": false,
+        "latest_session_verified": true,
+        "latest_completed_session_verified": true,
+        "intraday_confirmation_available": false,
+        "source": "Eastmoney daily via Tushare moneyflow_dc",
+        "unit": "CNY",
+        "definition": "supplier-classified large + extra-large net; not institutional accounts or CVD",
+        "warnings": [
+          "push2.eastmoney.com: ConnectionError",
+          "82.push2.eastmoney.com: ConnectionError",
+          "daily close only; cannot confirm current-session order flow"
+        ]
+      },
+      "minutes": {
+        "n": 48,
+        "end": "2026-10-26 15:00:00",
+        "volume_shares": 74005900,
+        "vwap": 6.802934766011899,
+        "pm_low": 6.780000000000033,
+        "pm_high": 7.279999999999967,
+        "marks": [
+          {
+            "ts_code": "600802.SH",
+            "time": "2026-10-26 09:35:00",
+            "open": 6.87,
+            "close": 6.680000000000004,
+            "high": 7.069999999999999,
+            "low": 6.670000000000005,
+            "vol": 12168700,
+            "amount": 83195540
+          },
+          {
+            "ts_code": "600802.SH",
+            "time": "2026-10-26 10:00:00",
+            "open": 6.659999999999999,
+            "close": 6.5600000000000085,
+            "high": 6.67999999999999,
+            "low": 6.550000000000018,
+            "vol": 4319400,
+            "amount": 28515609
+          },
+          {
+            "ts_code": "600802.SH",
+            "time": "2026-10-26 11:30:00",
+            "open": 6.799999999999997,
+            "close": 6.810000000000005,
+            "high": 6.849999999999971,
+            "low": 6.800000000000032,
+            "vol": 611100,
+            "amount": 4170673
+          },
+          {
+            "ts_code": "600802.SH",
+            "time": "2026-10-26 13:15:00",
+            "open": 7.129999999999997,
+            "close": 7.040000000000005,
+            "high": 7.179999999999963,
+            "low": 7.0300000000000376,
+            "vol": 1446500,
+            "amount": 10272522
+          },
+          {
+            "ts_code": "600802.SH",
+            "time": "2026-10-26 13:40:00",
+            "open": 6.929999999999999,
+            "close": 6.930000000000008,
+            "high": 6.95999999999996,
+            "low": 6.910000000000042,
+            "vol": 534100,
+            "amount": 3702117
+          },
+          {
+            "ts_code": "600802.SH",
+            "time": "2026-10-26 14:15:00",
+            "open": 6.810000000000001,
+            "close": 6.84000000000001,
+            "high": 6.84999999999996,
+            "low": 6.790000000000047,
+            "vol": 645800,
+            "amount": 4400715
+          },
+          {
+            "ts_code": "600802.SH",
+            "time": "2026-10-26 14:30:00",
+            "open": 6.810000000000002,
+            "close": 6.84000000000001,
+            "high": 6.869999999999959,
+            "low": 6.810000000000048,
+            "vol": 412300,
+            "amount": 2821940
+          },
+          {
+            "ts_code": "600802.SH",
+            "time": "2026-10-26 15:00:00",
+            "open": 6.810000000000004,
+            "close": 6.8000000000000105,
+            "high": 6.81999999999996,
+            "low": 6.80000000000005,
+            "vol": 3355100,
+            "amount": 22832228
+          }
+        ]
+      },
+      "volume_check": {
+        "hist_date": "2026-10-23",
+        "dated_day": "20261023",
+        "raw_to_daily_hands_ratio": 1.0000002339146268,
+        "conversion": 1,
+        "day_vs_previous5": 0.8713884688631612
+      },
+      "prior_tests": {}
+    },
+    "601808.SH": {
+      "day": {
+        "ts_code": "601808.SH",
+        "trade_date": "20261026",
+        "open": 12.59,
+        "high": 13.6,
+        "low": 12.54,
+        "close": 13.49,
+        "pre_close": 12.58,
+        "change": 0.91,
+        "pct_chg": 7.2337,
+        "vol": 443653.55,
+        "amount": 589367.774,
+        "name": "中海油服"
+      },
+      "fund": {
+        "ts_code": "601808.SH",
+        "price": 13.49,
+        "main_net_yuan": -9494800,
+        "large_net_yuan": -14184800,
+        "extra_large_net_yuan": 4690000,
+        "main_net_pct": -1.61,
+        "turnover_yuan": 589367774,
+        "as_of": "2026-10-26",
+        "data_mode": "latest_close",
+        "stale": false,
+        "source": "Eastmoney daily via Tushare moneyflow_dc, bounded low-concurrency retry",
+        "intraday_confirmation_available": false
+      },
+      "minutes": {
+        "n": 48,
+        "end": "2026-10-26 15:00:00",
+        "volume_shares": 44365400,
+        "vwap": 13.284401222574349,
+        "pm_low": 13.310000000000011,
+        "pm_high": 13.599999999999971,
+        "marks": [
+          {
+            "ts_code": "601808.SH",
+            "time": "2026-10-26 09:35:00",
+            "open": 12.59,
+            "close": 13.019999999999994,
+            "high": 13.059999999999992,
+            "low": 12.54,
+            "vol": 4268800,
+            "amount": 54804219
+          },
+          {
+            "ts_code": "601808.SH",
+            "time": "2026-10-26 10:00:00",
+            "open": 13.019999999999998,
+            "close": 13.069999999999991,
+            "high": 13.079999999999988,
+            "low": 13.020000000000008,
+            "vol": 535800,
+            "amount": 6994959
+          },
+          {
+            "ts_code": "601808.SH",
+            "time": "2026-10-26 11:30:00",
+            "open": 13.359999999999994,
+            "close": 13.369999999999989,
+            "high": 13.379999999999976,
+            "low": 13.35000000000001,
+            "vol": 401700,
+            "amount": 5369909
+          },
+          {
+            "ts_code": "601808.SH",
+            "time": "2026-10-26 13:15:00",
+            "open": 13.409999999999991,
+            "close": 13.349999999999987,
+            "high": 13.409999999999975,
+            "low": 13.34000000000001,
+            "vol": 291300,
+            "amount": 3896167
+          },
+          {
+            "ts_code": "601808.SH",
+            "time": "2026-10-26 13:40:00",
+            "open": 13.369999999999994,
+            "close": 13.409999999999986,
+            "high": 13.419999999999977,
+            "low": 13.35000000000001,
+            "vol": 813600,
+            "amount": 10894080
+          },
+          {
+            "ts_code": "601808.SH",
+            "time": "2026-10-26 14:15:00",
+            "open": 13.439999999999992,
+            "close": 13.539999999999983,
+            "high": 13.579999999999972,
+            "low": 13.43000000000001,
+            "vol": 2365900,
+            "amount": 31986827
+          },
+          {
+            "ts_code": "601808.SH",
+            "time": "2026-10-26 14:30:00",
+            "open": 13.529999999999992,
+            "close": 13.529999999999983,
+            "high": 13.549999999999974,
+            "low": 13.51000000000001,
+            "vol": 636200,
+            "amount": 8606885
+          },
+          {
+            "ts_code": "601808.SH",
+            "time": "2026-10-26 15:00:00",
+            "open": 13.469999999999992,
+            "close": 13.489999999999986,
+            "high": 13.489999999999974,
+            "low": 13.450000000000012,
+            "vol": 1079700,
+            "amount": 14552443
+          }
+        ]
+      },
+      "volume_check": {
+        "hist_date": "2026-10-23",
+        "dated_day": "20261023",
+        "raw_to_daily_hands_ratio": 1.000000628386699,
+        "conversion": 1,
+        "day_vs_previous5": 3.3068791330999816
+      }
+    },
+    "002517.SZ": {
+      "day": {
+        "ts_code": "002517.SZ",
+        "trade_date": "20261026",
+        "open": 14.9,
+        "high": 15.68,
+        "low": 14.86,
+        "close": 15.57,
+        "pre_close": 15.05,
+        "change": 0.52,
+        "pct_chg": 3.4551,
+        "vol": 454679.68,
+        "amount": 698467.35596,
+        "name": "恺英网络"
+      },
+      "fund": {
+        "ts_code": "002517.SZ",
+        "price": 15.57,
+        "main_net_yuan": 61072100,
+        "large_net_yuan": 50186000,
+        "extra_large_net_yuan": 10886099.999999998,
+        "main_net_pct": 8.74,
+        "turnover_yuan": 698467355.9599999,
+        "as_of": "2026-10-26",
+        "data_mode": "latest_close",
+        "stale": false,
+        "source": "Eastmoney daily via Tushare moneyflow_dc, bounded low-concurrency retry",
+        "intraday_confirmation_available": false
+      },
+      "minutes": {
+        "n": 48,
+        "end": "2026-10-26 15:00:00",
+        "volume_shares": 45468000,
+        "vwap": 15.361734757631742,
+        "pm_low": 15.390000000000008,
+        "pm_high": 15.679999999999977,
+        "marks": [
+          {
+            "ts_code": "002517.SZ",
+            "time": "2026-10-26 09:35:00",
+            "open": 14.9,
+            "close": 15.089999999999996,
+            "high": 15.099999999999998,
+            "low": 14.86,
+            "vol": 1985200,
+            "amount": 29737226.12
+          },
+          {
+            "ts_code": "002517.SZ",
+            "time": "2026-10-26 10:00:00",
+            "open": 15.16,
+            "close": 15.17999999999999,
+            "high": 15.19999999999999,
+            "low": 15.160000000000004,
+            "vol": 604800,
+            "amount": 9185580.6
+          },
+          {
+            "ts_code": "002517.SZ",
+            "time": "2026-10-26 11:30:00",
+            "open": 15.379999999999995,
+            "close": 15.439999999999989,
+            "high": 15.46999999999998,
+            "low": 15.340000000000009,
+            "vol": 1722400,
+            "amount": 26544186
+          },
+          {
+            "ts_code": "002517.SZ",
+            "time": "2026-10-26 13:15:00",
+            "open": 15.679999999999998,
+            "close": 15.599999999999984,
+            "high": 15.679999999999977,
+            "low": 15.540000000000012,
+            "vol": 1100800,
+            "amount": 17182630
+          },
+          {
+            "ts_code": "002517.SZ",
+            "time": "2026-10-26 13:40:00",
+            "open": 15.590000000000002,
+            "close": 15.589999999999986,
+            "high": 15.599999999999977,
+            "low": 15.530000000000015,
+            "vol": 665700,
+            "amount": 10362414
+          },
+          {
+            "ts_code": "002517.SZ",
+            "time": "2026-10-26 14:15:00",
+            "open": 15.480000000000004,
+            "close": 15.539999999999988,
+            "high": 15.539999999999976,
+            "low": 15.48000000000002,
+            "vol": 727000,
+            "amount": 11275040
+          },
+          {
+            "ts_code": "002517.SZ",
+            "time": "2026-10-26 14:30:00",
+            "open": 15.490000000000004,
+            "close": 15.499999999999988,
+            "high": 15.529999999999976,
+            "low": 15.48000000000002,
+            "vol": 584600,
+            "amount": 9067497
+          },
+          {
+            "ts_code": "002517.SZ",
+            "time": "2026-10-26 15:00:00",
+            "open": 15.550000000000002,
+            "close": 15.569999999999986,
+            "high": 15.589999999999977,
+            "low": 15.550000000000018,
+            "vol": 1040900,
+            "amount": 16208683
+          }
+        ]
+      },
+      "volume_check": {
+        "hist_date": "2026-10-23",
+        "dated_day": "20261023",
+        "raw_to_daily_hands_ratio": 1.0000005797502003,
+        "conversion": 1,
+        "day_vs_previous5": 1.5326563770388577
+      },
+      "prior_tests": {
+        "zone_low": {
+          "value": 15.2,
+          "first_touch": "2026-10-26 09:45:00",
+          "first_low_below": "2026-10-26 09:35:00",
+          "first_close_below": "2026-10-26 09:35:00",
+          "first_touch_after_1415": null
+        },
+        "zone_high": {
+          "value": 15.3,
+          "first_touch": "2026-10-26 11:10:00",
+          "first_low_below": "2026-10-26 09:35:00",
+          "first_close_below": "2026-10-26 09:35:00",
+          "first_touch_after_1415": null
+        },
+        "S": {
+          "value": 14.18,
+          "first_touch": null,
+          "first_low_below": null,
+          "first_close_below": null,
+          "first_touch_after_1415": null
+        },
+        "T": {
+          "value": 15.68,
+          "first_touch": "2026-10-26 13:10:00",
+          "first_low_below": "2026-10-26 09:35:00",
+          "first_close_below": "2026-10-26 09:35:00",
+          "first_touch_after_1415": null
+        }
+      }
+    },
+    "603919.SH": {
+      "day": {
+        "ts_code": "603919.SH",
+        "trade_date": "20261026",
+        "open": 16.32,
+        "high": 17.16,
+        "low": 16.32,
+        "close": 16.95,
+        "pre_close": 16.65,
+        "change": 0.3,
+        "pct_chg": 1.8018,
+        "vol": 150741.61,
+        "amount": 254343.086,
+        "name": "金徽酒"
+      },
+      "fund": {
+        "ts_code": "603919.SH",
+        "name": "金徽酒",
+        "price": 16.95,
+        "main_net_yuan": 1783200,
+        "large_net_yuan": -418500,
+        "extra_large_net_yuan": 2201700,
+        "main_net_pct": 0.7,
+        "turnover_yuan": 254343086,
+        "as_of": "2026-10-26",
+        "timestamp_precision": "trade_date",
+        "fetched_at": "2026-10-26T23:02:57+08:00",
+        "data_mode": "latest_close",
+        "stale": false,
+        "latest_session_verified": true,
+        "latest_completed_session_verified": true,
+        "intraday_confirmation_available": false,
+        "source": "Eastmoney daily via Tushare moneyflow_dc",
+        "unit": "CNY",
+        "definition": "supplier-classified large + extra-large net; not institutional accounts or CVD",
+        "warnings": [
+          "push2.eastmoney.com: ConnectionError",
+          "82.push2.eastmoney.com: ConnectionError",
+          "daily close only; cannot confirm current-session order flow"
+        ]
+      },
+      "minutes": {
+        "n": 48,
+        "end": "2026-10-26 15:00:00",
+        "volume_shares": 15074200,
+        "vwap": 16.87274190338459,
+        "pm_low": 16.90999999999971,
+        "pm_high": 17.120000000000214,
+        "marks": [
+          {
+            "ts_code": "603919.SH",
+            "time": "2026-10-26 09:35:00",
+            "open": 16.32,
+            "close": 16.800000000000004,
+            "high": 16.979999999999997,
+            "low": 16.32,
+            "vol": 3569400,
+            "amount": 59535310
+          },
+          {
+            "ts_code": "603919.SH",
+            "time": "2026-10-26 10:00:00",
+            "open": 16.609999999999992,
+            "close": 16.729999999999976,
+            "high": 16.80000000000005,
+            "low": 16.609999999999935,
+            "vol": 304600,
+            "amount": 5093073
+          },
+          {
+            "ts_code": "603919.SH",
+            "time": "2026-10-26 11:30:00",
+            "open": 17.00999999999996,
+            "close": 17.009999999999952,
+            "high": 17.06000000000019,
+            "low": 16.999999999999808,
+            "vol": 118100,
+            "amount": 2011725
+          },
+          {
+            "ts_code": "603919.SH",
+            "time": "2026-10-26 13:15:00",
+            "open": 17.099999999999962,
+            "close": 17.09999999999996,
+            "high": 17.120000000000214,
+            "low": 17.0799999999998,
+            "vol": 103800,
+            "amount": 1775810
+          },
+          {
+            "ts_code": "603919.SH",
+            "time": "2026-10-26 13:40:00",
+            "open": 17.01999999999996,
+            "close": 17.029999999999934,
+            "high": 17.050000000000228,
+            "low": 16.999999999999773,
+            "vol": 130500,
+            "amount": 2222508
+          },
+          {
+            "ts_code": "603919.SH",
+            "time": "2026-10-26 14:15:00",
+            "open": 16.949999999999967,
+            "close": 16.949999999999907,
+            "high": 16.980000000000253,
+            "low": 16.939999999999745,
+            "vol": 143700,
+            "amount": 2436512
+          },
+          {
+            "ts_code": "603919.SH",
+            "time": "2026-10-26 14:30:00",
+            "open": 16.949999999999974,
+            "close": 16.97999999999991,
+            "high": 17.000000000000266,
+            "low": 16.92999999999974,
+            "vol": 208100,
+            "amount": 3526862
+          },
+          {
+            "ts_code": "603919.SH",
+            "time": "2026-10-26 15:00:00",
+            "open": 16.939999999999976,
+            "close": 16.949999999999907,
+            "high": 16.95000000000029,
+            "low": 16.9199999999997,
+            "vol": 345200,
+            "amount": 5849313
+          }
+        ]
+      },
+      "volume_check": {
+        "hist_date": "2026-10-23",
+        "dated_day": "20261023",
+        "raw_to_daily_hands_ratio": 0.9999978222602781,
+        "conversion": 1,
+        "day_vs_previous5": 0.9796456962077964
+      },
+      "prior_tests": {
+        "zone_low": {
+          "value": 16.75,
+          "first_touch": "2026-10-26 09:35:00",
+          "first_low_below": "2026-10-26 09:35:00",
+          "first_close_below": "2026-10-26 09:55:00",
+          "first_touch_after_1415": null
+        },
+        "zone_high": {
+          "value": 16.85,
+          "first_touch": "2026-10-26 09:35:00",
+          "first_low_below": "2026-10-26 09:35:00",
+          "first_close_below": "2026-10-26 09:35:00",
+          "first_touch_after_1415": null
+        },
+        "S": {
+          "value": 15.61,
+          "first_touch": null,
+          "first_low_below": null,
+          "first_close_below": null,
+          "first_touch_after_1415": null
+        },
+        "T": {
+          "value": 17.16,
+          "first_touch": "2026-10-26 10:20:00",
+          "first_low_below": "2026-10-26 09:35:00",
+          "first_close_below": "2026-10-26 09:35:00",
+          "first_touch_after_1415": null
+        }
+      }
+    },
+    "300494.SZ": {
+      "day": {
+        "ts_code": "300494.SZ",
+        "trade_date": "20261026",
+        "open": 8.61,
+        "high": 10.28,
+        "low": 8.53,
+        "close": 9.88,
+        "pre_close": 8.62,
+        "change": 1.26,
+        "pct_chg": 14.6172,
+        "vol": 730167.6,
+        "amount": 697826.43474,
+        "name": "盛天网络"
+      },
+      "fund": {
+        "ts_code": "300494.SZ",
+        "name": "盛天网络",
+        "price": 9.88,
+        "main_net_yuan": 113912400,
+        "large_net_yuan": 68400400,
+        "extra_large_net_yuan": 45512000,
+        "main_net_pct": 16.32,
+        "turnover_yuan": 697826434.74,
+        "as_of": "2026-10-26",
+        "timestamp_precision": "trade_date",
+        "fetched_at": "2026-10-26T23:02:58+08:00",
+        "data_mode": "latest_close",
+        "stale": false,
+        "latest_session_verified": true,
+        "latest_completed_session_verified": true,
+        "intraday_confirmation_available": false,
+        "source": "Eastmoney daily via Tushare moneyflow_dc",
+        "unit": "CNY",
+        "definition": "supplier-classified large + extra-large net; not institutional accounts or CVD",
+        "warnings": [
+          "push2.eastmoney.com: ConnectionError",
+          "82.push2.eastmoney.com: ConnectionError",
+          "daily close only; cannot confirm current-session order flow"
+        ]
+      },
+      "minutes": {
+        "n": 48,
+        "end": "2026-10-26 15:00:00",
+        "volume_shares": 73016800,
+        "vwap": 9.557066794765042,
+        "pm_low": 9.66000000000003,
+        "pm_high": 10.27999999999994,
+        "marks": [
+          {
+            "ts_code": "300494.SZ",
+            "time": "2026-10-26 09:35:00",
+            "open": 8.61,
+            "close": 9.22,
+            "high": 9.33999999999999,
+            "low": 8.53,
+            "vol": 9223400,
+            "amount": 83712075
+          },
+          {
+            "ts_code": "300494.SZ",
+            "time": "2026-10-26 10:00:00",
+            "open": 9.140000000000004,
+            "close": 9.150000000000006,
+            "high": 9.19999999999998,
+            "low": 9.12000000000001,
+            "vol": 1048200,
+            "amount": 9606314
+          },
+          {
+            "ts_code": "300494.SZ",
+            "time": "2026-10-26 11:30:00",
+            "open": 9.750000000000009,
+            "close": 9.690000000000008,
+            "high": 9.749999999999954,
+            "low": 9.680000000000028,
+            "vol": 1279500,
+            "amount": 12428648
+          },
+          {
+            "ts_code": "300494.SZ",
+            "time": "2026-10-26 13:15:00",
+            "open": 10.06000000000001,
+            "close": 9.999999999999998,
+            "high": 10.27999999999994,
+            "low": 9.96000000000004,
+            "vol": 4171700,
+            "amount": 42191369.1
+          },
+          {
+            "ts_code": "300494.SZ",
+            "time": "2026-10-26 13:40:00",
+            "open": 10.150000000000013,
+            "close": 9.99000000000001,
+            "high": 10.189999999999934,
+            "low": 9.990000000000054,
+            "vol": 876300,
+            "amount": 8864471.00000001
+          },
+          {
+            "ts_code": "300494.SZ",
+            "time": "2026-10-26 14:15:00",
+            "open": 9.810000000000016,
+            "close": 9.840000000000014,
+            "high": 9.87999999999994,
+            "low": 9.810000000000056,
+            "vol": 401000,
+            "amount": 3945183.00000001
+          },
+          {
+            "ts_code": "300494.SZ",
+            "time": "2026-10-26 14:30:00",
+            "open": 9.880000000000011,
+            "close": 9.910000000000014,
+            "high": 9.919999999999936,
+            "low": 9.860000000000062,
+            "vol": 412600,
+            "amount": 4079118.0000000093
+          },
+          {
+            "ts_code": "300494.SZ",
+            "time": "2026-10-26 15:00:00",
+            "open": 9.870000000000012,
+            "close": 9.880000000000017,
+            "high": 9.879999999999937,
+            "low": 9.860000000000062,
+            "vol": 2097100,
+            "amount": 20706276.200000003
+          }
+        ]
+      },
+      "volume_check": {
+        "hist_date": "2026-10-23",
+        "dated_day": "20261023",
+        "raw_to_daily_hands_ratio": 1.0000020968624648,
+        "conversion": 1,
+        "day_vs_previous5": 4.110294995147587
+      },
+      "prior_tests": {
+        "zone_low": {
+          "value": 9.25,
+          "first_touch": "2026-10-26 09:35:00",
+          "first_low_below": "2026-10-26 09:35:00",
+          "first_close_below": "2026-10-26 09:35:00",
+          "first_touch_after_1415": null
+        },
+        "zone_high": {
+          "value": 9.33,
+          "first_touch": "2026-10-26 09:35:00",
+          "first_low_below": "2026-10-26 09:35:00",
+          "first_close_below": "2026-10-26 09:35:00",
+          "first_touch_after_1415": null
+        },
+        "S": {
+          "value": 7.67,
+          "first_touch": null,
+          "first_low_below": null,
+          "first_close_below": null,
+          "first_touch_after_1415": null
+        },
+        "T": {
+          "value": 10.28,
+          "first_touch": "2026-10-26 13:15:00",
+          "first_low_below": "2026-10-26 09:35:00",
+          "first_close_below": "2026-10-26 09:35:00",
+          "first_touch_after_1415": null
+        }
+      }
+    },
+    "002555.SZ": {
+      "day": {
+        "ts_code": "002555.SZ",
+        "trade_date": "20261026",
+        "open": 16.01,
+        "high": 16.6,
+        "low": 16.01,
+        "close": 16.59,
+        "pre_close": 16.15,
+        "change": 0.44,
+        "pct_chg": 2.7245,
+        "vol": 314847.52,
+        "amount": 516211.65922,
+        "name": "三七互娱"
+      },
+      "fund": {
+        "ts_code": "002555.SZ",
+        "price": 16.59,
+        "main_net_yuan": -9683700,
+        "large_net_yuan": -23169400,
+        "extra_large_net_yuan": 13485700,
+        "main_net_pct": -1.88,
+        "turnover_yuan": 516211659.21999997,
+        "as_of": "2026-10-26",
+        "data_mode": "latest_close",
+        "stale": false,
+        "source": "Eastmoney daily via Tushare moneyflow_dc, bounded low-concurrency retry",
+        "intraday_confirmation_available": false
+      },
+      "minutes": {
+        "n": 48,
+        "end": "2026-10-26 15:00:00",
+        "volume_shares": 31484800,
+        "vwap": 16.395583240801912,
+        "pm_low": 16.439999999999863,
+        "pm_high": 16.600000000000215,
+        "marks": [
+          {
+            "ts_code": "002555.SZ",
+            "time": "2026-10-26 09:35:00",
+            "open": 16.009999999999998,
+            "close": 16.11,
+            "high": 16.140000000000004,
+            "low": 16.009999999999998,
+            "vol": 1975100,
+            "amount": 31738885.54
+          },
+          {
+            "ts_code": "002555.SZ",
+            "time": "2026-10-26 10:00:00",
+            "open": 16.23,
+            "close": 16.249999999999986,
+            "high": 16.280000000000037,
+            "low": 16.219999999999956,
+            "vol": 1140000,
+            "amount": 18527318
+          },
+          {
+            "ts_code": "002555.SZ",
+            "time": "2026-10-26 11:30:00",
+            "open": 16.459999999999994,
+            "close": 16.45999999999999,
+            "high": 16.48000000000012,
+            "low": 16.439999999999863,
+            "vol": 944100,
+            "amount": 15542038
+          },
+          {
+            "ts_code": "002555.SZ",
+            "time": "2026-10-26 13:15:00",
+            "open": 16.579999999999984,
+            "close": 16.509999999999987,
+            "high": 16.580000000000137,
+            "low": 16.49999999999984,
+            "vol": 580400,
+            "amount": 9601413
+          },
+          {
+            "ts_code": "002555.SZ",
+            "time": "2026-10-26 13:40:00",
+            "open": 16.549999999999986,
+            "close": 16.529999999999973,
+            "high": 16.550000000000175,
+            "low": 16.499999999999808,
+            "vol": 275000,
+            "amount": 4546171
+          },
+          {
+            "ts_code": "002555.SZ",
+            "time": "2026-10-26 14:15:00",
+            "open": 16.52999999999999,
+            "close": 16.549999999999983,
+            "high": 16.550000000000193,
+            "low": 16.50999999999979,
+            "vol": 362800,
+            "amount": 6000152
+          },
+          {
+            "ts_code": "002555.SZ",
+            "time": "2026-10-26 14:30:00",
+            "open": 16.52999999999999,
+            "close": 16.539999999999985,
+            "high": 16.550000000000196,
+            "low": 16.519999999999776,
+            "vol": 389800,
+            "amount": 6447085
+          },
+          {
+            "ts_code": "002555.SZ",
+            "time": "2026-10-26 15:00:00",
+            "open": 16.599999999999987,
+            "close": 16.59,
+            "high": 16.600000000000215,
+            "low": 16.579999999999757,
+            "vol": 671800,
+            "amount": 11143809.999999993
+          }
+        ]
+      },
+      "volume_check": {
+        "hist_date": "2026-10-23",
+        "dated_day": "20261023",
+        "raw_to_daily_hands_ratio": 1.0000000943452687,
+        "conversion": 1,
+        "day_vs_previous5": 1.4651498666765943
+      },
+      "prior_tests": {}
+    },
+    "300442.SZ": {
+      "day": {
+        "ts_code": "300442.SZ",
+        "trade_date": "20261026",
+        "open": 57.52,
+        "high": 58.89,
+        "low": 57,
+        "close": 57.47,
+        "pre_close": 57.56,
+        "change": -0.09,
+        "pct_chg": -0.1564,
+        "vol": 167856.69,
+        "amount": 972574.8564,
+        "name": "润泽科技"
+      },
+      "fund": {
+        "ts_code": "300442.SZ",
+        "name": "润泽科技",
+        "price": 57.47,
+        "main_net_yuan": -2468700,
+        "large_net_yuan": 6391900.000000001,
+        "extra_large_net_yuan": -8860500,
+        "main_net_pct": -0.25,
+        "turnover_yuan": 972574856.4000001,
+        "as_of": "2026-10-26",
+        "timestamp_precision": "trade_date",
+        "fetched_at": "2026-10-26T23:02:58+08:00",
+        "data_mode": "latest_close",
+        "stale": false,
+        "latest_session_verified": true,
+        "latest_completed_session_verified": true,
+        "intraday_confirmation_available": false,
+        "source": "Eastmoney daily via Tushare moneyflow_dc",
+        "unit": "CNY",
+        "definition": "supplier-classified large + extra-large net; not institutional accounts or CVD",
+        "warnings": [
+          "push2.eastmoney.com: ConnectionError",
+          "82.push2.eastmoney.com: ConnectionError",
+          "daily close only; cannot confirm current-session order flow"
+        ]
+      },
+      "minutes": {
+        "n": 48,
+        "end": "2026-10-26 15:00:00",
+        "volume_shares": 16785700,
+        "vwap": 57.94067905419492,
+        "pm_low": 57.090000000000224,
+        "pm_high": 58.40999999999991,
+        "marks": [
+          {
+            "ts_code": "300442.SZ",
+            "time": "2026-10-26 09:35:00",
+            "open": 57.52,
+            "close": 57.81000000000001,
+            "high": 57.97999999999999,
+            "low": 57,
+            "vol": 1406000,
+            "amount": 81002791.34
+          },
+          {
+            "ts_code": "300442.SZ",
+            "time": "2026-10-26 10:00:00",
+            "open": 58.48999999999999,
+            "close": 58.43000000000004,
+            "high": 58.559999999999995,
+            "low": 58.39999999999995,
+            "vol": 458100,
+            "amount": 26787097
+          },
+          {
+            "ts_code": "300442.SZ",
+            "time": "2026-10-26 11:30:00",
+            "open": 58.26000000000002,
+            "close": 58.17000000000006,
+            "high": 58.289999999999935,
+            "low": 58.08000000000008,
+            "vol": 195800,
+            "amount": 11389345.999999996
+          },
+          {
+            "ts_code": "300442.SZ",
+            "time": "2026-10-26 13:15:00",
+            "open": 58.32000000000003,
+            "close": 58.300000000000026,
+            "high": 58.40999999999991,
+            "low": 58.1600000000001,
+            "vol": 199000,
+            "amount": 11601212.559999991
+          },
+          {
+            "ts_code": "300442.SZ",
+            "time": "2026-10-26 13:40:00",
+            "open": 58.14000000000004,
+            "close": 57.889999999999986,
+            "high": 58.17999999999989,
+            "low": 57.89000000000008,
+            "vol": 265800,
+            "amount": 15421786.99999999
+          },
+          {
+            "ts_code": "300442.SZ",
+            "time": "2026-10-26 14:15:00",
+            "open": 57.18000000000006,
+            "close": 57.350000000000016,
+            "high": 57.41999999999983,
+            "low": 57.1500000000002,
+            "vol": 256100,
+            "amount": 14674504.99999999
+          },
+          {
+            "ts_code": "300442.SZ",
+            "time": "2026-10-26 14:30:00",
+            "open": 57.100000000000065,
+            "close": 57.23000000000005,
+            "high": 57.39999999999983,
+            "low": 57.10000000000022,
+            "vol": 282100,
+            "amount": 16145166.199999992
+          },
+          {
+            "ts_code": "300442.SZ",
+            "time": "2026-10-26 15:00:00",
+            "open": 57.60000000000007,
+            "close": 57.47000000000002,
+            "high": 57.659999999999805,
+            "low": 57.380000000000216,
+            "vol": 465500,
+            "amount": 26778021.359999992
+          }
+        ]
+      },
+      "volume_check": {
+        "hist_date": "2026-10-23",
+        "dated_day": "20261023",
+        "raw_to_daily_hands_ratio": 0.9999983706494692,
+        "conversion": 1,
+        "day_vs_previous5": 0.8812253715593681
+      },
+      "prior_tests": {
+        "I": {
+          "value": 58,
+          "first_touch": "2026-10-26 09:40:00",
+          "first_low_below": "2026-10-26 09:35:00",
+          "first_close_below": "2026-10-26 09:35:00",
+          "first_touch_after_1415": null
+        },
+        "S": {
+          "value": 53.46,
+          "first_touch": null,
+          "first_low_below": null,
+          "first_close_below": null,
+          "first_touch_after_1415": null
+        },
+        "T": {
+          "value": 58,
+          "first_touch": "2026-10-26 09:40:00",
+          "first_low_below": "2026-10-26 09:35:00",
+          "first_close_below": "2026-10-26 09:35:00",
+          "first_touch_after_1415": null
+        }
+      }
+    },
+    "301015.SZ": {
+      "day": {
+        "ts_code": "301015.SZ",
+        "trade_date": "20261026",
+        "open": 22.51,
+        "high": 27.12,
+        "low": 22.31,
+        "close": 25,
+        "pre_close": 22.6,
+        "change": 2.4,
+        "pct_chg": 10.6195,
+        "vol": 218502.04,
+        "amount": 553079.3954,
+        "name": "百洋医药"
+      },
+      "fund": {
+        "ts_code": "301015.SZ",
+        "name": "百洋医药",
+        "price": 25,
+        "main_net_yuan": 22201400,
+        "large_net_yuan": -11550600,
+        "extra_large_net_yuan": 33751900,
+        "main_net_pct": 4.01,
+        "turnover_yuan": 553079395.4000001,
+        "as_of": "2026-10-26",
+        "timestamp_precision": "trade_date",
+        "fetched_at": "2026-10-26T23:02:59+08:00",
+        "data_mode": "latest_close",
+        "stale": false,
+        "latest_session_verified": true,
+        "latest_completed_session_verified": true,
+        "intraday_confirmation_available": false,
+        "source": "Eastmoney daily via Tushare moneyflow_dc",
+        "unit": "CNY",
+        "definition": "supplier-classified large + extra-large net; not institutional accounts or CVD",
+        "warnings": [
+          "push2.eastmoney.com: ConnectionError",
+          "82.push2.eastmoney.com: ConnectionError",
+          "daily close only; cannot confirm current-session order flow"
+        ]
+      },
+      "minutes": {
+        "n": 48,
+        "end": "2026-10-26 15:00:00",
+        "volume_shares": 21850200,
+        "vwap": 25.312326450101143,
+        "pm_low": 24.729999999999716,
+        "pm_high": 25.36000000000017,
+        "marks": [
+          {
+            "ts_code": "301015.SZ",
+            "time": "2026-10-26 09:35:00",
+            "open": 22.51,
+            "close": 23.18,
+            "high": 23.390000000000015,
+            "low": 22.31,
+            "vol": 1278300,
+            "amount": 29435220.560000002
+          },
+          {
+            "ts_code": "301015.SZ",
+            "time": "2026-10-26 10:00:00",
+            "open": 25.640000000000004,
+            "close": 25.40999999999996,
+            "high": 25.64000000000002,
+            "low": 25.189999999999973,
+            "vol": 1109800,
+            "amount": 28114186
+          },
+          {
+            "ts_code": "301015.SZ",
+            "time": "2026-10-26 11:30:00",
+            "open": 25.09000000000001,
+            "close": 25.349999999999977,
+            "high": 25.35000000000017,
+            "low": 25.07999999999983,
+            "vol": 77300,
+            "amount": 1947837
+          },
+          {
+            "ts_code": "301015.SZ",
+            "time": "2026-10-26 13:15:00",
+            "open": 25.110000000000007,
+            "close": 25.169999999999984,
+            "high": 25.210000000000186,
+            "low": 25.059999999999818,
+            "vol": 62600,
+            "amount": 1571705
+          },
+          {
+            "ts_code": "301015.SZ",
+            "time": "2026-10-26 13:40:00",
+            "open": 25.050000000000008,
+            "close": 25.00999999999994,
+            "high": 25.08000000000019,
+            "low": 24.999999999999773,
+            "vol": 99400,
+            "amount": 2487444
+          },
+          {
+            "ts_code": "301015.SZ",
+            "time": "2026-10-26 14:15:00",
+            "open": 24.89000000000001,
+            "close": 24.829999999999917,
+            "high": 24.9500000000002,
+            "low": 24.829999999999725,
+            "vol": 114700,
+            "amount": 2854531
+          },
+          {
+            "ts_code": "301015.SZ",
+            "time": "2026-10-26 14:30:00",
+            "open": 24.80000000000001,
+            "close": 24.989999999999903,
+            "high": 24.990000000000215,
+            "low": 24.799999999999702,
+            "vol": 104600,
+            "amount": 2603228
+          },
+          {
+            "ts_code": "301015.SZ",
+            "time": "2026-10-26 15:00:00",
+            "open": 25.060000000000013,
+            "close": 24.99999999999992,
+            "high": 25.060000000000283,
+            "low": 24.999999999999662,
+            "vol": 384800,
+            "amount": 9627265
+          }
+        ]
+      },
+      "volume_check": {
+        "hist_date": "2026-10-23",
+        "dated_day": "20261023",
+        "raw_to_daily_hands_ratio": 0.9999987064564638,
+        "conversion": 1,
+        "day_vs_previous5": 2.6969567256659017
+      }
+    },
+    "002050.SZ": {
+      "day": {
+        "ts_code": "002050.SZ",
+        "trade_date": "20261026",
+        "open": 35.04,
+        "high": 35.2,
+        "low": 34.27,
+        "close": 34.41,
+        "pre_close": 35.08,
+        "change": -0.67,
+        "pct_chg": -1.9099,
+        "vol": 680258.8,
+        "amount": 2353947.56884,
+        "name": "三花智控"
+      },
+      "fund": {
+        "ts_code": "002050.SZ",
+        "price": 34.41,
+        "main_net_yuan": -72447000,
+        "large_net_yuan": 8478800,
+        "extra_large_net_yuan": -80925800,
+        "main_net_pct": -3.08,
+        "turnover_yuan": 2353947568.8399997,
+        "as_of": "2026-10-26",
+        "data_mode": "latest_close",
+        "stale": false,
+        "source": "Eastmoney daily via Tushare moneyflow_dc, bounded low-concurrency retry",
+        "intraday_confirmation_available": false
+      },
+      "minutes": {
+        "n": 48,
+        "end": "2026-10-26 15:00:00",
+        "volume_shares": 68025900,
+        "vwap": 34.60369607517134,
+        "pm_low": 34.29000000000043,
+        "pm_high": 34.849999999999696,
+        "marks": [
+          {
+            "ts_code": "002050.SZ",
+            "time": "2026-10-26 09:35:00",
+            "open": 35.04,
+            "close": 35.080000000000034,
+            "high": 35.2,
+            "low": 34.760000000000005,
+            "vol": 7297000,
+            "amount": 255536447.65
+          },
+          {
+            "ts_code": "002050.SZ",
+            "time": "2026-10-26 10:00:00",
+            "open": 34.610000000000014,
+            "close": 34.84000000000003,
+            "high": 34.90000000000002,
+            "low": 34.600000000000065,
+            "vol": 2717700,
+            "amount": 94532270.77999997
+          },
+          {
+            "ts_code": "002050.SZ",
+            "time": "2026-10-26 11:30:00",
+            "open": 34.54000000000002,
+            "close": 34.56999999999999,
+            "high": 34.5899999999998,
+            "low": 34.48000000000029,
+            "vol": 637600,
+            "amount": 22028369.999999963
+          },
+          {
+            "ts_code": "002050.SZ",
+            "time": "2026-10-26 13:15:00",
+            "open": 34.570000000000014,
+            "close": 34.63000000000004,
+            "high": 34.62999999999977,
+            "low": 34.520000000000344,
+            "vol": 766700,
+            "amount": 26508208.999999963
+          },
+          {
+            "ts_code": "002050.SZ",
+            "time": "2026-10-26 13:40:00",
+            "open": 34.640000000000015,
+            "close": 34.59000000000003,
+            "high": 34.63999999999973,
+            "low": 34.49000000000037,
+            "vol": 866400,
+            "amount": 29943475.999999963
+          },
+          {
+            "ts_code": "002050.SZ",
+            "time": "2026-10-26 14:15:00",
+            "open": 34.34000000000001,
+            "close": 34.46999999999995,
+            "high": 34.46999999999966,
+            "low": 34.33000000000039,
+            "vol": 1063500,
+            "amount": 36600965.39999996
+          },
+          {
+            "ts_code": "002050.SZ",
+            "time": "2026-10-26 14:30:00",
+            "open": 34.35,
+            "close": 34.329999999999934,
+            "high": 34.45999999999966,
+            "low": 34.33000000000041,
+            "vol": 1065200,
+            "amount": 36624817.379999965
+          },
+          {
+            "ts_code": "002050.SZ",
+            "time": "2026-10-26 15:00:00",
+            "open": 34.37,
+            "close": 34.40999999999996,
+            "high": 34.54999999999965,
+            "low": 34.370000000000466,
+            "vol": 1515100,
+            "amount": 52194819.56999995
+          }
+        ]
+      },
+      "volume_check": {
+        "hist_date": "2026-10-23",
+        "dated_day": "20261023",
+        "raw_to_daily_hands_ratio": 0.9999999460179637,
+        "conversion": 1,
+        "day_vs_previous5": 1.1161199267447588
+      },
+      "prior_tests": {
+        "I": {
+          "value": 34.86,
+          "first_touch": "2026-10-26 09:35:00",
+          "first_low_below": "2026-10-26 09:35:00",
+          "first_close_below": "2026-10-26 09:40:00",
+          "first_touch_after_1415": null
+        },
+        "S": {
+          "value": 32.21,
+          "first_touch": null,
+          "first_low_below": null,
+          "first_close_below": null,
+          "first_touch_after_1415": null
+        },
+        "T": {
+          "value": 35.73,
+          "first_touch": null,
+          "first_low_below": "2026-10-26 09:35:00",
+          "first_close_below": "2026-10-26 09:35:00",
+          "first_touch_after_1415": null
+        }
+      }
+    },
+    "000636.SZ": {
+      "day": {
+        "ts_code": "000636.SZ",
+        "trade_date": "20261026",
+        "open": 39.68,
+        "high": 39.88,
+        "low": 37.18,
+        "close": 37.33,
+        "pre_close": 40.15,
+        "change": -2.82,
+        "pct_chg": -7.0237,
+        "vol": 737954.29,
+        "amount": 2810932.38959,
+        "name": "风华高科"
+      },
+      "fund": {
+        "ts_code": "000636.SZ",
+        "name": "风华高科",
+        "price": 37.33,
+        "main_net_yuan": -487890199.99999994,
+        "large_net_yuan": -338932500,
+        "extra_large_net_yuan": -148957700,
+        "main_net_pct": -17.36,
+        "turnover_yuan": 2810932389.5899997,
+        "as_of": "2026-10-26",
+        "timestamp_precision": "trade_date",
+        "fetched_at": "2026-10-26T23:02:59+08:00",
+        "data_mode": "latest_close",
+        "stale": false,
+        "latest_session_verified": true,
+        "latest_completed_session_verified": true,
+        "intraday_confirmation_available": false,
+        "source": "Eastmoney daily via Tushare moneyflow_dc",
+        "unit": "CNY",
+        "definition": "supplier-classified large + extra-large net; not institutional accounts or CVD",
+        "warnings": [
+          "push2.eastmoney.com: ConnectionError",
+          "82.push2.eastmoney.com: ConnectionError",
+          "daily close only; cannot confirm current-session order flow"
+        ]
+      },
+      "minutes": {
+        "n": 48,
+        "end": "2026-10-26 15:00:00",
+        "volume_shares": 73795400,
+        "vwap": 38.0908889929454,
+        "pm_low": 37.18000000000022,
+        "pm_high": 38.42999999999989,
+        "marks": [
+          {
+            "ts_code": "000636.SZ",
+            "time": "2026-10-26 09:35:00",
+            "open": 39.68,
+            "close": 39.469999999999985,
+            "high": 39.88,
+            "low": 39.15,
+            "vol": 7454300,
+            "amount": 294925362.74
+          },
+          {
+            "ts_code": "000636.SZ",
+            "time": "2026-10-26 10:00:00",
+            "open": 38.66999999999999,
+            "close": 38.269999999999975,
+            "high": 38.67999999999999,
+            "low": 38.09999999999996,
+            "vol": 2795200,
+            "amount": 107273391.03000008
+          },
+          {
+            "ts_code": "000636.SZ",
+            "time": "2026-10-26 11:30:00",
+            "open": 38.19999999999998,
+            "close": 38.069999999999986,
+            "high": 38.2199999999999,
+            "low": 38.04000000000013,
+            "vol": 608600,
+            "amount": 23194707.000000075
+          },
+          {
+            "ts_code": "000636.SZ",
+            "time": "2026-10-26 13:15:00",
+            "open": 38.24999999999997,
+            "close": 38.25999999999995,
+            "high": 38.339999999999904,
+            "low": 38.00000000000011,
+            "vol": 1373600,
+            "amount": 52416465.03000006
+          },
+          {
+            "ts_code": "000636.SZ",
+            "time": "2026-10-26 13:40:00",
+            "open": 37.71999999999996,
+            "close": 37.6999999999999,
+            "high": 37.77999999999988,
+            "low": 37.65000000000009,
+            "vol": 886000,
+            "amount": 33403509.600000054
+          },
+          {
+            "ts_code": "000636.SZ",
+            "time": "2026-10-26 14:15:00",
+            "open": 37.27999999999995,
+            "close": 37.3999999999999,
+            "high": 37.5099999999998,
+            "low": 37.2800000000002,
+            "vol": 1003500,
+            "amount": 37537351.05000004
+          },
+          {
+            "ts_code": "000636.SZ",
+            "time": "2026-10-26 14:30:00",
+            "open": 37.189999999999955,
+            "close": 37.25999999999993,
+            "high": 37.32999999999979,
+            "low": 37.18000000000022,
+            "vol": 979500,
+            "amount": 36490541.00000004
+          },
+          {
+            "ts_code": "000636.SZ",
+            "time": "2026-10-26 15:00:00",
+            "open": 37.29999999999994,
+            "close": 37.32999999999996,
+            "high": 37.37999999999979,
+            "low": 37.30000000000032,
+            "vol": 2421500,
+            "amount": 90407057.00000001
+          }
+        ]
+      },
+      "volume_check": {
+        "hist_date": "2026-10-23",
+        "dated_day": "20261023",
+        "raw_to_daily_hands_ratio": 0.9999994618352264,
+        "conversion": 1,
+        "day_vs_previous5": 1.0989380890218816
+      },
+      "prior_tests": {
+        "I": {
+          "value": 39.76,
+          "first_touch": "2026-10-26 09:35:00",
+          "first_low_below": "2026-10-26 09:35:00",
+          "first_close_below": "2026-10-26 09:35:00",
+          "first_touch_after_1415": null
+        },
+        "S": {
+          "value": 36.6,
+          "first_touch": null,
+          "first_low_below": null,
+          "first_close_below": null,
+          "first_touch_after_1415": null
+        },
+        "T": {
+          "value": 41.96,
+          "first_touch": null,
+          "first_low_below": "2026-10-26 09:35:00",
+          "first_close_below": "2026-10-26 09:35:00",
+          "first_touch_after_1415": null
+        }
+      }
+    },
+    "002281.SZ": {
+      "day": {
+        "ts_code": "002281.SZ",
+        "trade_date": "20261026",
+        "open": 128.52,
+        "high": 128.98,
+        "low": 120.82,
+        "close": 122.53,
+        "pre_close": 128.63,
+        "change": -6.1,
+        "pct_chg": -4.7423,
+        "vol": 232552.04,
+        "amount": 2874808.14155,
+        "name": "光迅科技"
+      },
+      "fund": {
+        "ts_code": "002281.SZ",
+        "name": "光迅科技",
+        "price": 122.53,
+        "main_net_yuan": -188936600,
+        "large_net_yuan": -111326500,
+        "extra_large_net_yuan": -77610000,
+        "main_net_pct": -6.57,
+        "turnover_yuan": 2874808141.5499997,
+        "as_of": "2026-10-26",
+        "timestamp_precision": "trade_date",
+        "fetched_at": "2026-10-26T23:03:00+08:00",
+        "data_mode": "latest_close",
+        "stale": false,
+        "latest_session_verified": true,
+        "latest_completed_session_verified": true,
+        "intraday_confirmation_available": false,
+        "source": "Eastmoney daily via Tushare moneyflow_dc",
+        "unit": "CNY",
+        "definition": "supplier-classified large + extra-large net; not institutional accounts or CVD",
+        "warnings": [
+          "push2.eastmoney.com: ConnectionError",
+          "82.push2.eastmoney.com: ConnectionError",
+          "daily close only; cannot confirm current-session order flow"
+        ]
+      },
+      "minutes": {
+        "n": 48,
+        "end": "2026-10-26 15:00:00",
+        "volume_shares": 23255200,
+        "vwap": 123.6200136550105,
+        "pm_low": 121.42999999999924,
+        "pm_high": 125.61000000000018,
+        "marks": [
+          {
+            "ts_code": "002281.SZ",
+            "time": "2026-10-26 09:35:00",
+            "open": 128.51999999999998,
+            "close": 127.18999999999996,
+            "high": 128.98000000000002,
+            "low": 126.87999999999997,
+            "vol": 2274200,
+            "amount": 291043919.77
+          },
+          {
+            "ts_code": "002281.SZ",
+            "time": "2026-10-26 10:00:00",
+            "open": 123.74,
+            "close": 123.27,
+            "high": 123.8400000000001,
+            "low": 122.99999999999989,
+            "vol": 590000,
+            "amount": 72794089
+          },
+          {
+            "ts_code": "002281.SZ",
+            "time": "2026-10-26 11:30:00",
+            "open": 124.08999999999996,
+            "close": 123.5,
+            "high": 124.09000000000012,
+            "low": 123.25999999999968,
+            "vol": 223500,
+            "amount": 27610679
+          },
+          {
+            "ts_code": "002281.SZ",
+            "time": "2026-10-26 13:15:00",
+            "open": 124.80999999999992,
+            "close": 125.16000000000004,
+            "high": 125.61000000000018,
+            "low": 124.05999999999962,
+            "vol": 379100,
+            "amount": 47340176.59
+          },
+          {
+            "ts_code": "002281.SZ",
+            "time": "2026-10-26 13:40:00",
+            "open": 123.32999999999996,
+            "close": 123.09999999999994,
+            "high": 123.45000000000026,
+            "low": 123.04999999999956,
+            "vol": 237800,
+            "amount": 29294199
+          },
+          {
+            "ts_code": "002281.SZ",
+            "time": "2026-10-26 14:15:00",
+            "open": 122.12999999999997,
+            "close": 122.42999999999984,
+            "high": 122.95000000000032,
+            "low": 122.12999999999938,
+            "vol": 300500,
+            "amount": 36819841
+          },
+          {
+            "ts_code": "002281.SZ",
+            "time": "2026-10-26 14:30:00",
+            "open": 121.44999999999996,
+            "close": 121.69999999999982,
+            "high": 122.04000000000038,
+            "low": 121.42999999999924,
+            "vol": 423000,
+            "amount": 51510764
+          },
+          {
+            "ts_code": "002281.SZ",
+            "time": "2026-10-26 15:00:00",
+            "open": 122.4199999999999,
+            "close": 122.52999999999976,
+            "high": 122.70000000000036,
+            "low": 122.41999999999908,
+            "vol": 573500,
+            "amount": 70293872.58
+          }
+        ]
+      },
+      "volume_check": {
+        "hist_date": "2026-10-23",
+        "dated_day": "20261023",
+        "raw_to_daily_hands_ratio": 1.0000005886082608,
+        "conversion": 1,
+        "day_vs_previous5": 0.8966974984460723
+      },
+      "prior_tests": {
+        "I": {
+          "value": 127.8,
+          "first_touch": "2026-10-26 09:35:00",
+          "first_low_below": "2026-10-26 09:35:00",
+          "first_close_below": "2026-10-26 09:35:00",
+          "first_touch_after_1415": null
+        },
+        "S": {
+          "value": 116.78,
+          "first_touch": null,
+          "first_low_below": null,
+          "first_close_below": null,
+          "first_touch_after_1415": null
+        },
+        "T": {
+          "value": 129.5,
+          "first_touch": null,
+          "first_low_below": "2026-10-26 09:35:00",
+          "first_close_below": "2026-10-26 09:35:00",
+          "first_touch_after_1415": null
+        }
+      }
+    },
+    "688353.SH": {
+      "day": {
+        "ts_code": "688353.SH",
+        "trade_date": "20261026",
+        "open": 77,
+        "high": 78,
+        "low": 70,
+        "close": 73.1,
+        "pre_close": 75.6,
+        "change": -2.5,
+        "pct_chg": -3.3069,
+        "vol": 55643.19,
+        "amount": 404529.436,
+        "name": "华盛锂电"
+      },
+      "fund": {
+        "ts_code": "688353.SH",
+        "name": "华盛锂电",
+        "price": 73.1,
+        "main_net_yuan": -7963700,
+        "large_net_yuan": 5098800,
+        "extra_large_net_yuan": -13062600,
+        "main_net_pct": -1.97,
+        "turnover_yuan": 404529436,
+        "as_of": "2026-10-26",
+        "timestamp_precision": "trade_date",
+        "fetched_at": "2026-10-26T23:03:00+08:00",
+        "data_mode": "latest_close",
+        "stale": false,
+        "latest_session_verified": true,
+        "latest_completed_session_verified": true,
+        "intraday_confirmation_available": false,
+        "source": "Eastmoney daily via Tushare moneyflow_dc",
+        "unit": "CNY",
+        "definition": "supplier-classified large + extra-large net; not institutional accounts or CVD",
+        "warnings": [
+          "push2.eastmoney.com: ConnectionError",
+          "82.push2.eastmoney.com: ConnectionError",
+          "daily close only; cannot confirm current-session order flow"
+        ]
+      },
+      "minutes": {
+        "n": 48,
+        "end": "2026-10-26 15:00:00",
+        "volume_shares": 5564300,
+        "vwap": 72.70086731484643,
+        "pm_low": 72.52999999999967,
+        "pm_high": 74.15000000000025,
+        "marks": [
+          {
+            "ts_code": "688353.SH",
+            "time": "2026-10-26 09:35:00",
+            "open": 77,
+            "close": 71.05999999999996,
+            "high": 78,
+            "low": 70.05999999999999,
+            "vol": 1607100,
+            "amount": 119578557
+          },
+          {
+            "ts_code": "688353.SH",
+            "time": "2026-10-26 10:00:00",
+            "open": 70.79000000000002,
+            "close": 71.29999999999991,
+            "high": 71.30000000000013,
+            "low": 70.78999999999996,
+            "vol": 116600,
+            "amount": 8281865
+          },
+          {
+            "ts_code": "688353.SH",
+            "time": "2026-10-26 11:30:00",
+            "open": 73.66000000000005,
+            "close": 73.54999999999986,
+            "high": 73.66000000000017,
+            "low": 73.2399999999999,
+            "vol": 36400,
+            "amount": 2677215
+          },
+          {
+            "ts_code": "688353.SH",
+            "time": "2026-10-26 13:15:00",
+            "open": 73.66000000000008,
+            "close": 73.79999999999978,
+            "high": 74.00000000000021,
+            "low": 73.2999999999999,
+            "vol": 97900,
+            "amount": 7212320
+          },
+          {
+            "ts_code": "688353.SH",
+            "time": "2026-10-26 13:40:00",
+            "open": 73.80000000000008,
+            "close": 73.74999999999974,
+            "high": 73.80000000000028,
+            "low": 73.62999999999981,
+            "vol": 84600,
+            "amount": 6241845
+          },
+          {
+            "ts_code": "688353.SH",
+            "time": "2026-10-26 14:15:00",
+            "open": 72.56000000000009,
+            "close": 72.74999999999964,
+            "high": 72.99000000000034,
+            "low": 72.55999999999968,
+            "vol": 24300,
+            "amount": 1765786
+          },
+          {
+            "ts_code": "688353.SH",
+            "time": "2026-10-26 14:30:00",
+            "open": 73.3400000000001,
+            "close": 73.04999999999964,
+            "high": 73.52000000000038,
+            "low": 72.69999999999965,
+            "vol": 26400,
+            "amount": 1930353
+          },
+          {
+            "ts_code": "688353.SH",
+            "time": "2026-10-26 15:00:00",
+            "open": 73.44000000000013,
+            "close": 73.0999999999996,
+            "high": 73.44000000000038,
+            "low": 72.99999999999956,
+            "vol": 58000,
+            "amount": 4245709
+          }
+        ]
+      },
+      "volume_check": {
+        "hist_date": "2026-10-23",
+        "dated_day": "20261023",
+        "raw_to_daily_hands_ratio": 100,
+        "conversion": 100,
+        "day_vs_previous5": 1.4507549594255131
+      },
+      "prior_tests": {
+        "I": {
+          "value": 73.78,
+          "first_touch": "2026-10-26 09:35:00",
+          "first_low_below": "2026-10-26 09:35:00",
+          "first_close_below": "2026-10-26 09:35:00",
+          "first_touch_after_1415": null
+        },
+        "S": {
+          "value": 65,
+          "first_touch": null,
+          "first_low_below": null,
+          "first_close_below": null,
+          "first_touch_after_1415": null
+        },
+        "T": {
+          "value": 76.5,
+          "first_touch": "2026-10-26 09:35:00",
+          "first_low_below": "2026-10-26 09:35:00",
+          "first_close_below": "2026-10-26 09:35:00",
+          "first_touch_after_1415": null
+        }
+      }
+    },
+    "000753.SZ": {
+      "day": {
+        "ts_code": "000753.SZ",
+        "trade_date": "20261026",
+        "open": 4.7,
+        "high": 4.73,
+        "low": 4.55,
+        "close": 4.61,
+        "pre_close": 4.82,
+        "change": -0.21,
+        "pct_chg": -4.3568,
+        "vol": 353962.58,
+        "amount": 163486.12186,
+        "name": "漳州发展"
+      },
+      "fund": {
+        "ts_code": "000753.SZ",
+        "name": "漳州发展",
+        "price": 4.61,
+        "main_net_yuan": -7698700,
+        "large_net_yuan": -5439600,
+        "extra_large_net_yuan": -2259000,
+        "main_net_pct": -4.71,
+        "turnover_yuan": 163486121.86,
+        "as_of": "2026-10-26",
+        "timestamp_precision": "trade_date",
+        "fetched_at": "2026-10-26T23:03:01+08:00",
+        "data_mode": "latest_close",
+        "stale": false,
+        "latest_session_verified": true,
+        "latest_completed_session_verified": true,
+        "intraday_confirmation_available": false,
+        "source": "Eastmoney daily via Tushare moneyflow_dc",
+        "unit": "CNY",
+        "definition": "supplier-classified large + extra-large net; not institutional accounts or CVD",
+        "warnings": [
+          "push2.eastmoney.com: ConnectionError",
+          "82.push2.eastmoney.com: ConnectionError",
+          "daily close only; cannot confirm current-session order flow"
+        ]
+      },
+      "minutes": {
+        "n": 48,
+        "end": "2026-10-26 15:00:00",
+        "volume_shares": 35396300,
+        "vwap": 4.618734779058829,
+        "pm_low": 4.610000000000006,
+        "pm_high": 4.709999999999997,
+        "marks": [
+          {
+            "ts_code": "000753.SZ",
+            "time": "2026-10-26 09:35:00",
+            "open": 4.7,
+            "close": 4.6400000000000015,
+            "high": 4.7299999999999995,
+            "low": 4.630000000000002,
+            "vol": 4851400,
+            "amount": 22695237.35
+          },
+          {
+            "ts_code": "000753.SZ",
+            "time": "2026-10-26 10:00:00",
+            "open": 4.580000000000003,
+            "close": 4.560000000000003,
+            "high": 4.59,
+            "low": 4.550000000000005,
+            "vol": 1542800,
+            "amount": 7050908
+          },
+          {
+            "ts_code": "000753.SZ",
+            "time": "2026-10-26 11:30:00",
+            "open": 4.640000000000002,
+            "close": 4.630000000000002,
+            "high": 4.639999999999999,
+            "low": 4.6200000000000045,
+            "vol": 273300,
+            "amount": 1265426
+          },
+          {
+            "ts_code": "000753.SZ",
+            "time": "2026-10-26 13:15:00",
+            "open": 4.690000000000002,
+            "close": 4.69,
+            "high": 4.709999999999997,
+            "low": 4.680000000000004,
+            "vol": 423800,
+            "amount": 1988600
+          },
+          {
+            "ts_code": "000753.SZ",
+            "time": "2026-10-26 13:40:00",
+            "open": 4.660000000000003,
+            "close": 4.660000000000001,
+            "high": 4.669999999999998,
+            "low": 4.650000000000005,
+            "vol": 233800,
+            "amount": 1089643
+          },
+          {
+            "ts_code": "000753.SZ",
+            "time": "2026-10-26 14:15:00",
+            "open": 4.6300000000000034,
+            "close": 4.6400000000000015,
+            "high": 4.639999999999999,
+            "low": 4.620000000000005,
+            "vol": 223100,
+            "amount": 1033328
+          },
+          {
+            "ts_code": "000753.SZ",
+            "time": "2026-10-26 14:30:00",
+            "open": 4.610000000000004,
+            "close": 4.620000000000002,
+            "high": 4.619999999999999,
+            "low": 4.610000000000006,
+            "vol": 515100,
+            "amount": 2376864
+          },
+          {
+            "ts_code": "000753.SZ",
+            "time": "2026-10-26 15:00:00",
+            "open": 4.620000000000004,
+            "close": 4.610000000000002,
+            "high": 4.619999999999999,
+            "low": 4.610000000000006,
+            "vol": 741000,
+            "amount": 3417960
+          }
+        ]
+      },
+      "volume_check": {
+        "hist_date": "2026-10-23",
+        "dated_day": "20261023",
+        "raw_to_daily_hands_ratio": 1.0000006122452727,
+        "conversion": 1,
+        "day_vs_previous5": 0.9626259840763742
+      },
+      "prior_tests": {
+        "I": {
+          "value": 5.04,
+          "first_touch": null,
+          "first_low_below": "2026-10-26 09:35:00",
+          "first_close_below": "2026-10-26 09:35:00",
+          "first_touch_after_1415": null
+        },
+        "S": {
+          "value": 4.83,
+          "first_touch": null,
+          "first_low_below": "2026-10-26 09:35:00",
+          "first_close_below": "2026-10-26 09:35:00",
+          "first_touch_after_1415": null
+        }
+      }
+    },
+    "002178.SZ": {
+      "day": {
+        "ts_code": "002178.SZ",
+        "trade_date": "20261026",
+        "open": 4.82,
+        "high": 5.34,
+        "low": 4.78,
+        "close": 5.34,
+        "pre_close": 4.85,
+        "change": 0.49,
+        "pct_chg": 10.1031,
+        "vol": 381725.82,
+        "amount": 200661.84288,
+        "name": "延华智能"
+      },
+      "fund": {
+        "ts_code": "002178.SZ",
+        "name": "延华智能",
+        "price": 5.34,
+        "main_net_yuan": 114726600,
+        "large_net_yuan": -12159900,
+        "extra_large_net_yuan": 126886500,
+        "main_net_pct": 57.17,
+        "turnover_yuan": 200661842.88000003,
+        "as_of": "2026-10-26",
+        "timestamp_precision": "trade_date",
+        "fetched_at": "2026-10-26T23:03:02+08:00",
+        "data_mode": "latest_close",
+        "stale": false,
+        "latest_session_verified": true,
+        "latest_completed_session_verified": true,
+        "intraday_confirmation_available": false,
+        "source": "Eastmoney daily via Tushare moneyflow_dc",
+        "unit": "CNY",
+        "definition": "supplier-classified large + extra-large net; not institutional accounts or CVD",
+        "warnings": [
+          "push2.eastmoney.com: ConnectionError",
+          "82.push2.eastmoney.com: ConnectionError",
+          "daily close only; cannot confirm current-session order flow"
+        ]
+      },
+      "minutes": {
+        "n": 48,
+        "end": "2026-10-26 15:00:00",
+        "volume_shares": 38172600,
+        "vwap": 5.256698335455263,
+        "pm_low": 5.340000000000002,
+        "pm_high": 5.339999999999996,
+        "marks": [
+          {
+            "ts_code": "002178.SZ",
+            "time": "2026-10-26 09:35:00",
+            "open": 4.819999999999999,
+            "close": 5.339999999999997,
+            "high": 5.339999999999996,
+            "low": 4.780000000000001,
+            "vol": 9964500,
+            "amount": 50030685
+          },
+          {
+            "ts_code": "002178.SZ",
+            "time": "2026-10-26 10:00:00",
+            "open": 5.339999999999999,
+            "close": 5.339999999999997,
+            "high": 5.339999999999996,
+            "low": 5.340000000000002,
+            "vol": 702100,
+            "amount": 3749213.9999999907
+          },
+          {
+            "ts_code": "002178.SZ",
+            "time": "2026-10-26 11:30:00",
+            "open": 5.339999999999999,
+            "close": 5.339999999999997,
+            "high": 5.339999999999996,
+            "low": 5.340000000000002,
+            "vol": 166800,
+            "amount": 890711.9999999907
+          },
+          {
+            "ts_code": "002178.SZ",
+            "time": "2026-10-26 13:15:00",
+            "open": 5.339999999999999,
+            "close": 5.339999999999997,
+            "high": 5.339999999999996,
+            "low": 5.340000000000002,
+            "vol": 155300,
+            "amount": 829301.9999999907
+          },
+          {
+            "ts_code": "002178.SZ",
+            "time": "2026-10-26 13:40:00",
+            "open": 5.339999999999999,
+            "close": 5.339999999999997,
+            "high": 5.339999999999996,
+            "low": 5.340000000000002,
+            "vol": 30300,
+            "amount": 161801.9999999907
+          },
+          {
+            "ts_code": "002178.SZ",
+            "time": "2026-10-26 14:15:00",
+            "open": 5.339999999999999,
+            "close": 5.339999999999997,
+            "high": 5.339999999999996,
+            "low": 5.340000000000002,
+            "vol": 68000,
+            "amount": 363119.9999999907
+          },
+          {
+            "ts_code": "002178.SZ",
+            "time": "2026-10-26 14:30:00",
+            "open": 5.339999999999999,
+            "close": 5.339999999999997,
+            "high": 5.339999999999996,
+            "low": 5.340000000000002,
+            "vol": 62900,
+            "amount": 335885.9999999907
+          },
+          {
+            "ts_code": "002178.SZ",
+            "time": "2026-10-26 15:00:00",
+            "open": 5.339999999999999,
+            "close": 5.339999999999997,
+            "high": 5.339999999999996,
+            "low": 5.340000000000002,
+            "vol": 208800,
+            "amount": 1114991.9999999925
+          }
+        ]
+      },
+      "volume_check": {
+        "hist_date": "2026-10-23",
+        "dated_day": "20261023",
+        "raw_to_daily_hands_ratio": 0.9999999789539706,
+        "conversion": 1,
+        "day_vs_previous5": 0.8280045290974992
+      },
+      "prior_tests": {
+        "I": {
+          "value": 4.87,
+          "first_touch": "2026-10-26 09:35:00",
+          "first_low_below": "2026-10-26 09:35:00",
+          "first_close_below": null,
+          "first_touch_after_1415": null
+        }
+      }
+    },
+    "003021.SZ": {
+      "day": {
+        "ts_code": "003021.SZ",
+        "trade_date": "20261026",
+        "open": 93,
+        "high": 98.01,
+        "low": 91.12,
+        "close": 96.26,
+        "pre_close": 91.73,
+        "change": 4.53,
+        "pct_chg": 4.9384,
+        "vol": 269865.25,
+        "amount": 2540133.63664,
+        "name": "兆威机电"
+      },
+      "fund": {
+        "ts_code": "003021.SZ",
+        "price": 96.26,
+        "main_net_yuan": -112276100,
+        "large_net_yuan": -35452600,
+        "extra_large_net_yuan": -76823500,
+        "main_net_pct": -4.42,
+        "turnover_yuan": 2540133636.6400003,
+        "as_of": "2026-10-26",
+        "data_mode": "latest_close",
+        "stale": false,
+        "source": "Eastmoney daily via Tushare moneyflow_dc, bounded low-concurrency retry",
+        "intraday_confirmation_available": false
+      },
+      "minutes": {
+        "n": 48,
+        "end": "2026-10-26 15:00:00",
+        "volume_shares": 26986500,
+        "vwap": 94.12608662257061,
+        "pm_low": 93.27999999999965,
+        "pm_high": 98.01000000000056,
+        "marks": [
+          {
+            "ts_code": "003021.SZ",
+            "time": "2026-10-26 09:35:00",
+            "open": 93,
+            "close": 91.75000000000009,
+            "high": 94.5,
+            "low": 91.12000000000003,
+            "vol": 6107200,
+            "amount": 567065472.7
+          },
+          {
+            "ts_code": "003021.SZ",
+            "time": "2026-10-26 10:00:00",
+            "open": 92.97999999999998,
+            "close": 94.9000000000002,
+            "high": 94.90000000000008,
+            "low": 92.82999999999996,
+            "vol": 1594700,
+            "amount": 150062174.10000005
+          },
+          {
+            "ts_code": "003021.SZ",
+            "time": "2026-10-26 11:30:00",
+            "open": 93.92,
+            "close": 94.2000000000001,
+            "high": 94.66000000000044,
+            "low": 93.74999999999974,
+            "vol": 212900,
+            "amount": 20086584.85000004
+          },
+          {
+            "ts_code": "003021.SZ",
+            "time": "2026-10-26 13:15:00",
+            "open": 93.70000000000002,
+            "close": 94.10000000000016,
+            "high": 94.1000000000005,
+            "low": 93.68999999999969,
+            "vol": 164800,
+            "amount": 15468704.000000037
+          },
+          {
+            "ts_code": "003021.SZ",
+            "time": "2026-10-26 13:40:00",
+            "open": 95.54000000000002,
+            "close": 95.30000000000022,
+            "high": 95.54000000000056,
+            "low": 94.59999999999962,
+            "vol": 249500,
+            "amount": 23739852.000000037
+          },
+          {
+            "ts_code": "003021.SZ",
+            "time": "2026-10-26 14:15:00",
+            "open": 95.41000000000004,
+            "close": 95.8000000000002,
+            "high": 96.40000000000066,
+            "low": 95.40999999999958,
+            "vol": 121500,
+            "amount": 11646975.000000037
+          },
+          {
+            "ts_code": "003021.SZ",
+            "time": "2026-10-26 14:30:00",
+            "open": 96.97000000000006,
+            "close": 96.5000000000002,
+            "high": 96.97000000000068,
+            "low": 96.4799999999995,
+            "vol": 130500,
+            "amount": 12618364.00000004
+          },
+          {
+            "ts_code": "003021.SZ",
+            "time": "2026-10-26 15:00:00",
+            "open": 96.35,
+            "close": 96.26000000000008,
+            "high": 96.39000000000074,
+            "low": 96.20999999999938,
+            "vol": 398500,
+            "amount": 38372107.00000003
+          }
+        ]
+      },
+      "volume_check": {
+        "hist_date": "2026-10-23",
+        "dated_day": "20261023",
+        "raw_to_daily_hands_ratio": 0.9999990450443051,
+        "conversion": 1,
+        "day_vs_previous5": 2.2791633658600032
+      },
+      "prior_tests": {}
+    },
+    "603093.SH": {
+      "day": {
+        "ts_code": "603093.SH",
+        "trade_date": "20261026",
+        "open": 13.01,
+        "high": 13.3,
+        "low": 12.92,
+        "close": 12.94,
+        "pre_close": 13.14,
+        "change": -0.2,
+        "pct_chg": -1.5221,
+        "vol": 138429.85,
+        "amount": 180956.946,
+        "name": "南华期货"
+      },
+      "fund": {
+        "ts_code": "603093.SH",
+        "price": 12.94,
+        "main_net_yuan": -5034300,
+        "large_net_yuan": 439799.99999999994,
+        "extra_large_net_yuan": -5474100,
+        "main_net_pct": -2.78,
+        "turnover_yuan": 180956946,
+        "as_of": "2026-10-26",
+        "data_mode": "latest_close",
+        "stale": false,
+        "source": "Eastmoney daily via Tushare moneyflow_dc, bounded low-concurrency retry",
+        "intraday_confirmation_available": false
+      },
+      "minutes": {
+        "n": 48,
+        "end": "2026-10-26 15:00:00",
+        "volume_shares": 13843000,
+        "vwap": 13.072090298345735,
+        "pm_low": 12.920000000000014,
+        "pm_high": 13.239999999999998,
+        "marks": [
+          {
+            "ts_code": "603093.SH",
+            "time": "2026-10-26 09:35:00",
+            "open": 13.01,
+            "close": 13.129999999999995,
+            "high": 13.21,
+            "low": 12.940000000000005,
+            "vol": 1884000,
+            "amount": 24582918
+          },
+          {
+            "ts_code": "603093.SH",
+            "time": "2026-10-26 10:00:00",
+            "open": 13.090000000000002,
+            "close": 13.079999999999998,
+            "high": 13.12,
+            "low": 13.070000000000006,
+            "vol": 232300,
+            "amount": 3042014
+          },
+          {
+            "ts_code": "603093.SH",
+            "time": "2026-10-26 11:30:00",
+            "open": 13.05,
+            "close": 13.05,
+            "high": 13.06,
+            "low": 13.030000000000006,
+            "vol": 114400,
+            "amount": 1492091
+          },
+          {
+            "ts_code": "603093.SH",
+            "time": "2026-10-26 13:15:00",
+            "open": 13.09,
+            "close": 13.169999999999998,
+            "high": 13.179999999999998,
+            "low": 13.050000000000006,
+            "vol": 300000,
+            "amount": 3936514
+          },
+          {
+            "ts_code": "603093.SH",
+            "time": "2026-10-26 13:40:00",
+            "open": 13.170000000000002,
+            "close": 13.1,
+            "high": 13.17,
+            "low": 13.090000000000009,
+            "vol": 255700,
+            "amount": 3355555
+          },
+          {
+            "ts_code": "603093.SH",
+            "time": "2026-10-26 14:15:00",
+            "open": 13.000000000000009,
+            "close": 12.990000000000006,
+            "high": 13.030000000000005,
+            "low": 12.990000000000013,
+            "vol": 189800,
+            "amount": 2469431
+          },
+          {
+            "ts_code": "603093.SH",
+            "time": "2026-10-26 14:30:00",
+            "open": 12.950000000000008,
+            "close": 12.940000000000008,
+            "high": 12.980000000000006,
+            "low": 12.940000000000014,
+            "vol": 251900,
+            "amount": 3263684
+          },
+          {
+            "ts_code": "603093.SH",
+            "time": "2026-10-26 15:00:00",
+            "open": 12.940000000000008,
+            "close": 12.940000000000008,
+            "high": 12.950000000000006,
+            "low": 12.930000000000014,
+            "vol": 245700,
+            "amount": 3179824
+          }
+        ]
+      },
+      "volume_check": {
+        "hist_date": "2026-10-23",
+        "dated_day": "20261023",
+        "raw_to_daily_hands_ratio": 1.0000021934026835,
+        "conversion": 1,
+        "day_vs_previous5": 0.8588067022109505
+      },
+      "prior_tests": {}
+    },
+    "001309.SZ": {
+      "day": {
+        "ts_code": "001309.SZ",
+        "trade_date": "20261026",
+        "open": 248.49,
+        "high": 260.78,
+        "low": 239.28,
+        "close": 242.52,
+        "pre_close": 251,
+        "change": -8.48,
+        "pct_chg": -3.3785,
+        "vol": 280117.32,
+        "amount": 7038712.77361,
+        "name": "德明利"
+      },
+      "fund": {
+        "ts_code": "001309.SZ",
+        "name": "德明利",
+        "price": 242.52,
+        "main_net_yuan": -308796200,
+        "large_net_yuan": -165084800,
+        "extra_large_net_yuan": -143711400,
+        "main_net_pct": -4.39,
+        "turnover_yuan": 7038712773.61,
+        "as_of": "2026-10-26",
+        "timestamp_precision": "trade_date",
+        "fetched_at": "2026-10-26T23:03:03+08:00",
+        "data_mode": "latest_close",
+        "stale": false,
+        "latest_session_verified": true,
+        "latest_completed_session_verified": true,
+        "intraday_confirmation_available": false,
+        "source": "Eastmoney daily via Tushare moneyflow_dc",
+        "unit": "CNY",
+        "definition": "supplier-classified large + extra-large net; not institutional accounts or CVD",
+        "warnings": [
+          "push2.eastmoney.com: ConnectionError",
+          "82.push2.eastmoney.com: ConnectionError",
+          "daily close only; cannot confirm current-session order flow"
+        ]
+      },
+      "minutes": {
+        "n": 48,
+        "end": "2026-10-26 15:00:00",
+        "volume_shares": 28011700,
+        "vwap": 251.27760091711744,
+        "pm_low": 240.01000000000133,
+        "pm_high": 257.99999999999824,
+        "marks": [
+          {
+            "ts_code": "001309.SZ",
+            "time": "2026-10-26 09:35:00",
+            "open": 248.49,
+            "close": 244.91000000000017,
+            "high": 248.49,
+            "low": 239.28,
+            "vol": 3673800,
+            "amount": 895295535.5100001
+          },
+          {
+            "ts_code": "001309.SZ",
+            "time": "2026-10-26 10:00:00",
+            "open": 258.42,
+            "close": 258.0000000000001,
+            "high": 260.7799999999999,
+            "low": 256.8700000000002,
+            "vol": 1875400,
+            "amount": 485432953.66000044
+          },
+          {
+            "ts_code": "001309.SZ",
+            "time": "2026-10-26 11:30:00",
+            "open": 255.11000000000004,
+            "close": 257.44000000000017,
+            "high": 257.5199999999982,
+            "low": 255.11000000000095,
+            "vol": 141700,
+            "amount": 36268652.13000038
+          },
+          {
+            "ts_code": "001309.SZ",
+            "time": "2026-10-26 13:15:00",
+            "open": 256.5000000000001,
+            "close": 254.95,
+            "high": 256.49999999999807,
+            "low": 254.9500000000013,
+            "vol": 294700,
+            "amount": 75365500.04000036
+          },
+          {
+            "ts_code": "001309.SZ",
+            "time": "2026-10-26 13:40:00",
+            "open": 248.2000000000001,
+            "close": 249.4999999999997,
+            "high": 251.5999999999981,
+            "low": 248.20000000000107,
+            "vol": 318900,
+            "amount": 79886921.54000045
+          },
+          {
+            "ts_code": "001309.SZ",
+            "time": "2026-10-26 14:15:00",
+            "open": 247.44000000000003,
+            "close": 249.0999999999999,
+            "high": 250.05999999999807,
+            "low": 247.44000000000128,
+            "vol": 139000,
+            "amount": 34651232.38000045
+          },
+          {
+            "ts_code": "001309.SZ",
+            "time": "2026-10-26 14:30:00",
+            "open": 247.00000000000003,
+            "close": 248.87999999999977,
+            "high": 249.019999999998,
+            "low": 247.0000000000012,
+            "vol": 170100,
+            "amount": 42172868.20000045
+          },
+          {
+            "ts_code": "001309.SZ",
+            "time": "2026-10-26 15:00:00",
+            "open": 242.8400000000001,
+            "close": 242.51999999999992,
+            "high": 243.04999999999808,
+            "low": 242.20000000000132,
+            "vol": 832300,
+            "amount": 201880743.4000004
+          }
+        ]
+      },
+      "volume_check": {
+        "hist_date": "2026-10-23",
+        "dated_day": "20261023",
+        "raw_to_daily_hands_ratio": 1.0000012696305396,
+        "conversion": 1,
+        "day_vs_previous5": 1.0857807563947022
+      }
+    },
+    "688256.SH": {
+      "day": {
+        "ts_code": "688256.SH",
+        "trade_date": "20261026",
+        "open": 930,
+        "high": 985,
+        "low": 908.1,
+        "close": 968,
+        "pre_close": 932.2,
+        "change": 35.8,
+        "pct_chg": 3.8404,
+        "vol": 141950.27,
+        "amount": 13423545.684,
+        "name": "寒武纪"
+      },
+      "fund": {
+        "ts_code": "688256.SH",
+        "price": 968,
+        "main_net_yuan": 1301659700,
+        "large_net_yuan": 832186400,
+        "extra_large_net_yuan": 469473300,
+        "main_net_pct": 9.7,
+        "turnover_yuan": 13423545684,
+        "as_of": "2026-10-26",
+        "data_mode": "latest_close",
+        "stale": false,
+        "source": "Eastmoney daily via Tushare moneyflow_dc, bounded low-concurrency retry",
+        "intraday_confirmation_available": false
+      },
+      "minutes": {
+        "n": 48,
+        "end": "2026-10-26 15:00:00",
+        "volume_shares": 14195000,
+        "vwap": 945.6530950334625,
+        "pm_low": 939.9000000000016,
+        "pm_high": 984.9999999999992,
+        "marks": [
+          {
+            "ts_code": "688256.SH",
+            "time": "2026-10-26 09:35:00",
+            "open": 930,
+            "close": 926.0100000000002,
+            "high": 930,
+            "low": 908.1,
+            "vol": 1410400,
+            "amount": 1299468002
+          },
+          {
+            "ts_code": "688256.SH",
+            "time": "2026-10-26 10:00:00",
+            "open": 946.66,
+            "close": 947.4,
+            "high": 955.9999999999992,
+            "low": 944.0000000000006,
+            "vol": 957300,
+            "amount": 909282409
+          },
+          {
+            "ts_code": "688256.SH",
+            "time": "2026-10-26 11:30:00",
+            "open": 933.6600000000008,
+            "close": 945.4999999999998,
+            "high": 947.2999999999988,
+            "low": 932.0200000000016,
+            "vol": 208700,
+            "amount": 196077623
+          },
+          {
+            "ts_code": "688256.SH",
+            "time": "2026-10-26 13:15:00",
+            "open": 964.8600000000006,
+            "close": 960.98,
+            "high": 966.3599999999992,
+            "low": 957.9500000000016,
+            "vol": 473400,
+            "amount": 455931290
+          },
+          {
+            "ts_code": "688256.SH",
+            "time": "2026-10-26 13:40:00",
+            "open": 970.0600000000004,
+            "close": 968.6199999999992,
+            "high": 971.9999999999992,
+            "low": 966.0200000000016,
+            "vol": 193700,
+            "amount": 187752311
+          },
+          {
+            "ts_code": "688256.SH",
+            "time": "2026-10-26 14:15:00",
+            "open": 955.0000000000008,
+            "close": 956.0000000000008,
+            "high": 958.5799999999994,
+            "low": 954.290000000002,
+            "vol": 144000,
+            "amount": 137747423
+          },
+          {
+            "ts_code": "688256.SH",
+            "time": "2026-10-26 14:30:00",
+            "open": 951.2600000000008,
+            "close": 952.0200000000002,
+            "high": 954.9599999999996,
+            "low": 951.0000000000022,
+            "vol": 160000,
+            "amount": 152485794
+          },
+          {
+            "ts_code": "688256.SH",
+            "time": "2026-10-26 15:00:00",
+            "open": 953.810000000001,
+            "close": 968,
+            "high": 967.9999999999995,
+            "low": 953.5000000000022,
+            "vol": 271100,
+            "amount": 260807211
+          }
+        ]
+      },
+      "volume_check": {
+        "hist_date": "2026-10-23",
+        "dated_day": "20261023",
+        "raw_to_daily_hands_ratio": 99.99999999999999,
+        "conversion": 100,
+        "day_vs_previous5": 1.4905248998142364
+      },
+      "prior_tests": {}
+    }
+  },
+  "matured": [
+    {
+      "id": "20261016_000576.SZ",
+      "code": "000576.SZ",
+      "name": "甘化科工",
+      "zone": [
+        8.129999999999999,
+        8.29
+      ],
+      "stop": 7.97,
+      "opening_eligible": false,
+      "day": {
+        "ts_code": "000576.SZ",
+        "trade_date": "20261026",
+        "open": 9.15,
+        "high": 9.49,
+        "low": 8.64,
+        "close": 8.69,
+        "pre_close": 9.57,
+        "change": -0.88,
+        "pct_chg": -9.1954,
+        "vol": 657184.31,
+        "amount": 585547.69309,
+        "name": "甘化科工"
+      },
+      "stage_today": 7,
+      "stage_27": 8,
+      "deadline": "20261027",
+      "status": "day_open_outside_zone",
+      "approved_entry": null
+    },
+    {
+      "id": "20261016_600802.SH",
+      "code": "600802.SH",
+      "name": "福建水泥",
+      "zone": [
+        6.156,
+        6.312
+      ],
+      "stop": 6,
+      "opening_eligible": false,
+      "day": {
+        "ts_code": "600802.SH",
+        "trade_date": "20261026",
+        "open": 6.87,
+        "high": 7.28,
+        "low": 6.55,
+        "close": 6.8,
+        "pre_close": 7.2,
+        "change": -0.4,
+        "pct_chg": -5.5556,
+        "vol": 740058.55,
+        "amount": 503457.31,
+        "name": "福建水泥"
+      },
+      "stage_today": 7,
+      "stage_27": 8,
+      "deadline": "20261027",
+      "status": "day_open_outside_zone",
+      "approved_entry": null
+    },
+    {
+      "id": "20261019_605258.SH",
+      "code": "605258.SH",
+      "name": "协和电子",
+      "zone": [
+        38.572,
+        39.654
+      ],
+      "stop": 37.49,
+      "opening_eligible": null,
+      "day": {
+        "ts_code": "605258.SH",
+        "trade_date": "20261026",
+        "open": 0,
+        "high": 0,
+        "low": 0,
+        "close": 41.19,
+        "pre_close": 41.19,
+        "change": 0,
+        "pct_chg": 0,
+        "vol": 0,
+        "amount": 0,
+        "name": "协和电子"
+      },
+      "stage_today": 6,
+      "stage_27": 7,
+      "deadline": "20261028",
+      "status": "suspended_not_tradable",
+      "approved_entry": null
+    },
+    {
+      "id": "20261020_603636.SH",
+      "code": "603636.SH",
+      "name": "南威软件",
+      "zone": [
+        8.114,
+        8.308
+      ],
+      "stop": 7.92,
+      "opening_eligible": false,
+      "day": {
+        "ts_code": "603636.SH",
+        "trade_date": "20261026",
+        "open": 8.45,
+        "high": 8.96,
+        "low": 8.15,
+        "close": 8.89,
+        "pre_close": 8.54,
+        "change": 0.35,
+        "pct_chg": 4.0984,
+        "vol": 742912.28,
+        "amount": 648267.678,
+        "name": "南威软件"
+      },
+      "stage_today": 5,
+      "stage_27": 6,
+      "deadline": "20261029",
+      "status": "day_open_outside_zone",
+      "approved_entry": null
+    },
+    {
+      "id": "20261020_603696.SH",
+      "code": "603696.SH",
+      "name": "安记食品",
+      "zone": [
+        12.607999999999999,
+        12.856
+      ],
+      "stop": 12.36,
+      "opening_eligible": false,
+      "day": {
+        "ts_code": "603696.SH",
+        "trade_date": "20261026",
+        "open": 14.26,
+        "high": 15.92,
+        "low": 14.07,
+        "close": 15.45,
+        "pre_close": 14.54,
+        "change": 0.91,
+        "pct_chg": 6.2586,
+        "vol": 458804.16,
+        "amount": 685335.693,
+        "name": "安记食品"
+      },
+      "stage_today": 5,
+      "stage_27": 6,
+      "deadline": "20261029",
+      "status": "day_open_outside_zone",
+      "approved_entry": null
+    },
+    {
+      "id": "20261021_603138.SH",
+      "code": "603138.SH",
+      "name": "海量数据",
+      "zone": [
+        14.996,
+        15.092
+      ],
+      "stop": 14.9,
+      "opening_eligible": false,
+      "day": {
+        "ts_code": "603138.SH",
+        "trade_date": "20261026",
+        "open": 15.36,
+        "high": 17,
+        "low": 14.54,
+        "close": 17,
+        "pre_close": 15.45,
+        "change": 1.55,
+        "pct_chg": 10.0324,
+        "vol": 436805.23,
+        "amount": 704565.297,
+        "name": "海量数据"
+      },
+      "stage_today": 4,
+      "stage_27": 5,
+      "deadline": "20261030",
+      "status": "open_outside_zone_and_original_S_broken_0933",
+      "approved_entry": null
+    }
+  ],
+  "D3": [
+    {
+      "code": "600192.SH",
+      "D1": {
+        "ts_code": "600192.SH",
+        "trade_date": "20261022",
+        "open": 7.59,
+        "high": 8.33,
+        "low": 7.5,
+        "close": 8.33,
+        "pre_close": 7.57,
+        "change": 0.76,
+        "pct_chg": 10.0396,
+        "vol": 438134.67,
+        "amount": 355936.865
+      },
+      "D2": {
+        "ts_code": "600192.SH",
+        "trade_date": "20261023",
+        "open": 8.01,
+        "high": 8.78,
+        "low": 7.96,
+        "close": 8.53,
+        "pre_close": 8.33,
+        "change": 0.2,
+        "pct_chg": 2.401,
+        "vol": 734290.06,
+        "amount": 619679.074
+      },
+      "D3": {
+        "ts_code": "600192.SH",
+        "trade_date": "20261026",
+        "open": 8.43,
+        "high": 8.45,
+        "low": 7.97,
+        "close": 8.18,
+        "pre_close": 8.53,
+        "change": -0.35,
+        "pct_chg": -4.1032,
+        "vol": 422804.4,
+        "amount": 345244.503
+      },
+      "shadow_D2": 0.04999999999999982,
+      "shadow_D3": 0.20999999999999996,
+      "amount_ratio": 0.55713435790475,
+      "close_pass": true,
+      "shadow_pass": false,
+      "matured": false
+    },
+    {
+      "code": "000678.SZ",
+      "D1": {
+        "ts_code": "000678.SZ",
+        "trade_date": "20261022",
+        "open": 11.02,
+        "high": 12.03,
+        "low": 10.99,
+        "close": 12.03,
+        "pre_close": 10.94,
+        "change": 1.09,
+        "pct_chg": 9.9634,
+        "vol": 732904.56,
+        "amount": 857281.4772
+      },
+      "D2": {
+        "ts_code": "000678.SZ",
+        "trade_date": "20261023",
+        "open": 11.68,
+        "high": 13.23,
+        "low": 11.25,
+        "close": 13.23,
+        "pre_close": 12.03,
+        "change": 1.2,
+        "pct_chg": 9.9751,
+        "vol": 1253521.48,
+        "amount": 1589534.54029
+      },
+      "D3": {
+        "ts_code": "000678.SZ",
+        "trade_date": "20261026",
+        "open": 14.19,
+        "high": 14.55,
+        "low": 13.91,
+        "close": 14.55,
+        "pre_close": 13.23,
+        "change": 1.32,
+        "pct_chg": 9.9773,
+        "vol": 886211.22,
+        "amount": 1275023.26959
+      },
+      "shadow_D2": 0.4299999999999997,
+      "shadow_D3": 0.27999999999999936,
+      "amount_ratio": 0.8021362463488088,
+      "close_pass": false,
+      "shadow_pass": true,
+      "matured": false
+    },
+    {
+      "code": "603528.SH",
+      "D1": {
+        "ts_code": "603528.SH",
+        "trade_date": "20261022",
+        "open": 6.72,
+        "high": 7.4,
+        "low": 6.64,
+        "close": 7.4,
+        "pre_close": 6.73,
+        "change": 0.67,
+        "pct_chg": 9.9554,
+        "vol": 456311,
+        "amount": 320323.462
+      },
+      "D2": {
+        "ts_code": "603528.SH",
+        "trade_date": "20261023",
+        "open": 7.09,
+        "high": 8.14,
+        "low": 6.95,
+        "close": 8.14,
+        "pre_close": 7.4,
+        "change": 0.74,
+        "pct_chg": 10,
+        "vol": 882995.97,
+        "amount": 666530.589
+      },
+      "D3": {
+        "ts_code": "603528.SH",
+        "trade_date": "20261026",
+        "open": 8.95,
+        "high": 8.95,
+        "low": 8.95,
+        "close": 8.95,
+        "pre_close": 8.14,
+        "change": 0.81,
+        "pct_chg": 9.9509,
+        "vol": 145035.99,
+        "amount": 129807.211
+      },
+      "shadow_D2": 0.13999999999999968,
+      "shadow_D3": 0,
+      "amount_ratio": 0.1947505683043753,
+      "close_pass": false,
+      "shadow_pass": true,
+      "matured": false
+    }
+  ],
+  "friday_D2": {
+    "events": [
+      {
+        "id": "20261023_000972.SZ",
+        "code": "000972.SZ",
+        "name": "中基健康",
+        "d1": {
+          "ts_code": "000972.SZ",
+          "trade_date": "20261023",
+          "open": 3.74,
+          "high": 4.06,
+          "low": 3.6,
+          "close": 4.06,
+          "pre_close": 3.69,
+          "change": 0.37,
+          "pct_chg": 10.0271,
+          "vol": 233330,
+          "amount": 89598.82
+        },
+        "d2": {
+          "ts_code": "000972.SZ",
+          "trade_date": "20261026",
+          "open": 4.16,
+          "high": 4.19,
+          "low": 3.8,
+          "close": 3.84,
+          "pre_close": 4.06,
+          "change": -0.22,
+          "pct_chg": -5.4187,
+          "vol": 342788.3,
+          "amount": 133097.8813
+        },
+        "D2_shadow": 0.040000000000000036,
+        "final_status": "D2_close_failed",
+        "zone": [
+          3.692,
+          3.784
+        ],
+        "S": 3.6,
+        "D4": "20261028",
+        "fee_audit_prior": {
+          "quote": 3.7,
+          "entry_slipped": 3.70185,
+          "quantity": 800,
+          "R_upper": 1.469212473095146
+        }
+      },
+      {
+        "id": "20261023_001216.SZ",
+        "code": "001216.SZ",
+        "name": "华瓷股份",
+        "d1": {
+          "ts_code": "001216.SZ",
+          "trade_date": "20261023",
+          "open": 24.7,
+          "high": 28.12,
+          "low": 23.37,
+          "close": 28.12,
+          "pre_close": 25.56,
+          "change": 2.56,
+          "pct_chg": 10.0156,
+          "vol": 444960.89,
+          "amount": 1147521.22041
+        },
+        "d2": {
+          "ts_code": "001216.SZ",
+          "trade_date": "20261026",
+          "open": 27.5,
+          "high": 27.67,
+          "low": 25.31,
+          "close": 25.31,
+          "pre_close": 28.12,
+          "change": -2.81,
+          "pct_chg": -9.9929,
+          "vol": 132862.03,
+          "amount": 345703.68317
+        },
+        "D2_shadow": 0,
+        "final_status": "D2_close_failed",
+        "zone": [
+          24.32,
+          25.27
+        ],
+        "S": 23.37,
+        "D4": "20261028",
+        "fee_audit_prior": {
+          "quote": 24.31,
+          "entry_slipped": 24.322155,
+          "quantity": 100,
+          "R_upper": 1.0371283450753932
+        }
+      },
+      {
+        "id": "20261023_002687.SZ",
+        "code": "002687.SZ",
+        "name": "乔治白",
+        "d1": {
+          "ts_code": "002687.SZ",
+          "trade_date": "20261023",
+          "open": 6.12,
+          "high": 6.75,
+          "low": 6.03,
+          "close": 6.75,
+          "pre_close": 6.14,
+          "change": 0.61,
+          "pct_chg": 9.9349,
+          "vol": 372613.22,
+          "amount": 236325.94844
+        },
+        "d2": {
+          "ts_code": "002687.SZ",
+          "trade_date": "20261026",
+          "open": 6.75,
+          "high": 6.94,
+          "low": 6.49,
+          "close": 6.66,
+          "pre_close": 6.75,
+          "change": -0.09,
+          "pct_chg": -1.3333,
+          "vol": 361146.18,
+          "amount": 242330.30841
+        },
+        "D2_shadow": 0.16999999999999993,
+        "final_status": "D2_close_failed",
+        "zone": [
+          6.174,
+          6.3180000000000005
+        ],
+        "S": 6.03,
+        "D4": "20261028",
+        "fee_audit_prior": {
+          "quote": 6.18,
+          "entry_slipped": 6.183089999999999,
+          "quantity": 400,
+          "R_upper": 1.5510801896689954
+        }
+      },
+      {
+        "id": "20261023_002979.SZ",
+        "code": "002979.SZ",
+        "name": "雷赛智能",
+        "d1": {
+          "ts_code": "002979.SZ",
+          "trade_date": "20261023",
+          "open": 48.32,
+          "high": 54.15,
+          "low": 46.69,
+          "close": 54.15,
+          "pre_close": 49.23,
+          "change": 4.92,
+          "pct_chg": 9.9939,
+          "vol": 197344.01,
+          "amount": 994778.54004
+        },
+        "d2": {
+          "ts_code": "002979.SZ",
+          "trade_date": "20261026",
+          "open": 55.86,
+          "high": 56.85,
+          "low": 53.74,
+          "close": 54.16,
+          "pre_close": 54.15,
+          "change": 0.01,
+          "pct_chg": 0.0185,
+          "vol": 291245.48,
+          "amount": 1603392.20905
+        },
+        "D2_shadow": 0.4199999999999946,
+        "final_status": "D2_pass_wait_D3",
+        "zone": [
+          48.181999999999995,
+          49.674
+        ],
+        "S": 46.69,
+        "D4": "20261028",
+        "fee_audit_prior": null
+      },
+      {
+        "id": "20261023_002988.SZ",
+        "code": "002988.SZ",
+        "name": "豪美新材",
+        "d1": {
+          "ts_code": "002988.SZ",
+          "trade_date": "20261023",
+          "open": 28.15,
+          "high": 31.24,
+          "low": 26.71,
+          "close": 31.24,
+          "pre_close": 28.4,
+          "change": 2.84,
+          "pct_chg": 10,
+          "vol": 90803.25,
+          "amount": 262824.14324
+        },
+        "d2": {
+          "ts_code": "002988.SZ",
+          "trade_date": "20261026",
+          "open": 31.96,
+          "high": 33.73,
+          "low": 30.62,
+          "close": 30.73,
+          "pre_close": 31.24,
+          "change": -0.51,
+          "pct_chg": -1.6325,
+          "vol": 109200.73,
+          "amount": 349517.51435
+        },
+        "D2_shadow": 0.10999999999999943,
+        "final_status": "D2_close_failed",
+        "zone": [
+          27.616,
+          28.522
+        ],
+        "S": 26.71,
+        "D4": "20261028",
+        "fee_audit_prior": {
+          "quote": 27.61,
+          "entry_slipped": 27.623804999999997,
+          "quantity": 100,
+          "R_upper": 1.2331941979584604
+        }
+      },
+      {
+        "id": "20261023_300296.SZ",
+        "code": "300296.SZ",
+        "name": "利亚德",
+        "d1": {
+          "ts_code": "300296.SZ",
+          "trade_date": "20261023",
+          "open": 6,
+          "high": 7.32,
+          "low": 5.91,
+          "close": 7.32,
+          "pre_close": 6.1,
+          "change": 1.22,
+          "pct_chg": 20,
+          "vol": 6480694.72,
+          "amount": 4223460.55519
+        },
+        "d2": {
+          "ts_code": "300296.SZ",
+          "trade_date": "20261026",
+          "open": 7.25,
+          "high": 7.25,
+          "low": 6.69,
+          "close": 6.78,
+          "pre_close": 7.32,
+          "change": -0.54,
+          "pct_chg": -7.377,
+          "vol": 6084889.36,
+          "amount": 4221272.34285
+        },
+        "D2_shadow": 0.08999999999999986,
+        "final_status": "D2_close_failed",
+        "zone": [
+          6.192,
+          6.474
+        ],
+        "S": 5.91,
+        "D4": "20261028",
+        "fee_audit_prior": {
+          "quote": 6.19,
+          "entry_slipped": 6.1930950000000005,
+          "quantity": 400,
+          "R_upper": 0.9046885552965783
+        }
+      },
+      {
+        "id": "20261023_300369.SZ",
+        "code": "300369.SZ",
+        "name": "绿盟科技",
+        "d1": {
+          "ts_code": "300369.SZ",
+          "trade_date": "20261023",
+          "open": 9.6,
+          "high": 11.71,
+          "low": 9.59,
+          "close": 11.71,
+          "pre_close": 9.76,
+          "change": 1.95,
+          "pct_chg": 19.9795,
+          "vol": 1753593.86,
+          "amount": 1856643.3533
+        },
+        "d2": {
+          "ts_code": "300369.SZ",
+          "trade_date": "20261026",
+          "open": 11.48,
+          "high": 12.65,
+          "low": 11.12,
+          "close": 11.85,
+          "pre_close": 11.71,
+          "change": 0.14,
+          "pct_chg": 1.1956,
+          "vol": 1713318.69,
+          "amount": 2059780.40163
+        },
+        "D2_shadow": 0.3600000000000012,
+        "final_status": "D2_pass_wait_D3",
+        "zone": [
+          10.014,
+          10.438
+        ],
+        "S": 9.59,
+        "D4": "20261028",
+        "fee_audit_prior": {
+          "quote": 10.01,
+          "entry_slipped": 10.015004999999999,
+          "quantity": 200,
+          "R_upper": 0.9284959824406065
+        }
+      },
+      {
+        "id": "20261023_600785.SH",
+        "code": "600785.SH",
+        "name": "新华百货",
+        "d1": {
+          "ts_code": "600785.SH",
+          "trade_date": "20261023",
+          "open": 11.36,
+          "high": 12.56,
+          "low": 11.35,
+          "close": 12.56,
+          "pre_close": 11.42,
+          "change": 1.14,
+          "pct_chg": 9.9825,
+          "vol": 535180.58,
+          "amount": 657243.881
+        },
+        "d2": {
+          "ts_code": "600785.SH",
+          "trade_date": "20261026",
+          "open": 12.56,
+          "high": 13.82,
+          "low": 12.23,
+          "close": 12.64,
+          "pre_close": 12.56,
+          "change": 0.08,
+          "pct_chg": 0.6369,
+          "vol": 612090.55,
+          "amount": 798316.853
+        },
+        "D2_shadow": 0.33000000000000007,
+        "final_status": "D2_pass_wait_D3",
+        "zone": [
+          11.592,
+          11.834
+        ],
+        "S": 11.35,
+        "D4": "20261028",
+        "fee_audit_prior": {
+          "quote": 11.59,
+          "entry_slipped": 11.595794999999999,
+          "quantity": 200,
+          "R_upper": 1.7371611026802094
+        }
+      },
+      {
+        "id": "20261023_600865.SH",
+        "code": "600865.SH",
+        "name": "百大集团",
+        "d1": {
+          "ts_code": "600865.SH",
+          "trade_date": "20261023",
+          "open": 9.8,
+          "high": 11.04,
+          "low": 9.8,
+          "close": 11.04,
+          "pre_close": 10.04,
+          "change": 1,
+          "pct_chg": 9.9602,
+          "vol": 450456,
+          "amount": 473859.943
+        },
+        "d2": {
+          "ts_code": "600865.SH",
+          "trade_date": "20261026",
+          "open": 10.96,
+          "high": 11.88,
+          "low": 10.96,
+          "close": 11.47,
+          "pre_close": 11.04,
+          "change": 0.43,
+          "pct_chg": 3.8949,
+          "vol": 559260.53,
+          "amount": 640446.438
+        },
+        "D2_shadow": 0,
+        "final_status": "D2_close_pass_but_zero_shadow",
+        "zone": [
+          10.048,
+          10.296
+        ],
+        "S": 9.8,
+        "D4": "20261028",
+        "fee_audit_prior": {
+          "quote": 10.05,
+          "entry_slipped": 10.055025,
+          "quantity": 200,
+          "R_upper": 1.4438085403726804
+        }
+      },
+      {
+        "id": "20261023_601519.SH",
+        "code": "601519.SH",
+        "name": "大智慧",
+        "d1": {
+          "ts_code": "601519.SH",
+          "trade_date": "20261023",
+          "open": 8.3,
+          "high": 9.25,
+          "low": 8.21,
+          "close": 9.25,
+          "pre_close": 8.41,
+          "change": 0.84,
+          "pct_chg": 9.9881,
+          "vol": 1234018.2,
+          "amount": 1091062.382
+        },
+        "d2": {
+          "ts_code": "601519.SH",
+          "trade_date": "20261026",
+          "open": 9.1,
+          "high": 9.51,
+          "low": 9.09,
+          "close": 9.3,
+          "pre_close": 9.25,
+          "change": 0.05,
+          "pct_chg": 0.5405,
+          "vol": 1173272.29,
+          "amount": 1091407.421
+        },
+        "D2_shadow": 0.009999999999999787,
+        "final_status": "D2_pass_wait_D3",
+        "zone": [
+          8.418000000000001,
+          8.626000000000001
+        ],
+        "S": 8.21,
+        "D4": "20261028",
+        "fee_audit_prior": {
+          "quote": 8.42,
+          "entry_slipped": 8.424209999999999,
+          "quantity": 300,
+          "R_upper": 1.5237710949142225
+        }
+      },
+      {
+        "id": "20261023_603286.SH",
+        "code": "603286.SH",
+        "name": "日盈电子",
+        "d1": {
+          "ts_code": "603286.SH",
+          "trade_date": "20261023",
+          "open": 45.39,
+          "high": 50.89,
+          "low": 43.9,
+          "close": 50.89,
+          "pre_close": 46.26,
+          "change": 4.63,
+          "pct_chg": 10.0086,
+          "vol": 83380,
+          "amount": 393778.916
+        },
+        "d2": {
+          "ts_code": "603286.SH",
+          "trade_date": "20261026",
+          "open": 49.58,
+          "high": 55.45,
+          "low": 49,
+          "close": 53.45,
+          "pre_close": 50.89,
+          "change": 2.56,
+          "pct_chg": 5.0305,
+          "vol": 115705.92,
+          "amount": 601722.042
+        },
+        "D2_shadow": 0.5799999999999983,
+        "final_status": "D2_pass_wait_D3",
+        "zone": [
+          45.298,
+          46.696
+        ],
+        "S": 43.9,
+        "D4": "20261028",
+        "fee_audit_prior": null
+      },
+      {
+        "id": "20261023_603466.SH",
+        "code": "603466.SH",
+        "name": "风语筑",
+        "d1": {
+          "ts_code": "603466.SH",
+          "trade_date": "20261023",
+          "open": 13,
+          "high": 14.69,
+          "low": 12.59,
+          "close": 14.69,
+          "pre_close": 13.35,
+          "change": 1.34,
+          "pct_chg": 10.0375,
+          "vol": 993343.11,
+          "amount": 1339857.423
+        },
+        "d2": {
+          "ts_code": "603466.SH",
+          "trade_date": "20261026",
+          "open": 15.58,
+          "high": 15.98,
+          "low": 14.46,
+          "close": 14.73,
+          "pre_close": 14.69,
+          "change": 0.04,
+          "pct_chg": 0.2723,
+          "vol": 1512929.82,
+          "amount": 2297085.177
+        },
+        "D2_shadow": 0.2699999999999996,
+        "final_status": "D2_pass_wait_D3",
+        "zone": [
+          13.01,
+          13.43
+        ],
+        "S": 12.59,
+        "D4": "20261028",
+        "fee_audit_prior": {
+          "quote": 13.01,
+          "entry_slipped": 13.016504999999999,
+          "quantity": 200,
+          "R_upper": 1.2303056853251944
+        }
+      },
+      {
+        "id": "20261023_603859.SH",
+        "code": "603859.SH",
+        "name": "能科科技",
+        "d1": {
+          "ts_code": "603859.SH",
+          "trade_date": "20261023",
+          "open": 39.3,
+          "high": 43.56,
+          "low": 39.02,
+          "close": 43.56,
+          "pre_close": 39.6,
+          "change": 3.96,
+          "pct_chg": 10,
+          "vol": 225754.72,
+          "amount": 938937.255
+        },
+        "d2": {
+          "ts_code": "603859.SH",
+          "trade_date": "20261026",
+          "open": 45,
+          "high": 47.86,
+          "low": 44.46,
+          "close": 45.06,
+          "pre_close": 43.56,
+          "change": 1.5,
+          "pct_chg": 3.4435,
+          "vol": 320016.69,
+          "amount": 1472646.998
+        },
+        "D2_shadow": 0.5399999999999991,
+        "final_status": "D2_pass_wait_D3",
+        "zone": [
+          39.928000000000004,
+          40.836000000000006
+        ],
+        "S": 39.02,
+        "D4": "20261028",
+        "fee_audit_prior": null
+      }
+    ],
+    "close_pass": 8,
+    "zero_shadow_reject": [
+      "20261023_600865.SH"
+    ],
+    "wait_D3": 7,
+    "earliest_D4": "20261028"
+  },
+  "candidates": {
+    "main_attack": [],
+    "executable_backup": [],
+    "observe_only": [
+      {
+        "code": "002517.SZ",
+        "close": 15.57,
+        "S": 14.18,
+        "T": 15.68,
+        "gross_R": 0.07913669064748158,
+        "approved_entry": null
+      },
+      {
+        "code": "603919.SH",
+        "close": 16.95,
+        "S": 15.61,
+        "T": 17.16,
+        "gross_R": 0.1567164179104484,
+        "approved_entry": null
+      }
+    ],
+    "rejected_contrast": [
+      "601808.SH",
+      "300494.SZ",
+      "603138.SH",
+      "300442.SZ",
+      "003021.SZ",
+      "688256.SH"
+    ]
+  },
+  "holdings_if_unchanged": [
+    {
+      "code": "000753.SZ",
+      "cost": 5.1,
+      "qty": 2100,
+      "close": 4.61,
+      "conditional_mtm_before_costs": -1028.9999999999986,
+      "conditional_pct": -9.60784313725489,
+      "current_holding_verified": false
+    },
+    {
+      "code": "002178.SZ",
+      "cost": 5.0126,
+      "qty": 2100,
+      "close": 5.34,
+      "conditional_mtm_before_costs": 687.5399999999998,
+      "conditional_pct": 6.531540517894907,
+      "current_holding_verified": false
+    },
+    {
+      "code": "603093.SH",
+      "cost": 13.5669,
+      "qty": 800,
+      "close": 12.94,
+      "conditional_mtm_before_costs": -501.5200000000007,
+      "conditional_pct": -4.620805047579046,
+      "current_holding_verified": false
+    }
+  ],
+  "actions": {
+    "trades": false,
+    "simulated_fills": false,
+    "account_access": false,
+    "new_schedules": false,
+    "strategy_parameter_changes": false
+  }
+}

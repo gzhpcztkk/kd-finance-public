@@ -1,0 +1,359 @@
+{
+  "automation_id": "automation",
+  "last_checked": "2026-12-01T08:30:39.848781+08:00",
+  "notified": [
+    {
+      "event_id": "NOV26-01",
+      "version": "20261030-v1",
+      "symbols": [
+        "002230.SZ",
+        "300229.SZ"
+      ],
+      "status": "observe_only",
+      "report": "docs/event-outlook/2026-10-30-first-watchlist-v1.md"
+    },
+    {
+      "event_id": "SCREENSHOT-CGC-NOV07",
+      "version": "20261031-v1",
+      "status": "date_mapping_rejected",
+      "report": "docs/event-outlook/2026-10-31-verification-v1.md"
+    },
+    {
+      "event_id": "NOV26-10",
+      "version": "20261103-d7-v1",
+      "symbols": [
+        "600547.SH"
+      ],
+      "status": "observe_only_net_R_failed",
+      "report": "docs/event-outlook/2026-11-03-d7-cpi-v1.md"
+    },
+    {
+      "event_id": "NOV26-02",
+      "version": "20261106-d7-v1",
+      "symbols": [
+        "002352.SZ"
+      ],
+      "status": "observe_only",
+      "report": "docs/event-outlook/2026-11-06-d7-apec-ppi-v1.md"
+    },
+    {
+      "event_id": "US-PPI-20261113",
+      "version": "20261106-d7-v1",
+      "symbols": [
+        "600547.SH"
+      ],
+      "status": "observe_only",
+      "report": "docs/event-outlook/2026-11-06-d7-apec-ppi-v1.md"
+    },
+    {
+      "event_id": "APOSM-XIAMEN-20261114",
+      "version": "20261107-d7-v1",
+      "symbols": [
+        "688626.SH"
+      ],
+      "status": "observe_only",
+      "report": "docs/event-outlook/2026-11-07-d7-aposm-v1.md"
+    },
+    {
+      "event_id": "CN-FX-RESERVE-20261115",
+      "version": "20261108-d7-v1",
+      "symbols": [
+        "600919.SH"
+      ],
+      "status": "risk_observe_only",
+      "report": "docs/event-outlook/2026-11-08-d7-fx-reserve-v1.md"
+    },
+    {
+      "event_id": "NOV26-03",
+      "version": "20261109-d7-v1",
+      "symbols": [
+        "600030.SH"
+      ],
+      "status": "observe_only_net_R_failed",
+      "report": "docs/event-outlook/2026-11-09-d7-derivatives-v1.md"
+    },
+    {
+      "event_id": "PESIC-20261117",
+      "version": "20261110-d7-v1",
+      "symbols": [
+        "300724.SZ"
+      ],
+      "status": "observe_only_net_R_failed",
+      "report": "docs/event-outlook/2026-11-10-d7-pesic-v1.md"
+    },
+    {
+      "event_id": "NOV26-04",
+      "version": "20261111-d7-v1",
+      "symbols": [
+        "300308.SZ",
+        "601138.SH"
+      ],
+      "status": "observe_only_net_R_failed",
+      "report": "docs/event-outlook/2026-11-11-d7-nvidia-v1.md"
+    },
+    {
+      "event_id": "WCC-CHANGSHA-20261119",
+      "version": "20261112-d7-v1",
+      "symbols": [
+        "000066.SZ",
+        "603019.SH"
+      ],
+      "status": "observe_only_net_R_failed",
+      "report": "docs/event-outlook/2026-11-12-d7-world-computing-v1.md"
+    },
+    {
+      "event_id": "OPENAI-USAGE-20261120",
+      "version": "20261113-d7-v1",
+      "symbols": [
+        "002230.SZ",
+        "300229.SZ"
+      ],
+      "status": "observe_only_indirect_mapping_net_R_failed_timezone_unspecified",
+      "report": "docs/event-outlook/2026-11-13-d7-openai-policy-v1.md"
+    },
+    {
+      "event_id": "OPENAI-USAGE-20261120",
+      "version": "20261114-invalidation-v2",
+      "symbols": [
+        "002230.SZ",
+        "300229.SZ"
+      ],
+      "status": "prior_observation_structure_invalidated_no_trade",
+      "report": "docs/event-outlook/2026-11-14-verification-v1.md"
+    },
+    {
+      "event_id": "SIXG-SHANGHAI-20261124",
+      "version": "20261117-d7-v1",
+      "symbols": [
+        "000063.SZ",
+        "603236.SH"
+      ],
+      "status": "observe_only_net_R_pending",
+      "report": "docs/event-outlook/2026-11-17-d7-6g-v1.md"
+    },
+    {
+      "event_id": "US-PCE-20261125",
+      "version": "20261118-d7-v1",
+      "symbols": [
+        "600547.SH"
+      ],
+      "status": "observe_only_net_R_failed",
+      "report": "docs/event-outlook/2026-11-18-d7-us-pce-gdp-v1.md"
+    },
+    {
+      "event_id": "US-GDP2-20261125",
+      "version": "20261118-d7-v1",
+      "symbols": [
+        "600547.SH"
+      ],
+      "status": "observe_only_net_R_failed",
+      "report": "docs/event-outlook/2026-11-18-d7-us-pce-gdp-v1.md"
+    },
+    {
+      "event_id": "NOV26-05",
+      "version": "20261119-d7-v1",
+      "symbols": [
+        "300124.SZ"
+      ],
+      "status": "observe_only_business_mapping_participation_unverified_net_R_pending",
+      "report": "docs/event-outlook/2026-11-19-d7-chtf-v1.md"
+    },
+    {
+      "event_id": "CN-INDUSTRIAL-PROFITS-20261127",
+      "version": "20261120-d7-v1",
+      "symbols": [
+        "300124.SZ"
+      ],
+      "status": "observe_only_indirect_macro_mapping_net_R_failed",
+      "report": "docs/event-outlook/2026-11-20-d7-industrial-profits-v1.md"
+    },
+    {
+      "event_id": "CN-INDUSTRIAL-PROFITS-20261127",
+      "version": "20261121-local-invalidation-v2",
+      "symbols": [
+        "300124.SZ"
+      ],
+      "status": "local_observation_invalidated_close_below_52.84_wide_51.92_recovered",
+      "report": "docs/event-outlook/2026-11-21-verification-v1.md"
+    },
+    {
+      "event_id": "CN-PMI-20261130",
+      "version": "20261123-d7-v1",
+      "symbols": [
+        "300124.SZ"
+      ],
+      "status": "business_observe_only_prior_entry_invalid_new_structure_net_R_pending",
+      "report": "docs/event-outlook/2026-11-23-d7-pmi-v1.md"
+    },
+    {
+      "event_id": "CN-ONLINE-PRODUCT-SAFETY-20261201",
+      "version": "20261124-d7-v1",
+      "symbols": [
+        "300012.SZ"
+      ],
+      "status": "observe_only_structure_front_row_net_R_pending",
+      "report": "docs/event-outlook/2026-11-24-d7-december-v1.md"
+    },
+    {
+      "event_id": "US-ISM-MFG-20261201",
+      "version": "20261124-d7-v1",
+      "symbols": [
+        "600547.SH"
+      ],
+      "status": "observe_only_structure_front_row_net_R_pending",
+      "report": "docs/event-outlook/2026-11-24-d7-december-v1.md"
+    },
+    {
+      "event_id": "US-ADP-20261202",
+      "version": "20261125-d7-v1",
+      "symbols": [
+        "600547.SH"
+      ],
+      "status": "observe_only_no_confirmed_entry",
+      "report": "docs/event-outlook/2026-11-25-d7-adp-ai-coding-v1.md"
+    },
+    {
+      "event_id": "CN-ALIYUN-AICODING-20261202",
+      "version": "20261125-d7-v1",
+      "symbols": [],
+      "status": "confirmed_event_no_verified_a_share_mapping",
+      "report": "docs/event-outlook/2026-11-25-d7-adp-ai-coding-v1.md"
+    },
+    {
+      "event_id": "US-ISM-SERVICES-20261203",
+      "version": "20261126-d7-v1",
+      "symbols": [
+        "600547.SH"
+      ],
+      "status": "observe_only_no_confirmed_entry",
+      "report": "docs/event-outlook/2026-11-26-d7-ism-dmp-v1.md"
+    },
+    {
+      "event_id": "CN-DMP-20261203",
+      "version": "20261126-d7-v1",
+      "symbols": [
+        "300124.SZ"
+      ],
+      "status": "observe_only_no_confirmed_entry",
+      "report": "docs/event-outlook/2026-11-26-d7-ism-dmp-v1.md"
+    },
+    {
+      "event_id": "US-EMPLOYMENT-20261204",
+      "version": "20261127-d7-v1",
+      "symbols": [
+        "600547.SH"
+      ],
+      "status": "observe_only_no_confirmed_entry",
+      "report": "docs/event-outlook/2026-11-27-d7-payroll-tesla-v1.md"
+    },
+    {
+      "event_id": "SCREENSHOT-TESLA-NOV06",
+      "version": "20261127-d7-v3",
+      "symbols": [
+        "601689.SH"
+      ],
+      "status": "indirect_industry_observe_only_direct_customer_unverified",
+      "report": "docs/event-outlook/2026-11-27-d7-payroll-tesla-v1.md"
+    },
+    {
+      "event_id": "UK-TESLA-OPTIMUS-20261205",
+      "version": "20261128-d7-v1",
+      "symbols": [
+        "601689.SH"
+      ],
+      "status": "observe_only_no_confirmed_entry",
+      "report": "docs/event-outlook/2026-11-28-d7-robotics-v1.md"
+    },
+    {
+      "event_id": "CN-DDC-20261205",
+      "version": "20261128-d7-v1",
+      "symbols": [],
+      "status": "confirmed_schedule_no_verified_a_share_beneficiary",
+      "report": "docs/event-outlook/2026-11-28-d7-robotics-v1.md"
+    },
+    {
+      "event_id": "AU-NEURIPS-20261206",
+      "version": "20261129-d7-v1",
+      "symbols": [],
+      "status": "official_local_dates_confirmed_exact_start_and_a_share_mapping_unverified",
+      "report": "docs/event-outlook/2026-11-29-d7-neurips-v1.md"
+    },
+    {
+      "event_id": "AE-GITEX-20261207",
+      "version": "20261130-d7-v1",
+      "symbols": [
+        "603236.SH"
+      ],
+      "status": "observe_only_expo_participation_confirmed_not_summit_order",
+      "report": "docs/event-outlook/2026-11-30-d7-gitex-v1.md",
+      "covered_sub_event": "AE-GITEX-EXPO-20261208"
+    },
+    {
+      "event_id": "CN-CINIE-20261208",
+      "version": "20261201-d7-v1",
+      "symbols": [
+        "003816.SZ"
+      ],
+      "status": "observe_only_no_confirmed_entry",
+      "report": "docs/event-outlook/2026-12-01-d7-nuclear-fomc-v1.md"
+    },
+    {
+      "event_id": "US-FOMC-20261208",
+      "version": "20261201-d7-v1",
+      "symbols": [
+        "600547.SH"
+      ],
+      "status": "observe_only_no_confirmed_entry",
+      "report": "docs/event-outlook/2026-12-01-d7-nuclear-fomc-v1.md"
+    }
+  ],
+  "pending": [
+    "2026-11-06 rare-earth meeting unconfirmed",
+    "Apple exact official time unconfirmed",
+    "KZ-FOIL-ELECTRODES-20261122: media date Nov22; official retrieved page Sep25 draft only, final order563/timezone and company exposure unverified; no candidate",
+    "LOW-ALTITUDE-HANGZHOU-20261123: association reprint says Nov23-24; primary organizer date unverified, procurement platform HTTP418; pending, no A-share candidate",
+    "EMF-SUZHOU-20261203: official site search index Dec3-6; JS-only body, detailed program and A-share involvement unverified",
+    "AU-NEURIPS-20261206: Sydney Dec6-12 confirmed; exact opening clock unavailable; sponsor page unreadable, no verified A-share beneficiary"
+  ],
+  "note": "first-run catch-up; no buys",
+  "known_candidate_status": {
+    "002230.SZ": "20261113 low37.08 breached original S37.09; close37.12 recovery does not revive card; invalidation notified20261114",
+    "300229.SZ": "20261113 close12.62/low12.58 below S12.71; old card invalidated; touching13.06 not proven buy; notified20261114",
+    "600826.SH": "local_8.58_invalid_reported_20261103_close; no_new_buy",
+    "600547.SH": "20261126 historical close23.30; new23.12 retest observation, prior card not revived; no approved E/S/T or netR",
+    "300124.SZ": "20261120 low51.80 close52.66; local52.84 failed, wide51.92 intraday breached but close recovered; previous entry card withdrawn; no trade",
+    "601689.SH": "20261127 close50.10 reclaimed49.08-49.15 but low44.59 breached prior44.91; daily sequence unknown; no revived trade; 50.14 near pressure; observe only"
+  },
+  "last_decision": "NOTIFY",
+  "last_check_report": "docs/event-outlook/2026-12-01-d7-nuclear-fomc-v1.md",
+  "evidence_updates": {
+    "NOV26-01:002230": "11/1 read 10/21 CAC-republished preparatory report names iFlytek as expo exhibitor; not new event or buy confirmation",
+    "SCREENSHOT-NUCLEAR-NOV12": "20261201: official CINIE portal and organizer notice confirm Dec8-10 Shenzhen; new ID CN-CINIE-20261208, no issuer orders inferred.",
+    "NOV26-10": "20261111: BLS October CPI release verified; headline MoM 0.4%, core 0.3%; most YoY not published due missing base; no consensus claim",
+    "COREWEAVE-20261111": "Results verified via SEC on 20261111 10:34 and noon review; supersedes morning unavailable state; already covered in chat.",
+    "OPENAI-USAGE-20261120": "Official effective date Nov20 confirmed; exact time/timezone unspecified. Indirect AI mapping only.",
+    "NOV26-04": "CEO transition and unchanged earnings timing already notified in normal chat Nov13; no duplicate today",
+    "WCC-CHANGSHA-20261119": "Greatwall booth procurement verified and reported Nov13; Nov21 is end date not new event start",
+    "KZ-FOIL-ELECTRODES-20261122": "20261115-v0 pending final official legal text; no notification, no A-share mapping",
+    "LOW-ALTITUDE-HANGZHOU-20261123": "20261116-v0: distinguish Nov22 registration, Nov23 substantive sessions, Nov24 opening ceremony; not officially confirmed, no notification",
+    "SIXG-SHANGHAI-20261124": "Official Shanghai calendar search index plus government-channel text and CCTV confirm Nov24-25 Shanghai UTC+8; opening clock unknown; ZTE/Quectel business-only watch"
+  },
+  "chat_coverage_references": [
+    "docs/event-outlook/2026-11-02-outlook-v2.md",
+    "docs/event-outlook/2026-11-02-ciie-additional-map-v1.md",
+    "docs/daily-reviews/2026-11-02-closing-review.md",
+    "docs/daily-reviews/2026-11-03-closing-review.md",
+    "docs/daily-reviews/2026-11-04-closing-review.md",
+    "docs/event-outlook/2026-11-12-icchina-confirmed-v1.md",
+    "docs/daily-reviews/2026-11-13-1128-market-event-screen-v5.md",
+    "docs/daily-reviews/2026-11-13-1455-market-targets-v6.md",
+    "docs/trading-plans/2026-11-16-weekend-news-v2.md",
+    "docs/daily-reviews/2026-11-16-closing-review.md",
+    "docs/daily-reviews/2026-11-16-1415-market-event-screen-v2.md"
+  ],
+  "last_d7_target_date": "2026-12-08",
+  "last_d7_new_events": [
+    "CN-CINIE-20261208",
+    "US-FOMC-20261208"
+  ]
+}

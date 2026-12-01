@@ -1,0 +1,111 @@
+[
+  {
+    "code": "002436.SZ",
+    "lowest_after_d1": 23.1,
+    "below_S_pct": -5.25,
+    "prior30_up": [],
+    "prior7_down": [
+      "20261103"
+    ],
+    "missing_history": [],
+    "strict": false,
+    "original_zone": [
+      25.1,
+      25.82
+    ],
+    "price": 26.41
+  },
+  {
+    "code": "600547.SH",
+    "lowest_after_d1": 21.86,
+    "below_S_pct": -5.78,
+    "prior30_up": [],
+    "prior7_down": [],
+    "missing_history": [],
+    "strict": true,
+    "original_zone": [
+      23.662,
+      24.124
+    ],
+    "price": 24.15
+  },
+  {
+    "code": "002124.SZ",
+    "lowest_after_d1": 1.88,
+    "below_S_pct": -7.39,
+    "prior30_up": [],
+    "prior7_down": [],
+    "missing_history": [],
+    "strict": false,
+    "original_zone": [
+      2.064,
+      2.098
+    ],
+    "price": 2.14
+  },
+  {
+    "code": "001232.SZ",
+    "lowest_after_d1": 152.03,
+    "below_S_pct": -5.75,
+    "prior30_up": [],
+    "prior7_down": [],
+    "missing_history": [],
+    "strict": true,
+    "original_zone": [
+      164.004,
+      166.698
+    ],
+    "price": 171.28
+  },
+  {
+    "code": "300556.SZ",
+    "lowest_after_d1": 15.41,
+    "below_S_pct": -17.51,
+    "prior30_up": [
+      "20261102"
+    ],
+    "prior7_down": [],
+    "missing_history": [],
+    "strict": false,
+    "original_zone": [
+      19.394,
+      20.108
+    ],
+    "price": 20.69
+  },
+  {
+    "code": "001331.SZ",
+    "lowest_after_d1": 24.12,
+    "below_S_pct": -1.63,
+    "prior30_up": [
+      "20261026",
+      "20261027",
+      "20261109",
+      "20261111"
+    ],
+    "prior7_down": [],
+    "missing_history": [],
+    "strict": false,
+    "original_zone": [
+      25.226,
+      25.932
+    ],
+    "price": 26.66
+  },
+  {
+    "code": "000533.SZ",
+    "lowest_after_d1": 8.12,
+    "below_S_pct": -7.2,
+    "prior30_up": [
+      "20261105"
+    ],
+    "prior7_down": [],
+    "missing_history": [],
+    "strict": true,
+    "original_zone": [
+      8.964,
+      9.178
+    ],
+    "price": 9.16
+  }
+]

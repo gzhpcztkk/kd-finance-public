@@ -1,0 +1,32 @@
+[
+  {
+    "code": "603131.SH",
+    "name": "上海沪工",
+    "d1": "20261123",
+    "zone": [
+      11.778,
+      12.086
+    ],
+    "S": 11.47,
+    "T": null,
+    "strict": true,
+    "quote": {
+      "code": "603131.SH",
+      "name": "上海沪工",
+      "price": 13.4,
+      "prev": 13.41,
+      "open": 13.3,
+      "high": 13.86,
+      "low": 13.18,
+      "pct": -0.07,
+      "amount": 21505.0,
+      "time": "20261125133044"
+    },
+    "discovered_at": "2026-11-25T13:30:46.991052+08:00",
+    "frozen_at": "2026-11-25T13:31:20.473900+08:00",
+    "expiry": "2026-11-25 15:00:00",
+    "history_reject": [],
+    "status": "observe_no_execution_approval",
+    "provisional": true
+  }
+]

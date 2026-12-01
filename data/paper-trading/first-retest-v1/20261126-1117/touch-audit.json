@@ -1,0 +1,375 @@
+[
+  {
+    "code": "002348.SZ",
+    "frozen": "2026-11-26 09:42:45.701936",
+    "cutoff": "2026-11-26 11:15:00",
+    "zone": [
+      "8.134",
+      "8.268"
+    ],
+    "matched_bars": [],
+    "missing_bars": [],
+    "straddling_bars": [
+      "2026-11-26 09:45:00"
+    ],
+    "interpretation": "bar_range_only",
+    "formal_execution_status": "not_approved",
+    "T_missing": true,
+    "caveat": "Full-bar overlap only. Straddling freeze bar unresolved; not proof of earliest touch or executable first retest."
+  },
+  {
+    "code": "600400.SH",
+    "frozen": "2026-11-26 09:42:45.702435",
+    "cutoff": "2026-11-26 11:15:00",
+    "zone": [
+      "3.388",
+      "3.446"
+    ],
+    "matched_bars": [],
+    "missing_bars": [],
+    "straddling_bars": [
+      "2026-11-26 09:45:00"
+    ],
+    "interpretation": "bar_range_only",
+    "formal_execution_status": "not_approved",
+    "T_missing": true,
+    "caveat": "Full-bar overlap only. Straddling freeze bar unresolved; not proof of earliest touch or executable first retest."
+  },
+  {
+    "code": "603266.SH",
+    "frozen": "2026-11-26 09:42:45.702722",
+    "cutoff": "2026-11-26 11:15:00",
+    "zone": [
+      "13.854000000000001",
+      "14.078000000000001"
+    ],
+    "matched_bars": [
+      {
+        "end": "2026-11-26 11:10:00",
+        "low": "13.57",
+        "high": "14.30",
+        "close": "13.83",
+        "volume": 1044000
+      }
+    ],
+    "missing_bars": [],
+    "straddling_bars": [
+      "2026-11-26 09:45:00"
+    ],
+    "interpretation": "bar_range_only",
+    "formal_execution_status": "not_approved",
+    "T_missing": true,
+    "first_full_bar_touch": {
+      "end": "2026-11-26 11:10:00",
+      "low": "13.57",
+      "high": "14.30",
+      "close": "13.83",
+      "volume": 1044000
+    },
+    "next_bar_available": true,
+    "next_bar_confirmation": {
+      "bull": false,
+      "break_touch_high": false,
+      "volume_greater": false
+    },
+    "caveat": "Full-bar overlap only. Straddling freeze bar unresolved; not proof of earliest touch or executable first retest."
+  },
+  {
+    "code": "603608.SH",
+    "frozen": "2026-11-26 09:42:45.702989",
+    "cutoff": "2026-11-26 11:15:00",
+    "zone": [
+      "14.408",
+      "14.616"
+    ],
+    "matched_bars": [],
+    "missing_bars": [],
+    "straddling_bars": [
+      "2026-11-26 09:45:00"
+    ],
+    "interpretation": "bar_range_only",
+    "formal_execution_status": "not_approved",
+    "T_missing": true,
+    "caveat": "Full-bar overlap only. Straddling freeze bar unresolved; not proof of earliest touch or executable first retest."
+  },
+  {
+    "code": "603813.SH",
+    "frozen": "2026-11-26 09:42:45.703253",
+    "cutoff": "2026-11-26 11:15:00",
+    "zone": [
+      "21.91",
+      "22.32"
+    ],
+    "matched_bars": [
+      {
+        "end": "2026-11-26 09:50:00",
+        "low": "22.18",
+        "high": "22.69",
+        "close": "22.58",
+        "volume": 126700
+      },
+      {
+        "end": "2026-11-26 10:10:00",
+        "low": "22.32",
+        "high": "22.66",
+        "close": "22.66",
+        "volume": 58300
+      }
+    ],
+    "missing_bars": [],
+    "straddling_bars": [
+      "2026-11-26 09:45:00"
+    ],
+    "interpretation": "bar_range_only",
+    "formal_execution_status": "not_approved",
+    "T_missing": true,
+    "first_full_bar_touch": {
+      "end": "2026-11-26 09:50:00",
+      "low": "22.18",
+      "high": "22.69",
+      "close": "22.58",
+      "volume": 126700
+    },
+    "next_bar_available": true,
+    "next_bar_confirmation": {
+      "bull": false,
+      "break_touch_high": false,
+      "volume_greater": false
+    },
+    "caveat": "Full-bar overlap only. Straddling freeze bar unresolved; not proof of earliest touch or executable first retest."
+  },
+  {
+    "code": "603956.SH",
+    "frozen": "2026-11-26 09:42:45.703507",
+    "cutoff": "2026-11-26 11:15:00",
+    "zone": [
+      "5.954",
+      "6.028"
+    ],
+    "matched_bars": [],
+    "missing_bars": [],
+    "straddling_bars": [
+      "2026-11-26 09:45:00"
+    ],
+    "interpretation": "bar_range_only",
+    "formal_execution_status": "not_approved",
+    "T_missing": true,
+    "caveat": "Full-bar overlap only. Straddling freeze bar unresolved; not proof of earliest touch or executable first retest."
+  },
+  {
+    "code": "688078.SH",
+    "frozen": "2026-11-26 09:42:45.703765",
+    "cutoff": "2026-11-26 11:15:00",
+    "zone": [
+      "27.092000000000002",
+      "27.584"
+    ],
+    "matched_bars": [],
+    "missing_bars": [],
+    "straddling_bars": [
+      "2026-11-26 09:45:00"
+    ],
+    "interpretation": "bar_range_only",
+    "formal_execution_status": "not_approved",
+    "T_missing": true,
+    "caveat": "Full-bar overlap only. Straddling freeze bar unresolved; not proof of earliest touch or executable first retest."
+  },
+  {
+    "code": "300652.SZ",
+    "frozen": "2026-11-26 09:46:48.853057",
+    "cutoff": "2026-11-26 11:15:00",
+    "zone": [
+      "25.396",
+      "26.312"
+    ],
+    "matched_bars": [
+      {
+        "end": "2026-11-26 09:55:00",
+        "low": "26.13",
+        "high": "26.38",
+        "close": "26.13",
+        "volume": 323500
+      },
+      {
+        "end": "2026-11-26 10:00:00",
+        "low": "25.91",
+        "high": "26.34",
+        "close": "26.02",
+        "volume": 253600
+      },
+      {
+        "end": "2026-11-26 10:05:00",
+        "low": "26.01",
+        "high": "26.22",
+        "close": "26.19",
+        "volume": 157100
+      },
+      {
+        "end": "2026-11-26 10:10:00",
+        "low": "25.90",
+        "high": "26.20",
+        "close": "25.98",
+        "volume": 189300
+      },
+      {
+        "end": "2026-11-26 10:15:00",
+        "low": "25.94",
+        "high": "26.29",
+        "close": "26.09",
+        "volume": 155800
+      },
+      {
+        "end": "2026-11-26 10:20:00",
+        "low": "26.09",
+        "high": "26.38",
+        "close": "26.38",
+        "volume": 112600
+      },
+      {
+        "end": "2026-11-26 10:25:00",
+        "low": "26.30",
+        "high": "26.55",
+        "close": "26.31",
+        "volume": 256300
+      },
+      {
+        "end": "2026-11-26 10:30:00",
+        "low": "26.27",
+        "high": "26.50",
+        "close": "26.49",
+        "volume": 86900
+      },
+      {
+        "end": "2026-11-26 10:35:00",
+        "low": "26.21",
+        "high": "26.53",
+        "close": "26.47",
+        "volume": 117400
+      },
+      {
+        "end": "2026-11-26 10:40:00",
+        "low": "26.24",
+        "high": "26.51",
+        "close": "26.26",
+        "volume": 131200
+      },
+      {
+        "end": "2026-11-26 10:45:00",
+        "low": "26.27",
+        "high": "26.50",
+        "close": "26.44",
+        "volume": 70800
+      },
+      {
+        "end": "2026-11-26 10:55:00",
+        "low": "26.22",
+        "high": "26.41",
+        "close": "26.33",
+        "volume": 93700
+      },
+      {
+        "end": "2026-11-26 11:00:00",
+        "low": "26.24",
+        "high": "26.36",
+        "close": "26.32",
+        "volume": 59200
+      },
+      {
+        "end": "2026-11-26 11:05:00",
+        "low": "26.20",
+        "high": "26.32",
+        "close": "26.25",
+        "volume": 84800
+      },
+      {
+        "end": "2026-11-26 11:10:00",
+        "low": "26.24",
+        "high": "26.39",
+        "close": "26.35",
+        "volume": 39200
+      },
+      {
+        "end": "2026-11-26 11:15:00",
+        "low": "26.25",
+        "high": "26.73",
+        "close": "26.73",
+        "volume": 110000
+      }
+    ],
+    "missing_bars": [],
+    "straddling_bars": [
+      "2026-11-26 09:50:00"
+    ],
+    "interpretation": "bar_range_only",
+    "formal_execution_status": "not_approved",
+    "T_missing": true,
+    "first_full_bar_touch": {
+      "end": "2026-11-26 09:55:00",
+      "low": "26.13",
+      "high": "26.38",
+      "close": "26.13",
+      "volume": 323500
+    },
+    "next_bar_available": true,
+    "next_bar_confirmation": {
+      "bull": false,
+      "break_touch_high": false,
+      "volume_greater": false
+    },
+    "caveat": "Full-bar overlap only. Straddling freeze bar unresolved; not proof of earliest touch or executable first retest."
+  },
+  {
+    "code": "603206.SH",
+    "frozen": "2026-11-26 09:46:48.854288",
+    "cutoff": "2026-11-26 11:15:00",
+    "zone": [
+      "13.484",
+      "13.718"
+    ],
+    "matched_bars": [],
+    "missing_bars": [],
+    "straddling_bars": [
+      "2026-11-26 09:50:00"
+    ],
+    "interpretation": "bar_range_only",
+    "formal_execution_status": "not_approved",
+    "T_missing": true,
+    "caveat": "Full-bar overlap only. Straddling freeze bar unresolved; not proof of earliest touch or executable first retest."
+  },
+  {
+    "code": "605222.SH",
+    "frozen": "2026-11-26 09:46:48.854857",
+    "cutoff": "2026-11-26 11:15:00",
+    "zone": [
+      "18.424",
+      "18.668"
+    ],
+    "matched_bars": [],
+    "missing_bars": [],
+    "straddling_bars": [
+      "2026-11-26 09:50:00"
+    ],
+    "interpretation": "bar_range_only",
+    "formal_execution_status": "not_approved",
+    "T_missing": true,
+    "caveat": "Full-bar overlap only. Straddling freeze bar unresolved; not proof of earliest touch or executable first retest."
+  },
+  {
+    "code": "300539.SZ",
+    "frozen": "2026-11-26 10:08:35.127468",
+    "cutoff": "2026-11-26 11:15:00",
+    "zone": [
+      "19.619999999999997",
+      "20.36"
+    ],
+    "matched_bars": [],
+    "missing_bars": [],
+    "straddling_bars": [
+      "2026-11-26 10:10:00"
+    ],
+    "interpretation": "bar_range_only",
+    "formal_execution_status": "not_approved",
+    "T_missing": true,
+    "caveat": "Full-bar overlap only. Straddling freeze bar unresolved; not proof of earliest touch or executable first retest."
+  }
+]

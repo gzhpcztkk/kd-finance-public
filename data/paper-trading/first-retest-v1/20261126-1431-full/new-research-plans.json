@@ -1,0 +1,21 @@
+[
+  {
+    "id": "20261126-1431-603037.SH-20261123",
+    "code": "603037.SH",
+    "name": "凯众股份",
+    "d1": "20261123",
+    "frozen_at": "2026-11-26T14:33:20.513632+08:00",
+    "zone": [
+      9.408,
+      9.686
+    ],
+    "S": 9.13,
+    "T": null,
+    "status": "rejected_research_only",
+    "reason": [
+      "prior7_down",
+      "market_cap_below_3bn"
+    ],
+    "not_retroactive": true
+  }
+]

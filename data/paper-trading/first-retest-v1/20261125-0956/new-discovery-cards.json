@@ -1,0 +1,91 @@
+[
+  {
+    "code": "002249.SZ",
+    "name": "大洋电机",
+    "discovered_at": "2026-11-25T09:56:20.224933+08:00",
+    "frozen_at": "2026-11-25T09:56:49.542756+08:00",
+    "quote": {
+      "code": "002249.SZ",
+      "name": "大洋电机",
+      "price": 6.48,
+      "prev": 6.48,
+      "open": 6.4,
+      "high": 6.71,
+      "low": 6.4,
+      "pct": 0.0,
+      "amount": 23977.0,
+      "time": "20261125095615"
+    },
+    "zone": [
+      5.986,
+      6.122
+    ],
+    "S": 5.85,
+    "T": null,
+    "strict": false,
+    "d1": "20261123",
+    "expiry": "2026-11-25 15:00:00",
+    "status": "observe_no_execution_approval",
+    "history_reject": []
+  },
+  {
+    "code": "301413.SZ",
+    "name": "安培龙",
+    "discovered_at": "2026-11-25T09:56:20.224933+08:00",
+    "frozen_at": "2026-11-25T09:56:49.542930+08:00",
+    "quote": {
+      "code": "301413.SZ",
+      "name": "安培龙",
+      "price": 84.62,
+      "prev": 89.71,
+      "open": 89.57,
+      "high": 91.71,
+      "low": 84.35,
+      "pct": -5.67,
+      "amount": 54762.0,
+      "time": "20261125095615"
+    },
+    "zone": [
+      63.552,
+      66.354
+    ],
+    "S": 60.75,
+    "T": null,
+    "strict": true,
+    "d1": "20261123",
+    "expiry": "2026-11-25 15:00:00",
+    "status": "reject_history",
+    "history_reject": [
+      "no_prior30_up"
+    ]
+  },
+  {
+    "code": "301502.SZ",
+    "name": "华阳智能",
+    "discovered_at": "2026-11-25T09:56:20.224933+08:00",
+    "frozen_at": "2026-11-25T09:56:49.542935+08:00",
+    "quote": {
+      "code": "301502.SZ",
+      "name": "华阳智能",
+      "price": 55.8,
+      "prev": 56.23,
+      "open": 54.98,
+      "high": 58.48,
+      "low": 54.97,
+      "pct": -0.76,
+      "amount": 12585.0,
+      "time": "20261125095615"
+    },
+    "zone": [
+      47.544,
+      49.577999999999996
+    ],
+    "S": 45.51,
+    "T": null,
+    "strict": true,
+    "d1": "20261123",
+    "expiry": "2026-11-25 15:00:00",
+    "status": "observe_no_execution_approval",
+    "history_reject": []
+  }
+]

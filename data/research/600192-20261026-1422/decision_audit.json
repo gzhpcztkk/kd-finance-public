@@ -1,0 +1,23 @@
+{
+  "id": "20261026-600192-1422",
+  "status": "observe_only_not_actionable",
+  "quote_asof": "20261026142212",
+  "price": 8.16,
+  "D3_shadow": 0.19,
+  "D2_shadow": 0.05,
+  "zone": [
+    7.666,
+    7.832
+  ],
+  "structural_stop": 7.5,
+  "gross_R_at_current_with_5pct_target": 0.618181818181818,
+  "fee_best_hypothesis": {
+    "quote": 7.67,
+    "entry": 7.6738349999999995,
+    "qty": 300,
+    "r": 1.6420082968526666,
+    "risk": 63.27549999999963,
+    "gain": 103.8988959875003
+  },
+  "fills": []
+}

@@ -1,0 +1,125 @@
+{
+  "days": {
+    "20261119": {
+      "archives": 23,
+      "cash_values": [
+        100000
+      ],
+      "fills": 0,
+      "nonempty_positions": 0
+    },
+    "20261120": {
+      "archives": 21,
+      "cash_values": [
+        100000
+      ],
+      "fills": 0,
+      "nonempty_positions": 0
+    },
+    "20261123": {
+      "archives": 26,
+      "cash_values": [
+        100000
+      ],
+      "fills": 0,
+      "nonempty_positions": 0
+    }
+  },
+  "cases": [
+    {
+      "code": "002226.SZ",
+      "frozen": "2026-11-23 14:36:00",
+      "cutoff": "2026-11-23 14:55:00",
+      "zone": [
+        "4.99",
+        "5.10"
+      ],
+      "matched_bars": [
+        {
+          "end": "2026-11-23 14:45:00",
+          "low": "5.10",
+          "high": "5.12",
+          "close": "5.11",
+          "volume": 1010400
+        }
+      ],
+      "missing_bars": [],
+      "straddling_bars": [
+        "2026-11-23 14:40:00"
+      ],
+      "interpretation": "bar_range_only",
+      "source": "data/paper-trading/first-retest-v1/20261123-1459/002226.SZ.json"
+    },
+    {
+      "code": "688981.SH",
+      "frozen": "2026-11-19 11:36:00",
+      "cutoff": "2026-11-19 14:00:00",
+      "zone": [
+        "120.00",
+        "120.60"
+      ],
+      "matched_bars": [
+        {
+          "end": "2026-11-19 13:35:00",
+          "low": "120.36",
+          "high": "121.10",
+          "close": "120.57",
+          "volume": 848500
+        },
+        {
+          "end": "2026-11-19 13:40:00",
+          "low": "120.00",
+          "high": "120.80",
+          "close": "120.00",
+          "volume": 958100
+        },
+        {
+          "end": "2026-11-19 13:45:00",
+          "low": "119.88",
+          "high": "120.30",
+          "close": "120.22",
+          "volume": 984000
+        },
+        {
+          "end": "2026-11-19 13:50:00",
+          "low": "119.91",
+          "high": "120.31",
+          "close": "119.98",
+          "volume": 554800
+        },
+        {
+          "end": "2026-11-19 13:55:00",
+          "low": "119.93",
+          "high": "121.03",
+          "close": "120.71",
+          "volume": 786900
+        },
+        {
+          "end": "2026-11-19 14:00:00",
+          "low": "120.48",
+          "high": "120.80",
+          "close": "120.80",
+          "volume": 392500
+        }
+      ],
+      "missing_bars": [],
+      "straddling_bars": [],
+      "interpretation": "bar_range_only",
+      "source": "data/paper-trading/first-retest-v1/20261119-1400/688981.SH.json"
+    },
+    {
+      "code": "300502.SZ",
+      "frozen": "2026-11-23 14:25:00",
+      "cutoff": "2026-11-23 14:55:00",
+      "zone": [
+        "175.74",
+        "176.80"
+      ],
+      "matched_bars": [],
+      "missing_bars": [],
+      "straddling_bars": [],
+      "interpretation": "bar_range_only",
+      "source": "data/paper-trading/first-retest-v1/20261123-1459/300502.SZ.json"
+    }
+  ]
+}

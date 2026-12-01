@@ -1,0 +1,6 @@
+{
+  "previous": "data/paper-trading/first-retest-v1/20261126-1401-full",
+  "revised_count": 0,
+  "changes": [],
+  "policy": "preserve old evidence; never backfill prior trade decisions"
+}

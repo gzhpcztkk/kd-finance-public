@@ -1,0 +1,17 @@
+{
+  "baseline_time": "14:01",
+  "baseline": {
+    "zt": 62,
+    "dt": 4,
+    "zb": 27
+  },
+  "current_time": "2026-11-26T14:38:12.769302+08:00",
+  "current": {
+    "zt": 57,
+    "dt": 6,
+    "zb": 33
+  },
+  "dt_change_ratio": 0.5,
+  "not_full_hour": true,
+  "not_next_day_prediction": true
+}

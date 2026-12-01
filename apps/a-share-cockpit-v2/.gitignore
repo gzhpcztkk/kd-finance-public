@@ -1,0 +1,45 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# server
+server/.env
+server/data/
+# 托管层整目录由私有仓库 mrd-pro 注入部署(2026-08-18 拆库), 运行时产物不入公开仓库
+server/hosting/
+
+# 每日备份快照(不入库)
+backups/
+
+# 公司站 HTML 副本已迁移至 www.hermes.cc.cd(单一事实源, 2026-08 Gavin 拍板): mrd 只保留动态数据后端角色
+# - public/company/ 与 dist/company/ 整目录忽略防复发(运行时仅需 opc/status.json 数据文件, 由 opc_collect.py 双写)
+public/company/
+dist/company/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Android TV
+android-tv/local.properties
+android-tv/.gradle/
+android-tv/build/
+android-tv/app/build/
+

@@ -1,0 +1,8 @@
+{
+  "touch": "13:20",
+  "immediate_confirmation": "13:25 failed close54.42<55.19 and volume99400<109900",
+  "13:30": "late rebound cannot retrofill",
+  "13:35": "bearish close55.09<open55.25, low55.02 above original zone",
+  "status": "no approved card, no fill",
+  "hypothesis": "延后一柱确认仍待独立验证，不改实验规则"
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1130-guangxun-v1",
+    "day": "2026-11-30",
+    "from": "2026-11-28T00:34:00+08:00",
+    "code": "002281.SZ",
+    "name": "光迅科技",
+    "low": 85.32,
+    "high": 87.05,
+    "invalidate": 85.32,
+    "source": "docs/trading-plans/2026-11-30-premarket-news-v1.md",
+    "volume_break": true,
+    "cancel_on_gap": 89.0
+  },
+  {
+    "id": "1130-olaide-v1",
+    "day": "2026-11-30",
+    "from": "2026-11-28T00:34:00+08:00",
+    "code": "688378.SH",
+    "name": "奥来德",
+    "low": 34.08,
+    "high": 34.48,
+    "invalidate": 34.08,
+    "source": "docs/trading-plans/2026-11-30-premarket-news-v1.md"
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "code": "000559.SZ",
+  "name": "万向钱潮",
+  "quote": {
+    "code": "000559.SZ",
+    "name": "万向钱潮",
+    "price": 10.27,
+    "prev": 10.63,
+    "open": 10.5,
+    "high": 10.79,
+    "low": 10.27,
+    "pct": -3.39,
+    "amount": 32614.0,
+    "time": "20261125102215"
+  },
+  "discovered_at": "2026-11-25T10:22:19.138892+08:00",
+  "frozen_at": "2026-11-25T10:22:42.269158+08:00",
+  "d1": "20261123",
+  "zone": [
+    9.554,
+    9.798
+  ],
+  "S": 9.31,
+  "T": null,
+  "strict": true,
+  "expiry": "2026-11-25 15:00:00",
+  "status": "observe_no_execution_approval",
+  "history_reject": []
+}

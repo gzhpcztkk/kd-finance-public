@@ -1,0 +1,475 @@
+[
+  {
+    "code": "603127.SH",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": true,
+      "break_prev_high": true,
+      "volume_greater": true
+    },
+    "all_pass": true,
+    "not_execution_signal": true
+  },
+  {
+    "code": "001330.SZ",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": true,
+      "break_prev_high": true,
+      "volume_greater": true
+    },
+    "all_pass": true,
+    "not_execution_signal": true
+  },
+  {
+    "code": "603286.SH",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": true,
+      "break_prev_high": false,
+      "volume_greater": true
+    },
+    "all_pass": false,
+    "not_execution_signal": true
+  },
+  {
+    "code": "603151.SH",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": true,
+      "break_prev_high": true,
+      "volume_greater": true
+    },
+    "all_pass": true,
+    "not_execution_signal": true
+  },
+  {
+    "code": "603037.SH",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": true,
+      "break_prev_high": true,
+      "volume_greater": true
+    },
+    "all_pass": true,
+    "not_execution_signal": true
+  },
+  {
+    "code": "002009.SZ",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": true,
+      "break_prev_high": false,
+      "volume_greater": true
+    },
+    "all_pass": false,
+    "not_execution_signal": true
+  },
+  {
+    "code": "002249.SZ",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": true,
+      "break_prev_high": false,
+      "volume_greater": false
+    },
+    "all_pass": false,
+    "not_execution_signal": true
+  },
+  {
+    "code": "603305.SH",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": true,
+      "break_prev_high": false,
+      "volume_greater": false
+    },
+    "all_pass": false,
+    "not_execution_signal": true
+  },
+  {
+    "code": "603528.SH",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": false,
+      "break_prev_high": false,
+      "volume_greater": true
+    },
+    "all_pass": false,
+    "not_execution_signal": true
+  },
+  {
+    "code": "301513.SZ",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": true,
+      "break_prev_high": false,
+      "volume_greater": true
+    },
+    "all_pass": false,
+    "not_execution_signal": true
+  },
+  {
+    "code": "000635.SZ",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": true,
+      "break_prev_high": true,
+      "volume_greater": true
+    },
+    "all_pass": true,
+    "not_execution_signal": true
+  },
+  {
+    "code": "600206.SH",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": true,
+      "break_prev_high": false,
+      "volume_greater": true
+    },
+    "all_pass": false,
+    "not_execution_signal": true
+  },
+  {
+    "code": "600980.SH",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": false,
+      "break_prev_high": false,
+      "volume_greater": false
+    },
+    "all_pass": false,
+    "not_execution_signal": true
+  },
+  {
+    "code": "688585.SH",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": true,
+      "break_prev_high": false,
+      "volume_greater": true
+    },
+    "all_pass": false,
+    "not_execution_signal": true
+  },
+  {
+    "code": "603893.SH",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": true,
+      "break_prev_high": false,
+      "volume_greater": true
+    },
+    "all_pass": false,
+    "not_execution_signal": true
+  },
+  {
+    "code": "605288.SH",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": true,
+      "break_prev_high": false,
+      "volume_greater": true
+    },
+    "all_pass": false,
+    "not_execution_signal": true
+  },
+  {
+    "code": "002739.SZ",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": true,
+      "break_prev_high": true,
+      "volume_greater": true
+    },
+    "all_pass": true,
+    "not_execution_signal": true
+  },
+  {
+    "code": "603283.SH",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": true,
+      "break_prev_high": false,
+      "volume_greater": false
+    },
+    "all_pass": false,
+    "not_execution_signal": true
+  },
+  {
+    "code": "002724.SZ",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": false,
+      "break_prev_high": false,
+      "volume_greater": true
+    },
+    "all_pass": false,
+    "not_execution_signal": true
+  },
+  {
+    "code": "603667.SH",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": true,
+      "break_prev_high": false,
+      "volume_greater": true
+    },
+    "all_pass": false,
+    "not_execution_signal": true
+  },
+  {
+    "code": "000636.SZ",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": true,
+      "break_prev_high": false,
+      "volume_greater": false
+    },
+    "all_pass": false,
+    "not_execution_signal": true
+  },
+  {
+    "code": "002747.SZ",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": true,
+      "break_prev_high": false,
+      "volume_greater": true
+    },
+    "all_pass": false,
+    "not_execution_signal": true
+  },
+  {
+    "code": "603119.SH",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": true,
+      "break_prev_high": false,
+      "volume_greater": true
+    },
+    "all_pass": false,
+    "not_execution_signal": true
+  },
+  {
+    "code": "603236.SH",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": true,
+      "break_prev_high": false,
+      "volume_greater": true
+    },
+    "all_pass": false,
+    "not_execution_signal": true
+  },
+  {
+    "code": "001283.SZ",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": true,
+      "break_prev_high": false,
+      "volume_greater": false
+    },
+    "all_pass": false,
+    "not_execution_signal": true
+  },
+  {
+    "code": "688611.SH",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": true,
+      "break_prev_high": true,
+      "volume_greater": false
+    },
+    "all_pass": false,
+    "not_execution_signal": true
+  },
+  {
+    "code": "002046.SZ",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": true,
+      "break_prev_high": false,
+      "volume_greater": true
+    },
+    "all_pass": false,
+    "not_execution_signal": true
+  },
+  {
+    "code": "603009.SH",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": true,
+      "break_prev_high": false,
+      "volume_greater": false
+    },
+    "all_pass": false,
+    "not_execution_signal": true
+  },
+  {
+    "code": "603728.SH",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": true,
+      "break_prev_high": false,
+      "volume_greater": true
+    },
+    "all_pass": false,
+    "not_execution_signal": true
+  },
+  {
+    "code": "000700.SZ",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": true,
+      "break_prev_high": true,
+      "volume_greater": true
+    },
+    "all_pass": true,
+    "not_execution_signal": true
+  },
+  {
+    "code": "002527.SZ",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": true,
+      "break_prev_high": false,
+      "volume_greater": false
+    },
+    "all_pass": false,
+    "not_execution_signal": true
+  },
+  {
+    "code": "002896.SZ",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": true,
+      "break_prev_high": false,
+      "volume_greater": true
+    },
+    "all_pass": false,
+    "not_execution_signal": true
+  },
+  {
+    "code": "300991.SZ",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": true,
+      "break_prev_high": true,
+      "volume_greater": true
+    },
+    "all_pass": true,
+    "not_execution_signal": true
+  },
+  {
+    "code": "600400.SH",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": true,
+      "break_prev_high": true,
+      "volume_greater": true
+    },
+    "all_pass": true,
+    "not_execution_signal": true
+  },
+  {
+    "code": "603928.SH",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": false,
+      "break_prev_high": false,
+      "volume_greater": true
+    },
+    "all_pass": false,
+    "not_execution_signal": true
+  },
+  {
+    "code": "603179.SH",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": true,
+      "break_prev_high": false,
+      "volume_greater": false
+    },
+    "all_pass": false,
+    "not_execution_signal": true
+  },
+  {
+    "code": "000559.SZ",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": true,
+      "break_prev_high": false,
+      "volume_greater": false
+    },
+    "all_pass": false,
+    "not_execution_signal": true
+  },
+  {
+    "code": "000607.SZ",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": true,
+      "break_prev_high": true,
+      "volume_greater": true
+    },
+    "all_pass": true,
+    "not_execution_signal": true
+  },
+  {
+    "code": "003028.SZ",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": true,
+      "break_prev_high": false,
+      "volume_greater": false
+    },
+    "all_pass": false,
+    "not_execution_signal": true
+  },
+  {
+    "code": "600327.SH",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": true,
+      "break_prev_high": false,
+      "volume_greater": true
+    },
+    "all_pass": false,
+    "not_execution_signal": true
+  },
+  {
+    "code": "688286.SH",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": true,
+      "break_prev_high": false,
+      "volume_greater": false
+    },
+    "all_pass": false,
+    "not_execution_signal": true
+  },
+  {
+    "code": "688316.SH",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": true,
+      "break_prev_high": true,
+      "volume_greater": true
+    },
+    "all_pass": true,
+    "not_execution_signal": true
+  },
+  {
+    "code": "001360.SZ",
+    "time": "2026-11-26 14:55:00",
+    "flags": {
+      "bull": true,
+      "break_prev_high": false,
+      "volume_greater": true
+    },
+    "all_pass": false,
+    "not_execution_signal": true
+  }
+]

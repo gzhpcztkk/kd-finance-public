@@ -1,0 +1,24 @@
+{
+  "previous_scope_omission": [
+    "300991.SZ",
+    "600400.SH",
+    "603667.SH"
+  ],
+  "supplement_fetch": [
+    [
+      "300991.SZ",
+      40
+    ],
+    [
+      "600400.SH",
+      40
+    ],
+    [
+      "603667.SH",
+      40
+    ]
+  ],
+  "all_saved_card_codes_included_after_fix": true,
+  "temporary_research_process_only": true,
+  "performance_improvement_verified": false
+}

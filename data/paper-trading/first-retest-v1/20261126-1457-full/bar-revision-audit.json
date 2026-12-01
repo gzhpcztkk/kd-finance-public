@@ -1,0 +1,31 @@
+{
+  "previous": "data/paper-trading/first-retest-v1/20261126-1450-full",
+  "revised_count": 2,
+  "changes": [
+    {
+      "code": "688286.SH",
+      "bar_end": "2026-11-26 14:50:00",
+      "changes": {
+        "vol": [
+          "219600",
+          "220000"
+        ]
+      }
+    },
+    {
+      "code": "603236.SH",
+      "bar_end": "2026-11-26 14:50:00",
+      "changes": {
+        "close": [
+          "77.64",
+          "77.65"
+        ],
+        "vol": [
+          "323100",
+          "326000"
+        ]
+      }
+    }
+  ],
+  "policy": "preserve old evidence; never backfill prior trade decisions"
+}

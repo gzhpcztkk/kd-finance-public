@@ -1,0 +1,64 @@
+[
+  {
+    "code": "001360.SZ",
+    "name": "南矿集团",
+    "d1": "20261123",
+    "zone": [
+      15.985999999999999,
+      16.362
+    ],
+    "S": 15.61,
+    "T": null,
+    "strict": true,
+    "quote": {
+      "code": "001360.SZ",
+      "name": "南矿集团",
+      "price": 16.91,
+      "prev": 17.58,
+      "open": 17.4,
+      "high": 17.58,
+      "low": 16.8,
+      "pct": -3.81,
+      "amount": 6083.0,
+      "time": "20261125132245"
+    },
+    "discovered_at": "2026-11-25T13:22:48.496485+08:00",
+    "frozen_at": "2026-11-25T13:23:17.504957+08:00",
+    "expiry": "2026-11-25 15:00:00",
+    "history_reject": [],
+    "status": "observe_no_execution_approval",
+    "provisional": true
+  },
+  {
+    "code": "603151.SH",
+    "name": "邦基科技",
+    "d1": "20261123",
+    "zone": [
+      17.356,
+      18.052
+    ],
+    "S": 16.66,
+    "T": null,
+    "strict": false,
+    "quote": {
+      "code": "603151.SH",
+      "name": "邦基科技",
+      "price": 18.83,
+      "prev": 19.75,
+      "open": 19.56,
+      "high": 19.77,
+      "low": 18.77,
+      "pct": -4.66,
+      "amount": 5504.0,
+      "time": "20261125132242"
+    },
+    "discovered_at": "2026-11-25T13:22:48.496485+08:00",
+    "frozen_at": "2026-11-25T13:23:17.505235+08:00",
+    "expiry": "2026-11-25 15:00:00",
+    "history_reject": [
+      "prior7_down"
+    ],
+    "status": "reject_history",
+    "provisional": true
+  }
+]

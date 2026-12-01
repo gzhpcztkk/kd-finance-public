@@ -1,0 +1,13 @@
+{
+  "previous_received": "2026-11-27T14:04:20.793008+08:00",
+  "current_received": "2026-11-27T14:12:27.789012+08:00",
+  "gap_seconds": 486.996004,
+  "bars_replayed": [
+    "14:05",
+    "14:10"
+  ],
+  "fills_backfilled": false,
+  "new_candidates": [],
+  "departed": "000635.SZ",
+  "industry_current_verified": false
+}

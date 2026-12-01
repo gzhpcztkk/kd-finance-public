@@ -1,0 +1,14 @@
+{
+  "prior30_count": 30,
+  "prior30_limitups": [
+    "20261023",
+    "20261026",
+    "20261028"
+  ],
+  "prior7_limitdowns": [],
+  "prior7_consecutive_limitups": [],
+  "first_seen": "2026-11-27T10:51:58.475119+08:00",
+  "S": 9.31,
+  "today_low": 9.24,
+  "decision": "原S已破，拒绝旧计划；不倒填历史成交"
+}

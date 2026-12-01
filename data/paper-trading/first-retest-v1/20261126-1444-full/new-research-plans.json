@@ -1,0 +1,39 @@
+[
+  {
+    "id": "20261126-1444-603009.SH-20261123",
+    "code": "603009.SH",
+    "name": "北特科技",
+    "d1": "20261123",
+    "frozen_at": "2026-11-26T14:46:05.091788+08:00",
+    "zone": [
+      40.986,
+      42.042
+    ],
+    "S": 39.93,
+    "T": null,
+    "status": "rejected_research_only",
+    "history_reject": [
+      "no_prior30_up"
+    ],
+    "no_retroactive_execution": true
+  },
+  {
+    "id": "20261126-1444-603037.SH-20261123",
+    "code": "603037.SH",
+    "name": "凯众股份",
+    "d1": "20261123",
+    "frozen_at": "2026-11-26T14:46:05.091788+08:00",
+    "zone": [
+      9.408,
+      9.686
+    ],
+    "S": 9.13,
+    "T": null,
+    "status": "rejected_research_only",
+    "history_reject": [
+      "prior7_down",
+      "market_cap_below_3bn"
+    ],
+    "no_retroactive_execution": true
+  }
+]

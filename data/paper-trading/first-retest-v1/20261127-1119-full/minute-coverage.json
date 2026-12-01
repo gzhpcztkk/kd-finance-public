@@ -1,0 +1,56 @@
+[
+  {
+    "code": "301513.SZ",
+    "latest": "2026-11-27 11:20:00",
+    "local_proxy": true,
+    "full_card_approved": false
+  },
+  {
+    "code": "000607.SZ",
+    "latest": "2026-11-27 11:20:00",
+    "local_proxy": false,
+    "full_card_approved": false
+  },
+  {
+    "code": "000559.SZ",
+    "latest": "2026-11-27 11:20:00",
+    "local_proxy": true,
+    "full_card_approved": false
+  },
+  {
+    "code": "001330.SZ",
+    "latest": "2026-11-27 11:20:00",
+    "local_proxy": false,
+    "full_card_approved": false
+  },
+  {
+    "code": "002623.SZ",
+    "latest": "2026-11-27 11:20:00",
+    "local_proxy": false,
+    "full_card_approved": false
+  },
+  {
+    "code": "002724.SZ",
+    "latest": "2026-11-27 11:20:00",
+    "local_proxy": true,
+    "full_card_approved": false
+  },
+  {
+    "code": "003028.SZ",
+    "latest": "2026-11-27 11:20:00",
+    "local_proxy": true,
+    "full_card_approved": false
+  },
+  {
+    "code": "603037.SH",
+    "latest": "2026-11-27 11:20:00",
+    "local_proxy": true,
+    "full_card_approved": false
+  },
+  {
+    "code": "603151.SH",
+    "latest": "2026-11-27 11:20:00",
+    "local_proxy": false,
+    "full_card_approved": false
+  }
+]

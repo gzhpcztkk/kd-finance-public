@@ -1,0 +1,222 @@
+[
+  {
+    "code": "600113.SH",
+    "raw_zone": [
+      22.052,
+      22.694
+    ],
+    "tick_low": 22.06,
+    "tick_high": 22.69,
+    "has_valid_cent_price": true
+  },
+  {
+    "code": "002156.SZ",
+    "raw_zone": [
+      40.066,
+      40.632
+    ],
+    "tick_low": 40.07,
+    "tick_high": 40.63,
+    "has_valid_cent_price": true
+  },
+  {
+    "code": "002436.SZ",
+    "raw_zone": [
+      25.1,
+      25.82
+    ],
+    "tick_low": 25.1,
+    "tick_high": 25.82,
+    "has_valid_cent_price": true
+  },
+  {
+    "code": "300788.SZ",
+    "raw_zone": [
+      31.132,
+      32.364
+    ],
+    "tick_low": 31.14,
+    "tick_high": 32.36,
+    "has_valid_cent_price": true
+  },
+  {
+    "code": "600547.SH",
+    "raw_zone": [
+      23.662,
+      24.124
+    ],
+    "tick_low": 23.67,
+    "tick_high": 24.12,
+    "has_valid_cent_price": true
+  },
+  {
+    "code": "603256.SH",
+    "raw_zone": [
+      69.924,
+      71.928
+    ],
+    "tick_low": 69.93,
+    "tick_high": 71.92,
+    "has_valid_cent_price": true
+  },
+  {
+    "code": "688536.SH",
+    "raw_zone": [
+      232.888,
+      241.976
+    ],
+    "tick_low": 232.89,
+    "tick_high": 241.97,
+    "has_valid_cent_price": true
+  },
+  {
+    "code": "002318.SZ",
+    "raw_zone": [
+      17.206,
+      17.502
+    ],
+    "tick_low": 17.21,
+    "tick_high": 17.5,
+    "has_valid_cent_price": true
+  },
+  {
+    "code": "300493.SZ",
+    "raw_zone": [
+      11.876,
+      12.392
+    ],
+    "tick_low": 11.88,
+    "tick_high": 12.39,
+    "has_valid_cent_price": true
+  },
+  {
+    "code": "603699.SH",
+    "raw_zone": [
+      37.078,
+      37.656
+    ],
+    "tick_low": 37.08,
+    "tick_high": 37.65,
+    "has_valid_cent_price": true
+  },
+  {
+    "code": "002124.SZ",
+    "raw_zone": [
+      2.064,
+      2.098
+    ],
+    "tick_low": 2.07,
+    "tick_high": 2.09,
+    "has_valid_cent_price": true
+  },
+  {
+    "code": "300264.SZ",
+    "raw_zone": [
+      5.748,
+      5.956
+    ],
+    "tick_low": 5.75,
+    "tick_high": 5.95,
+    "has_valid_cent_price": true
+  },
+  {
+    "code": "601595.SH",
+    "raw_zone": [
+      29.72,
+      30.42
+    ],
+    "tick_low": 29.72,
+    "tick_high": 30.42,
+    "has_valid_cent_price": true
+  },
+  {
+    "code": "300990.SZ",
+    "raw_zone": [
+      75.38,
+      78.38
+    ],
+    "tick_low": 75.38,
+    "tick_high": 78.38,
+    "has_valid_cent_price": true
+  },
+  {
+    "code": "603166.SH",
+    "raw_zone": [
+      11.008,
+      11.216
+    ],
+    "tick_low": 11.01,
+    "tick_high": 11.21,
+    "has_valid_cent_price": true
+  },
+  {
+    "code": "000533.SZ",
+    "raw_zone": [
+      8.964,
+      9.178
+    ],
+    "tick_low": 8.97,
+    "tick_high": 9.17,
+    "has_valid_cent_price": true
+  },
+  {
+    "code": "002194.SZ",
+    "raw_zone": [
+      9.302,
+      9.304
+    ],
+    "tick_low": 9.31,
+    "tick_high": 9.3,
+    "has_valid_cent_price": false
+  },
+  {
+    "code": "002955.SZ",
+    "raw_zone": [
+      25.382,
+      25.884
+    ],
+    "tick_low": 25.39,
+    "tick_high": 25.88,
+    "has_valid_cent_price": true
+  },
+  {
+    "code": "603985.SH",
+    "raw_zone": [
+      13.586,
+      13.872
+    ],
+    "tick_low": 13.59,
+    "tick_high": 13.87,
+    "has_valid_cent_price": true
+  },
+  {
+    "code": "002741.SZ",
+    "raw_zone": [
+      17.64,
+      17.92
+    ],
+    "tick_low": 17.64,
+    "tick_high": 17.92,
+    "has_valid_cent_price": true
+  },
+  {
+    "code": "002148.SZ",
+    "raw_zone": [
+      10.302,
+      10.494
+    ],
+    "tick_low": 10.31,
+    "tick_high": 10.49,
+    "has_valid_cent_price": true
+  },
+  {
+    "code": "601689.SH",
+    "raw_zone": [
+      48.784,
+      49.818
+    ],
+    "tick_low": 48.79,
+    "tick_high": 49.81,
+    "has_valid_cent_price": true
+  }
+]

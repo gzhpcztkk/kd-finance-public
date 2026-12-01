@@ -1,0 +1,37 @@
+[
+  {
+    "code": "300539.SZ",
+    "name": "横河精密",
+    "fail": [],
+    "strict": false,
+    "zone": [
+      19.619999999999997,
+      20.36
+    ],
+    "S": 18.88,
+    "quote": {
+      "code": "300539.SZ",
+      "name": "横河精密",
+      "price": 20.95,
+      "prev": 21.37,
+      "open": 22.26,
+      "high": 22.32,
+      "low": 20.91,
+      "pct": -1.97,
+      "amount": 26154.0,
+      "time": "20261126100809"
+    },
+    "d1": "20261124",
+    "open_times": 3,
+    "total_mv": 6066730453.44,
+    "history_reject": [],
+    "first_board_quality": "open_times_3_proxy_reject",
+    "broken_today": false,
+    "T": null,
+    "discovered_at": "2026-11-26T10:08:16.585095+08:00",
+    "frozen_at": "2026-11-26T10:08:35.127468+08:00",
+    "expiry": "2026-11-26 15:00:00",
+    "execution_status": "not_approved",
+    "provisional": true
+  }
+]

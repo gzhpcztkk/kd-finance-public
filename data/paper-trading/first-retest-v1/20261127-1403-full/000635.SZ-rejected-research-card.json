@@ -1,0 +1,41 @@
+{
+  "code": "000635.SZ",
+  "discovered_at": "2026-11-27T14:04:20.793008+08:00",
+  "d1": "20261105",
+  "zone": [
+    8.07,
+    8.23
+  ],
+  "S": 7.9,
+  "current_quote": {
+    "code": "000635.SZ",
+    "name": "英 力 特",
+    "price": 8.07,
+    "prev": 8.4,
+    "open": 7.78,
+    "high": 8.08,
+    "low": 7.56,
+    "pct": -3.93,
+    "time": "20261127140418"
+  },
+  "pre30_up": [
+    "20261026"
+  ],
+  "pre7_down": [],
+  "pre7_consecutive": [],
+  "missing_pre30_daily": [],
+  "status": "rejected",
+  "reason": "discovery after intraday S breach; not approved card",
+  "first_bar": [
+    {
+      "ts_code": "000635.SZ",
+      "time": "2026-11-27 09:35:00",
+      "open": 7.78,
+      "close": 7.83,
+      "high": 7.97,
+      "low": 7.78,
+      "vol": 9795700,
+      "amount": 77128519.0
+    }
+  ]
+}

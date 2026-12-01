@@ -1,0 +1,14 @@
+.kd-buy-analysis { overflow-wrap: anywhere; }
+.kd-buy-analysis button { min-height: 44px; padding: .65rem 1rem; border: 1px solid currentColor; border-radius: 8px; }
+.kd-buy-analysis button:focus-visible { outline: 3px solid #7dc5ff; outline-offset: 3px; }
+.kd-buy-analysis button:disabled { opacity: .65; cursor: wait; }
+.kd-buy-result { margin-top: 1rem; }
+.kd-buy-result h3 { font-size: 1.4rem; }
+.kd-buy-result h4 { margin: .8rem 0; }
+.kd-buy-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.kd-buy-result section { padding: .8rem; border: 1px solid #73819455; border-radius: 8px; margin-bottom: .8rem; }
+.kd-buy-result li { margin-bottom: .45rem; line-height: 1.6; }
+.kd-buy-result ul { padding-left: 1.3rem; }
+.kd-buy-result dd { margin: .2rem 0 .7rem; font-variant-numeric: tabular-nums; }
+.kd-buy-result summary { cursor: pointer; min-height: 44px; }
+@media(max-width: 700px) { .kd-buy-grid { grid-template-columns: 1fr; } .kd-buy-analysis button { width: 100%; } }

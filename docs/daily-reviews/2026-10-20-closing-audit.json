@@ -1,0 +1,182 @@
+{
+  "review_date": "2026-10-20",
+  "market_as_of": "2026-10-20 15:00:00 Asia/Shanghai",
+  "same_turn_checks": {
+    "tencent_full_universe": {
+      "requested": 5575,
+      "returned": 5575,
+      "failed_batches": 0,
+      "up": 3778,
+      "down": 1668,
+      "flat": 129,
+      "source": "Tencent batched qt; checked against Tushare daily"
+    },
+    "limit_list_d": {
+      "trade_date": "20261020",
+      "rows": 89,
+      "counts": {
+        "U": 54,
+        "D": 6,
+        "Z": 29
+      },
+      "matches_eastmoney": true,
+      "official_exchange_complete_pool": false
+    },
+    "eastmoney_repeated_terminal_counts": {
+      "up": 54,
+      "down": 6,
+      "failed": 29
+    },
+    "sector": {
+      "client": "data_sources.fund_flow_client",
+      "dated_anchor_api": "moneyflow_ind_ths",
+      "trade_date": "20261020",
+      "rows": 90,
+      "matched": 90,
+      "independent_providers": false
+    },
+    "individual_fund_flow": {
+      "snapshot_unavailable": 15,
+      "named_stock_get_fallback_failed": [
+        "603501.SH",
+        "300687.SZ",
+        "003021.SZ",
+        "000576.SZ",
+        "000753.SZ",
+        "002178.SZ",
+        "603093.SH"
+      ],
+      "cvd_available": false
+    },
+    "volume": {
+      "rt_k_declared_unit": "hands",
+      "observed_ratio_rt_k_to_daily_hands": "approximately 100",
+      "used_daily_unit": "hands",
+      "minute_unit": "shares",
+      "research_conversion": "minute volume / 100 cross-checked to dated daily",
+      "code_changed": false
+    }
+  },
+  "strict_N": {
+    "model": "N-C-R189 v1.0+H1 unchanged",
+    "as_of": "20261020",
+    "for_session": "20261021",
+    "M": {
+      "up": 3433,
+      "nonflat": 5095,
+      "value": 0.6737978410206085,
+      "pass": true
+    },
+    "E": {
+      "limit_up": 55,
+      "limit_down": 7,
+      "failed": 32,
+      "previous_down": 27,
+      "failed_rate_pct": 36.7816091954023,
+      "threshold_pct": 35,
+      "pass": false
+    },
+    "C": false,
+    "ganhua": {
+      "D3": "passed",
+      "stop": 7.97,
+      "formal_price": [
+        8.13,
+        8.15
+      ],
+      "close": 9.17,
+      "next_lower_limit_estimate": 8.25,
+      "limit_price_is_estimate": true,
+      "official_next_stk_limit_required": true,
+      "legal_price_intersection_with_formal_zone": false,
+      "D4": "20261021",
+      "D8": "20261027",
+      "next_session_action_approved": false
+    },
+    "event_deadlines": {
+      "greatwall_original_D8": "20261021",
+      "meineng_original_D8": "20261023"
+    }
+  },
+  "non_limit_observe_only": [
+    {
+      "code": "003021.SZ",
+      "version": "20261020-close-003021-v1",
+      "close": 72.57,
+      "local_I": 71.6,
+      "wide_S": 67.51,
+      "first_supply": 73.7,
+      "gross_R": 0.22332015810276923,
+      "approved": false
+    },
+    {
+      "code": "603501.SH",
+      "version": "20261020-close-603501-v1",
+      "close": 76.91,
+      "local_I": 75.43,
+      "wide_S": 72.41,
+      "first_supply": 77,
+      "gross_R": 0.020000000000000757,
+      "approved": false
+    },
+    {
+      "code": "300687.SZ",
+      "version": "20261020-close-300687-v1",
+      "close": 25.37,
+      "local_I": 25.03,
+      "wide_S": 23.62,
+      "first_supply": 25.82,
+      "gross_R": 0.25714285714285673,
+      "approved": false
+    }
+  ],
+  "prior_news_plan_path": {
+    "source": "same-turn Tencent 241 one-minute bars through 15:00",
+    "xiechuang": {
+      "code": "300857.SZ",
+      "touch_217_98": "09:30",
+      "touch_219_10": "09:31",
+      "below_I_209_31": "09:32",
+      "below_S_203": "13:24",
+      "close": 201.3,
+      "prior_version": "20261020-300857-v1",
+      "old_structure_invalid": true,
+      "fill_inferred": false
+    }
+  },
+  "conditional_holdings": [
+    {
+      "code": "000753.SZ",
+      "historical_cost": 5.1,
+      "historical_qty": 2100,
+      "close": 4.78,
+      "unrealized_if_unchanged": -672
+    },
+    {
+      "code": "002178.SZ",
+      "historical_cost": 5.0126,
+      "historical_qty": 2100,
+      "close": 4.88,
+      "unrealized_if_unchanged": -278.46
+    },
+    {
+      "code": "603093.SH",
+      "historical_cost": 13.5669,
+      "historical_qty": 800,
+      "close": 13.21,
+      "unrealized_if_unchanged": -285.52
+    }
+  ],
+  "current_account_read": false,
+  "real_orders": 0,
+  "new_approved_plans": 0,
+  "new_simulated_fills": 0,
+  "new_schedules": 0,
+  "limitations": [
+    "No verified current individual fund-flow/CVD",
+    "Corporate announcements not exhaustively rescanned in this closing review",
+    "Simplified Chan ranges, not fully certified strokes/centres",
+    "No current holdings/available-to-sell verification",
+    "Next-session price limit is an estimate, not a published exchange limit"
+  ]
+}

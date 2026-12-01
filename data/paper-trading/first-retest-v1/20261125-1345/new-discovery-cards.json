@@ -1,0 +1,34 @@
+[
+  {
+    "code": "603283.SH",
+    "name": "赛腾股份",
+    "d1": "20261123",
+    "zone": [
+      34.547999999999995,
+      35.436
+    ],
+    "S": 33.66,
+    "T": null,
+    "strict": true,
+    "quote": {
+      "code": "603283.SH",
+      "name": "赛腾股份",
+      "price": 35.17,
+      "prev": 39.08,
+      "open": 38.46,
+      "high": 38.6,
+      "low": 35.17,
+      "pct": -10.01,
+      "amount": 62207.0,
+      "time": "20261125134544"
+    },
+    "discovered_at": "2026-11-25T13:45:49.080242+08:00",
+    "frozen_at": "2026-11-25T13:46:14.762742+08:00",
+    "expiry": "2026-11-25 15:00:00",
+    "history_reject": [
+      "prior7_down"
+    ],
+    "status": "reject_history",
+    "provisional": true
+  }
+]
