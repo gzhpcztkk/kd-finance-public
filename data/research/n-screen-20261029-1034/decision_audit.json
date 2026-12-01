@@ -1,0 +1,67 @@
+{
+  "candidates": [
+    {
+      "code": "002795",
+      "price": 6.86,
+      "asof": "20261029103357",
+      "zone": [
+        6.26,
+        6.42
+      ],
+      "S": 6.1,
+      "open_pass": false,
+      "S_intact": true
+    },
+    {
+      "code": "300369",
+      "price": 10.62,
+      "asof": "20261029103354",
+      "zone": [
+        10.014,
+        10.438
+      ],
+      "S": 9.59,
+      "open_pass": false,
+      "S_intact": true
+    },
+    {
+      "code": "601519",
+      "price": 8.84,
+      "asof": "20261029103357",
+      "zone": [
+        8.418,
+        8.626
+      ],
+      "S": 8.21,
+      "open_pass": false,
+      "S_intact": true
+    },
+    {
+      "code": "603466",
+      "price": 13.86,
+      "asof": "20261029103357",
+      "zone": [
+        13.01,
+        13.43
+      ],
+      "S": 12.59,
+      "open_pass": false,
+      "S_intact": true
+    },
+    {
+      "code": "603859",
+      "price": 42.85,
+      "asof": "20261029103358",
+      "zone": [
+        39.928,
+        40.836
+      ],
+      "S": 39.02,
+      "open_pass": false,
+      "S_intact": true
+    }
+  ],
+  "main_attack": 0,
+  "executable_backup": 0,
+  "fills": []
+}

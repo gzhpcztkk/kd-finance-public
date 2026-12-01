@@ -1,0 +1,83 @@
+[
+  {
+    "code": "000676.SZ",
+    "name": "智度股份",
+    "zone": [
+      6.45,
+      6.49
+    ],
+    "stop": 6.41,
+    "netR_at_zone_low": 6.2023426793712755,
+    "raw_open_net2_range": [
+      6.45,
+      6.48
+    ],
+    "raw_open_net189_range": [
+      6.45,
+      6.48
+    ]
+  },
+  {
+    "code": "301520.SZ",
+    "name": "万邦医药",
+    "zone": [
+      49.660000000000004,
+      52.260000000000005
+    ],
+    "stop": 47.06,
+    "netR_at_zone_low": 0.8969677399747782,
+    "raw_open_net2_range": null,
+    "raw_open_net189_range": null
+  },
+  {
+    "code": "600721.SH",
+    "name": "百花医药",
+    "zone": [
+      8.725999999999999,
+      9.001999999999999
+    ],
+    "stop": 8.45,
+    "netR_at_zone_low": 1.456407871673233,
+    "raw_open_net2_range": null,
+    "raw_open_net189_range": null
+  },
+  {
+    "code": "603258.SH",
+    "name": "电魂网络",
+    "zone": [
+      13.729999999999999,
+      14.09
+    ],
+    "stop": 13.37,
+    "netR_at_zone_low": 1.7395927128226283,
+    "raw_open_net2_range": null,
+    "raw_open_net189_range": null
+  },
+  {
+    "code": "301513.SZ",
+    "name": "尚水智能",
+    "zone": [
+      46.476,
+      48.552
+    ],
+    "stop": 44.4,
+    "netR_at_zone_low": 1.0460001248250992,
+    "raw_open_net2_range": null,
+    "raw_open_net189_range": null
+  },
+  {
+    "code": "601123.SH",
+    "name": "马矿股份",
+    "zone": [
+      13.83,
+      14.14
+    ],
+    "stop": 13.52,
+    "netR_at_zone_low": 2.0151925744560826,
+    "raw_open_net2_range": null,
+    "raw_open_net189_range": [
+      13.83,
+      13.84
+    ]
+  }
+]

@@ -1,0 +1,130 @@
+{
+  "202607": {
+    "A": {
+      "candidates": 6,
+      "closed": 6,
+      "wins": 2,
+      "no_trade": 0,
+      "unresolved": 0,
+      "win_rate": 0.3333333333333333,
+      "mean_net": -0.03562872208751916,
+      "mean_per_candidate": -0.03562872208751916,
+      "avg_win": 0.02522115548359205,
+      "avg_loss": -0.06605366087307477,
+      "profit_factor": 0.19091413821904357,
+      "worst": -0.12083975069601793,
+      "entry_day_breaks": 4
+    },
+    "H1": {
+      "candidates": 6,
+      "closed": 1,
+      "wins": 1,
+      "no_trade": 5,
+      "unresolved": 0,
+      "win_rate": 1.0,
+      "mean_net": 0.001063180921973217,
+      "mean_per_candidate": 0.0001771968203288695,
+      "avg_win": 0.001063180921973217,
+      "avg_loss": null,
+      "profit_factor": null,
+      "worst": 0.001063180921973217,
+      "entry_day_breaks": 1
+    }
+  },
+  "202608": {
+    "A": {
+      "candidates": 10,
+      "closed": 10,
+      "wins": 6,
+      "no_trade": 0,
+      "unresolved": 0,
+      "win_rate": 0.6,
+      "mean_net": 0.00556852251784058,
+      "mean_per_candidate": 0.00556852251784058,
+      "avg_win": 0.038342109707890204,
+      "avg_loss": -0.04359185826723386,
+      "profit_factor": 1.3193556514443319,
+      "worst": -0.05722691904156796,
+      "entry_day_breaks": 3
+    },
+    "H1": {
+      "candidates": 10,
+      "closed": 4,
+      "wins": 3,
+      "no_trade": 6,
+      "unresolved": 0,
+      "win_rate": 0.75,
+      "mean_net": 0.023131970823926457,
+      "mean_per_candidate": 0.009252788329570582,
+      "avg_win": 0.04271669848939674,
+      "avg_loss": -0.0356222121724844,
+      "profit_factor": 3.597477182149203,
+      "worst": -0.0356222121724844,
+      "entry_day_breaks": 0
+    }
+  },
+  "202609": {
+    "A": {
+      "candidates": 11,
+      "closed": 10,
+      "wins": 4,
+      "no_trade": 0,
+      "unresolved": 1,
+      "win_rate": 0.4,
+      "mean_net": -0.014425455885830895,
+      "mean_per_candidate": null,
+      "avg_win": 0.028695752009640974,
+      "avg_loss": -0.04317292781614548,
+      "profit_factor": 0.4431133654226335,
+      "worst": -0.06633083905728876,
+      "entry_day_breaks": 6
+    },
+    "H1": {
+      "candidates": 11,
+      "closed": 1,
+      "wins": 0,
+      "no_trade": 9,
+      "unresolved": 1,
+      "win_rate": 0.0,
+      "mean_net": -0.02704561944759909,
+      "mean_per_candidate": null,
+      "avg_win": null,
+      "avg_loss": -0.02704561944759909,
+      "profit_factor": 0.0,
+      "worst": -0.02704561944759909,
+      "entry_day_breaks": 0
+    }
+  },
+  "all": {
+    "A": {
+      "candidates": 27,
+      "closed": 26,
+      "wins": 12,
+      "no_trade": 0,
+      "unresolved": 1,
+      "win_rate": 0.46153846153846156,
+      "mean_net": -0.011628525623269928,
+      "mean_per_candidate": null,
+      "avg_win": 0.03293983143775744,
+      "avg_loss": -0.049829974532721956,
+      "profit_factor": 0.566609585839201,
+      "worst": -0.12083975069601793,
+      "entry_day_breaks": 13
+    },
+    "H1": {
+      "candidates": 27,
+      "closed": 6,
+      "wins": 4,
+      "no_trade": 20,
+      "unresolved": 1,
+      "win_rate": 0.6666666666666666,
+      "mean_net": 0.011090907461679992,
+      "mean_per_candidate": null,
+      "avg_win": 0.03230331909754086,
+      "avg_loss": -0.031333915810041746,
+      "profit_factor": 2.0618756553362823,
+      "worst": -0.0356222121724844,
+      "entry_day_breaks": 1
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "20261026-1430-v35",
+  "scope": "cached217old_events+70Friday_firstboards; refresh25stocks2indices and5573breadth; todayD1pool saved without approval",
+  "main_attack": [],
+  "actionable_backup": [],
+  "approved_entry": null,
+  "D2_temporary_pass": 7,
+  "changcheng_shadow": {
+    "D2": 0.05,
+    "D3_provisional": 0.16,
+    "pass": false
+  },
+  "breadth": {
+    "retrieved_at": "2026-10-26T14:30:29.618866+08:00",
+    "total": 5573,
+    "covered": 5573,
+    "up": 2110,
+    "down": 3312,
+    "flat": 151,
+    "failed_batches": 0
+  },
+  "pools": {
+    "zt": 54,
+    "dt": 24,
+    "zb": 22
+  },
+  "new_D1_pool_count": 39,
+  "fund_flow_limitation": "600785 and601519 retries historical10/23;600192last verified live14:22not14:30",
+  "execution_note": "14:30 applies to rebound bar timestamp in frozen code, not blanket all fill cutoff",
+  "fills": []
+}

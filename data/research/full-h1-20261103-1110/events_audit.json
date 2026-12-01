@@ -1,0 +1,7213 @@
+[
+  {
+    "id": "20261023_000156.SZ",
+    "code": "000156.SZ",
+    "date": "20261023",
+    "name": "华数传媒",
+    "reason": "history_pending",
+    "zone": [
+      6.894,
+      7.098
+    ],
+    "stop": 6.69,
+    "bars": [
+      {
+        "ts_code": "000156.SZ",
+        "trade_date": "20261023",
+        "open": 6.93,
+        "high": 7.71,
+        "low": 6.69,
+        "close": 7.71,
+        "pre_close": 7.01,
+        "change": 0.7,
+        "pct_chg": 9.9857,
+        "vol": 353061.23,
+        "amount": 252657.82758
+      },
+      {
+        "ts_code": "000156.SZ",
+        "trade_date": "20261026",
+        "open": 7.6,
+        "high": 8.26,
+        "low": 7.51,
+        "close": 8.0,
+        "pre_close": 7.71,
+        "change": 0.29,
+        "pct_chg": 3.7613,
+        "vol": 865188.52,
+        "amount": 688351.67399
+      },
+      {
+        "ts_code": "000156.SZ",
+        "trade_date": "20261027",
+        "open": 7.84,
+        "high": 7.97,
+        "low": 7.47,
+        "close": 7.51,
+        "pre_close": 8.0,
+        "change": -0.49,
+        "pct_chg": -6.125,
+        "vol": 653300.9,
+        "amount": 504802.24799
+      }
+    ],
+    "pool": {
+      "trade_date": "20261023",
+      "ts_code": "000156.SZ",
+      "industry": "电视广播",
+      "name": "华数传媒",
+      "close": 7.71,
+      "pct_chg": 9.99,
+      "amount": 252657828.0,
+      "limit_amount": null,
+      "float_mv": 13106043011.67,
+      "total_mv": 14286109174.08,
+      "turnover_ratio": 2.08,
+      "fd_amount": 39029562.0,
+      "first_time": "144712",
+      "last_time": "144712",
+      "open_times": 0,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    },
+    "quote": {
+      "name": "华数传媒",
+      "code": "000156",
+      "price": 7.52,
+      "prev": 7.28,
+      "open": 7.45,
+      "asof": "20261103110924",
+      "pct": 3.3,
+      "high": 7.78,
+      "low": 7.41
+    },
+    "current_reason": "previous_structure_broken",
+    "broken_dates": [
+      "20261030",
+      "20261102"
+    ],
+    "history_detail": {
+      "up": [],
+      "down": [],
+      "adj": []
+    },
+    "history": "no_prior_up"
+  },
+  {
+    "id": "20261023_000559.SZ",
+    "code": "000559.SZ",
+    "date": "20261023",
+    "name": "万向钱潮",
+    "reason": "geometry",
+    "failures": [
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261023_000678.SZ",
+    "code": "000678.SZ",
+    "date": "20261023",
+    "name": "襄阳轴承",
+    "reason": "geometry",
+    "failures": [
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261023_000700.SZ",
+    "code": "000700.SZ",
+    "date": "20261023",
+    "name": "模塑科技",
+    "reason": "geometry",
+    "failures": [
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261023_000810.SZ",
+    "code": "000810.SZ",
+    "date": "20261023",
+    "name": "创维数字",
+    "reason": "history_pending",
+    "zone": [
+      9.116,
+      9.342
+    ],
+    "stop": 8.89,
+    "bars": [
+      {
+        "ts_code": "000810.SZ",
+        "trade_date": "20261023",
+        "open": 9.05,
+        "high": 10.02,
+        "low": 8.89,
+        "close": 10.02,
+        "pre_close": 9.11,
+        "change": 0.91,
+        "pct_chg": 9.989,
+        "vol": 491602.18,
+        "amount": 470431.42652
+      },
+      {
+        "ts_code": "000810.SZ",
+        "trade_date": "20261026",
+        "open": 10.38,
+        "high": 11.02,
+        "low": 10.1,
+        "close": 11.02,
+        "pre_close": 10.02,
+        "change": 1.0,
+        "pct_chg": 9.98,
+        "vol": 743957.18,
+        "amount": 808267.09862
+      },
+      {
+        "ts_code": "000810.SZ",
+        "trade_date": "20261027",
+        "open": 10.8,
+        "high": 11.54,
+        "low": 10.5,
+        "close": 10.55,
+        "pre_close": 11.02,
+        "change": -0.47,
+        "pct_chg": -4.265,
+        "vol": 1214085.36,
+        "amount": 1340861.71596
+      }
+    ],
+    "pool": {
+      "trade_date": "20261023",
+      "ts_code": "000810.SZ",
+      "industry": "黑色家电",
+      "name": "创维数字",
+      "close": 10.02,
+      "pct_chg": 9.99,
+      "amount": 470431424.0,
+      "limit_amount": null,
+      "float_mv": 11203943410.5,
+      "total_mv": 11524959751.68,
+      "turnover_ratio": 4.4,
+      "fd_amount": 72800310.0,
+      "first_time": "140227",
+      "last_time": "140630",
+      "open_times": 1,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    },
+    "quote": {
+      "name": "创维数字",
+      "code": "000810",
+      "price": 10.6,
+      "prev": 10.4,
+      "open": 10.33,
+      "asof": "20261103110924",
+      "pct": 1.92,
+      "high": 11.25,
+      "low": 10.25
+    },
+    "current_reason": "today_open_outside",
+    "history_detail": {
+      "up": [],
+      "down": [],
+      "adj": []
+    },
+    "history": "no_prior_up"
+  },
+  {
+    "id": "20261023_000972.SZ",
+    "code": "000972.SZ",
+    "date": "20261023",
+    "name": "中基健康",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261023_001216.SZ",
+    "code": "001216.SZ",
+    "date": "20261023",
+    "name": "华瓷股份",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow",
+      "amount",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261023_001283.SZ",
+    "code": "001283.SZ",
+    "date": "20261023",
+    "name": "豪鹏科技",
+    "reason": "geometry",
+    "failures": [
+      "d2close"
+    ]
+  },
+  {
+    "id": "20261023_001298.SZ",
+    "code": "001298.SZ",
+    "date": "20261023",
+    "name": "好上好",
+    "reason": "geometry",
+    "failures": [
+      "d2close"
+    ]
+  },
+  {
+    "id": "20261023_001301.SZ",
+    "code": "001301.SZ",
+    "date": "20261023",
+    "name": "尚太科技",
+    "reason": "history_pending",
+    "zone": [
+      41.774,
+      42.758
+    ],
+    "stop": 40.79,
+    "bars": [
+      {
+        "ts_code": "001301.SZ",
+        "trade_date": "20261023",
+        "open": 40.8,
+        "high": 45.71,
+        "low": 40.79,
+        "close": 45.71,
+        "pre_close": 41.55,
+        "change": 4.16,
+        "pct_chg": 10.012,
+        "vol": 100220.92,
+        "amount": 437277.88808
+      },
+      {
+        "ts_code": "001301.SZ",
+        "trade_date": "20261026",
+        "open": 46.42,
+        "high": 48.25,
+        "low": 45.64,
+        "close": 47.17,
+        "pre_close": 45.71,
+        "change": 1.46,
+        "pct_chg": 3.194,
+        "vol": 112557.4,
+        "amount": 528178.67424
+      },
+      {
+        "ts_code": "001301.SZ",
+        "trade_date": "20261027",
+        "open": 47.16,
+        "high": 47.66,
+        "low": 46.45,
+        "close": 46.77,
+        "pre_close": 47.17,
+        "change": -0.4,
+        "pct_chg": -0.848,
+        "vol": 73449.4,
+        "amount": 344930.51415
+      }
+    ],
+    "pool": {
+      "trade_date": "20261023",
+      "ts_code": "001301.SZ",
+      "industry": "电池",
+      "name": "尚太科技",
+      "close": 45.71,
+      "pct_chg": 10.01,
+      "amount": 437277888.0,
+      "limit_amount": null,
+      "float_mv": 11890324674.69,
+      "total_mv": 16666654406.08,
+      "turnover_ratio": 3.85,
+      "fd_amount": 133038040.0,
+      "first_time": "131030",
+      "last_time": "131030",
+      "open_times": 0,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    },
+    "quote": {
+      "name": "尚太科技",
+      "code": "001301",
+      "price": 48.24,
+      "prev": 47.37,
+      "open": 47.03,
+      "asof": "20261103110924",
+      "pct": 1.84,
+      "high": 49.26,
+      "low": 46.98
+    },
+    "current_reason": "today_open_outside",
+    "history_detail": {
+      "up": [],
+      "down": [],
+      "adj": []
+    },
+    "history": "no_prior_up"
+  },
+  {
+    "id": "20261023_001328.SZ",
+    "code": "001328.SZ",
+    "date": "20261023",
+    "name": "登康口腔",
+    "reason": "outer",
+    "zone": [
+      30.102,
+      30.704
+    ],
+    "stop": 29.5,
+    "bars": [
+      {
+        "ts_code": "001328.SZ",
+        "trade_date": "20261023",
+        "open": 29.91,
+        "high": 32.51,
+        "low": 29.5,
+        "close": 32.51,
+        "pre_close": 29.55,
+        "change": 2.96,
+        "pct_chg": 10.0169,
+        "vol": 54332.11,
+        "amount": 175316.3148
+      },
+      {
+        "ts_code": "001328.SZ",
+        "trade_date": "20261026",
+        "open": 33.09,
+        "high": 34.68,
+        "low": 31.93,
+        "close": 33.71,
+        "pre_close": 32.51,
+        "change": 1.2,
+        "pct_chg": 3.6912,
+        "vol": 77919.72,
+        "amount": 259052.80004
+      },
+      {
+        "ts_code": "001328.SZ",
+        "trade_date": "20261027",
+        "open": 33.17,
+        "high": 34.14,
+        "low": 32.91,
+        "close": 33.02,
+        "pre_close": 33.71,
+        "change": -0.69,
+        "pct_chg": -2.0469,
+        "vol": 51990.85,
+        "amount": 173762.76843
+      }
+    ],
+    "pool": {
+      "trade_date": "20261023",
+      "ts_code": "001328.SZ",
+      "industry": "个护用品",
+      "name": "登康口腔",
+      "close": 32.51,
+      "pct_chg": 10.02,
+      "amount": 175316315.0,
+      "limit_amount": null,
+      "float_mv": 5257416419.0,
+      "total_mv": 5597370238.0,
+      "turnover_ratio": 3.36,
+      "fd_amount": 4824484.0,
+      "first_time": "93921",
+      "last_time": "100751",
+      "open_times": 9,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    }
+  },
+  {
+    "id": "20261023_001359.SZ",
+    "code": "001359.SZ",
+    "date": "20261023",
+    "name": "平安电工",
+    "reason": "geometry",
+    "failures": [
+      "d2close"
+    ]
+  },
+  {
+    "id": "20261023_002009.SZ",
+    "code": "002009.SZ",
+    "date": "20261023",
+    "name": "天奇股份",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261023_002026.SZ",
+    "code": "002026.SZ",
+    "date": "20261023",
+    "name": "山东威达",
+    "reason": "history_pending",
+    "zone": [
+      9.895999999999999,
+      10.181999999999999
+    ],
+    "stop": 9.61,
+    "bars": [
+      {
+        "ts_code": "002026.SZ",
+        "trade_date": "20261023",
+        "open": 9.95,
+        "high": 11.04,
+        "low": 9.61,
+        "close": 11.04,
+        "pre_close": 10.04,
+        "change": 1.0,
+        "pct_chg": 9.9602,
+        "vol": 225404.87,
+        "amount": 235665.70244
+      },
+      {
+        "ts_code": "002026.SZ",
+        "trade_date": "20261026",
+        "open": 11.23,
+        "high": 11.25,
+        "low": 10.75,
+        "close": 11.09,
+        "pre_close": 11.04,
+        "change": 0.05,
+        "pct_chg": 0.4529,
+        "vol": 239733.56,
+        "amount": 264905.09686
+      },
+      {
+        "ts_code": "002026.SZ",
+        "trade_date": "20261027",
+        "open": 11.08,
+        "high": 11.36,
+        "low": 10.88,
+        "close": 10.96,
+        "pre_close": 11.09,
+        "change": -0.13,
+        "pct_chg": -1.1722,
+        "vol": 236055.84,
+        "amount": 262518.7652
+      }
+    ],
+    "pool": {
+      "trade_date": "20261023",
+      "ts_code": "002026.SZ",
+      "industry": "通用设备",
+      "name": "山东威达",
+      "close": 11.04,
+      "pct_chg": 9.96,
+      "amount": 235665702.0,
+      "limit_amount": null,
+      "float_mv": 4863052810.56,
+      "total_mv": 4863472573.44,
+      "turnover_ratio": 5.12,
+      "fd_amount": 59612688.0,
+      "first_time": "132427",
+      "last_time": "133100",
+      "open_times": 1,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    },
+    "quote": {
+      "name": "山东威达",
+      "code": "002026",
+      "price": 10.32,
+      "prev": 10.3,
+      "open": 10.19,
+      "asof": "20261103110924",
+      "pct": 0.19,
+      "high": 10.4,
+      "low": 10.16
+    },
+    "current_reason": "today_open_outside",
+    "history_detail": {
+      "up": [],
+      "down": [],
+      "adj": []
+    },
+    "history": "no_prior_up"
+  },
+  {
+    "id": "20261023_002077.SZ",
+    "code": "002077.SZ",
+    "date": "20261023",
+    "name": "大港股份",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261023_002241.SZ",
+    "code": "002241.SZ",
+    "date": "20261023",
+    "name": "歌尔股份",
+    "reason": "outer",
+    "zone": [
+      21.206,
+      21.682
+    ],
+    "stop": 20.73,
+    "bars": [
+      {
+        "ts_code": "002241.SZ",
+        "trade_date": "20261023",
+        "open": 20.76,
+        "high": 23.11,
+        "low": 20.73,
+        "close": 23.11,
+        "pre_close": 21.01,
+        "change": 2.1,
+        "pct_chg": 9.9952,
+        "vol": 1303409.4,
+        "amount": 2873437.36377
+      },
+      {
+        "ts_code": "002241.SZ",
+        "trade_date": "20261026",
+        "open": 22.98,
+        "high": 23.88,
+        "low": 22.85,
+        "close": 23.52,
+        "pre_close": 23.11,
+        "change": 0.41,
+        "pct_chg": 1.7741,
+        "vol": 1799121.52,
+        "amount": 4217669.42201
+      },
+      {
+        "ts_code": "002241.SZ",
+        "trade_date": "20261027",
+        "open": 23.64,
+        "high": 23.93,
+        "low": 23.11,
+        "close": 23.11,
+        "pre_close": 23.52,
+        "change": -0.41,
+        "pct_chg": -1.7432,
+        "vol": 905163.07,
+        "amount": 2131735.56439
+      }
+    ],
+    "pool": {
+      "trade_date": "20261023",
+      "ts_code": "002241.SZ",
+      "industry": "消费电子",
+      "name": "歌尔股份",
+      "close": 23.11,
+      "pct_chg": 10.0,
+      "amount": 2873437360.0,
+      "limit_amount": null,
+      "float_mv": 73086782306.56,
+      "total_mv": 82482403134.08,
+      "turnover_ratio": 4.12,
+      "fd_amount": 332256121.0,
+      "first_time": "141312",
+      "last_time": "141312",
+      "open_times": 0,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    }
+  },
+  {
+    "id": "20261023_002322.SZ",
+    "code": "002322.SZ",
+    "date": "20261023",
+    "name": "理工能科",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261023_002343.SZ",
+    "code": "002343.SZ",
+    "date": "20261023",
+    "name": "慈文传媒",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261023_002354.SZ",
+    "code": "002354.SZ",
+    "date": "20261023",
+    "name": "天娱数科",
+    "reason": "geometry",
+    "failures": [
+      "d3close"
+    ]
+  },
+  {
+    "id": "20261023_002380.SZ",
+    "code": "002380.SZ",
+    "date": "20261023",
+    "name": "科远智慧",
+    "reason": "outer",
+    "zone": [
+      24.87,
+      25.57
+    ],
+    "stop": 24.17,
+    "bars": [
+      {
+        "ts_code": "002380.SZ",
+        "trade_date": "20261023",
+        "open": 24.81,
+        "high": 27.67,
+        "low": 24.17,
+        "close": 27.67,
+        "pre_close": 25.15,
+        "change": 2.52,
+        "pct_chg": 10.0199,
+        "vol": 107395.54,
+        "amount": 283384.93322
+      },
+      {
+        "ts_code": "002380.SZ",
+        "trade_date": "20261026",
+        "open": 28.41,
+        "high": 29.68,
+        "low": 28.05,
+        "close": 29.13,
+        "pre_close": 27.67,
+        "change": 1.46,
+        "pct_chg": 5.2765,
+        "vol": 169876.08,
+        "amount": 489281.30488
+      },
+      {
+        "ts_code": "002380.SZ",
+        "trade_date": "20261027",
+        "open": 29.08,
+        "high": 29.4,
+        "low": 28.46,
+        "close": 28.61,
+        "pre_close": 29.13,
+        "change": -0.52,
+        "pct_chg": -1.7851,
+        "vol": 125496.0,
+        "amount": 362254.98244
+      }
+    ],
+    "pool": {
+      "trade_date": "20261023",
+      "ts_code": "002380.SZ",
+      "industry": "IT服务Ⅱ",
+      "name": "科远智慧",
+      "close": 27.67,
+      "pct_chg": 10.02,
+      "amount": 283384928.0,
+      "limit_amount": null,
+      "float_mv": 3934784403.3,
+      "total_mv": 6640568927.83,
+      "turnover_ratio": 7.55,
+      "fd_amount": 22988236.0,
+      "first_time": "141821",
+      "last_time": "143457",
+      "open_times": 3,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    }
+  },
+  {
+    "id": "20261023_002421.SZ",
+    "code": "002421.SZ",
+    "date": "20261023",
+    "name": "达实智能",
+    "reason": "geometry",
+    "failures": [
+      "d2close"
+    ]
+  },
+  {
+    "id": "20261023_002439.SZ",
+    "code": "002439.SZ",
+    "date": "20261023",
+    "name": "启明星辰",
+    "reason": "history_pending",
+    "zone": [
+      13.73,
+      14.06
+    ],
+    "stop": 13.4,
+    "bars": [
+      {
+        "ts_code": "002439.SZ",
+        "trade_date": "20261023",
+        "open": 13.41,
+        "high": 15.05,
+        "low": 13.4,
+        "close": 15.05,
+        "pre_close": 13.68,
+        "change": 1.37,
+        "pct_chg": 10.0146,
+        "vol": 684214.27,
+        "amount": 978066.74201
+      },
+      {
+        "ts_code": "002439.SZ",
+        "trade_date": "20261026",
+        "open": 15.0,
+        "high": 15.4,
+        "low": 14.82,
+        "close": 15.1,
+        "pre_close": 15.05,
+        "change": 0.05,
+        "pct_chg": 0.3322,
+        "vol": 695408.06,
+        "amount": 1055522.4617
+      },
+      {
+        "ts_code": "002439.SZ",
+        "trade_date": "20261027",
+        "open": 15.04,
+        "high": 15.39,
+        "low": 14.65,
+        "close": 14.7,
+        "pre_close": 15.1,
+        "change": -0.4,
+        "pct_chg": -2.649,
+        "vol": 427561.64,
+        "amount": 643568.36928
+      }
+    ],
+    "pool": {
+      "trade_date": "20261023",
+      "ts_code": "002439.SZ",
+      "industry": "软件开发",
+      "name": "启明星辰",
+      "close": 15.05,
+      "pct_chg": 10.01,
+      "amount": 978066736.0,
+      "limit_amount": null,
+      "float_mv": 10964807441.7,
+      "total_mv": 18231573130.4,
+      "turnover_ratio": 9.39,
+      "fd_amount": 3819690.0,
+      "first_time": "143733",
+      "last_time": "143733",
+      "open_times": 0,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    },
+    "quote": {
+      "name": "启明星辰",
+      "code": "002439",
+      "price": 14.24,
+      "prev": 14.45,
+      "open": 14.37,
+      "asof": "20261103110924",
+      "pct": -1.45,
+      "high": 14.4,
+      "low": 14.14
+    },
+    "current_reason": "previous_structure_broken",
+    "broken_dates": [
+      "20261102"
+    ],
+    "history_detail": {
+      "up": [],
+      "down": [],
+      "adj": []
+    },
+    "history": "no_prior_up"
+  },
+  {
+    "id": "20261023_002474.SZ",
+    "code": "002474.SZ",
+    "date": "20261023",
+    "name": "榕基软件",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261023_002535.SZ",
+    "code": "002535.SZ",
+    "date": "20261023",
+    "name": "林州重机",
+    "reason": "geometry",
+    "failures": [
+      "structure"
+    ]
+  },
+  {
+    "id": "20261023_002612.SZ",
+    "code": "002612.SZ",
+    "date": "20261023",
+    "name": "朗姿股份",
+    "reason": "history_pending",
+    "zone": [
+      15.426,
+      15.802
+    ],
+    "stop": 15.05,
+    "bars": [
+      {
+        "ts_code": "002612.SZ",
+        "trade_date": "20261023",
+        "open": 15.13,
+        "high": 16.93,
+        "low": 15.05,
+        "close": 16.93,
+        "pre_close": 15.39,
+        "change": 1.54,
+        "pct_chg": 10.0065,
+        "vol": 162198.61,
+        "amount": 262771.61977
+      },
+      {
+        "ts_code": "002612.SZ",
+        "trade_date": "20261026",
+        "open": 16.91,
+        "high": 17.8,
+        "low": 16.62,
+        "close": 17.32,
+        "pre_close": 16.93,
+        "change": 0.39,
+        "pct_chg": 2.3036,
+        "vol": 194913.76,
+        "amount": 335213.8402
+      },
+      {
+        "ts_code": "002612.SZ",
+        "trade_date": "20261027",
+        "open": 17.21,
+        "high": 17.5,
+        "low": 16.98,
+        "close": 17.1,
+        "pre_close": 17.32,
+        "change": -0.22,
+        "pct_chg": -1.2702,
+        "vol": 101869.18,
+        "amount": 175476.23864
+      }
+    ],
+    "pool": {
+      "trade_date": "20261023",
+      "ts_code": "002612.SZ",
+      "industry": "医疗美容",
+      "name": "朗姿股份",
+      "close": 16.93,
+      "pct_chg": 10.01,
+      "amount": 262771620.0,
+      "limit_amount": null,
+      "float_mv": 4424811713.11,
+      "total_mv": 7490600215.68,
+      "turnover_ratio": 6.21,
+      "fd_amount": 50190898.0,
+      "first_time": "132048",
+      "last_time": "132048",
+      "open_times": 0,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    },
+    "quote": {
+      "name": "朗姿股份",
+      "code": "002612",
+      "price": 17.71,
+      "prev": 17.46,
+      "open": 17.41,
+      "asof": "20261103110921",
+      "pct": 1.43,
+      "high": 17.97,
+      "low": 17.3
+    },
+    "current_reason": "today_open_outside",
+    "history_detail": {
+      "up": [],
+      "down": [],
+      "adj": []
+    },
+    "history": "no_prior_up"
+  },
+  {
+    "id": "20261023_002687.SZ",
+    "code": "002687.SZ",
+    "date": "20261023",
+    "name": "乔治白",
+    "reason": "geometry",
+    "failures": [
+      "d2close"
+    ]
+  },
+  {
+    "id": "20261023_002724.SZ",
+    "code": "002724.SZ",
+    "date": "20261023",
+    "name": "海洋王",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261023_002747.SZ",
+    "code": "002747.SZ",
+    "date": "20261023",
+    "name": "埃斯顿",
+    "reason": "outer",
+    "zone": [
+      25.932000000000002,
+      26.744
+    ],
+    "stop": 25.12,
+    "bars": [
+      {
+        "ts_code": "002747.SZ",
+        "trade_date": "20261023",
+        "open": 25.66,
+        "high": 29.18,
+        "low": 25.12,
+        "close": 29.18,
+        "pre_close": 26.53,
+        "change": 2.65,
+        "pct_chg": 9.9887,
+        "vol": 824700.56,
+        "amount": 2225198.51958
+      },
+      {
+        "ts_code": "002747.SZ",
+        "trade_date": "20261026",
+        "open": 30.1,
+        "high": 32.0,
+        "low": 29.81,
+        "close": 30.59,
+        "pre_close": 29.18,
+        "change": 1.41,
+        "pct_chg": 4.8321,
+        "vol": 1334934.98,
+        "amount": 4079882.89207
+      },
+      {
+        "ts_code": "002747.SZ",
+        "trade_date": "20261027",
+        "open": 29.55,
+        "high": 30.74,
+        "low": 28.45,
+        "close": 28.45,
+        "pre_close": 30.59,
+        "change": -2.14,
+        "pct_chg": -6.9958,
+        "vol": 902105.26,
+        "amount": 2664693.28323
+      }
+    ],
+    "pool": {
+      "trade_date": "20261023",
+      "ts_code": "002747.SZ",
+      "industry": "自动化设",
+      "name": "埃斯顿",
+      "close": 29.18,
+      "pct_chg": 9.99,
+      "amount": 2225198528.0,
+      "limit_amount": null,
+      "float_mv": 22887214908.54,
+      "total_mv": 28265675280.64,
+      "turnover_ratio": 10.51,
+      "fd_amount": 95408211.0,
+      "first_time": "143806",
+      "last_time": "143806",
+      "open_times": 0,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    }
+  },
+  {
+    "id": "20261023_002812.SZ",
+    "code": "002812.SZ",
+    "date": "20261023",
+    "name": "恩捷股份",
+    "reason": "outer",
+    "zone": [
+      42.984,
+      43.968
+    ],
+    "stop": 42.0,
+    "bars": [
+      {
+        "ts_code": "002812.SZ",
+        "trade_date": "20261023",
+        "open": 42.0,
+        "high": 46.92,
+        "low": 42.0,
+        "close": 46.92,
+        "pre_close": 42.65,
+        "change": 4.27,
+        "pct_chg": 10.0117,
+        "vol": 372823.03,
+        "amount": 1658766.2598
+      },
+      {
+        "ts_code": "002812.SZ",
+        "trade_date": "20261026",
+        "open": 46.65,
+        "high": 48.98,
+        "low": 46.15,
+        "close": 48.03,
+        "pre_close": 46.92,
+        "change": 1.11,
+        "pct_chg": 2.3657,
+        "vol": 377768.99,
+        "amount": 1802108.68773
+      },
+      {
+        "ts_code": "002812.SZ",
+        "trade_date": "20261027",
+        "open": 48.48,
+        "high": 48.5,
+        "low": 47.27,
+        "close": 47.42,
+        "pre_close": 48.03,
+        "change": -0.61,
+        "pct_chg": -1.27,
+        "vol": 231802.55,
+        "amount": 1109916.72788
+      }
+    ],
+    "pool": {
+      "trade_date": "20261023",
+      "ts_code": "002812.SZ",
+      "industry": "电池",
+      "name": "恩捷股份",
+      "close": 46.92,
+      "pct_chg": 10.01,
+      "amount": 1658766256.0,
+      "limit_amount": null,
+      "float_mv": 38453420801.16,
+      "total_mv": 46043464583.04,
+      "turnover_ratio": 4.55,
+      "fd_amount": 73405026.0,
+      "first_time": "144157",
+      "last_time": "144157",
+      "open_times": 0,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    }
+  },
+  {
+    "id": "20261023_002931.SZ",
+    "code": "002931.SZ",
+    "date": "20261023",
+    "name": "锋龙股份",
+    "reason": "geometry",
+    "failures": [
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261023_002945.SZ",
+    "code": "002945.SZ",
+    "date": "20261023",
+    "name": "华林证券",
+    "reason": "geometry",
+    "failures": [
+      "d2close"
+    ]
+  },
+  {
+    "id": "20261023_002979.SZ",
+    "code": "002979.SZ",
+    "date": "20261023",
+    "name": "雷赛智能",
+    "reason": "geometry",
+    "failures": [
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261023_002982.SZ",
+    "code": "002982.SZ",
+    "date": "20261023",
+    "name": "湘佳股份",
+    "reason": "geometry",
+    "failures": [
+      "d3close",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261023_002988.SZ",
+    "code": "002988.SZ",
+    "date": "20261023",
+    "name": "豪美新材",
+    "reason": "geometry",
+    "failures": [
+      "d2close"
+    ]
+  },
+  {
+    "id": "20261023_003021.SZ",
+    "code": "003021.SZ",
+    "date": "20261023",
+    "name": "兆威机电",
+    "reason": "outer",
+    "zone": [
+      86.346,
+      87.69200000000001
+    ],
+    "stop": 85.0,
+    "bars": [
+      {
+        "ts_code": "003021.SZ",
+        "trade_date": "20261023",
+        "open": 85.0,
+        "high": 91.73,
+        "low": 85.0,
+        "close": 91.73,
+        "pre_close": 83.39,
+        "change": 8.34,
+        "pct_chg": 10.0012,
+        "vol": 261792.25,
+        "amount": 2350922.64971
+      },
+      {
+        "ts_code": "003021.SZ",
+        "trade_date": "20261026",
+        "open": 93.0,
+        "high": 98.01,
+        "low": 91.12,
+        "close": 96.26,
+        "pre_close": 91.73,
+        "change": 4.53,
+        "pct_chg": 4.9384,
+        "vol": 269865.25,
+        "amount": 2540133.63664
+      },
+      {
+        "ts_code": "003021.SZ",
+        "trade_date": "20261027",
+        "open": 93.6,
+        "high": 97.35,
+        "low": 92.14,
+        "close": 92.5,
+        "pre_close": 96.26,
+        "change": -3.76,
+        "pct_chg": -3.9061,
+        "vol": 181383.37,
+        "amount": 1717365.03314
+      }
+    ],
+    "pool": {
+      "trade_date": "20261023",
+      "ts_code": "003021.SZ",
+      "industry": "电机Ⅱ",
+      "name": "兆威机电",
+      "close": 91.73,
+      "pct_chg": 10.0,
+      "amount": 2350922656.0,
+      "limit_amount": null,
+      "float_mv": 19099306298.49,
+      "total_mv": 24578383871.0,
+      "turnover_ratio": 12.57,
+      "fd_amount": 126047293.0,
+      "first_time": "94312",
+      "last_time": "132242",
+      "open_times": 5,
+      "up_stat": "3/5",
+      "limit_times": 2.0,
+      "limit": "U"
+    }
+  },
+  {
+    "id": "20261023_300296.SZ",
+    "code": "300296.SZ",
+    "date": "20261023",
+    "name": "利亚德",
+    "reason": "geometry",
+    "failures": [
+      "d2close"
+    ]
+  },
+  {
+    "id": "20261023_300307.SZ",
+    "code": "300307.SZ",
+    "date": "20261023",
+    "name": "慈星股份",
+    "reason": "geometry",
+    "failures": [
+      "d3close"
+    ]
+  },
+  {
+    "id": "20261023_300369.SZ",
+    "code": "300369.SZ",
+    "date": "20261023",
+    "name": "绿盟科技",
+    "reason": "history_pending",
+    "zone": [
+      10.014,
+      10.438
+    ],
+    "stop": 9.59,
+    "bars": [
+      {
+        "ts_code": "300369.SZ",
+        "trade_date": "20261023",
+        "open": 9.6,
+        "high": 11.71,
+        "low": 9.59,
+        "close": 11.71,
+        "pre_close": 9.76,
+        "change": 1.95,
+        "pct_chg": 19.9795,
+        "vol": 1753593.86,
+        "amount": 1856643.3533
+      },
+      {
+        "ts_code": "300369.SZ",
+        "trade_date": "20261026",
+        "open": 11.48,
+        "high": 12.65,
+        "low": 11.12,
+        "close": 11.85,
+        "pre_close": 11.71,
+        "change": 0.14,
+        "pct_chg": 1.1956,
+        "vol": 1713318.69,
+        "amount": 2059780.40163
+      },
+      {
+        "ts_code": "300369.SZ",
+        "trade_date": "20261027",
+        "open": 11.91,
+        "high": 12.27,
+        "low": 11.06,
+        "close": 11.1,
+        "pre_close": 11.85,
+        "change": -0.75,
+        "pct_chg": -6.3291,
+        "vol": 1325427.6,
+        "amount": 1550295.48429
+      }
+    ],
+    "pool": {
+      "trade_date": "20261023",
+      "ts_code": "300369.SZ",
+      "industry": "软件开发",
+      "name": "绿盟科技",
+      "close": 11.71,
+      "pct_chg": 19.98,
+      "amount": 1856643360.0,
+      "limit_amount": null,
+      "float_mv": 9591926676.48,
+      "total_mv": 9621973974.4,
+      "turnover_ratio": 21.41,
+      "fd_amount": 114647481.0,
+      "first_time": "142130",
+      "last_time": "143151",
+      "open_times": 1,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    },
+    "quote": {
+      "name": "绿盟科技",
+      "code": "300369",
+      "price": 10.32,
+      "prev": 10.47,
+      "open": 10.18,
+      "asof": "20261103110924",
+      "pct": -1.43,
+      "high": 10.74,
+      "low": 10.06
+    },
+    "current_reason": "previous_structure_broken",
+    "broken_dates": [
+      "20261030",
+      "20261102"
+    ],
+    "history": "fetch_incomplete"
+  },
+  {
+    "id": "20261023_300561.SZ",
+    "code": "300561.SZ",
+    "date": "20261023",
+    "name": "汇金科技",
+    "reason": "geometry",
+    "failures": [
+      "d2close"
+    ]
+  },
+  {
+    "id": "20261023_300584.SZ",
+    "code": "300584.SZ",
+    "date": "20261023",
+    "name": "海辰药业",
+    "reason": "geometry",
+    "failures": [
+      "d3close"
+    ]
+  },
+  {
+    "id": "20261023_301101.SZ",
+    "code": "301101.SZ",
+    "date": "20261023",
+    "name": "明月镜片",
+    "reason": "history_pending",
+    "zone": [
+      31.7,
+      32.61
+    ],
+    "stop": 30.79,
+    "bars": [
+      {
+        "ts_code": "301101.SZ",
+        "trade_date": "20261023",
+        "open": 30.79,
+        "high": 35.34,
+        "low": 30.79,
+        "close": 35.34,
+        "pre_close": 29.45,
+        "change": 5.89,
+        "pct_chg": 20.0,
+        "vol": 161260.32,
+        "amount": 542692.36012
+      },
+      {
+        "ts_code": "301101.SZ",
+        "trade_date": "20261026",
+        "open": 36.49,
+        "high": 37.59,
+        "low": 35.55,
+        "close": 37.04,
+        "pre_close": 35.34,
+        "change": 1.7,
+        "pct_chg": 4.8104,
+        "vol": 196102.73,
+        "amount": 718537.80002
+      },
+      {
+        "ts_code": "301101.SZ",
+        "trade_date": "20261027",
+        "open": 36.68,
+        "high": 37.85,
+        "low": 35.9,
+        "close": 36.0,
+        "pre_close": 37.04,
+        "change": -1.04,
+        "pct_chg": -2.8078,
+        "vol": 125580.69,
+        "amount": 458699.60805
+      }
+    ],
+    "pool": {
+      "trade_date": "20261023",
+      "ts_code": "301101.SZ",
+      "industry": "文娱用品",
+      "name": "明月镜片",
+      "close": 35.34,
+      "pct_chg": 20.0,
+      "amount": 542692368.0,
+      "limit_amount": null,
+      "float_mv": 6859605073.62,
+      "total_mv": 7121437614.0,
+      "turnover_ratio": 8.31,
+      "fd_amount": 52655080.0,
+      "first_time": "135339",
+      "last_time": "135339",
+      "open_times": 0,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    },
+    "quote": {
+      "name": "明月镜片",
+      "code": "301101",
+      "price": 36.92,
+      "prev": 36.8,
+      "open": 36.39,
+      "asof": "20261103110924",
+      "pct": 0.33,
+      "high": 37.4,
+      "low": 36.05
+    },
+    "current_reason": "today_open_outside",
+    "history": "fetch_incomplete"
+  },
+  {
+    "id": "20261023_301313.SZ",
+    "code": "301313.SZ",
+    "date": "20261023",
+    "name": "凡拓数创",
+    "reason": "history_pending",
+    "zone": [
+      51.928,
+      54.306
+    ],
+    "stop": 49.55,
+    "bars": [
+      {
+        "ts_code": "301313.SZ",
+        "trade_date": "20261023",
+        "open": 50.69,
+        "high": 61.44,
+        "low": 49.55,
+        "close": 61.44,
+        "pre_close": 51.2,
+        "change": 10.24,
+        "pct_chg": 20.0,
+        "vol": 309464.74,
+        "amount": 1674732.91753
+      },
+      {
+        "ts_code": "301313.SZ",
+        "trade_date": "20261026",
+        "open": 68.0,
+        "high": 70.78,
+        "low": 65.01,
+        "close": 67.85,
+        "pre_close": 61.44,
+        "change": 6.41,
+        "pct_chg": 10.4329,
+        "vol": 323348.22,
+        "amount": 2201143.00771
+      },
+      {
+        "ts_code": "301313.SZ",
+        "trade_date": "20261027",
+        "open": 66.88,
+        "high": 69.77,
+        "low": 63.23,
+        "close": 64.4,
+        "pre_close": 67.85,
+        "change": -3.45,
+        "pct_chg": -5.0847,
+        "vol": 245720.19,
+        "amount": 1633288.10242
+      }
+    ],
+    "pool": {
+      "trade_date": "20261023",
+      "ts_code": "301313.SZ",
+      "industry": "数字媒体",
+      "name": "凡拓数创",
+      "close": 61.44,
+      "pct_chg": 20.0,
+      "amount": 1674732912.0,
+      "limit_amount": null,
+      "float_mv": 4836035481.6,
+      "total_mv": 6287364096.0,
+      "turnover_ratio": 39.32,
+      "fd_amount": 87321047.0,
+      "first_time": "132448",
+      "last_time": "132930",
+      "open_times": 1,
+      "up_stat": "3/5",
+      "limit_times": 1.0,
+      "limit": "U"
+    },
+    "quote": {
+      "name": "凡拓数创",
+      "code": "301313",
+      "price": 61.07,
+      "prev": 62.49,
+      "open": 60.56,
+      "asof": "20261103110924",
+      "pct": -2.27,
+      "high": 64.2,
+      "low": 60.15
+    },
+    "current_reason": "today_open_outside",
+    "history": "fetch_incomplete"
+  },
+  {
+    "id": "20261023_301428.SZ",
+    "code": "301428.SZ",
+    "date": "20261023",
+    "name": "世纪恒通",
+    "reason": "geometry",
+    "failures": [
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261023_301502.SZ",
+    "code": "301502.SZ",
+    "date": "20261023",
+    "name": "华阳智能",
+    "reason": "outer",
+    "zone": [
+      59.232,
+      60.624
+    ],
+    "stop": 57.84,
+    "bars": [
+      {
+        "ts_code": "301502.SZ",
+        "trade_date": "20261023",
+        "open": 58.0,
+        "high": 64.8,
+        "low": 57.84,
+        "close": 64.8,
+        "pre_close": 54.0,
+        "change": 10.8,
+        "pct_chg": 20.0,
+        "vol": 39616.0,
+        "amount": 246803.85868
+      },
+      {
+        "ts_code": "301502.SZ",
+        "trade_date": "20261026",
+        "open": 77.76,
+        "high": 77.76,
+        "low": 68.5,
+        "close": 77.76,
+        "pre_close": 64.8,
+        "change": 12.96,
+        "pct_chg": 20.0,
+        "vol": 82703.9,
+        "amount": 622793.30856
+      },
+      {
+        "ts_code": "301502.SZ",
+        "trade_date": "20261027",
+        "open": 68.15,
+        "high": 76.6,
+        "low": 68.15,
+        "close": 75.7,
+        "pre_close": 77.76,
+        "change": -2.06,
+        "pct_chg": -2.6492,
+        "vol": 71219.46,
+        "amount": 516335.84063
+      }
+    ],
+    "pool": {
+      "trade_date": "20261023",
+      "ts_code": "301502.SZ",
+      "industry": "电机Ⅱ",
+      "name": "华阳智能",
+      "close": 64.8,
+      "pct_chg": 20.0,
+      "amount": 246803859.0,
+      "limit_amount": null,
+      "float_mv": 1533866220.0,
+      "total_mv": 3699010800.0,
+      "turnover_ratio": 16.74,
+      "fd_amount": 69312088.0,
+      "first_time": "93348",
+      "last_time": "93454",
+      "open_times": 1,
+      "up_stat": "2/2",
+      "limit_times": 2.0,
+      "limit": "U"
+    }
+  },
+  {
+    "id": "20261023_301660.SZ",
+    "code": "301660.SZ",
+    "date": "20261023",
+    "name": "粤芯半导体",
+    "reason": "geometry",
+    "failures": [
+      "d2close"
+    ]
+  },
+  {
+    "id": "20261023_301699.SZ",
+    "code": "301699.SZ",
+    "date": "20261023",
+    "name": "洛轴股份",
+    "reason": "outer",
+    "zone": [
+      28.292,
+      29.574
+    ],
+    "stop": 27.01,
+    "bars": [
+      {
+        "ts_code": "301699.SZ",
+        "trade_date": "20261023",
+        "open": 27.3,
+        "high": 33.42,
+        "low": 27.01,
+        "close": 33.42,
+        "pre_close": 27.85,
+        "change": 5.57,
+        "pct_chg": 20.0,
+        "vol": 256912.86,
+        "amount": 767102.65778
+      },
+      {
+        "ts_code": "301699.SZ",
+        "trade_date": "20261026",
+        "open": 34.02,
+        "high": 37.39,
+        "low": 32.88,
+        "close": 33.9,
+        "pre_close": 33.42,
+        "change": 0.48,
+        "pct_chg": 1.4363,
+        "vol": 380831.87,
+        "amount": 1311600.59675
+      },
+      {
+        "ts_code": "301699.SZ",
+        "trade_date": "20261027",
+        "open": 32.7,
+        "high": 33.85,
+        "low": 32.1,
+        "close": 32.11,
+        "pre_close": 33.9,
+        "change": -1.79,
+        "pct_chg": -5.2802,
+        "vol": 247501.76,
+        "amount": 815274.25098
+      }
+    ],
+    "pool": {
+      "trade_date": "20261023",
+      "ts_code": "301699.SZ",
+      "industry": "通用设备",
+      "name": "洛轴股份",
+      "close": 33.42,
+      "pct_chg": 20.0,
+      "amount": 767102656.0,
+      "limit_amount": null,
+      "float_mv": 2337109025.58,
+      "total_mv": 24196080000.0,
+      "turnover_ratio": 36.74,
+      "fd_amount": 154888231.0,
+      "first_time": "131642",
+      "last_time": "131642",
+      "open_times": 0,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    }
+  },
+  {
+    "id": "20261023_600094.SH",
+    "code": "600094.SH",
+    "date": "20261023",
+    "name": "大名城",
+    "reason": "geometry",
+    "failures": [
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261023_600187.SH",
+    "code": "600187.SH",
+    "date": "20261023",
+    "name": "*ST国中",
+    "reason": "excluded_universe"
+  },
+  {
+    "id": "20261023_600215.SH",
+    "code": "600215.SH",
+    "date": "20261023",
+    "name": "派斯林",
+    "reason": "geometry",
+    "failures": [
+      "d2close"
+    ]
+  },
+  {
+    "id": "20261023_600303.SH",
+    "code": "600303.SH",
+    "date": "20261023",
+    "name": "曙光股份",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261023_600506.SH",
+    "code": "600506.SH",
+    "date": "20261023",
+    "name": "统一股份",
+    "reason": "geometry",
+    "failures": [
+      "d3close"
+    ]
+  },
+  {
+    "id": "20261023_600745.SH",
+    "code": "600745.SH",
+    "date": "20261023",
+    "name": "*ST闻泰",
+    "reason": "excluded_universe"
+  },
+  {
+    "id": "20261023_600785.SH",
+    "code": "600785.SH",
+    "date": "20261023",
+    "name": "新华百货",
+    "reason": "geometry",
+    "failures": [
+      "d3close"
+    ]
+  },
+  {
+    "id": "20261023_600838.SH",
+    "code": "600838.SH",
+    "date": "20261023",
+    "name": "上海九百",
+    "reason": "geometry",
+    "failures": [
+      "d3close"
+    ]
+  },
+  {
+    "id": "20261023_600865.SH",
+    "code": "600865.SH",
+    "date": "20261023",
+    "name": "百大集团",
+    "reason": "geometry",
+    "failures": [
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261023_601519.SH",
+    "code": "601519.SH",
+    "date": "20261023",
+    "name": "大智慧",
+    "reason": "history_pending",
+    "zone": [
+      8.418000000000001,
+      8.626000000000001
+    ],
+    "stop": 8.21,
+    "bars": [
+      {
+        "ts_code": "601519.SH",
+        "trade_date": "20261023",
+        "open": 8.3,
+        "high": 9.25,
+        "low": 8.21,
+        "close": 9.25,
+        "pre_close": 8.41,
+        "change": 0.84,
+        "pct_chg": 9.9881,
+        "vol": 1234018.2,
+        "amount": 1091062.382
+      },
+      {
+        "ts_code": "601519.SH",
+        "trade_date": "20261026",
+        "open": 9.1,
+        "high": 9.51,
+        "low": 9.09,
+        "close": 9.3,
+        "pre_close": 9.25,
+        "change": 0.05,
+        "pct_chg": 0.5405,
+        "vol": 1173272.29,
+        "amount": 1091407.421
+      },
+      {
+        "ts_code": "601519.SH",
+        "trade_date": "20261027",
+        "open": 9.25,
+        "high": 9.29,
+        "low": 8.76,
+        "close": 8.76,
+        "pre_close": 9.3,
+        "change": -0.54,
+        "pct_chg": -5.8065,
+        "vol": 772910.23,
+        "amount": 698805.81
+      }
+    ],
+    "pool": {
+      "trade_date": "20261023",
+      "ts_code": "601519.SH",
+      "industry": "软件开发",
+      "name": "大智慧",
+      "close": 9.25,
+      "pct_chg": 9.99,
+      "amount": 1091062384.0,
+      "limit_amount": null,
+      "float_mv": 18399730000.0,
+      "total_mv": 18399730000.0,
+      "turnover_ratio": 6.2,
+      "fd_amount": 118748725.0,
+      "first_time": "130837",
+      "last_time": "135816",
+      "open_times": 2,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    },
+    "quote": {
+      "name": "大智慧",
+      "code": "601519",
+      "price": 8.56,
+      "prev": 8.53,
+      "open": 8.41,
+      "asof": "20261103110924",
+      "pct": 0.35,
+      "high": 8.7,
+      "low": 8.35
+    },
+    "current_reason": "previous_structure_broken",
+    "broken_dates": [
+      "20261030",
+      "20261102"
+    ],
+    "history": "fetch_incomplete"
+  },
+  {
+    "id": "20261023_603028.SH",
+    "code": "603028.SH",
+    "date": "20261023",
+    "name": "赛福天",
+    "reason": "geometry",
+    "failures": [
+      "d3close",
+      "shadow",
+      "amount"
+    ]
+  },
+  {
+    "id": "20261023_603081.SH",
+    "code": "603081.SH",
+    "date": "20261023",
+    "name": "大丰实业",
+    "reason": "history_pending",
+    "zone": [
+      9.338,
+      9.666
+    ],
+    "stop": 9.01,
+    "bars": [
+      {
+        "ts_code": "603081.SH",
+        "trade_date": "20261023",
+        "open": 9.53,
+        "high": 10.65,
+        "low": 9.01,
+        "close": 10.65,
+        "pre_close": 9.68,
+        "change": 0.97,
+        "pct_chg": 10.0207,
+        "vol": 166601.89,
+        "amount": 169829.452
+      },
+      {
+        "ts_code": "603081.SH",
+        "trade_date": "20261026",
+        "open": 11.72,
+        "high": 11.72,
+        "low": 10.83,
+        "close": 11.3,
+        "pre_close": 10.65,
+        "change": 0.65,
+        "pct_chg": 6.1033,
+        "vol": 414351.67,
+        "amount": 473688.489
+      },
+      {
+        "ts_code": "603081.SH",
+        "trade_date": "20261027",
+        "open": 10.17,
+        "high": 10.78,
+        "low": 10.17,
+        "close": 10.28,
+        "pre_close": 11.3,
+        "change": -1.02,
+        "pct_chg": -9.0265,
+        "vol": 343483.93,
+        "amount": 354519.161
+      }
+    ],
+    "pool": {
+      "trade_date": "20261023",
+      "ts_code": "603081.SH",
+      "industry": "专用设备",
+      "name": "大丰实业",
+      "close": 10.65,
+      "pct_chg": 10.02,
+      "amount": 169829452.0,
+      "limit_amount": null,
+      "float_mv": 4499615936.85,
+      "total_mv": 4499615968.8,
+      "turnover_ratio": 3.94,
+      "fd_amount": 41663343.0,
+      "first_time": "131327",
+      "last_time": "131327",
+      "open_times": 0,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    },
+    "quote": {
+      "name": "大丰实业",
+      "code": "603081",
+      "price": 10.95,
+      "prev": 10.73,
+      "open": 10.68,
+      "asof": "20261103110924",
+      "pct": 2.05,
+      "high": 11.08,
+      "low": 10.52
+    },
+    "current_reason": "today_open_outside",
+    "history": "fetch_incomplete"
+  },
+  {
+    "id": "20261023_603089.SH",
+    "code": "603089.SH",
+    "date": "20261023",
+    "name": "正裕工业",
+    "reason": "outer",
+    "zone": [
+      11.098,
+      11.296000000000001
+    ],
+    "stop": 10.9,
+    "bars": [
+      {
+        "ts_code": "603089.SH",
+        "trade_date": "20261023",
+        "open": 10.9,
+        "high": 11.89,
+        "low": 10.9,
+        "close": 11.89,
+        "pre_close": 10.81,
+        "change": 1.08,
+        "pct_chg": 9.9907,
+        "vol": 188240.83,
+        "amount": 220449.348
+      },
+      {
+        "ts_code": "603089.SH",
+        "trade_date": "20261026",
+        "open": 13.08,
+        "high": 13.08,
+        "low": 12.9,
+        "close": 13.08,
+        "pre_close": 11.89,
+        "change": 1.19,
+        "pct_chg": 10.0084,
+        "vol": 287741.69,
+        "amount": 376359.306
+      },
+      {
+        "ts_code": "603089.SH",
+        "trade_date": "20261027",
+        "open": 12.87,
+        "high": 13.16,
+        "low": 11.77,
+        "close": 11.77,
+        "pre_close": 13.08,
+        "change": -1.31,
+        "pct_chg": -10.0153,
+        "vol": 465487.69,
+        "amount": 561878.774
+      }
+    ],
+    "pool": {
+      "trade_date": "20261023",
+      "ts_code": "603089.SH",
+      "industry": "汽车零部件",
+      "name": "正裕工业",
+      "close": 11.89,
+      "pct_chg": 9.99,
+      "amount": 220449348.0,
+      "limit_amount": null,
+      "float_mv": 3278301656.59,
+      "total_mv": 3278301668.48,
+      "turnover_ratio": 6.83,
+      "fd_amount": 50160378.0,
+      "first_time": "93247",
+      "last_time": "93614",
+      "open_times": 1,
+      "up_stat": "2/2",
+      "limit_times": 2.0,
+      "limit": "U"
+    }
+  },
+  {
+    "id": "20261023_603160.SH",
+    "code": "603160.SH",
+    "date": "20261023",
+    "name": "汇顶科技",
+    "reason": "outer",
+    "zone": [
+      51.298,
+      52.596000000000004
+    ],
+    "stop": 50.0,
+    "bars": [
+      {
+        "ts_code": "603160.SH",
+        "trade_date": "20261023",
+        "open": 50.0,
+        "high": 56.49,
+        "low": 50.0,
+        "close": 56.49,
+        "pre_close": 51.35,
+        "change": 5.14,
+        "pct_chg": 10.0097,
+        "vol": 136684.01,
+        "amount": 737055.614
+      },
+      {
+        "ts_code": "603160.SH",
+        "trade_date": "20261026",
+        "open": 59.5,
+        "high": 60.9,
+        "low": 58.51,
+        "close": 59.01,
+        "pre_close": 56.49,
+        "change": 2.52,
+        "pct_chg": 4.461,
+        "vol": 209055.29,
+        "amount": 1247368.661
+      },
+      {
+        "ts_code": "603160.SH",
+        "trade_date": "20261027",
+        "open": 59.78,
+        "high": 60.5,
+        "low": 58.12,
+        "close": 58.25,
+        "pre_close": 59.01,
+        "change": -0.76,
+        "pct_chg": -1.2879,
+        "vol": 106893.4,
+        "amount": 632549.655
+      }
+    ],
+    "pool": {
+      "trade_date": "20261023",
+      "ts_code": "603160.SH",
+      "industry": "半导体",
+      "name": "汇顶科技",
+      "close": 56.49,
+      "pct_chg": 10.01,
+      "amount": 737055616.0,
+      "limit_amount": null,
+      "float_mv": 26326695802.47,
+      "total_mv": 26326695407.04,
+      "turnover_ratio": 2.93,
+      "fd_amount": 52000852.0,
+      "first_time": "134338",
+      "last_time": "134338",
+      "open_times": 0,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    }
+  },
+  {
+    "id": "20261023_603171.SH",
+    "code": "603171.SH",
+    "date": "20261023",
+    "name": "税友股份",
+    "reason": "history_pending",
+    "zone": [
+      44.058,
+      45.116
+    ],
+    "stop": 43.0,
+    "bars": [
+      {
+        "ts_code": "603171.SH",
+        "trade_date": "20261023",
+        "open": 43.0,
+        "high": 48.29,
+        "low": 43.0,
+        "close": 48.29,
+        "pre_close": 43.9,
+        "change": 4.39,
+        "pct_chg": 10.0,
+        "vol": 162661.13,
+        "amount": 755746.944
+      },
+      {
+        "ts_code": "603171.SH",
+        "trade_date": "20261026",
+        "open": 50.11,
+        "high": 50.5,
+        "low": 48.03,
+        "close": 48.87,
+        "pre_close": 48.29,
+        "change": 0.58,
+        "pct_chg": 1.2011,
+        "vol": 169114.04,
+        "amount": 831894.231
+      },
+      {
+        "ts_code": "603171.SH",
+        "trade_date": "20261027",
+        "open": 48.97,
+        "high": 49.19,
+        "low": 46.5,
+        "close": 46.51,
+        "pre_close": 48.87,
+        "change": -2.36,
+        "pct_chg": -4.8291,
+        "vol": 98847.25,
+        "amount": 472713.182
+      }
+    ],
+    "pool": {
+      "trade_date": "20261023",
+      "ts_code": "603171.SH",
+      "industry": "IT服务Ⅱ",
+      "name": "税友股份",
+      "close": 48.29,
+      "pct_chg": 10.0,
+      "amount": 755746944.0,
+      "limit_amount": null,
+      "float_mv": 19600428100.0,
+      "total_mv": 19600428100.0,
+      "turnover_ratio": 4.01,
+      "fd_amount": 88396052.0,
+      "first_time": "134501",
+      "last_time": "135901",
+      "open_times": 1,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    },
+    "quote": {
+      "name": "税友股份",
+      "code": "603171",
+      "price": 46.4,
+      "prev": 45.95,
+      "open": 47.02,
+      "asof": "20261103110924",
+      "pct": 0.98,
+      "high": 47.5,
+      "low": 45.97
+    },
+    "current_reason": "previous_structure_broken",
+    "broken_dates": [
+      "20261030",
+      "20261102"
+    ],
+    "history": "fetch_incomplete"
+  },
+  {
+    "id": "20261023_603278.SH",
+    "code": "603278.SH",
+    "date": "20261023",
+    "name": "大业股份",
+    "reason": "geometry",
+    "failures": [
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261023_603280.SH",
+    "code": "603280.SH",
+    "date": "20261023",
+    "name": "南方路机",
+    "reason": "geometry",
+    "failures": [
+      "structure"
+    ]
+  },
+  {
+    "id": "20261023_603286.SH",
+    "code": "603286.SH",
+    "date": "20261023",
+    "name": "日盈电子",
+    "reason": "geometry",
+    "failures": [
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261023_603337.SH",
+    "code": "603337.SH",
+    "date": "20261023",
+    "name": "杰克科技",
+    "reason": "geometry",
+    "failures": [
+      "d3close",
+      "amount"
+    ]
+  },
+  {
+    "id": "20261023_603341.SH",
+    "code": "603341.SH",
+    "date": "20261023",
+    "name": "龙旗科技",
+    "reason": "geometry",
+    "failures": [
+      "d2close"
+    ]
+  },
+  {
+    "id": "20261023_603448.SH",
+    "code": "603448.SH",
+    "date": "20261023",
+    "name": "天博智能",
+    "reason": "geometry",
+    "failures": [
+      "d2close"
+    ]
+  },
+  {
+    "id": "20261023_603466.SH",
+    "code": "603466.SH",
+    "date": "20261023",
+    "name": "风语筑",
+    "reason": "history_pending",
+    "zone": [
+      13.01,
+      13.43
+    ],
+    "stop": 12.59,
+    "bars": [
+      {
+        "ts_code": "603466.SH",
+        "trade_date": "20261023",
+        "open": 13.0,
+        "high": 14.69,
+        "low": 12.59,
+        "close": 14.69,
+        "pre_close": 13.35,
+        "change": 1.34,
+        "pct_chg": 10.0375,
+        "vol": 993343.11,
+        "amount": 1339857.423
+      },
+      {
+        "ts_code": "603466.SH",
+        "trade_date": "20261026",
+        "open": 15.58,
+        "high": 15.98,
+        "low": 14.46,
+        "close": 14.73,
+        "pre_close": 14.69,
+        "change": 0.04,
+        "pct_chg": 0.2723,
+        "vol": 1512929.82,
+        "amount": 2297085.177
+      },
+      {
+        "ts_code": "603466.SH",
+        "trade_date": "20261027",
+        "open": 14.59,
+        "high": 14.81,
+        "low": 13.81,
+        "close": 13.82,
+        "pre_close": 14.73,
+        "change": -0.91,
+        "pct_chg": -6.1779,
+        "vol": 995962.45,
+        "amount": 1426446.154
+      }
+    ],
+    "pool": {
+      "trade_date": "20261023",
+      "ts_code": "603466.SH",
+      "industry": "数字媒体",
+      "name": "风语筑",
+      "close": 14.69,
+      "pct_chg": 10.04,
+      "amount": 1339857424.0,
+      "limit_amount": null,
+      "float_mv": 8738081551.16,
+      "total_mv": 8738081609.92,
+      "turnover_ratio": 16.7,
+      "fd_amount": 69759534.0,
+      "first_time": "135801",
+      "last_time": "135801",
+      "open_times": 0,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    },
+    "quote": {
+      "name": "风语筑",
+      "code": "603466",
+      "price": 13.38,
+      "prev": 13.22,
+      "open": 13.43,
+      "asof": "20261103110924",
+      "pct": 1.21,
+      "high": 13.65,
+      "low": 13.28
+    },
+    "current_reason": "previous_structure_broken",
+    "broken_dates": [
+      "20261030",
+      "20261102"
+    ],
+    "history": "fetch_incomplete"
+  },
+  {
+    "id": "20261023_603528.SH",
+    "code": "603528.SH",
+    "date": "20261023",
+    "name": "多伦科技",
+    "reason": "geometry",
+    "failures": [
+      "d3close",
+      "shadow",
+      "amount"
+    ]
+  },
+  {
+    "id": "20261023_603677.SH",
+    "code": "603677.SH",
+    "date": "20261023",
+    "name": "奇精机械",
+    "reason": "history_pending",
+    "zone": [
+      14.628,
+      15.046000000000001
+    ],
+    "stop": 14.21,
+    "bars": [
+      {
+        "ts_code": "603677.SH",
+        "trade_date": "20261023",
+        "open": 14.22,
+        "high": 16.3,
+        "low": 14.21,
+        "close": 16.3,
+        "pre_close": 14.82,
+        "change": 1.48,
+        "pct_chg": 9.9865,
+        "vol": 127934.42,
+        "amount": 202849.164
+      },
+      {
+        "ts_code": "603677.SH",
+        "trade_date": "20261026",
+        "open": 17.6,
+        "high": 17.93,
+        "low": 16.5,
+        "close": 16.69,
+        "pre_close": 16.3,
+        "change": 0.39,
+        "pct_chg": 2.3926,
+        "vol": 181967.61,
+        "amount": 315535.27
+      },
+      {
+        "ts_code": "603677.SH",
+        "trade_date": "20261027",
+        "open": 15.05,
+        "high": 15.75,
+        "low": 15.02,
+        "close": 15.02,
+        "pre_close": 16.69,
+        "change": -1.67,
+        "pct_chg": -10.006,
+        "vol": 67648.01,
+        "amount": 102631.709
+      }
+    ],
+    "pool": {
+      "trade_date": "20261023",
+      "ts_code": "603677.SH",
+      "industry": "家电零部",
+      "name": "奇精机械",
+      "close": 16.3,
+      "pct_chg": 9.99,
+      "amount": 202849164.0,
+      "limit_amount": null,
+      "float_mv": 3139394099.5,
+      "total_mv": 3139394099.5,
+      "turnover_ratio": 6.64,
+      "fd_amount": 11254530.0,
+      "first_time": "94400",
+      "last_time": "102200",
+      "open_times": 2,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    },
+    "quote": {
+      "name": "奇精机械",
+      "code": "603677",
+      "price": 13.64,
+      "prev": 13.5,
+      "open": 13.38,
+      "asof": "20261103110926",
+      "pct": 1.04,
+      "high": 13.81,
+      "low": 13.24
+    },
+    "current_reason": "previous_structure_broken",
+    "broken_dates": [
+      "20261028",
+      "20261029",
+      "20261030",
+      "20261102"
+    ],
+    "history": "fetch_incomplete"
+  },
+  {
+    "id": "20261023_603713.SH",
+    "code": "603713.SH",
+    "date": "20261023",
+    "name": "密尔克卫",
+    "reason": "history_pending",
+    "zone": [
+      61.852,
+      63.053999999999995
+    ],
+    "stop": 60.65,
+    "bars": [
+      {
+        "ts_code": "603713.SH",
+        "trade_date": "20261023",
+        "open": 63.48,
+        "high": 66.66,
+        "low": 60.65,
+        "close": 66.66,
+        "pre_close": 60.6,
+        "change": 6.06,
+        "pct_chg": 10.0,
+        "vol": 42309.63,
+        "amount": 270561.192
+      },
+      {
+        "ts_code": "603713.SH",
+        "trade_date": "20261026",
+        "open": 66.6,
+        "high": 70.5,
+        "low": 66.0,
+        "close": 68.7,
+        "pre_close": 66.66,
+        "change": 2.04,
+        "pct_chg": 3.0603,
+        "vol": 49980.81,
+        "amount": 344564.901
+      },
+      {
+        "ts_code": "603713.SH",
+        "trade_date": "20261027",
+        "open": 68.36,
+        "high": 70.37,
+        "low": 67.15,
+        "close": 67.43,
+        "pre_close": 68.7,
+        "change": -1.27,
+        "pct_chg": -1.8486,
+        "vol": 19564.46,
+        "amount": 133506.851
+      }
+    ],
+    "pool": {
+      "trade_date": "20261023",
+      "ts_code": "603713.SH",
+      "industry": "物流",
+      "name": "密尔克卫",
+      "close": 66.66,
+      "pct_chg": 10.0,
+      "amount": 270561200.0,
+      "limit_amount": null,
+      "float_mv": 11602075809.72,
+      "total_mv": 11602075809.72,
+      "turnover_ratio": 2.43,
+      "fd_amount": 61620504.0,
+      "first_time": "133213",
+      "last_time": "133213",
+      "open_times": 0,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    },
+    "quote": {
+      "name": "密尔克卫",
+      "code": "603713",
+      "price": 72.59,
+      "prev": 72.69,
+      "open": 71.8,
+      "asof": "20261103110925",
+      "pct": -0.14,
+      "high": 74.22,
+      "low": 70.5
+    },
+    "current_reason": "today_open_outside",
+    "history": "fetch_incomplete"
+  },
+  {
+    "id": "20261023_603721.SH",
+    "code": "603721.SH",
+    "date": "20261023",
+    "name": "中广天择",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261023_603838.SH",
+    "code": "603838.SH",
+    "date": "20261023",
+    "name": "四通股份",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261023_603859.SH",
+    "code": "603859.SH",
+    "date": "20261023",
+    "name": "能科科技",
+    "reason": "history_pending",
+    "zone": [
+      39.928000000000004,
+      40.836000000000006
+    ],
+    "stop": 39.02,
+    "bars": [
+      {
+        "ts_code": "603859.SH",
+        "trade_date": "20261023",
+        "open": 39.3,
+        "high": 43.56,
+        "low": 39.02,
+        "close": 43.56,
+        "pre_close": 39.6,
+        "change": 3.96,
+        "pct_chg": 10.0,
+        "vol": 225754.72,
+        "amount": 938937.255
+      },
+      {
+        "ts_code": "603859.SH",
+        "trade_date": "20261026",
+        "open": 45.0,
+        "high": 47.86,
+        "low": 44.46,
+        "close": 45.06,
+        "pre_close": 43.56,
+        "change": 1.5,
+        "pct_chg": 3.4435,
+        "vol": 320016.69,
+        "amount": 1472646.998
+      },
+      {
+        "ts_code": "603859.SH",
+        "trade_date": "20261027",
+        "open": 44.7,
+        "high": 44.75,
+        "low": 41.91,
+        "close": 41.94,
+        "pre_close": 45.06,
+        "change": -3.12,
+        "pct_chg": -6.9241,
+        "vol": 235953.7,
+        "amount": 1023691.194
+      }
+    ],
+    "pool": {
+      "trade_date": "20261023",
+      "ts_code": "603859.SH",
+      "industry": "IT服务Ⅱ",
+      "name": "能科科技",
+      "close": 43.56,
+      "pct_chg": 10.0,
+      "amount": 938937248.0,
+      "limit_amount": null,
+      "float_mv": 10659031855.56,
+      "total_mv": 11604344316.84,
+      "turnover_ratio": 9.23,
+      "fd_amount": 101150676.0,
+      "first_time": "134341",
+      "last_time": "134341",
+      "open_times": 0,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    },
+    "quote": {
+      "name": "能科科技",
+      "code": "603859",
+      "price": 36.19,
+      "prev": 37.1,
+      "open": 36.63,
+      "asof": "20261103110925",
+      "pct": -2.45,
+      "high": 37.46,
+      "low": 35.97
+    },
+    "current_reason": "previous_structure_broken",
+    "broken_dates": [
+      "20261030",
+      "20261102"
+    ],
+    "history": "fetch_incomplete"
+  },
+  {
+    "id": "20261023_603901.SH",
+    "code": "603901.SH",
+    "date": "20261023",
+    "name": "永创智能",
+    "reason": "history_pending",
+    "zone": [
+      8.612,
+      8.874
+    ],
+    "stop": 8.35,
+    "bars": [
+      {
+        "ts_code": "603901.SH",
+        "trade_date": "20261023",
+        "open": 8.71,
+        "high": 9.66,
+        "low": 8.35,
+        "close": 9.66,
+        "pre_close": 8.78,
+        "change": 0.88,
+        "pct_chg": 10.0228,
+        "vol": 250885.92,
+        "amount": 228822.372
+      },
+      {
+        "ts_code": "603901.SH",
+        "trade_date": "20261026",
+        "open": 10.14,
+        "high": 10.63,
+        "low": 9.89,
+        "close": 10.63,
+        "pre_close": 9.66,
+        "change": 0.97,
+        "pct_chg": 10.0414,
+        "vol": 568933.41,
+        "amount": 586238.273
+      },
+      {
+        "ts_code": "603901.SH",
+        "trade_date": "20261027",
+        "open": 10.3,
+        "high": 11.1,
+        "low": 10.24,
+        "close": 10.45,
+        "pre_close": 10.63,
+        "change": -0.18,
+        "pct_chg": -1.6933,
+        "vol": 597347.92,
+        "amount": 635961.532
+      }
+    ],
+    "pool": {
+      "trade_date": "20261023",
+      "ts_code": "603901.SH",
+      "industry": "专用设备",
+      "name": "永创智能",
+      "close": 9.66,
+      "pct_chg": 10.02,
+      "amount": 228822372.0,
+      "limit_amount": null,
+      "float_mv": 5495565760.02,
+      "total_mv": 5570831118.72,
+      "turnover_ratio": 4.41,
+      "fd_amount": 49158774.0,
+      "first_time": "140029",
+      "last_time": "140029",
+      "open_times": 0,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    },
+    "quote": {
+      "name": "永创智能",
+      "code": "603901",
+      "price": 10.05,
+      "prev": 10.31,
+      "open": 10.31,
+      "asof": "20261103110926",
+      "pct": -2.52,
+      "high": 10.31,
+      "low": 10.03
+    },
+    "current_reason": "today_open_outside",
+    "history": "fetch_incomplete"
+  },
+  {
+    "id": "20261023_603933.SH",
+    "code": "603933.SH",
+    "date": "20261023",
+    "name": "睿能科技",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261023_605488.SH",
+    "code": "605488.SH",
+    "date": "20261023",
+    "name": "福莱新材",
+    "reason": "geometry",
+    "failures": [
+      "d3close",
+      "shadow",
+      "amount"
+    ]
+  },
+  {
+    "id": "20261023_688071.SH",
+    "code": "688071.SH",
+    "date": "20261023",
+    "name": "华依科技",
+    "reason": "geometry",
+    "failures": [
+      "d3close"
+    ]
+  },
+  {
+    "id": "20261023_688368.SH",
+    "code": "688368.SH",
+    "date": "20261023",
+    "name": "晶丰明源",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261023_688686.SH",
+    "code": "688686.SH",
+    "date": "20261023",
+    "name": "奥普特",
+    "reason": "geometry",
+    "failures": [
+      "d2close"
+    ]
+  },
+  {
+    "id": "20261023_688787.SH",
+    "code": "688787.SH",
+    "date": "20261023",
+    "name": "海天瑞声",
+    "reason": "outer",
+    "zone": [
+      117.0,
+      123.0
+    ],
+    "stop": 111.0,
+    "bars": [
+      {
+        "ts_code": "688787.SH",
+        "trade_date": "20261023",
+        "open": 111.0,
+        "high": 141.0,
+        "low": 111.0,
+        "close": 141.0,
+        "pre_close": 117.5,
+        "change": 23.5,
+        "pct_chg": 20.0,
+        "vol": 103889.25,
+        "amount": 1295917.342
+      },
+      {
+        "ts_code": "688787.SH",
+        "trade_date": "20261026",
+        "open": 147.06,
+        "high": 155.5,
+        "low": 141.0,
+        "close": 145.33,
+        "pre_close": 141.0,
+        "change": 4.33,
+        "pct_chg": 3.0709,
+        "vol": 126879.93,
+        "amount": 1875743.48
+      },
+      {
+        "ts_code": "688787.SH",
+        "trade_date": "20261027",
+        "open": 140.43,
+        "high": 144.99,
+        "low": 134.01,
+        "close": 135.38,
+        "pre_close": 145.33,
+        "change": -9.95,
+        "pct_chg": -6.8465,
+        "vol": 92429.11,
+        "amount": 1287459.581
+      }
+    ],
+    "pool": {
+      "trade_date": "20261023",
+      "ts_code": "688787.SH",
+      "industry": "IT服务Ⅱ",
+      "name": "海天瑞声",
+      "close": 141.0,
+      "pct_chg": 20.0,
+      "amount": 1295917344.0,
+      "limit_amount": null,
+      "float_mv": 8505850380.0,
+      "total_mv": 8505850380.0,
+      "turnover_ratio": 17.22,
+      "fd_amount": 115669491.0,
+      "first_time": "134201",
+      "last_time": "134607",
+      "open_times": 3,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    }
+  },
+  {
+    "id": "20261023_688836.SH",
+    "code": "688836.SH",
+    "date": "20261023",
+    "name": "宇树科技",
+    "reason": "outer",
+    "zone": [
+      526.4,
+      550.8
+    ],
+    "stop": 502.0,
+    "bars": [
+      {
+        "ts_code": "688836.SH",
+        "trade_date": "20261023",
+        "open": 502.02,
+        "high": 624.0,
+        "low": 502.0,
+        "close": 624.0,
+        "pre_close": 520.0,
+        "change": 104.0,
+        "pct_chg": 20.0,
+        "vol": 84496.63,
+        "amount": 4769540.358
+      },
+      {
+        "ts_code": "688836.SH",
+        "trade_date": "20261026",
+        "open": 624.0,
+        "high": 737.5,
+        "low": 607.01,
+        "close": 672.0,
+        "pre_close": 624.0,
+        "change": 48.0,
+        "pct_chg": 7.6923,
+        "vol": 113476.3,
+        "amount": 7464759.738
+      },
+      {
+        "ts_code": "688836.SH",
+        "trade_date": "20261027",
+        "open": 651.0,
+        "high": 681.98,
+        "low": 638.0,
+        "close": 639.96,
+        "pre_close": 672.0,
+        "change": -32.04,
+        "pct_chg": -4.7679,
+        "vol": 70459.1,
+        "amount": 4624335.292
+      }
+    ],
+    "pool": {
+      "trade_date": "20261023",
+      "ts_code": "688836.SH",
+      "industry": "自动化设",
+      "name": "宇树科技-W",
+      "close": 624.0,
+      "pct_chg": 20.0,
+      "amount": 4769540352.0,
+      "limit_amount": null,
+      "float_mv": 18774737280.0,
+      "total_mv": 252385745664.0,
+      "turnover_ratio": 28.08,
+      "fd_amount": 404473056.0,
+      "first_time": "141504",
+      "last_time": "141504",
+      "open_times": 0,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    }
+  },
+  {
+    "id": "20261023_920091.BJ",
+    "code": "920091.BJ",
+    "date": "20261023",
+    "name": "大鹏工业",
+    "reason": "excluded_universe"
+  },
+  {
+    "id": "20261023_920207.BJ",
+    "code": "920207.BJ",
+    "date": "20261023",
+    "name": "众诚科技",
+    "reason": "excluded_universe"
+  },
+  {
+    "id": "20261026_000411.SZ",
+    "code": "000411.SZ",
+    "date": "20261026",
+    "name": "英特集团",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261026_000559.SZ",
+    "code": "000559.SZ",
+    "date": "20261026",
+    "name": "万向钱潮",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261026_000635.SZ",
+    "code": "000635.SZ",
+    "date": "20261026",
+    "name": "英力特",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261026_000639.SZ",
+    "code": "000639.SZ",
+    "date": "20261026",
+    "name": "ST西王",
+    "reason": "excluded_universe"
+  },
+  {
+    "id": "20261026_000678.SZ",
+    "code": "000678.SZ",
+    "date": "20261026",
+    "name": "襄阳轴承",
+    "reason": "geometry",
+    "failures": [
+      "d3close"
+    ]
+  },
+  {
+    "id": "20261026_000700.SZ",
+    "code": "000700.SZ",
+    "date": "20261026",
+    "name": "模塑科技",
+    "reason": "geometry",
+    "failures": [
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261026_000810.SZ",
+    "code": "000810.SZ",
+    "date": "20261026",
+    "name": "创维数字",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261026_000995.SZ",
+    "code": "000995.SZ",
+    "date": "20261026",
+    "name": "皇台酒业",
+    "reason": "geometry",
+    "failures": [
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261026_001219.SZ",
+    "code": "001219.SZ",
+    "date": "20261026",
+    "name": "青岛食品",
+    "reason": "geometry",
+    "failures": [
+      "d3close"
+    ]
+  },
+  {
+    "id": "20261026_001225.SZ",
+    "code": "001225.SZ",
+    "date": "20261026",
+    "name": "和泰机电",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261026_001317.SZ",
+    "code": "001317.SZ",
+    "date": "20261026",
+    "name": "三羊马",
+    "reason": "geometry",
+    "failures": [
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261026_001318.SZ",
+    "code": "001318.SZ",
+    "date": "20261026",
+    "name": "阳光乳业",
+    "reason": "geometry",
+    "failures": [
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261026_001331.SZ",
+    "code": "001331.SZ",
+    "date": "20261026",
+    "name": "胜通能源",
+    "reason": "geometry",
+    "failures": [
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261026_002086.SZ",
+    "code": "002086.SZ",
+    "date": "20261026",
+    "name": "东方海洋",
+    "reason": "geometry",
+    "failures": [
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261026_002093.SZ",
+    "code": "002093.SZ",
+    "date": "20261026",
+    "name": "国脉科技",
+    "reason": "geometry",
+    "failures": [
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261026_002095.SZ",
+    "code": "002095.SZ",
+    "date": "20261026",
+    "name": "生意宝",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261026_002178.SZ",
+    "code": "002178.SZ",
+    "date": "20261026",
+    "name": "延华智能",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261026_002535.SZ",
+    "code": "002535.SZ",
+    "date": "20261026",
+    "name": "林州重机",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261026_002578.SZ",
+    "code": "002578.SZ",
+    "date": "20261026",
+    "name": "闽发铝业",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261026_002696.SZ",
+    "code": "002696.SZ",
+    "date": "20261026",
+    "name": "百洋股份",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261026_002708.SZ",
+    "code": "002708.SZ",
+    "date": "20261026",
+    "name": "光洋股份",
+    "reason": "geometry",
+    "failures": [
+      "d3close"
+    ]
+  },
+  {
+    "id": "20261026_002795.SZ",
+    "code": "002795.SZ",
+    "date": "20261026",
+    "name": "永和智控",
+    "reason": "history_pending",
+    "zone": [
+      6.26,
+      6.42
+    ],
+    "stop": 6.1,
+    "bars": [
+      {
+        "ts_code": "002795.SZ",
+        "trade_date": "20261026",
+        "open": 6.1,
+        "high": 6.9,
+        "low": 6.1,
+        "close": 6.9,
+        "pre_close": 6.27,
+        "change": 0.63,
+        "pct_chg": 10.0478,
+        "vol": 182826.24,
+        "amount": 123028.11288
+      },
+      {
+        "ts_code": "002795.SZ",
+        "trade_date": "20261027",
+        "open": 6.86,
+        "high": 7.59,
+        "low": 6.69,
+        "close": 7.27,
+        "pre_close": 6.9,
+        "change": 0.37,
+        "pct_chg": 5.3623,
+        "vol": 560004.53,
+        "amount": 396936.22335
+      },
+      {
+        "ts_code": "002795.SZ",
+        "trade_date": "20261028",
+        "open": 7.03,
+        "high": 7.08,
+        "low": 6.81,
+        "close": 6.96,
+        "pre_close": 7.27,
+        "change": -0.31,
+        "pct_chg": -4.2641,
+        "vol": 280501.16,
+        "amount": 194695.09084
+      }
+    ],
+    "pool": {
+      "trade_date": "20261026",
+      "ts_code": "002795.SZ",
+      "industry": "通用设备",
+      "name": "永和智控",
+      "close": 6.9,
+      "pct_chg": 10.05,
+      "amount": 123028113.0,
+      "limit_amount": null,
+      "float_mv": 2994450594.3,
+      "total_mv": 3047643225.6,
+      "turnover_ratio": 4.21,
+      "fd_amount": 54791520.0,
+      "first_time": "95839",
+      "last_time": "95936",
+      "open_times": 1,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    },
+    "quote": {
+      "name": "永和智控",
+      "code": "002795",
+      "price": 6.4,
+      "prev": 6.46,
+      "open": 6.4,
+      "asof": "20261103110921",
+      "pct": -0.93,
+      "high": 6.54,
+      "low": 6.34
+    },
+    "current_reason": "today_open_pass",
+    "history_detail": {
+      "up": [
+        "20260921"
+      ],
+      "down": [],
+      "adj": []
+    },
+    "history": "pass"
+  },
+  {
+    "id": "20261026_002820.SZ",
+    "code": "002820.SZ",
+    "date": "20261026",
+    "name": "桂发祥",
+    "reason": "outer",
+    "zone": [
+      9.358,
+      9.566
+    ],
+    "stop": 9.15,
+    "bars": [
+      {
+        "ts_code": "002820.SZ",
+        "trade_date": "20261026",
+        "open": 9.26,
+        "high": 10.19,
+        "low": 9.15,
+        "close": 10.19,
+        "pre_close": 9.26,
+        "change": 0.93,
+        "pct_chg": 10.0432,
+        "vol": 158253.0,
+        "amount": 155108.585
+      },
+      {
+        "ts_code": "002820.SZ",
+        "trade_date": "20261027",
+        "open": 10.51,
+        "high": 11.21,
+        "low": 9.91,
+        "close": 11.21,
+        "pre_close": 10.19,
+        "change": 1.02,
+        "pct_chg": 10.0098,
+        "vol": 358662.55,
+        "amount": 376734.48253
+      },
+      {
+        "ts_code": "002820.SZ",
+        "trade_date": "20261028",
+        "open": 11.33,
+        "high": 11.6,
+        "low": 10.11,
+        "close": 10.35,
+        "pre_close": 11.21,
+        "change": -0.86,
+        "pct_chg": -7.6717,
+        "vol": 596808.83,
+        "amount": 633399.61394
+      }
+    ],
+    "pool": {
+      "trade_date": "20261026",
+      "ts_code": "002820.SZ",
+      "industry": "休闲食品",
+      "name": "桂发祥",
+      "close": 10.19,
+      "pct_chg": 10.04,
+      "amount": 155108585.0,
+      "limit_amount": null,
+      "float_mv": 2046847926.05,
+      "total_mv": 2046847926.05,
+      "turnover_ratio": 7.88,
+      "fd_amount": 30777876.0,
+      "first_time": "101457",
+      "last_time": "101533",
+      "open_times": 1,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    }
+  },
+  {
+    "id": "20261026_002869.SZ",
+    "code": "002869.SZ",
+    "date": "20261026",
+    "name": "金溢科技",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261026_002931.SZ",
+    "code": "002931.SZ",
+    "date": "20261026",
+    "name": "锋龙股份",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261026_300916.SZ",
+    "code": "300916.SZ",
+    "date": "20261026",
+    "name": "朗特智能",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close",
+      "shadow",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261026_300949.SZ",
+    "code": "300949.SZ",
+    "date": "20261026",
+    "name": "奥雅股份",
+    "reason": "geometry",
+    "failures": [
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261026_300976.SZ",
+    "code": "300976.SZ",
+    "date": "20261026",
+    "name": "达瑞电子",
+    "reason": "geometry",
+    "failures": [
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261026_301314.SZ",
+    "code": "301314.SZ",
+    "date": "20261026",
+    "name": "科瑞思",
+    "reason": "geometry",
+    "failures": [
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261026_301502.SZ",
+    "code": "301502.SZ",
+    "date": "20261026",
+    "name": "华阳智能",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261026_600094.SH",
+    "code": "600094.SH",
+    "date": "20261026",
+    "name": "大名城",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close"
+    ]
+  },
+  {
+    "id": "20261026_600180.SH",
+    "code": "600180.SH",
+    "date": "20261026",
+    "name": "*ST瑞茂",
+    "reason": "excluded_universe"
+  },
+  {
+    "id": "20261026_600476.SH",
+    "code": "600476.SH",
+    "date": "20261026",
+    "name": "*ST湘邮",
+    "reason": "excluded_universe"
+  },
+  {
+    "id": "20261026_600558.SH",
+    "code": "600558.SH",
+    "date": "20261026",
+    "name": "大西洋",
+    "reason": "geometry",
+    "failures": [
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261026_600822.SH",
+    "code": "600822.SH",
+    "date": "20261026",
+    "name": "上海物贸",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261026_600826.SH",
+    "code": "600826.SH",
+    "date": "20261026",
+    "name": "兰生股份",
+    "reason": "history_pending",
+    "zone": [
+      7.94,
+      8.01
+    ],
+    "stop": 7.87,
+    "bars": [
+      {
+        "ts_code": "600826.SH",
+        "trade_date": "20261026",
+        "open": 7.89,
+        "high": 8.22,
+        "low": 7.87,
+        "close": 8.22,
+        "pre_close": 7.47,
+        "change": 0.75,
+        "pct_chg": 10.0402,
+        "vol": 72864.5,
+        "amount": 59529.709
+      },
+      {
+        "ts_code": "600826.SH",
+        "trade_date": "20261027",
+        "open": 9.02,
+        "high": 9.04,
+        "low": 8.56,
+        "close": 9.04,
+        "pre_close": 8.22,
+        "change": 0.82,
+        "pct_chg": 9.9757,
+        "vol": 631956.75,
+        "amount": 561883.616
+      },
+      {
+        "ts_code": "600826.SH",
+        "trade_date": "20261028",
+        "open": 8.15,
+        "high": 8.78,
+        "low": 8.15,
+        "close": 8.59,
+        "pre_close": 9.04,
+        "change": -0.45,
+        "pct_chg": -4.9779,
+        "vol": 491968.49,
+        "amount": 416560.226
+      }
+    ],
+    "pool": {
+      "trade_date": "20261026",
+      "ts_code": "600826.SH",
+      "industry": "专业服务",
+      "name": "兰生股份",
+      "close": 8.22,
+      "pct_chg": 10.04,
+      "amount": 59529709.0,
+      "limit_amount": null,
+      "float_mv": 5952788928.96,
+      "total_mv": 5952788928.96,
+      "turnover_ratio": 1.01,
+      "fd_amount": 67108902.0,
+      "first_time": "93014",
+      "last_time": "93147",
+      "open_times": 1,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    },
+    "quote": {
+      "name": "兰生股份",
+      "code": "600826",
+      "price": 8.61,
+      "prev": 8.49,
+      "open": 8.45,
+      "asof": "20261103110924",
+      "pct": 1.41,
+      "high": 8.72,
+      "low": 8.39
+    },
+    "current_reason": "today_open_outside",
+    "history": "fetch_incomplete"
+  },
+  {
+    "id": "20261026_600838.SH",
+    "code": "600838.SH",
+    "date": "20261026",
+    "name": "上海九百",
+    "reason": "geometry",
+    "failures": [
+      "d3close",
+      "shadow",
+      "amount"
+    ]
+  },
+  {
+    "id": "20261026_600980.SH",
+    "code": "600980.SH",
+    "date": "20261026",
+    "name": "北矿科技",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close"
+    ]
+  },
+  {
+    "id": "20261026_601900.SH",
+    "code": "601900.SH",
+    "date": "20261026",
+    "name": "南方传媒",
+    "reason": "geometry",
+    "failures": [
+      "d3close"
+    ]
+  },
+  {
+    "id": "20261026_603021.SH",
+    "code": "603021.SH",
+    "date": "20261026",
+    "name": "*ST华鹏",
+    "reason": "excluded_universe"
+  },
+  {
+    "id": "20261026_603028.SH",
+    "code": "603028.SH",
+    "date": "20261026",
+    "name": "赛福天",
+    "reason": "geometry",
+    "failures": [
+      "d3close",
+      "shadow",
+      "amount",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261026_603089.SH",
+    "code": "603089.SH",
+    "date": "20261026",
+    "name": "正裕工业",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261026_603138.SH",
+    "code": "603138.SH",
+    "date": "20261026",
+    "name": "海量数据",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261026_603200.SH",
+    "code": "603200.SH",
+    "date": "20261026",
+    "name": "上海洗霸",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261026_603258.SH",
+    "code": "603258.SH",
+    "date": "20261026",
+    "name": "电魂网络",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261026_603331.SH",
+    "code": "603331.SH",
+    "date": "20261026",
+    "name": "百达精工",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261026_603337.SH",
+    "code": "603337.SH",
+    "date": "20261026",
+    "name": "杰克科技",
+    "reason": "geometry",
+    "failures": [
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261026_603528.SH",
+    "code": "603528.SH",
+    "date": "20261026",
+    "name": "多伦科技",
+    "reason": "geometry",
+    "failures": [
+      "structure"
+    ]
+  },
+  {
+    "id": "20261026_603657.SH",
+    "code": "603657.SH",
+    "date": "20261026",
+    "name": "春光科技",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261026_603683.SH",
+    "code": "603683.SH",
+    "date": "20261026",
+    "name": "晶华新材",
+    "reason": "geometry",
+    "failures": [
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261026_603716.SH",
+    "code": "603716.SH",
+    "date": "20261026",
+    "name": "塞力医疗",
+    "reason": "geometry",
+    "failures": [
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261026_603719.SH",
+    "code": "603719.SH",
+    "date": "20261026",
+    "name": "良品铺子",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261026_603901.SH",
+    "code": "603901.SH",
+    "date": "20261026",
+    "name": "永创智能",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261026_603955.SH",
+    "code": "603955.SH",
+    "date": "20261026",
+    "name": "大千生态",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261026_605333.SH",
+    "code": "605333.SH",
+    "date": "20261026",
+    "name": "沪光股份",
+    "reason": "geometry",
+    "failures": [
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261026_605488.SH",
+    "code": "605488.SH",
+    "date": "20261026",
+    "name": "福莱新材",
+    "reason": "geometry",
+    "failures": [
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261026_688386.SH",
+    "code": "688386.SH",
+    "date": "20261026",
+    "name": "泛亚微透",
+    "reason": "geometry",
+    "failures": [
+      "d3close"
+    ]
+  },
+  {
+    "id": "20261026_688585.SH",
+    "code": "688585.SH",
+    "date": "20261026",
+    "name": "上纬新材",
+    "reason": "geometry",
+    "failures": [
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261026_688648.SH",
+    "code": "688648.SH",
+    "date": "20261026",
+    "name": "中邮科技",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close"
+    ]
+  },
+  {
+    "id": "20261027_000058.SZ",
+    "code": "000058.SZ",
+    "date": "20261027",
+    "name": "深赛格",
+    "reason": "geometry",
+    "failures": [
+      "structure"
+    ]
+  },
+  {
+    "id": "20261027_000678.SZ",
+    "code": "000678.SZ",
+    "date": "20261027",
+    "name": "襄阳轴承",
+    "reason": "geometry",
+    "failures": [
+      "d3close",
+      "amount"
+    ]
+  },
+  {
+    "id": "20261027_000888.SZ",
+    "code": "000888.SZ",
+    "date": "20261027",
+    "name": "峨眉山A",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close"
+    ]
+  },
+  {
+    "id": "20261027_001219.SZ",
+    "code": "001219.SZ",
+    "date": "20261027",
+    "name": "青岛食品",
+    "reason": "geometry",
+    "failures": [
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261027_001318.SZ",
+    "code": "001318.SZ",
+    "date": "20261027",
+    "name": "阳光乳业",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close"
+    ]
+  },
+  {
+    "id": "20261027_001331.SZ",
+    "code": "001331.SZ",
+    "date": "20261027",
+    "name": "胜通能源",
+    "reason": "outer",
+    "zone": [
+      35.752,
+      36.444
+    ],
+    "stop": 35.06,
+    "bars": [
+      {
+        "ts_code": "001331.SZ",
+        "trade_date": "20261027",
+        "open": 36.4,
+        "high": 38.52,
+        "low": 35.06,
+        "close": 38.52,
+        "pre_close": 35.02,
+        "change": 3.5,
+        "pct_chg": 9.9943,
+        "vol": 191225.28,
+        "amount": 716457.98562
+      },
+      {
+        "ts_code": "001331.SZ",
+        "trade_date": "20261028",
+        "open": 37.0,
+        "high": 41.8,
+        "low": 35.63,
+        "close": 39.4,
+        "pre_close": 38.52,
+        "change": 0.88,
+        "pct_chg": 2.2845,
+        "vol": 266304.18,
+        "amount": 1040056.98077
+      },
+      {
+        "ts_code": "001331.SZ",
+        "trade_date": "20261029",
+        "open": 38.3,
+        "high": 39.5,
+        "low": 35.47,
+        "close": 35.48,
+        "pre_close": 39.4,
+        "change": -3.92,
+        "pct_chg": -9.9492,
+        "vol": 170603.3,
+        "amount": 634868.54033
+      }
+    ],
+    "pool": {
+      "trade_date": "20261027",
+      "ts_code": "001331.SZ",
+      "industry": "燃气Ⅱ",
+      "name": "胜通能源",
+      "close": 38.52,
+      "pct_chg": 9.99,
+      "amount": 716457984.0,
+      "limit_amount": null,
+      "float_mv": 11010331458.0,
+      "total_mv": 15764232960.0,
+      "turnover_ratio": 6.69,
+      "fd_amount": 87783420.0,
+      "first_time": "93918",
+      "last_time": "133400",
+      "open_times": 3,
+      "up_stat": "2/2",
+      "limit_times": 2.0,
+      "limit": "U"
+    }
+  },
+  {
+    "id": "20261027_001400.SZ",
+    "code": "001400.SZ",
+    "date": "20261027",
+    "name": "江顺科技",
+    "reason": "geometry",
+    "failures": [
+      "d3close"
+    ]
+  },
+  {
+    "id": "20261027_002011.SZ",
+    "code": "002011.SZ",
+    "date": "20261027",
+    "name": "盾安环境",
+    "reason": "geometry",
+    "failures": [
+      "structure"
+    ]
+  },
+  {
+    "id": "20261027_002093.SZ",
+    "code": "002093.SZ",
+    "date": "20261027",
+    "name": "国脉科技",
+    "reason": "geometry",
+    "failures": [
+      "structure"
+    ]
+  },
+  {
+    "id": "20261027_002187.SZ",
+    "code": "002187.SZ",
+    "date": "20261027",
+    "name": "广百股份",
+    "reason": "history_pending",
+    "zone": [
+      5.4559999999999995,
+      5.572
+    ],
+    "stop": 5.34,
+    "bars": [
+      {
+        "ts_code": "002187.SZ",
+        "trade_date": "20261027",
+        "open": 5.35,
+        "high": 5.92,
+        "low": 5.34,
+        "close": 5.92,
+        "pre_close": 5.38,
+        "change": 0.54,
+        "pct_chg": 10.0372,
+        "vol": 358752.56,
+        "amount": 209233.88612
+      },
+      {
+        "ts_code": "002187.SZ",
+        "trade_date": "20261028",
+        "open": 6.18,
+        "high": 6.48,
+        "low": 5.82,
+        "close": 6.04,
+        "pre_close": 5.92,
+        "change": 0.12,
+        "pct_chg": 2.027,
+        "vol": 1005516.73,
+        "amount": 614304.06516
+      },
+      {
+        "ts_code": "002187.SZ",
+        "trade_date": "20261029",
+        "open": 5.75,
+        "high": 5.97,
+        "low": 5.6,
+        "close": 5.76,
+        "pre_close": 6.04,
+        "change": -0.28,
+        "pct_chg": -4.6358,
+        "vol": 678521.13,
+        "amount": 392108.3986
+      }
+    ],
+    "pool": {
+      "trade_date": "20261027",
+      "ts_code": "002187.SZ",
+      "industry": "一般零售",
+      "name": "广百股份",
+      "close": 5.92,
+      "pct_chg": 10.04,
+      "amount": 209233886.0,
+      "limit_amount": null,
+      "float_mv": 4149296227.36,
+      "total_mv": 4149296268.8,
+      "turnover_ratio": 5.12,
+      "fd_amount": 35344768.0,
+      "first_time": "94330",
+      "last_time": "132830",
+      "open_times": 2,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    },
+    "quote": {
+      "name": "广百股份",
+      "code": "002187",
+      "price": 5.82,
+      "prev": 5.8,
+      "open": 5.8,
+      "asof": "20261103110924",
+      "pct": 0.34,
+      "high": 5.89,
+      "low": 5.68
+    },
+    "current_reason": "previous_structure_broken",
+    "broken_dates": [
+      "20261030",
+      "20261102"
+    ],
+    "history_detail": {
+      "up": [],
+      "down": [],
+      "adj": []
+    },
+    "history": "no_prior_up"
+  },
+  {
+    "id": "20261027_002205.SZ",
+    "code": "002205.SZ",
+    "date": "20261027",
+    "name": "国统股份",
+    "reason": "geometry",
+    "failures": [
+      "d2close"
+    ]
+  },
+  {
+    "id": "20261027_002249.SZ",
+    "code": "002249.SZ",
+    "date": "20261027",
+    "name": "大洋电机",
+    "reason": "geometry",
+    "failures": [
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261027_002284.SZ",
+    "code": "002284.SZ",
+    "date": "20261027",
+    "name": "亚太股份",
+    "reason": "geometry",
+    "failures": [
+      "structure"
+    ]
+  },
+  {
+    "id": "20261027_002623.SZ",
+    "code": "002623.SZ",
+    "date": "20261027",
+    "name": "亚玛顿",
+    "reason": "history_pending",
+    "zone": [
+      17.244,
+      17.628
+    ],
+    "stop": 16.86,
+    "bars": [
+      {
+        "ts_code": "002623.SZ",
+        "trade_date": "20261027",
+        "open": 17.24,
+        "high": 18.78,
+        "low": 16.86,
+        "close": 18.78,
+        "pre_close": 17.07,
+        "change": 1.71,
+        "pct_chg": 10.0176,
+        "vol": 129514.25,
+        "amount": 232680.0888
+      },
+      {
+        "ts_code": "002623.SZ",
+        "trade_date": "20261028",
+        "open": 18.6,
+        "high": 20.35,
+        "low": 17.67,
+        "close": 18.79,
+        "pre_close": 18.78,
+        "change": 0.01,
+        "pct_chg": 0.0532,
+        "vol": 192833.12,
+        "amount": 368782.47304
+      },
+      {
+        "ts_code": "002623.SZ",
+        "trade_date": "20261029",
+        "open": 18.6,
+        "high": 19.36,
+        "low": 18.0,
+        "close": 18.33,
+        "pre_close": 18.79,
+        "change": -0.46,
+        "pct_chg": -2.4481,
+        "vol": 141166.49,
+        "amount": 262187.3655
+      }
+    ],
+    "pool": {
+      "trade_date": "20261027",
+      "ts_code": "002623.SZ",
+      "industry": "光伏设备",
+      "name": "亚玛顿",
+      "close": 18.78,
+      "pct_chg": 10.02,
+      "amount": 232680089.0,
+      "limit_amount": null,
+      "float_mv": 3617706671.64,
+      "total_mv": 3625713994.14,
+      "turnover_ratio": 6.72,
+      "fd_amount": 42789760.0,
+      "first_time": "131918",
+      "last_time": "131918",
+      "open_times": 0,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    },
+    "quote": {
+      "name": "亚玛顿",
+      "code": "002623",
+      "price": 19.28,
+      "prev": 19.28,
+      "open": 0.0,
+      "asof": "20261103110848",
+      "pct": 0.0,
+      "high": 0.0,
+      "low": 0.0
+    },
+    "current_reason": "quote_unusable",
+    "history_detail": {
+      "up": [
+        "20260918",
+        "20261013"
+      ],
+      "down": [],
+      "adj": []
+    },
+    "history": "pass"
+  },
+  {
+    "id": "20261027_002708.SZ",
+    "code": "002708.SZ",
+    "date": "20261027",
+    "name": "光洋股份",
+    "reason": "geometry",
+    "failures": [
+      "d3close",
+      "shadow",
+      "amount"
+    ]
+  },
+  {
+    "id": "20261027_002724.SZ",
+    "code": "002724.SZ",
+    "date": "20261027",
+    "name": "海洋王",
+    "reason": "geometry",
+    "failures": [
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261027_002820.SZ",
+    "code": "002820.SZ",
+    "date": "20261027",
+    "name": "桂发祥",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261027_002823.SZ",
+    "code": "002823.SZ",
+    "date": "20261027",
+    "name": "凯中精密",
+    "reason": "geometry",
+    "failures": [
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261027_300504.SZ",
+    "code": "300504.SZ",
+    "date": "20261027",
+    "name": "天邑股份",
+    "reason": "geometry",
+    "failures": [
+      "d2close"
+    ]
+  },
+  {
+    "id": "20261027_300539.SZ",
+    "code": "300539.SZ",
+    "date": "20261027",
+    "name": "横河精密",
+    "reason": "history_pending",
+    "zone": [
+      17.0,
+      17.669999999999998
+    ],
+    "stop": 16.33,
+    "bars": [
+      {
+        "ts_code": "300539.SZ",
+        "trade_date": "20261027",
+        "open": 16.39,
+        "high": 19.68,
+        "low": 16.33,
+        "close": 19.68,
+        "pre_close": 16.4,
+        "change": 3.28,
+        "pct_chg": 20.0,
+        "vol": 249948.95,
+        "amount": 473507.45803
+      },
+      {
+        "ts_code": "300539.SZ",
+        "trade_date": "20261028",
+        "open": 19.72,
+        "high": 21.0,
+        "low": 19.17,
+        "close": 20.94,
+        "pre_close": 19.68,
+        "change": 1.26,
+        "pct_chg": 6.4024,
+        "vol": 517074.12,
+        "amount": 1044786.36511
+      },
+      {
+        "ts_code": "300539.SZ",
+        "trade_date": "20261029",
+        "open": 19.04,
+        "high": 19.88,
+        "low": 18.7,
+        "close": 18.9,
+        "pre_close": 20.94,
+        "change": -2.04,
+        "pct_chg": -9.7421,
+        "vol": 318278.72,
+        "amount": 613347.31524
+      }
+    ],
+    "pool": {
+      "trade_date": "20261027",
+      "ts_code": "300539.SZ",
+      "industry": "塑料",
+      "name": "横河精密",
+      "close": 19.68,
+      "pct_chg": 20.0,
+      "amount": 473507456.0,
+      "limit_amount": null,
+      "float_mv": 4299386024.16,
+      "total_mv": 5287566666.24,
+      "turnover_ratio": 11.44,
+      "fd_amount": 40267248.0,
+      "first_time": "100451",
+      "last_time": "100451",
+      "open_times": 0,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    },
+    "quote": {
+      "name": "横河精密",
+      "code": "300539",
+      "price": 18.44,
+      "prev": 18.9,
+      "open": 18.31,
+      "asof": "20261103110924",
+      "pct": -2.43,
+      "high": 18.89,
+      "low": 18.31
+    },
+    "current_reason": "today_open_outside",
+    "history": "fetch_incomplete"
+  },
+  {
+    "id": "20261027_301314.SZ",
+    "code": "301314.SZ",
+    "date": "20261027",
+    "name": "科瑞思",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261027_301479.SZ",
+    "code": "301479.SZ",
+    "date": "20261027",
+    "name": "弘景光电",
+    "reason": "geometry",
+    "failures": [
+      "d2close"
+    ]
+  },
+  {
+    "id": "20261027_301682.SZ",
+    "code": "301682.SZ",
+    "date": "20261027",
+    "name": "宏明电子",
+    "reason": "history_pending",
+    "zone": [
+      89.172,
+      92.404
+    ],
+    "stop": 85.94,
+    "bars": [
+      {
+        "ts_code": "301682.SZ",
+        "trade_date": "20261027",
+        "open": 86.0,
+        "high": 102.1,
+        "low": 85.94,
+        "close": 102.1,
+        "pre_close": 85.08,
+        "change": 17.02,
+        "pct_chg": 20.0047,
+        "vol": 71889.96,
+        "amount": 713663.62864
+      },
+      {
+        "ts_code": "301682.SZ",
+        "trade_date": "20261028",
+        "open": 105.0,
+        "high": 119.9,
+        "low": 99.9,
+        "close": 117.98,
+        "pre_close": 102.1,
+        "change": 15.88,
+        "pct_chg": 15.5534,
+        "vol": 108358.56,
+        "amount": 1189177.98108
+      },
+      {
+        "ts_code": "301682.SZ",
+        "trade_date": "20261029",
+        "open": 116.17,
+        "high": 125.46,
+        "low": 115.01,
+        "close": 116.66,
+        "pre_close": 117.98,
+        "change": -1.32,
+        "pct_chg": -1.1188,
+        "vol": 92265.87,
+        "amount": 1108780.11215
+      }
+    ],
+    "pool": {
+      "trade_date": "20261027",
+      "ts_code": "301682.SZ",
+      "industry": "军工电子",
+      "name": "宏明电子",
+      "close": 102.1,
+      "pct_chg": 20.0,
+      "amount": 713663632.0,
+      "limit_amount": null,
+      "float_mv": 3102547414.0,
+      "total_mv": 12410189451.8,
+      "turnover_ratio": 23.66,
+      "fd_amount": 72640882.0,
+      "first_time": "95524",
+      "last_time": "134933",
+      "open_times": 2,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    },
+    "quote": {
+      "name": "宏明电子",
+      "code": "301682",
+      "price": 103.93,
+      "prev": 105.88,
+      "open": 102.93,
+      "asof": "20261103110924",
+      "pct": -1.84,
+      "high": 109.28,
+      "low": 101.66
+    },
+    "current_reason": "today_open_outside",
+    "history": "fetch_incomplete"
+  },
+  {
+    "id": "20261027_600303.SH",
+    "code": "600303.SH",
+    "date": "20261027",
+    "name": "曙光股份",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261027_600626.SH",
+    "code": "600626.SH",
+    "date": "20261027",
+    "name": "申达股份",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261027_600715.SH",
+    "code": "600715.SH",
+    "date": "20261027",
+    "name": "文投控股",
+    "reason": "geometry",
+    "failures": [
+      "d3close",
+      "shadow",
+      "amount"
+    ]
+  },
+  {
+    "id": "20261027_600785.SH",
+    "code": "600785.SH",
+    "date": "20261027",
+    "name": "新华百货",
+    "reason": "history_pending",
+    "zone": [
+      12.54,
+      12.879999999999999
+    ],
+    "stop": 12.2,
+    "bars": [
+      {
+        "ts_code": "600785.SH",
+        "trade_date": "20261027",
+        "open": 12.2,
+        "high": 13.9,
+        "low": 12.2,
+        "close": 13.9,
+        "pre_close": 12.64,
+        "change": 1.26,
+        "pct_chg": 9.9684,
+        "vol": 627209.15,
+        "amount": 822736.562
+      },
+      {
+        "ts_code": "600785.SH",
+        "trade_date": "20261028",
+        "open": 13.06,
+        "high": 14.96,
+        "low": 12.51,
+        "close": 13.99,
+        "pre_close": 13.9,
+        "change": 0.09,
+        "pct_chg": 0.6475,
+        "vol": 679566.59,
+        "amount": 925270.925
+      },
+      {
+        "ts_code": "600785.SH",
+        "trade_date": "20261029",
+        "open": 13.59,
+        "high": 14.0,
+        "low": 12.59,
+        "close": 12.59,
+        "pre_close": 13.99,
+        "change": -1.4,
+        "pct_chg": -10.0071,
+        "vol": 459810.03,
+        "amount": 610375.863
+      }
+    ],
+    "pool": {
+      "trade_date": "20261027",
+      "ts_code": "600785.SH",
+      "industry": "一般零售",
+      "name": "新华百货",
+      "close": 13.9,
+      "pct_chg": 9.97,
+      "amount": 822736560.0,
+      "limit_amount": null,
+      "float_mv": 4390784708.8,
+      "total_mv": 4390784708.8,
+      "turnover_ratio": 19.86,
+      "fd_amount": 10973494.0,
+      "first_time": "145056",
+      "last_time": "145532",
+      "open_times": 1,
+      "up_stat": "2/3",
+      "limit_times": 1.0,
+      "limit": "U"
+    },
+    "quote": {
+      "name": "新华百货",
+      "code": "600785",
+      "price": 11.82,
+      "prev": 11.58,
+      "open": 11.4,
+      "asof": "20261103110923",
+      "pct": 2.07,
+      "high": 12.1,
+      "low": 11.4
+    },
+    "current_reason": "previous_structure_broken",
+    "broken_dates": [
+      "20261030",
+      "20261102"
+    ],
+    "history": "fetch_incomplete"
+  },
+  {
+    "id": "20261027_600826.SH",
+    "code": "600826.SH",
+    "date": "20261027",
+    "name": "兰生股份",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261027_600828.SH",
+    "code": "600828.SH",
+    "date": "20261027",
+    "name": "茂业商业",
+    "reason": "history_pending",
+    "zone": [
+      4.101999999999999,
+      4.194
+    ],
+    "stop": 4.01,
+    "bars": [
+      {
+        "ts_code": "600828.SH",
+        "trade_date": "20261027",
+        "open": 4.04,
+        "high": 4.47,
+        "low": 4.01,
+        "close": 4.47,
+        "pre_close": 4.06,
+        "change": 0.41,
+        "pct_chg": 10.0985,
+        "vol": 271288.84,
+        "amount": 118112.558
+      },
+      {
+        "ts_code": "600828.SH",
+        "trade_date": "20261028",
+        "open": 4.73,
+        "high": 4.92,
+        "low": 4.43,
+        "close": 4.92,
+        "pre_close": 4.47,
+        "change": 0.45,
+        "pct_chg": 10.0671,
+        "vol": 1127014.53,
+        "amount": 533412.94
+      },
+      {
+        "ts_code": "600828.SH",
+        "trade_date": "20261029",
+        "open": 4.84,
+        "high": 5.29,
+        "low": 4.51,
+        "close": 4.57,
+        "pre_close": 4.92,
+        "change": -0.35,
+        "pct_chg": -7.1138,
+        "vol": 1326511.47,
+        "amount": 644405.945
+      }
+    ],
+    "pool": {
+      "trade_date": "20261027",
+      "ts_code": "600828.SH",
+      "industry": "一般零售",
+      "name": "茂业商业",
+      "close": 4.47,
+      "pct_chg": 10.1,
+      "amount": 118112558.0,
+      "limit_amount": null,
+      "float_mv": 7739180009.07,
+      "total_mv": 7741961971.68,
+      "turnover_ratio": 1.57,
+      "fd_amount": 19133388.0,
+      "first_time": "94042",
+      "last_time": "94042",
+      "open_times": 0,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    },
+    "quote": {
+      "name": "茂业商业",
+      "code": "600828",
+      "price": 4.54,
+      "prev": 4.43,
+      "open": 4.34,
+      "asof": "20261103110924",
+      "pct": 2.48,
+      "high": 4.6,
+      "low": 4.34
+    },
+    "current_reason": "today_open_outside",
+    "history": "fetch_incomplete"
+  },
+  {
+    "id": "20261027_600838.SH",
+    "code": "600838.SH",
+    "date": "20261027",
+    "name": "上海九百",
+    "reason": "outer",
+    "zone": [
+      12.886,
+      12.991999999999999
+    ],
+    "stop": 12.78,
+    "bars": [
+      {
+        "ts_code": "600838.SH",
+        "trade_date": "20261027",
+        "open": 12.97,
+        "high": 13.31,
+        "low": 12.78,
+        "close": 13.31,
+        "pre_close": 12.1,
+        "change": 1.21,
+        "pct_chg": 10.0,
+        "vol": 300117.58,
+        "amount": 394260.954
+      },
+      {
+        "ts_code": "600838.SH",
+        "trade_date": "20261028",
+        "open": 13.88,
+        "high": 14.59,
+        "low": 13.5,
+        "close": 13.99,
+        "pre_close": 13.31,
+        "change": 0.68,
+        "pct_chg": 5.1089,
+        "vol": 1532253.34,
+        "amount": 2148505.445
+      },
+      {
+        "ts_code": "600838.SH",
+        "trade_date": "20261029",
+        "open": 14.2,
+        "high": 14.89,
+        "low": 13.56,
+        "close": 13.63,
+        "pre_close": 13.99,
+        "change": -0.36,
+        "pct_chg": -2.5733,
+        "vol": 1426964.88,
+        "amount": 2020951.011
+      }
+    ],
+    "pool": {
+      "trade_date": "20261027",
+      "ts_code": "600838.SH",
+      "industry": "一般零售",
+      "name": "上海九百",
+      "close": 13.31,
+      "pct_chg": 10.0,
+      "amount": 394260960.0,
+      "limit_amount": null,
+      "float_mv": 5335739167.11,
+      "total_mv": 5335739207.04,
+      "turnover_ratio": 7.49,
+      "fd_amount": 150186047.0,
+      "first_time": "93026",
+      "last_time": "93026",
+      "open_times": 0,
+      "up_stat": "5/5",
+      "limit_times": 5.0,
+      "limit": "U"
+    }
+  },
+  {
+    "id": "20261027_600865.SH",
+    "code": "600865.SH",
+    "date": "20261027",
+    "name": "百大集团",
+    "reason": "geometry",
+    "failures": [
+      "d2close"
+    ]
+  },
+  {
+    "id": "20261027_601086.SH",
+    "code": "601086.SH",
+    "date": "20261027",
+    "name": "国芳集团",
+    "reason": "geometry",
+    "failures": [
+      "d3close"
+    ]
+  },
+  {
+    "id": "20261027_601566.SH",
+    "code": "601566.SH",
+    "date": "20261027",
+    "name": "九牧王",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close"
+    ]
+  },
+  {
+    "id": "20261027_601956.SH",
+    "code": "601956.SH",
+    "date": "20261027",
+    "name": "东贝集团",
+    "reason": "geometry",
+    "failures": [
+      "d3close"
+    ]
+  },
+  {
+    "id": "20261027_603028.SH",
+    "code": "603028.SH",
+    "date": "20261027",
+    "name": "赛福天",
+    "reason": "geometry",
+    "failures": [
+      "structure"
+    ]
+  },
+  {
+    "id": "20261027_603037.SH",
+    "code": "603037.SH",
+    "date": "20261027",
+    "name": "凯众股份",
+    "reason": "geometry",
+    "failures": [
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261027_603370.SH",
+    "code": "603370.SH",
+    "date": "20261027",
+    "name": "华新精科",
+    "reason": "history_pending",
+    "zone": [
+      28.162,
+      28.823999999999998
+    ],
+    "stop": 27.5,
+    "bars": [
+      {
+        "ts_code": "603370.SH",
+        "trade_date": "20261027",
+        "open": 27.53,
+        "high": 30.81,
+        "low": 27.5,
+        "close": 30.81,
+        "pre_close": 28.01,
+        "change": 2.8,
+        "pct_chg": 9.9964,
+        "vol": 107374.25,
+        "amount": 318696.226
+      },
+      {
+        "ts_code": "603370.SH",
+        "trade_date": "20261028",
+        "open": 30.79,
+        "high": 32.89,
+        "low": 30.02,
+        "close": 31.3,
+        "pre_close": 30.81,
+        "change": 0.49,
+        "pct_chg": 1.5904,
+        "vol": 141234.44,
+        "amount": 444191.822
+      },
+      {
+        "ts_code": "603370.SH",
+        "trade_date": "20261029",
+        "open": 30.0,
+        "high": 30.2,
+        "low": 28.37,
+        "close": 28.95,
+        "pre_close": 31.3,
+        "change": -2.35,
+        "pct_chg": -7.508,
+        "vol": 87346.38,
+        "amount": 254314.659
+      }
+    ],
+    "pool": {
+      "trade_date": "20261027",
+      "ts_code": "603370.SH",
+      "industry": "电机Ⅱ",
+      "name": "华新精科",
+      "close": 30.81,
+      "pct_chg": 10.0,
+      "amount": 318696224.0,
+      "limit_amount": null,
+      "float_mv": 2602018589.43,
+      "total_mv": 5390209500.0,
+      "turnover_ratio": 12.71,
+      "fd_amount": 7671227.0,
+      "first_time": "105148",
+      "last_time": "110527",
+      "open_times": 1,
+      "up_stat": "2/4",
+      "limit_times": 1.0,
+      "limit": "U"
+    },
+    "quote": {
+      "name": "华新精科",
+      "code": "603370",
+      "price": 25.36,
+      "prev": 25.79,
+      "open": 25.2,
+      "asof": "20261103110924",
+      "pct": -1.67,
+      "high": 25.87,
+      "low": 24.58
+    },
+    "current_reason": "previous_structure_broken",
+    "broken_dates": [
+      "20261102"
+    ],
+    "history": "fetch_incomplete"
+  },
+  {
+    "id": "20261027_603376.SH",
+    "code": "603376.SH",
+    "date": "20261027",
+    "name": "大明电子",
+    "reason": "geometry",
+    "failures": [
+      "d2close"
+    ]
+  },
+  {
+    "id": "20261027_603528.SH",
+    "code": "603528.SH",
+    "date": "20261027",
+    "name": "多伦科技",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261027_603565.SH",
+    "code": "603565.SH",
+    "date": "20261027",
+    "name": "中谷物流",
+    "reason": "outer",
+    "zone": [
+      12.244,
+      12.328
+    ],
+    "stop": 12.16,
+    "bars": [
+      {
+        "ts_code": "603565.SH",
+        "trade_date": "20261027",
+        "open": 12.2,
+        "high": 12.58,
+        "low": 12.16,
+        "close": 12.58,
+        "pre_close": 11.44,
+        "change": 1.14,
+        "pct_chg": 9.965,
+        "vol": 312801.49,
+        "amount": 392124.082
+      },
+      {
+        "ts_code": "603565.SH",
+        "trade_date": "20261028",
+        "open": 12.58,
+        "high": 12.88,
+        "low": 12.35,
+        "close": 12.69,
+        "pre_close": 12.58,
+        "change": 0.11,
+        "pct_chg": 0.8744,
+        "vol": 614772.14,
+        "amount": 779006.546
+      },
+      {
+        "ts_code": "603565.SH",
+        "trade_date": "20261029",
+        "open": 12.73,
+        "high": 12.83,
+        "low": 12.37,
+        "close": 12.54,
+        "pre_close": 12.69,
+        "change": -0.15,
+        "pct_chg": -1.182,
+        "vol": 304542.28,
+        "amount": 382122.718
+      }
+    ],
+    "pool": {
+      "trade_date": "20261027",
+      "ts_code": "603565.SH",
+      "industry": "航运港口",
+      "name": "中谷物流",
+      "close": 12.58,
+      "pct_chg": 9.97,
+      "amount": 392124080.0,
+      "limit_amount": null,
+      "float_mv": 26418793835.74,
+      "total_mv": 26418793848.32,
+      "turnover_ratio": 1.49,
+      "fd_amount": 31461196.0,
+      "first_time": "93115",
+      "last_time": "133442",
+      "open_times": 2,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    }
+  },
+  {
+    "id": "20261027_603758.SH",
+    "code": "603758.SH",
+    "date": "20261027",
+    "name": "秦安股份",
+    "reason": "history_pending",
+    "zone": [
+      9.754,
+      9.998
+    ],
+    "stop": 9.51,
+    "bars": [
+      {
+        "ts_code": "603758.SH",
+        "trade_date": "20261027",
+        "open": 9.51,
+        "high": 10.73,
+        "low": 9.51,
+        "close": 10.73,
+        "pre_close": 9.75,
+        "change": 0.98,
+        "pct_chg": 10.0513,
+        "vol": 127848.38,
+        "amount": 133730.606
+      },
+      {
+        "ts_code": "603758.SH",
+        "trade_date": "20261028",
+        "open": 10.63,
+        "high": 11.8,
+        "low": 10.38,
+        "close": 11.3,
+        "pre_close": 10.73,
+        "change": 0.57,
+        "pct_chg": 5.3122,
+        "vol": 464630.36,
+        "amount": 519394.047
+      },
+      {
+        "ts_code": "603758.SH",
+        "trade_date": "20261029",
+        "open": 10.18,
+        "high": 10.67,
+        "low": 10.17,
+        "close": 10.17,
+        "pre_close": 11.3,
+        "change": -1.13,
+        "pct_chg": -10.0,
+        "vol": 237537.79,
+        "amount": 245166.235
+      }
+    ],
+    "pool": {
+      "trade_date": "20261027",
+      "ts_code": "603758.SH",
+      "industry": "汽车零部件",
+      "name": "秦安股份",
+      "close": 10.73,
+      "pct_chg": 10.05,
+      "amount": 133730606.0,
+      "limit_amount": null,
+      "float_mv": 4647335205.77,
+      "total_mv": 4647335195.04,
+      "turnover_ratio": 2.95,
+      "fd_amount": 20081195.0,
+      "first_time": "93315",
+      "last_time": "93342",
+      "open_times": 1,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    },
+    "quote": {
+      "name": "秦安股份",
+      "code": "603758",
+      "price": 9.15,
+      "prev": 9.19,
+      "open": 9.1,
+      "asof": "20261103110926",
+      "pct": -0.44,
+      "high": 9.3,
+      "low": 9.01
+    },
+    "current_reason": "previous_structure_broken",
+    "broken_dates": [
+      "20261030",
+      "20261102"
+    ],
+    "history": "fetch_incomplete"
+  },
+  {
+    "id": "20261027_603813.SH",
+    "code": "603813.SH",
+    "date": "20261027",
+    "name": "原尚股份",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261027_603843.SH",
+    "code": "603843.SH",
+    "date": "20261027",
+    "name": "*ST正平",
+    "reason": "excluded_universe"
+  },
+  {
+    "id": "20261027_605333.SH",
+    "code": "605333.SH",
+    "date": "20261027",
+    "name": "沪光股份",
+    "reason": "outer",
+    "zone": [
+      18.23,
+      18.65
+    ],
+    "stop": 17.81,
+    "bars": [
+      {
+        "ts_code": "605333.SH",
+        "trade_date": "20261027",
+        "open": 17.92,
+        "high": 19.91,
+        "low": 17.81,
+        "close": 19.91,
+        "pre_close": 18.1,
+        "change": 1.81,
+        "pct_chg": 10.0,
+        "vol": 193812.45,
+        "amount": 370270.233
+      },
+      {
+        "ts_code": "605333.SH",
+        "trade_date": "20261028",
+        "open": 19.52,
+        "high": 21.9,
+        "low": 18.95,
+        "close": 20.81,
+        "pre_close": 19.91,
+        "change": 0.9,
+        "pct_chg": 4.5203,
+        "vol": 289513.02,
+        "amount": 595079.868
+      },
+      {
+        "ts_code": "605333.SH",
+        "trade_date": "20261029",
+        "open": 19.31,
+        "high": 21.44,
+        "low": 19.0,
+        "close": 19.75,
+        "pre_close": 20.81,
+        "change": -1.06,
+        "pct_chg": -5.0937,
+        "vol": 234668.39,
+        "amount": 473349.07
+      }
+    ],
+    "pool": {
+      "trade_date": "20261027",
+      "ts_code": "605333.SH",
+      "industry": "汽车零部件",
+      "name": "沪光股份",
+      "close": 19.91,
+      "pct_chg": 10.0,
+      "amount": 370270240.0,
+      "limit_amount": null,
+      "float_mv": 9239044483.46,
+      "total_mv": 9239044364.0,
+      "turnover_ratio": 4.18,
+      "fd_amount": 4738918.0,
+      "first_time": "102127",
+      "last_time": "145042",
+      "open_times": 2,
+      "up_stat": "2/2",
+      "limit_times": 2.0,
+      "limit": "U"
+    }
+  },
+  {
+    "id": "20261028_000554.SZ",
+    "code": "000554.SZ",
+    "date": "20261028",
+    "name": "泰山石油",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261028_000559.SZ",
+    "code": "000559.SZ",
+    "date": "20261028",
+    "name": "万向钱潮",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261028_000670.SZ",
+    "code": "000670.SZ",
+    "date": "20261028",
+    "name": "盈方微",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261028_000678.SZ",
+    "code": "000678.SZ",
+    "date": "20261028",
+    "name": "襄阳轴承",
+    "reason": "geometry",
+    "failures": [
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261028_001219.SZ",
+    "code": "001219.SZ",
+    "date": "20261028",
+    "name": "青岛食品",
+    "reason": "geometry",
+    "failures": [
+      "d3close",
+      "shadow",
+      "amount"
+    ]
+  },
+  {
+    "id": "20261028_001270.SZ",
+    "code": "001270.SZ",
+    "date": "20261028",
+    "name": "铖昌科技",
+    "reason": "outer",
+    "zone": [
+      73.808,
+      75.35600000000001
+    ],
+    "stop": 72.26,
+    "bars": [
+      {
+        "ts_code": "001270.SZ",
+        "trade_date": "20261028",
+        "open": 74.0,
+        "high": 80.0,
+        "low": 72.26,
+        "close": 80.0,
+        "pre_close": 72.73,
+        "change": 7.27,
+        "pct_chg": 9.9959,
+        "vol": 99375.3,
+        "amount": 767849.01467
+      },
+      {
+        "ts_code": "001270.SZ",
+        "trade_date": "20261029",
+        "open": 80.74,
+        "high": 88.0,
+        "low": 80.0,
+        "close": 84.94,
+        "pre_close": 80.0,
+        "change": 4.94,
+        "pct_chg": 6.175,
+        "vol": 185963.77,
+        "amount": 1602328.31929
+      },
+      {
+        "ts_code": "001270.SZ",
+        "trade_date": "20261030",
+        "open": 81.96,
+        "high": 87.6,
+        "low": 79.53,
+        "close": 80.15,
+        "pre_close": 84.94,
+        "change": -4.79,
+        "pct_chg": -5.6393,
+        "vol": 166257.27,
+        "amount": 1380840.41549
+      }
+    ],
+    "pool": {
+      "trade_date": "20261028",
+      "ts_code": "001270.SZ",
+      "industry": "军工电子",
+      "name": "铖昌科技",
+      "close": 80.0,
+      "pct_chg": 10.0,
+      "amount": 767849008.0,
+      "limit_amount": null,
+      "float_mv": 16384260480.0,
+      "total_mv": 16488568080.0,
+      "turnover_ratio": 4.85,
+      "fd_amount": 81224000.0,
+      "first_time": "132703",
+      "last_time": "140457",
+      "open_times": 6,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    }
+  },
+  {
+    "id": "20261028_001296.SZ",
+    "code": "001296.SZ",
+    "date": "20261028",
+    "name": "长江材料",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261028_001400.SZ",
+    "code": "001400.SZ",
+    "date": "20261028",
+    "name": "江顺科技",
+    "reason": "geometry",
+    "failures": [
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261028_002164.SZ",
+    "code": "002164.SZ",
+    "date": "20261028",
+    "name": "宁波东力",
+    "reason": "geometry",
+    "failures": [
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261028_002172.SZ",
+    "code": "002172.SZ",
+    "date": "20261028",
+    "name": "澳洋健康",
+    "reason": "geometry",
+    "failures": [
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261028_002265.SZ",
+    "code": "002265.SZ",
+    "date": "20261028",
+    "name": "建设工业",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close"
+    ]
+  },
+  {
+    "id": "20261028_002526.SZ",
+    "code": "002526.SZ",
+    "date": "20261028",
+    "name": "山东矿机",
+    "reason": "geometry",
+    "failures": [
+      "shadow",
+      "amount"
+    ]
+  },
+  {
+    "id": "20261028_002534.SZ",
+    "code": "002534.SZ",
+    "date": "20261028",
+    "name": "西子洁能",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261028_002636.SZ",
+    "code": "002636.SZ",
+    "date": "20261028",
+    "name": "金安国纪",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close",
+      "shadow",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261028_002696.SZ",
+    "code": "002696.SZ",
+    "date": "20261028",
+    "name": "百洋股份",
+    "reason": "history_pending",
+    "zone": [
+      10.274000000000001,
+      10.648
+    ],
+    "stop": 9.9,
+    "bars": [
+      {
+        "ts_code": "002696.SZ",
+        "trade_date": "20261028",
+        "open": 10.74,
+        "high": 11.77,
+        "low": 9.9,
+        "close": 11.77,
+        "pre_close": 10.7,
+        "change": 1.07,
+        "pct_chg": 10.0,
+        "vol": 1124824.23,
+        "amount": 1202101.8742
+      },
+      {
+        "ts_code": "002696.SZ",
+        "trade_date": "20261029",
+        "open": 11.32,
+        "high": 12.94,
+        "low": 11.31,
+        "close": 12.35,
+        "pre_close": 11.77,
+        "change": 0.58,
+        "pct_chg": 4.9278,
+        "vol": 1209882.95,
+        "amount": 1461178.92689
+      },
+      {
+        "ts_code": "002696.SZ",
+        "trade_date": "20261030",
+        "open": 11.73,
+        "high": 12.78,
+        "low": 11.12,
+        "close": 11.12,
+        "pre_close": 12.35,
+        "change": -1.23,
+        "pct_chg": -9.9595,
+        "vol": 953563.81,
+        "amount": 1124345.5259
+      }
+    ],
+    "pool": {
+      "trade_date": "20261028",
+      "ts_code": "002696.SZ",
+      "industry": "饲料",
+      "name": "百洋股份",
+      "close": 11.77,
+      "pct_chg": 10.0,
+      "amount": 1202101872.0,
+      "limit_amount": null,
+      "float_mv": 3934227464.86,
+      "total_mv": 4069527404.8,
+      "turnover_ratio": 33.65,
+      "fd_amount": 77581248.0,
+      "first_time": "144933",
+      "last_time": "144933",
+      "open_times": 0,
+      "up_stat": "9/14",
+      "limit_times": 1.0,
+      "limit": "U"
+    },
+    "quote": {
+      "name": "百洋股份",
+      "code": "002696",
+      "price": 12.36,
+      "prev": 11.24,
+      "open": 11.26,
+      "asof": "20261103110924",
+      "pct": 9.96,
+      "high": 12.36,
+      "low": 10.88
+    },
+    "current_reason": "today_open_outside",
+    "history_detail": {
+      "up": [
+        "20261009",
+        "20261012",
+        "20261013",
+        "20261014",
+        "20261015",
+        "20261020",
+        "20261021",
+        "20261026"
+      ],
+      "down": [
+        "20261019"
+      ],
+      "adj": [
+        [
+          "20261020",
+          "20261021"
+        ]
+      ]
+    },
+    "history": "unclean7"
+  },
+  {
+    "id": "20261028_002708.SZ",
+    "code": "002708.SZ",
+    "date": "20261028",
+    "name": "光洋股份",
+    "reason": "geometry",
+    "failures": [
+      "structure"
+    ]
+  },
+  {
+    "id": "20261028_002731.SZ",
+    "code": "002731.SZ",
+    "date": "20261028",
+    "name": "萃华退",
+    "reason": "excluded_universe"
+  },
+  {
+    "id": "20261028_002741.SZ",
+    "code": "002741.SZ",
+    "date": "20261028",
+    "name": "光华科技",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261028_002816.SZ",
+    "code": "002816.SZ",
+    "date": "20261028",
+    "name": "*ST和科",
+    "reason": "excluded_universe"
+  },
+  {
+    "id": "20261028_002862.SZ",
+    "code": "002862.SZ",
+    "date": "20261028",
+    "name": "实丰文化",
+    "reason": "geometry",
+    "failures": [
+      "shadow",
+      "amount"
+    ]
+  },
+  {
+    "id": "20261028_002879.SZ",
+    "code": "002879.SZ",
+    "date": "20261028",
+    "name": "长缆科技",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261028_002889.SZ",
+    "code": "002889.SZ",
+    "date": "20261028",
+    "name": "东方嘉盛",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261028_002915.SZ",
+    "code": "002915.SZ",
+    "date": "20261028",
+    "name": "中欣氟材",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261028_002943.SZ",
+    "code": "002943.SZ",
+    "date": "20261028",
+    "name": "宇晶股份",
+    "reason": "history_pending",
+    "zone": [
+      23.246000000000002,
+      23.712
+    ],
+    "stop": 22.78,
+    "bars": [
+      {
+        "ts_code": "002943.SZ",
+        "trade_date": "20261028",
+        "open": 23.15,
+        "high": 25.11,
+        "low": 22.78,
+        "close": 25.11,
+        "pre_close": 22.83,
+        "change": 2.28,
+        "pct_chg": 9.9869,
+        "vol": 87717.01,
+        "amount": 211620.39201
+      },
+      {
+        "ts_code": "002943.SZ",
+        "trade_date": "20261029",
+        "open": 25.75,
+        "high": 27.62,
+        "low": 24.52,
+        "close": 27.62,
+        "pre_close": 25.11,
+        "change": 2.51,
+        "pct_chg": 9.996,
+        "vol": 340934.25,
+        "amount": 902711.42148
+      },
+      {
+        "ts_code": "002943.SZ",
+        "trade_date": "20261030",
+        "open": 26.56,
+        "high": 28.07,
+        "low": 25.34,
+        "close": 25.66,
+        "pre_close": 27.62,
+        "change": -1.96,
+        "pct_chg": -7.0963,
+        "vol": 345751.18,
+        "amount": 919335.89216
+      }
+    ],
+    "pool": {
+      "trade_date": "20261028",
+      "ts_code": "002943.SZ",
+      "industry": "通用设备",
+      "name": "宇晶股份",
+      "close": 25.11,
+      "pct_chg": 9.99,
+      "amount": 211620392.0,
+      "limit_amount": null,
+      "float_mv": 4742079244.2,
+      "total_mv": 6700251658.68,
+      "turnover_ratio": 4.64,
+      "fd_amount": 63514715.0,
+      "first_time": "130318",
+      "last_time": "130318",
+      "open_times": 0,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    },
+    "quote": {
+      "name": "宇晶股份",
+      "code": "002943",
+      "price": 26.36,
+      "prev": 26.5,
+      "open": 26.37,
+      "asof": "20261103110924",
+      "pct": -0.53,
+      "high": 27.37,
+      "low": 25.53
+    },
+    "current_reason": "today_open_outside",
+    "history_detail": {
+      "up": [],
+      "down": [],
+      "adj": []
+    },
+    "history": "no_prior_up"
+  },
+  {
+    "id": "20261028_002962.SZ",
+    "code": "002962.SZ",
+    "date": "20261028",
+    "name": "五方光电",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261028_002975.SZ",
+    "code": "002975.SZ",
+    "date": "20261028",
+    "name": "博杰股份",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261028_003028.SZ",
+    "code": "003028.SZ",
+    "date": "20261028",
+    "name": "振邦智能",
+    "reason": "history_pending",
+    "zone": [
+      23.974,
+      24.458
+    ],
+    "stop": 23.49,
+    "bars": [
+      {
+        "ts_code": "003028.SZ",
+        "trade_date": "20261028",
+        "open": 23.49,
+        "high": 25.91,
+        "low": 23.49,
+        "close": 25.91,
+        "pre_close": 23.55,
+        "change": 2.36,
+        "pct_chg": 10.0212,
+        "vol": 41733.97,
+        "amount": 105873.00007
+      },
+      {
+        "ts_code": "003028.SZ",
+        "trade_date": "20261029",
+        "open": 27.0,
+        "high": 28.5,
+        "low": 26.2,
+        "close": 26.6,
+        "pre_close": 25.91,
+        "change": 0.69,
+        "pct_chg": 2.6631,
+        "vol": 139850.21,
+        "amount": 387064.24393
+      },
+      {
+        "ts_code": "003028.SZ",
+        "trade_date": "20261030",
+        "open": 23.94,
+        "high": 24.5,
+        "low": 23.94,
+        "close": 23.94,
+        "pre_close": 26.6,
+        "change": -2.66,
+        "pct_chg": -10.0,
+        "vol": 74913.24,
+        "amount": 179561.62658
+      }
+    ],
+    "pool": {
+      "trade_date": "20261028",
+      "ts_code": "003028.SZ",
+      "industry": "家电零部",
+      "name": "振邦智能",
+      "close": 25.91,
+      "pct_chg": 10.02,
+      "amount": 105873000.0,
+      "limit_amount": null,
+      "float_mv": 1831672341.95,
+      "total_mv": 3734153086.5,
+      "turnover_ratio": 5.9,
+      "fd_amount": 23842200.0,
+      "first_time": "93115",
+      "last_time": "94309",
+      "open_times": 1,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    },
+    "quote": {
+      "name": "振邦智能",
+      "code": "003028",
+      "price": 22.69,
+      "prev": 22.63,
+      "open": 22.44,
+      "asof": "20261103110924",
+      "pct": 0.27,
+      "high": 22.97,
+      "low": 21.95
+    },
+    "current_reason": "previous_structure_broken",
+    "broken_dates": [
+      "20261102"
+    ],
+    "history": "fetch_incomplete"
+  },
+  {
+    "id": "20261028_300006.SZ",
+    "code": "300006.SZ",
+    "date": "20261028",
+    "name": "莱美药业",
+    "reason": "outer",
+    "zone": [
+      8.543999999999999,
+      8.888
+    ],
+    "stop": 8.2,
+    "bars": [
+      {
+        "ts_code": "300006.SZ",
+        "trade_date": "20261028",
+        "open": 8.5,
+        "high": 9.92,
+        "low": 8.2,
+        "close": 9.92,
+        "pre_close": 8.27,
+        "change": 1.65,
+        "pct_chg": 19.9516,
+        "vol": 2769094.28,
+        "amount": 2568318.9489
+      },
+      {
+        "ts_code": "300006.SZ",
+        "trade_date": "20261029",
+        "open": 10.34,
+        "high": 11.22,
+        "low": 10.25,
+        "close": 10.48,
+        "pre_close": 9.92,
+        "change": 0.56,
+        "pct_chg": 5.6452,
+        "vol": 2677659.98,
+        "amount": 2837567.78307
+      },
+      {
+        "ts_code": "300006.SZ",
+        "trade_date": "20261030",
+        "open": 10.45,
+        "high": 11.0,
+        "low": 9.93,
+        "close": 9.93,
+        "pre_close": 10.48,
+        "change": -0.55,
+        "pct_chg": -5.2481,
+        "vol": 2760903.13,
+        "amount": 2879780.89119
+      }
+    ],
+    "pool": {
+      "trade_date": "20261028",
+      "ts_code": "300006.SZ",
+      "industry": "化学制药",
+      "name": "莱美药业",
+      "close": 9.92,
+      "pct_chg": 19.95,
+      "amount": 2568318944.0,
+      "limit_amount": null,
+      "float_mv": 10473743308.16,
+      "total_mv": 10474639104.0,
+      "turnover_ratio": 26.23,
+      "fd_amount": 49619909.0,
+      "first_time": "112151",
+      "last_time": "145339",
+      "open_times": 10,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    }
+  },
+  {
+    "id": "20261028_300291.SZ",
+    "code": "300291.SZ",
+    "date": "20261028",
+    "name": "百纳千成",
+    "reason": "geometry",
+    "failures": [
+      "d2close"
+    ]
+  },
+  {
+    "id": "20261028_300613.SZ",
+    "code": "300613.SZ",
+    "date": "20261028",
+    "name": "富瀚微",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261028_300806.SZ",
+    "code": "300806.SZ",
+    "date": "20261028",
+    "name": "斯迪克",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261028_301080.SZ",
+    "code": "301080.SZ",
+    "date": "20261028",
+    "name": "百普赛斯",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261028_301261.SZ",
+    "code": "301261.SZ",
+    "date": "20261028",
+    "name": "恒工精密",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261028_301359.SZ",
+    "code": "301359.SZ",
+    "date": "20261028",
+    "name": "东南电子",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261028_301488.SZ",
+    "code": "301488.SZ",
+    "date": "20261028",
+    "name": "豪恩汽电",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261028_301525.SZ",
+    "code": "301525.SZ",
+    "date": "20261028",
+    "name": "儒竞科技",
+    "reason": "geometry",
+    "failures": [
+      "d2close"
+    ]
+  },
+  {
+    "id": "20261028_600078.SH",
+    "code": "600078.SH",
+    "date": "20261028",
+    "name": "澄星股份",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261028_600173.SH",
+    "code": "600173.SH",
+    "date": "20261028",
+    "name": "卧龙新能",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261028_600601.SH",
+    "code": "600601.SH",
+    "date": "20261028",
+    "name": "方正科技",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close",
+      "shadow",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261028_600715.SH",
+    "code": "600715.SH",
+    "date": "20261028",
+    "name": "文投控股",
+    "reason": "outer",
+    "zone": [
+      1.844,
+      1.8980000000000001
+    ],
+    "stop": 1.79,
+    "bars": [
+      {
+        "ts_code": "600715.SH",
+        "trade_date": "20261028",
+        "open": 1.84,
+        "high": 2.06,
+        "low": 1.79,
+        "close": 2.06,
+        "pre_close": 1.87,
+        "change": 0.19,
+        "pct_chg": 10.1604,
+        "vol": 2278498.86,
+        "amount": 432493.211
+      },
+      {
+        "ts_code": "600715.SH",
+        "trade_date": "20261029",
+        "open": 2.2,
+        "high": 2.27,
+        "low": 2.12,
+        "close": 2.27,
+        "pre_close": 2.06,
+        "change": 0.21,
+        "pct_chg": 10.1942,
+        "vol": 5143885.73,
+        "amount": 1154861.101
+      },
+      {
+        "ts_code": "600715.SH",
+        "trade_date": "20261030",
+        "open": 2.05,
+        "high": 2.2,
+        "low": 2.04,
+        "close": 2.04,
+        "pre_close": 2.27,
+        "change": -0.23,
+        "pct_chg": -10.1322,
+        "vol": 3324199.44,
+        "amount": 690043.566
+      }
+    ],
+    "pool": {
+      "trade_date": "20261028",
+      "ts_code": "600715.SH",
+      "industry": "游戏Ⅱ",
+      "name": "文投控股",
+      "close": 2.06,
+      "pct_chg": 10.16,
+      "amount": 432493216.0,
+      "limit_amount": null,
+      "float_mv": 5896486816.46,
+      "total_mv": 8363298218.24,
+      "turnover_ratio": 7.96,
+      "fd_amount": 76581284.0,
+      "first_time": "105253",
+      "last_time": "105253",
+      "open_times": 0,
+      "up_stat": "3/6",
+      "limit_times": 2.0,
+      "limit": "U"
+    }
+  },
+  {
+    "id": "20261028_600828.SH",
+    "code": "600828.SH",
+    "date": "20261028",
+    "name": "茂业商业",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261028_601956.SH",
+    "code": "601956.SH",
+    "date": "20261028",
+    "name": "东贝集团",
+    "reason": "geometry",
+    "failures": [
+      "shadow",
+      "amount"
+    ]
+  },
+  {
+    "id": "20261028_603006.SH",
+    "code": "603006.SH",
+    "date": "20261028",
+    "name": "联明股份",
+    "reason": "geometry",
+    "failures": [
+      "amount",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261028_603037.SH",
+    "code": "603037.SH",
+    "date": "20261028",
+    "name": "凯众股份",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261028_603061.SH",
+    "code": "603061.SH",
+    "date": "20261028",
+    "name": "金海通",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261028_603081.SH",
+    "code": "603081.SH",
+    "date": "20261028",
+    "name": "大丰实业",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261028_603109.SH",
+    "code": "603109.SH",
+    "date": "20261028",
+    "name": "神驰机电",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261028_603131.SH",
+    "code": "603131.SH",
+    "date": "20261028",
+    "name": "上海沪工",
+    "reason": "geometry",
+    "failures": [
+      "d3close"
+    ]
+  },
+  {
+    "id": "20261028_603135.SH",
+    "code": "603135.SH",
+    "date": "20261028",
+    "name": "中重科技",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261028_603219.SH",
+    "code": "603219.SH",
+    "date": "20261028",
+    "name": "富佳股份",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261028_603226.SH",
+    "code": "603226.SH",
+    "date": "20261028",
+    "name": "菲林格尔",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261028_603303.SH",
+    "code": "603303.SH",
+    "date": "20261028",
+    "name": "得邦照明",
+    "reason": "geometry",
+    "failures": [
+      "d2close"
+    ]
+  },
+  {
+    "id": "20261028_603337.SH",
+    "code": "603337.SH",
+    "date": "20261028",
+    "name": "杰克科技",
+    "reason": "outer",
+    "zone": [
+      44.742,
+      45.763999999999996
+    ],
+    "stop": 43.72,
+    "bars": [
+      {
+        "ts_code": "603337.SH",
+        "trade_date": "20261028",
+        "open": 44.39,
+        "high": 48.83,
+        "low": 43.72,
+        "close": 48.83,
+        "pre_close": 44.39,
+        "change": 4.44,
+        "pct_chg": 10.0023,
+        "vol": 336690.23,
+        "amount": 1598020.173
+      },
+      {
+        "ts_code": "603337.SH",
+        "trade_date": "20261029",
+        "open": 51.0,
+        "high": 53.58,
+        "low": 48.84,
+        "close": 52.2,
+        "pre_close": 48.83,
+        "change": 3.37,
+        "pct_chg": 6.9015,
+        "vol": 285698.33,
+        "amount": 1474825.124
+      },
+      {
+        "ts_code": "603337.SH",
+        "trade_date": "20261030",
+        "open": 49.09,
+        "high": 51.44,
+        "low": 47.01,
+        "close": 47.1,
+        "pre_close": 52.2,
+        "change": -5.1,
+        "pct_chg": -9.7701,
+        "vol": 353055.54,
+        "amount": 1720059.75
+      }
+    ],
+    "pool": {
+      "trade_date": "20261028",
+      "ts_code": "603337.SH",
+      "industry": "专用设备",
+      "name": "杰克科技",
+      "close": 48.83,
+      "pct_chg": 10.0,
+      "amount": 1598020176.0,
+      "limit_amount": null,
+      "float_mv": 22816905969.53,
+      "total_mv": 23262030727.68,
+      "turnover_ratio": 7.21,
+      "fd_amount": 21176057.0,
+      "first_time": "101848",
+      "last_time": "145630",
+      "open_times": 3,
+      "up_stat": "3/4",
+      "limit_times": 1.0,
+      "limit": "U"
+    }
+  },
+  {
+    "id": "20261028_603418.SH",
+    "code": "603418.SH",
+    "date": "20261028",
+    "name": "友升股份",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261028_603533.SH",
+    "code": "603533.SH",
+    "date": "20261028",
+    "name": "掌阅科技",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261028_603612.SH",
+    "code": "603612.SH",
+    "date": "20261028",
+    "name": "索通发展",
+    "reason": "history_pending",
+    "zone": [
+      15.624,
+      15.688
+    ],
+    "stop": 15.56,
+    "bars": [
+      {
+        "ts_code": "603612.SH",
+        "trade_date": "20261028",
+        "open": 15.57,
+        "high": 15.88,
+        "low": 15.56,
+        "close": 15.88,
+        "pre_close": 14.44,
+        "change": 1.44,
+        "pct_chg": 9.9723,
+        "vol": 167356.51,
+        "amount": 265281.817
+      },
+      {
+        "ts_code": "603612.SH",
+        "trade_date": "20261029",
+        "open": 16.29,
+        "high": 16.91,
+        "low": 16.08,
+        "close": 16.63,
+        "pre_close": 15.88,
+        "change": 0.75,
+        "pct_chg": 4.7229,
+        "vol": 472963.48,
+        "amount": 786432.82
+      },
+      {
+        "ts_code": "603612.SH",
+        "trade_date": "20261030",
+        "open": 16.5,
+        "high": 16.68,
+        "low": 16.17,
+        "close": 16.18,
+        "pre_close": 16.63,
+        "change": -0.45,
+        "pct_chg": -2.706,
+        "vol": 220888.3,
+        "amount": 362504.896
+      }
+    ],
+    "pool": {
+      "trade_date": "20261028",
+      "ts_code": "603612.SH",
+      "industry": "非金属材",
+      "name": "索通发展",
+      "close": 15.88,
+      "pct_chg": 9.97,
+      "amount": 265281817.0,
+      "limit_amount": null,
+      "float_mv": 7909898808.92,
+      "total_mv": 7909898888.32,
+      "turnover_ratio": 3.36,
+      "fd_amount": 31399524.0,
+      "first_time": "93017",
+      "last_time": "101229",
+      "open_times": 2,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    },
+    "quote": {
+      "name": "索通发展",
+      "code": "603612",
+      "price": 16.81,
+      "prev": 16.48,
+      "open": 16.61,
+      "asof": "20261103110925",
+      "pct": 2.0,
+      "high": 17.05,
+      "low": 16.48
+    },
+    "current_reason": "today_open_outside",
+    "history": "fetch_incomplete"
+  },
+  {
+    "id": "20261028_603626.SH",
+    "code": "603626.SH",
+    "date": "20261028",
+    "name": "科森科技",
+    "reason": "geometry",
+    "failures": [
+      "d2close"
+    ]
+  },
+  {
+    "id": "20261028_603633.SH",
+    "code": "603633.SH",
+    "date": "20261028",
+    "name": "徕木股份",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261028_603667.SH",
+    "code": "603667.SH",
+    "date": "20261028",
+    "name": "五洲新春",
+    "reason": "geometry",
+    "failures": [
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261028_603680.SH",
+    "code": "603680.SH",
+    "date": "20261028",
+    "name": "今创集团",
+    "reason": "outer",
+    "zone": [
+      10.426,
+      10.652
+    ],
+    "stop": 10.2,
+    "bars": [
+      {
+        "ts_code": "603680.SH",
+        "trade_date": "20261028",
+        "open": 10.3,
+        "high": 11.33,
+        "low": 10.2,
+        "close": 11.33,
+        "pre_close": 10.3,
+        "change": 1.03,
+        "pct_chg": 10.0,
+        "vol": 189691.02,
+        "amount": 208484.807
+      },
+      {
+        "ts_code": "603680.SH",
+        "trade_date": "20261029",
+        "open": 11.52,
+        "high": 11.77,
+        "low": 10.95,
+        "close": 11.52,
+        "pre_close": 11.33,
+        "change": 0.19,
+        "pct_chg": 1.677,
+        "vol": 287387.11,
+        "amount": 327574.981
+      },
+      {
+        "ts_code": "603680.SH",
+        "trade_date": "20261030",
+        "open": 11.35,
+        "high": 11.7,
+        "low": 11.2,
+        "close": 11.49,
+        "pre_close": 11.52,
+        "change": -0.03,
+        "pct_chg": -0.2604,
+        "vol": 208906.61,
+        "amount": 239295.631
+      }
+    ],
+    "pool": {
+      "trade_date": "20261028",
+      "ts_code": "603680.SH",
+      "industry": "轨交设备",
+      "name": "今创集团",
+      "close": 11.33,
+      "pct_chg": 10.0,
+      "amount": 208484807.0,
+      "limit_amount": null,
+      "float_mv": 8879533630.11,
+      "total_mv": 8879533641.44,
+      "turnover_ratio": 2.42,
+      "fd_amount": 5745057.0,
+      "first_time": "132248",
+      "last_time": "141945",
+      "open_times": 4,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    }
+  },
+  {
+    "id": "20261028_603868.SH",
+    "code": "603868.SH",
+    "date": "20261028",
+    "name": "飞科电器",
+    "reason": "geometry",
+    "failures": [
+      "d3close"
+    ]
+  },
+  {
+    "id": "20261028_603897.SH",
+    "code": "603897.SH",
+    "date": "20261028",
+    "name": "长城科技",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261028_603920.SH",
+    "code": "603920.SH",
+    "date": "20261028",
+    "name": "世运电路",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261028_603926.SH",
+    "code": "603926.SH",
+    "date": "20261028",
+    "name": "铁流股份",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261028_603992.SH",
+    "code": "603992.SH",
+    "date": "20261028",
+    "name": "松霖科技",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261028_605060.SH",
+    "code": "605060.SH",
+    "date": "20261028",
+    "name": "联德股份",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261028_605288.SH",
+    "code": "605288.SH",
+    "date": "20261028",
+    "name": "凯迪股份",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261028_605366.SH",
+    "code": "605366.SH",
+    "date": "20261028",
+    "name": "宏柏新材",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261028_605488.SH",
+    "code": "605488.SH",
+    "date": "20261028",
+    "name": "福莱新材",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261028_605566.SH",
+    "code": "605566.SH",
+    "date": "20261028",
+    "name": "福莱蒽特",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261028_688045.SH",
+    "code": "688045.SH",
+    "date": "20261028",
+    "name": "必易微",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close"
+    ]
+  },
+  {
+    "id": "20261028_688137.SH",
+    "code": "688137.SH",
+    "date": "20261028",
+    "name": "近岸蛋白",
+    "reason": "geometry",
+    "failures": [
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261028_920220.BJ",
+    "code": "920220.BJ",
+    "date": "20261028",
+    "name": "朗信电气",
+    "reason": "excluded_universe"
+  },
+  {
+    "id": "20261028_920896.BJ",
+    "code": "920896.BJ",
+    "date": "20261028",
+    "name": "旺成科技",
+    "reason": "excluded_universe"
+  },
+  {
+    "id": "20261029_000530.SZ",
+    "code": "000530.SZ",
+    "date": "20261029",
+    "name": "冰山冷热",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261029_000701.SZ",
+    "code": "000701.SZ",
+    "date": "20261029",
+    "name": "厦门信达",
+    "reason": "geometry",
+    "failures": [
+      "d3close"
+    ]
+  },
+  {
+    "id": "20261029_001219.SZ",
+    "code": "001219.SZ",
+    "date": "20261029",
+    "name": "青岛食品",
+    "reason": "geometry",
+    "failures": [
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261029_001225.SZ",
+    "code": "001225.SZ",
+    "date": "20261029",
+    "name": "和泰机电",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close",
+      "shadow",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261029_002086.SZ",
+    "code": "002086.SZ",
+    "date": "20261029",
+    "name": "东方海洋",
+    "reason": "geometry",
+    "failures": [
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261029_002149.SZ",
+    "code": "002149.SZ",
+    "date": "20261029",
+    "name": "西部材料",
+    "reason": "geometry",
+    "failures": [
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261029_002172.SZ",
+    "code": "002172.SZ",
+    "date": "20261029",
+    "name": "澳洋健康",
+    "reason": "geometry",
+    "failures": [
+      "d3close"
+    ]
+  },
+  {
+    "id": "20261029_002275.SZ",
+    "code": "002275.SZ",
+    "date": "20261029",
+    "name": "桂林三金",
+    "reason": "geometry",
+    "failures": [
+      "d3close"
+    ]
+  },
+  {
+    "id": "20261029_002277.SZ",
+    "code": "002277.SZ",
+    "date": "20261029",
+    "name": "友阿股份",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close",
+      "shadow",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261029_002526.SZ",
+    "code": "002526.SZ",
+    "date": "20261029",
+    "name": "山东矿机",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261029_002531.SZ",
+    "code": "002531.SZ",
+    "date": "20261029",
+    "name": "天顺风能",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close"
+    ]
+  },
+  {
+    "id": "20261029_002565.SZ",
+    "code": "002565.SZ",
+    "date": "20261029",
+    "name": "顺灏股份",
+    "reason": "geometry",
+    "failures": [
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261029_002679.SZ",
+    "code": "002679.SZ",
+    "date": "20261029",
+    "name": "福建金森",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close",
+      "shadow",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261029_002708.SZ",
+    "code": "002708.SZ",
+    "date": "20261029",
+    "name": "光洋股份",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close",
+      "shadow",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261029_002862.SZ",
+    "code": "002862.SZ",
+    "date": "20261029",
+    "name": "实丰文化",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261029_002865.SZ",
+    "code": "002865.SZ",
+    "date": "20261029",
+    "name": "钧达股份",
+    "reason": "geometry",
+    "failures": [
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261029_002943.SZ",
+    "code": "002943.SZ",
+    "date": "20261029",
+    "name": "宇晶股份",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close",
+      "shadow",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261029_003032.SZ",
+    "code": "003032.SZ",
+    "date": "20261029",
+    "name": "传智教育",
+    "reason": "geometry",
+    "failures": [
+      "amount"
+    ]
+  },
+  {
+    "id": "20261029_301079.SZ",
+    "code": "301079.SZ",
+    "date": "20261029",
+    "name": "邵阳液压",
+    "reason": "geometry",
+    "failures": [
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261029_600118.SH",
+    "code": "600118.SH",
+    "date": "20261029",
+    "name": "中国卫星",
+    "reason": "geometry",
+    "failures": [
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261029_600261.SH",
+    "code": "600261.SH",
+    "date": "20261029",
+    "name": "阳光照明",
+    "reason": "geometry",
+    "failures": [
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261029_600428.SH",
+    "code": "600428.SH",
+    "date": "20261029",
+    "name": "中远海特",
+    "reason": "geometry",
+    "failures": [
+      "d3close"
+    ]
+  },
+  {
+    "id": "20261029_600501.SH",
+    "code": "600501.SH",
+    "date": "20261029",
+    "name": "航天晨光",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261029_600576.SH",
+    "code": "600576.SH",
+    "date": "20261029",
+    "name": "祥源文旅",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261029_600592.SH",
+    "code": "600592.SH",
+    "date": "20261029",
+    "name": "龙溪股份",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261029_600643.SH",
+    "code": "600643.SH",
+    "date": "20261029",
+    "name": "爱建集团",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261029_600715.SH",
+    "code": "600715.SH",
+    "date": "20261029",
+    "name": "文投控股",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close",
+      "shadow",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261029_600997.SH",
+    "code": "600997.SH",
+    "date": "20261029",
+    "name": "开滦股份",
+    "reason": "outer",
+    "zone": [
+      5.174,
+      5.228
+    ],
+    "stop": 5.12,
+    "bars": [
+      {
+        "ts_code": "600997.SH",
+        "trade_date": "20261029",
+        "open": 5.28,
+        "high": 5.39,
+        "low": 5.12,
+        "close": 5.39,
+        "pre_close": 4.9,
+        "change": 0.49,
+        "pct_chg": 10.0,
+        "vol": 308571.47,
+        "amount": 164820.034
+      },
+      {
+        "ts_code": "600997.SH",
+        "trade_date": "20261030",
+        "open": 5.39,
+        "high": 5.57,
+        "low": 5.1,
+        "close": 5.43,
+        "pre_close": 5.39,
+        "change": 0.04,
+        "pct_chg": 0.7421,
+        "vol": 519603.03,
+        "amount": 279062.399
+      },
+      {
+        "ts_code": "600997.SH",
+        "trade_date": "20261102",
+        "open": 5.43,
+        "high": 5.71,
+        "low": 5.34,
+        "close": 5.36,
+        "pre_close": 5.43,
+        "change": -0.07,
+        "pct_chg": -1.2891,
+        "vol": 444202.1,
+        "amount": 243794.191
+      }
+    ],
+    "pool": {
+      "trade_date": "20261029",
+      "ts_code": "600997.SH",
+      "industry": "焦炭Ⅱ",
+      "name": "开滦股份",
+      "close": 5.39,
+      "pct_chg": 10.0,
+      "amount": 164820034.0,
+      "limit_amount": null,
+      "float_mv": 8558241196.89,
+      "total_mv": 8558241223.84,
+      "turnover_ratio": 1.94,
+      "fd_amount": 30844361.0,
+      "first_time": "94103",
+      "last_time": "101903",
+      "open_times": 3,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    }
+  },
+  {
+    "id": "20261029_601188.SH",
+    "code": "601188.SH",
+    "date": "20261029",
+    "name": "龙江交通",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261029_601956.SH",
+    "code": "601956.SH",
+    "date": "20261029",
+    "name": "东贝集团",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "shadow",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261029_603006.SH",
+    "code": "603006.SH",
+    "date": "20261029",
+    "name": "联明股份",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close",
+      "shadow",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261029_603103.SH",
+    "code": "603103.SH",
+    "date": "20261029",
+    "name": "横店影视",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close",
+      "shadow",
+      "amount",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261029_603131.SH",
+    "code": "603131.SH",
+    "date": "20261029",
+    "name": "上海沪工",
+    "reason": "geometry",
+    "failures": [
+      "shadow",
+      "amount"
+    ]
+  },
+  {
+    "id": "20261029_603382.SH",
+    "code": "603382.SH",
+    "date": "20261029",
+    "name": "海阳科技",
+    "reason": "geometry",
+    "failures": [
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261029_603536.SH",
+    "code": "603536.SH",
+    "date": "20261029",
+    "name": "惠发食品",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close",
+      "shadow",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261029_603703.SH",
+    "code": "603703.SH",
+    "date": "20261029",
+    "name": "盛洋科技",
+    "reason": "geometry",
+    "failures": [
+      "shadow",
+      "amount"
+    ]
+  },
+  {
+    "id": "20261029_605179.SH",
+    "code": "605179.SH",
+    "date": "20261029",
+    "name": "一鸣食品",
+    "reason": "geometry",
+    "failures": [
+      "d2close",
+      "d3close",
+      "structure"
+    ]
+  },
+  {
+    "id": "20261029_605338.SH",
+    "code": "605338.SH",
+    "date": "20261029",
+    "name": "巴比食品",
+    "reason": "geometry",
+    "failures": [
+      "d3close",
+      "shadow"
+    ]
+  },
+  {
+    "id": "20261029_605598.SH",
+    "code": "605598.SH",
+    "date": "20261029",
+    "name": "上海港湾",
+    "reason": "history_pending",
+    "zone": [
+      22.86,
+      23.37
+    ],
+    "stop": 22.35,
+    "bars": [
+      {
+        "ts_code": "605598.SH",
+        "trade_date": "20261029",
+        "open": 22.72,
+        "high": 24.9,
+        "low": 22.35,
+        "close": 24.9,
+        "pre_close": 22.64,
+        "change": 2.26,
+        "pct_chg": 9.9823,
+        "vol": 56982.72,
+        "amount": 137500.626
+      },
+      {
+        "ts_code": "605598.SH",
+        "trade_date": "20261030",
+        "open": 26.37,
+        "high": 27.39,
+        "low": 25.57,
+        "close": 26.14,
+        "pre_close": 24.9,
+        "change": 1.24,
+        "pct_chg": 4.9799,
+        "vol": 258476.87,
+        "amount": 689492.584
+      },
+      {
+        "ts_code": "605598.SH",
+        "trade_date": "20261102",
+        "open": 23.9,
+        "high": 26.1,
+        "low": 23.9,
+        "close": 25.52,
+        "pre_close": 26.14,
+        "change": -0.62,
+        "pct_chg": -2.3718,
+        "vol": 205723.9,
+        "amount": 513398.958
+      }
+    ],
+    "pool": {
+      "trade_date": "20261029",
+      "ts_code": "605598.SH",
+      "industry": "专业工程",
+      "name": "上海港湾",
+      "close": 24.9,
+      "pct_chg": 9.98,
+      "amount": 137500626.0,
+      "limit_amount": null,
+      "float_mv": 5997629360.1,
+      "total_mv": 5997629360.1,
+      "turnover_ratio": 2.37,
+      "fd_amount": 49023120.0,
+      "first_time": "100258",
+      "last_time": "100258",
+      "open_times": 0,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    },
+    "quote": {
+      "name": "上海港湾",
+      "code": "605598",
+      "price": 25.49,
+      "prev": 25.52,
+      "open": 25.13,
+      "asof": "20261103110925",
+      "pct": -0.12,
+      "high": 25.99,
+      "low": 24.66
+    },
+    "current_reason": "today_open_outside",
+    "history": "fetch_incomplete"
+  }
+]

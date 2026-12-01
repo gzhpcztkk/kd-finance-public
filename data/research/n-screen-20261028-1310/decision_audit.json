@@ -1,0 +1,56 @@
+{
+  "new_D3": [
+    {
+      "code": "002086.SZ",
+      "as_of": "20261028130954",
+      "price": 2.29,
+      "D3_final": false,
+      "D2_shadow": 0.06,
+      "D3_shadow_provisional": 0.04,
+      "price_pass_provisional": true,
+      "shadow_pass_provisional": true,
+      "S_intact": true,
+      "actionable": false
+    },
+    {
+      "code": "002795.SZ",
+      "as_of": "20261028130951",
+      "price": 6.97,
+      "D3_final": false,
+      "D2_shadow": 0.17,
+      "D3_shadow_provisional": 0.16,
+      "price_pass_provisional": true,
+      "shadow_pass_provisional": true,
+      "S_intact": true,
+      "actionable": false
+    },
+    {
+      "code": "002093.SZ",
+      "as_of": "20261028130954",
+      "price": 8.35,
+      "D3_final": false,
+      "D2_shadow": 0.07,
+      "D3_shadow_provisional": 0.44,
+      "price_pass_provisional": false,
+      "shadow_pass_provisional": false,
+      "S_intact": true,
+      "actionable": false
+    },
+    {
+      "code": "603683.SH",
+      "as_of": "20261028130956",
+      "price": 18.55,
+      "D3_final": false,
+      "D2_shadow": 0.17,
+      "D3_shadow_provisional": 0.38,
+      "price_pass_provisional": false,
+      "shadow_pass_provisional": false,
+      "S_intact": true,
+      "actionable": false
+    }
+  ],
+  "main_attack": 0,
+  "executable_backup": 0,
+  "fills": [],
+  "mature_day_open_failure_unchanged": true
+}

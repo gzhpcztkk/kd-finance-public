@@ -1,0 +1,52 @@
+{
+  "received": "2026-11-26T12:56:01.759934+08:00",
+  "market_status": "midday_break_not_executable",
+  "universe": 5581,
+  "returned": 5581,
+  "valid": 5578,
+  "up": 2379,
+  "down": 2939,
+  "flat": 260,
+  "changed_price_codes": [],
+  "indices": [
+    {
+      "code": "000001.SH",
+      "name": "上证指数",
+      "price": 3475.46,
+      "prev": 3476.47,
+      "open": 3490.14,
+      "high": 3497.81,
+      "low": 3469.65,
+      "pct": -0.03,
+      "amount": 36871894.0,
+      "time": "20261126120500"
+    },
+    {
+      "code": "399001.SZ",
+      "name": "深证成指",
+      "price": 10101.72,
+      "prev": 10086.36,
+      "open": 10184.94,
+      "high": 10235.5,
+      "low": 10094.17,
+      "pct": 0.15,
+      "amount": 42757777.0,
+      "time": "20261126120515"
+    },
+    {
+      "code": "399006.SZ",
+      "name": "创业板指",
+      "price": 2184.99,
+      "prev": 2183.58,
+      "open": 2213.12,
+      "high": 2227.41,
+      "low": 2181.37,
+      "pct": 0.06,
+      "amount": 20164714.0,
+      "time": "20261126120530"
+    }
+  ],
+  "event_count": 982,
+  "shortlist_count": 31,
+  "new_shortlist": []
+}

@@ -1,0 +1,233 @@
+{
+  "all": {
+    "candidate_count": 10,
+    "verified_count": 10,
+    "unverified_count": 0,
+    "A": {
+      "n": 10,
+      "wins": 6,
+      "mean_net": 0.00556852251784058,
+      "mean_per_candidate": 0.00556852251784058,
+      "unresolved": 0,
+      "worst_net": -0.05722691904156796,
+      "mean_mae": -0.03331437988663112,
+      "no_trade": 0,
+      "censored": 0,
+      "target_final": 3
+    },
+    "A_kd2r": {
+      "n": 2,
+      "wins": 2,
+      "mean_net": 0.0446397673502309,
+      "mean_per_candidate": 0.00892795347004618,
+      "unresolved": 0,
+      "worst_net": 0.04095861097757858,
+      "mean_mae": -0.013979404135680662,
+      "no_trade": 0,
+      "censored": 0,
+      "target_final": 1
+    },
+    "B": {
+      "n": 1,
+      "wins": 1,
+      "mean_net": 0.04832092372288321,
+      "mean_per_candidate": 0.004832092372288321,
+      "unresolved": 0,
+      "worst_net": 0.04832092372288321,
+      "mean_mae": -0.006042265373782607,
+      "no_trade": 9,
+      "censored": 0,
+      "target_final": 1
+    },
+    "B_kd2r": {
+      "n": 1,
+      "wins": 1,
+      "mean_net": 0.04832092372288321,
+      "mean_per_candidate": 0.004832092372288321,
+      "unresolved": 0,
+      "worst_net": 0.04832092372288321,
+      "mean_mae": -0.006042265373782607,
+      "no_trade": 9,
+      "censored": 0,
+      "target_final": 1
+    },
+    "C": {
+      "n": 10,
+      "wins": 6,
+      "mean_net": 0.0034139536636553225,
+      "mean_per_candidate": 0.0034139536636553225,
+      "unresolved": 0,
+      "worst_net": -0.05722691904156796,
+      "mean_mae": -0.03331437988663112,
+      "no_trade": 0,
+      "censored": 0,
+      "target_final": 3
+    },
+    "C_kd2r": {
+      "n": 0,
+      "wins": 0,
+      "mean_net": null,
+      "mean_per_candidate": 0.0,
+      "unresolved": 0,
+      "worst_net": null,
+      "mean_mae": null,
+      "no_trade": 0,
+      "censored": 0,
+      "target_final": 0
+    }
+  },
+  "first": {
+    "candidate_count": 7,
+    "verified_count": 7,
+    "unverified_count": 0,
+    "A": {
+      "n": 7,
+      "wins": 4,
+      "mean_net": 0.00019459376020106563,
+      "mean_per_candidate": 0.00019459376020106563,
+      "unresolved": 0,
+      "worst_net": -0.05722691904156796,
+      "mean_mae": -0.03555794116395277,
+      "no_trade": 0,
+      "censored": 0,
+      "target_final": 1
+    },
+    "A_kd2r": {
+      "n": 1,
+      "wins": 1,
+      "mean_net": 0.04095861097757858,
+      "mean_per_candidate": 0.005851230139654083,
+      "unresolved": 0,
+      "worst_net": 0.04095861097757858,
+      "mean_mae": -0.023753774550964835,
+      "no_trade": 0,
+      "censored": 0,
+      "target_final": 0
+    },
+    "B": {
+      "n": 0,
+      "wins": 0,
+      "mean_net": null,
+      "mean_per_candidate": 0.0,
+      "unresolved": 0,
+      "worst_net": null,
+      "mean_mae": null,
+      "no_trade": 7,
+      "censored": 0,
+      "target_final": 0
+    },
+    "B_kd2r": {
+      "n": 0,
+      "wins": 0,
+      "mean_net": null,
+      "mean_per_candidate": 0.0,
+      "unresolved": 0,
+      "worst_net": null,
+      "mean_mae": null,
+      "no_trade": 7,
+      "censored": 0,
+      "target_final": 0
+    },
+    "C": {
+      "n": 7,
+      "wins": 4,
+      "mean_net": -3.078780367480961e-05,
+      "mean_per_candidate": -3.078780367480961e-05,
+      "unresolved": 0,
+      "worst_net": -0.05722691904156796,
+      "mean_mae": -0.03555794116395277,
+      "no_trade": 0,
+      "censored": 0,
+      "target_final": 1
+    },
+    "C_kd2r": {
+      "n": 0,
+      "wins": 0,
+      "mean_net": null,
+      "mean_per_candidate": 0.0,
+      "unresolved": 0,
+      "worst_net": null,
+      "mean_mae": null,
+      "no_trade": 0,
+      "censored": 0,
+      "target_final": 0
+    }
+  },
+  "second": {
+    "candidate_count": 3,
+    "verified_count": 3,
+    "unverified_count": 0,
+    "A": {
+      "n": 3,
+      "wins": 2,
+      "mean_net": 0.018107689618999445,
+      "mean_per_candidate": 0.018107689618999445,
+      "unresolved": 0,
+      "worst_net": -0.04231877858876809,
+      "mean_mae": -0.028079403572880596,
+      "no_trade": 0,
+      "censored": 0,
+      "target_final": 2
+    },
+    "A_kd2r": {
+      "n": 1,
+      "wins": 1,
+      "mean_net": 0.04832092372288321,
+      "mean_per_candidate": 0.016106974574294403,
+      "unresolved": 0,
+      "worst_net": 0.04832092372288321,
+      "mean_mae": -0.004205033720396489,
+      "no_trade": 0,
+      "censored": 0,
+      "target_final": 1
+    },
+    "B": {
+      "n": 1,
+      "wins": 1,
+      "mean_net": 0.04832092372288321,
+      "mean_per_candidate": 0.016106974574294403,
+      "unresolved": 0,
+      "worst_net": 0.04832092372288321,
+      "mean_mae": -0.006042265373782607,
+      "no_trade": 2,
+      "censored": 0,
+      "target_final": 1
+    },
+    "B_kd2r": {
+      "n": 1,
+      "wins": 1,
+      "mean_net": 0.04832092372288321,
+      "mean_per_candidate": 0.016106974574294403,
+      "unresolved": 0,
+      "worst_net": 0.04832092372288321,
+      "mean_mae": -0.006042265373782607,
+      "no_trade": 2,
+      "censored": 0,
+      "target_final": 1
+    },
+    "C": {
+      "n": 3,
+      "wins": 2,
+      "mean_net": 0.011451683754092298,
+      "mean_per_candidate": 0.011451683754092298,
+      "unresolved": 0,
+      "worst_net": -0.04231877858876809,
+      "mean_mae": -0.028079403572880596,
+      "no_trade": 0,
+      "censored": 0,
+      "target_final": 2
+    },
+    "C_kd2r": {
+      "n": 0,
+      "wins": 0,
+      "mean_net": null,
+      "mean_per_candidate": 0.0,
+      "unresolved": 0,
+      "worst_net": null,
+      "mean_mae": null,
+      "no_trade": 0,
+      "censored": 0,
+      "target_final": 0
+    }
+  }
+}

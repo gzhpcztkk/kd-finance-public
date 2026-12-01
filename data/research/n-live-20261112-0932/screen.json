@@ -1,0 +1,2179 @@
+[
+  {
+    "code": "000428.SZ",
+    "name": "华天酒店",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "no_prior30_up",
+      "d2_close"
+    ],
+    "stop": 3.45,
+    "zone": [
+      3.524,
+      3.598
+    ],
+    "raw2": [],
+    "raw189": [
+      3.53
+    ]
+  },
+  {
+    "code": "000533.SZ",
+    "name": "顺钠股份",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "000635.SZ",
+    "name": "英 力 特",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "000700.SZ",
+    "name": "模塑科技",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "000710.SZ",
+    "name": "贝瑞基因",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "000889.SZ",
+    "name": "中嘉博创",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "000995.SZ",
+    "name": "皇台酒业",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "001269.SZ",
+    "name": "欧晶科技",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "001330.SZ",
+    "name": "博纳影业",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "001393.SZ",
+    "name": "维通利",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002045.SZ",
+    "name": "国光电器",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002135.SZ",
+    "name": "东南网架",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002307.SZ",
+    "name": "北新路桥",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002313.SZ",
+    "name": "日海智能",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002318.SZ",
+    "name": "久立特材",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002343.SZ",
+    "name": "慈文传媒",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002421.SZ",
+    "name": "达实智能",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002506.SZ",
+    "name": "协鑫集成",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002596.SZ",
+    "name": "海南瑞泽",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002865.SZ",
+    "name": "钧达股份",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002929.SZ",
+    "name": "润建股份",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "300493.SZ",
+    "name": "润欣科技",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "300709.SZ",
+    "name": "精研科技",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "301000.SZ",
+    "name": "肇民科技",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "301209.SZ",
+    "name": "联合化学",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "600396.SH",
+    "name": "华电辽能",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "600481.SH",
+    "name": "双良节能",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "600569.SH",
+    "name": "安阳钢铁",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "600683.SH",
+    "name": "京投发展",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "600865.SH",
+    "name": "百大集团",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "600986.SH",
+    "name": "浙文互联",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "601929.SH",
+    "name": "吉视传媒",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "603068.SH",
+    "name": "博通集成",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "603098.SH",
+    "name": "森特股份",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "603151.SH",
+    "name": "邦基科技",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "603185.SH",
+    "name": "弘元绿能",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "603212.SH",
+    "name": "赛伍技术",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "603297.SH",
+    "name": "永新光学",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "603313.SH",
+    "name": "梦百合",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "no_prior30_up",
+      "d2_close"
+    ],
+    "stop": 5.8,
+    "zone": [
+      5.9239999999999995,
+      6.048
+    ],
+    "raw2": [
+      5.93
+    ],
+    "raw189": [
+      5.93
+    ]
+  },
+  {
+    "code": "603682.SH",
+    "name": "锦和商管",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "603876.SH",
+    "name": "鼎胜新材",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "605188.SH",
+    "name": "国光连锁",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "d2_close",
+      "d3_close",
+      "shadow"
+    ],
+    "stop": 11.27,
+    "zone": [
+      11.5,
+      11.73
+    ],
+    "raw2": [
+      11.5,
+      11.51,
+      11.52
+    ],
+    "raw189": [
+      11.5,
+      11.51,
+      11.52,
+      11.53,
+      11.54
+    ]
+  },
+  {
+    "code": "605339.SH",
+    "name": "南侨食品",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "688109.SH",
+    "name": "品茗科技",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "688429.SH",
+    "name": "时创能源",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "688648.SH",
+    "name": "中邮科技",
+    "date": "20261105",
+    "day": 6,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "000026.SZ",
+    "name": "飞亚达",
+    "date": "20261109",
+    "day": 4,
+    "fail": [
+      "no_prior30_up",
+      "d3_close",
+      "shadow"
+    ],
+    "stop": 18.5,
+    "zone": [
+      18.838,
+      19.176000000000002
+    ],
+    "raw2": [
+      18.83,
+      18.84,
+      18.85,
+      18.86,
+      18.87,
+      18.88,
+      18.89,
+      18.9,
+      18.91
+    ],
+    "raw189": [
+      18.83,
+      18.84,
+      18.85,
+      18.86,
+      18.87,
+      18.88,
+      18.89,
+      18.9,
+      18.91,
+      18.92,
+      18.93,
+      18.94
+    ]
+  },
+  {
+    "code": "000530.SZ",
+    "name": "冰山冷热",
+    "date": "20261109",
+    "day": 4,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "000823.SZ",
+    "name": "超声电子",
+    "date": "20261109",
+    "day": 4,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "001331.SZ",
+    "name": "胜通能源",
+    "date": "20261109",
+    "day": 4,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "001379.SZ",
+    "name": "腾达科技",
+    "date": "20261109",
+    "day": 4,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "001388.SZ",
+    "name": "信通电子",
+    "date": "20261109",
+    "day": 4,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002037.SZ",
+    "name": "保利联合",
+    "date": "20261109",
+    "day": 4,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002124.SZ",
+    "name": "天邦食品",
+    "date": "20261109",
+    "day": 4,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002172.SZ",
+    "name": "澳洋健康",
+    "date": "20261109",
+    "day": 4,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002347.SZ",
+    "name": "泰尔股份",
+    "date": "20261109",
+    "day": 4,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002488.SZ",
+    "name": "金固股份",
+    "date": "20261109",
+    "day": 4,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002565.SZ",
+    "name": "顺灏股份",
+    "date": "20261109",
+    "day": 4,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002596.SZ",
+    "name": "海南瑞泽",
+    "date": "20261109",
+    "day": 4,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002638.SZ",
+    "name": "勤上股份",
+    "date": "20261109",
+    "day": 4,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002811.SZ",
+    "name": "郑中设计",
+    "date": "20261109",
+    "day": 4,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002864.SZ",
+    "name": "盘龙药业",
+    "date": "20261109",
+    "day": 4,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002913.SZ",
+    "name": "奥士康",
+    "date": "20261109",
+    "day": 4,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002931.SZ",
+    "name": "锋龙股份",
+    "date": "20261109",
+    "day": 4,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "003004.SZ",
+    "name": "声迅股份",
+    "date": "20261109",
+    "day": 4,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "301226.SZ",
+    "name": "祥明智能",
+    "date": "20261109",
+    "day": 4,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "600121.SH",
+    "name": "郑州煤电",
+    "date": "20261109",
+    "day": 4,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "600408.SH",
+    "name": "安泰集团",
+    "date": "20261109",
+    "day": 4,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "600609.SH",
+    "name": "金杯汽车",
+    "date": "20261109",
+    "day": 4,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "600715.SH",
+    "name": "文投控股",
+    "date": "20261109",
+    "day": 4,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "600776.SH",
+    "name": "东方通信",
+    "date": "20261109",
+    "day": 4,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "600792.SH",
+    "name": "云煤能源",
+    "date": "20261109",
+    "day": 4,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "600838.SH",
+    "name": "上海九百",
+    "date": "20261109",
+    "day": 4,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "600853.SH",
+    "name": "龙建股份",
+    "date": "20261109",
+    "day": 4,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "603121.SH",
+    "name": "华培动力",
+    "date": "20261109",
+    "day": 4,
+    "fail": [
+      "no_prior30_up",
+      "d3_close",
+      "shadow",
+      "amount"
+    ],
+    "stop": 11.08,
+    "zone": [
+      11.26,
+      11.44
+    ],
+    "raw2": [
+      11.26,
+      11.27,
+      11.28,
+      11.29,
+      11.3,
+      11.31,
+      11.32,
+      11.33
+    ],
+    "raw189": [
+      11.26,
+      11.27,
+      11.28,
+      11.29,
+      11.3,
+      11.31,
+      11.32,
+      11.33,
+      11.34
+    ]
+  },
+  {
+    "code": "603286.SH",
+    "name": "日盈电子",
+    "date": "20261109",
+    "day": 4,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "603389.SH",
+    "name": "亚振家居",
+    "date": "20261109",
+    "day": 4,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "603660.SH",
+    "name": "苏州科达",
+    "date": "20261109",
+    "day": 4,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "603683.SH",
+    "name": "晶华新材",
+    "date": "20261109",
+    "day": 4,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "603703.SH",
+    "name": "盛洋科技",
+    "date": "20261109",
+    "day": 4,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "603706.SH",
+    "name": "东方环宇",
+    "date": "20261109",
+    "day": 4,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "000017.SZ",
+    "name": "深中华A",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "no_prior30_up",
+      "shadow",
+      "amount"
+    ],
+    "stop": 5.61,
+    "zone": [
+      5.764,
+      5.918
+    ],
+    "raw2": [],
+    "raw189": []
+  },
+  {
+    "code": "000096.SZ",
+    "name": "广聚能源",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "no_prior30_up",
+      "broken"
+    ],
+    "stop": 8.46,
+    "zone": [
+      8.46,
+      8.46
+    ],
+    "raw2": [],
+    "raw189": []
+  },
+  {
+    "code": "000603.SZ",
+    "name": "盛达资源",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "no_prior30_up",
+      "d3_close"
+    ],
+    "stop": 21.66,
+    "zone": [
+      22.064,
+      22.468
+    ],
+    "raw2": [
+      22.06,
+      22.07,
+      22.08,
+      22.09,
+      22.1,
+      22.11,
+      22.12,
+      22.13,
+      22.14
+    ],
+    "raw189": [
+      22.06,
+      22.07,
+      22.08,
+      22.09,
+      22.1,
+      22.11,
+      22.12,
+      22.13,
+      22.14,
+      22.15,
+      22.16,
+      22.17,
+      22.18
+    ]
+  },
+  {
+    "code": "000919.SZ",
+    "name": "金陵药业",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "001233.SZ",
+    "name": "海安集团",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "001282.SZ",
+    "name": "三联锻造",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "001337.SZ",
+    "name": "四川黄金",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "001359.SZ",
+    "name": "平安电工",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "001360.SZ",
+    "name": "南矿集团",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002081.SZ",
+    "name": "金 螳 螂",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002275.SZ",
+    "name": "桂林三金",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002309.SZ",
+    "name": "中利集团",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002536.SZ",
+    "name": "飞龙股份",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002674.SZ",
+    "name": "兴业科技",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002811.SZ",
+    "name": "郑中设计",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002876.SZ",
+    "name": "三利谱",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002971.SZ",
+    "name": "和远气体",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002975.SZ",
+    "name": "博杰股份",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002980.SZ",
+    "name": "华盛昌",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "003033.SZ",
+    "name": "征和工业",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "300139.SZ",
+    "name": "晓程科技",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "300788.SZ",
+    "name": "中信出版",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "300943.SZ",
+    "name": "春晖智控",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "301070.SZ",
+    "name": "开勒股份",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "301583.SZ",
+    "name": "托伦斯",
+    "date": "20261104",
+    "day": 7,
+    "fail": [],
+    "stop": 80.0,
+    "zone": [
+      83.238,
+      86.476
+    ],
+    "raw2": [],
+    "raw189": []
+  },
+  {
+    "code": "600371.SH",
+    "name": "万向德农",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "600391.SH",
+    "name": "航发科技",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "d3_close"
+    ],
+    "stop": 37.12,
+    "zone": [
+      38.166,
+      39.211999999999996
+    ],
+    "raw2": [],
+    "raw189": []
+  },
+  {
+    "code": "603048.SH",
+    "name": "浙江黎明",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "603061.SH",
+    "name": "金海通",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "603115.SH",
+    "name": "海星股份",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "603203.SH",
+    "name": "快克智能",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "603248.SH",
+    "name": "锡华科技",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "603598.SH",
+    "name": "引力传媒",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "603657.SH",
+    "name": "春光科技",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "d3_close",
+      "shadow",
+      "amount"
+    ],
+    "stop": 24.25,
+    "zone": [
+      25.0,
+      25.75
+    ],
+    "raw2": [],
+    "raw189": []
+  },
+  {
+    "code": "603767.SH",
+    "name": "中马传动",
+    "date": "20261104",
+    "day": 7,
+    "fail": [],
+    "stop": 13.9,
+    "zone": [
+      14.242,
+      14.584
+    ],
+    "raw2": [],
+    "raw189": []
+  },
+  {
+    "code": "603773.SH",
+    "name": "沃格光电",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "603777.SH",
+    "name": "来伊份",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "603950.SH",
+    "name": "长源东谷",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "605287.SH",
+    "name": "德才股份",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "605288.SH",
+    "name": "凯迪股份",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "605376.SH",
+    "name": "博迁新材",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "605488.SH",
+    "name": "福莱新材",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "688596.SH",
+    "name": "正帆科技",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "688652.SH",
+    "name": "京仪装备",
+    "date": "20261104",
+    "day": 7,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "000591.SZ",
+    "name": "太阳能",
+    "date": "20261103",
+    "day": 8,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "000608.SZ",
+    "name": "阳光股份",
+    "date": "20261103",
+    "day": 8,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "001318.SZ",
+    "name": "阳光乳业",
+    "date": "20261103",
+    "day": 8,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002088.SZ",
+    "name": "鲁阳节能",
+    "date": "20261103",
+    "day": 8,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002300.SZ",
+    "name": "太阳电缆",
+    "date": "20261103",
+    "day": 8,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002522.SZ",
+    "name": "浙江众成",
+    "date": "20261103",
+    "day": 8,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002580.SZ",
+    "name": "圣阳股份",
+    "date": "20261103",
+    "day": 8,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002692.SZ",
+    "name": "远程股份",
+    "date": "20261103",
+    "day": 8,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002696.SZ",
+    "name": "百洋股份",
+    "date": "20261103",
+    "day": 8,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002805.SZ",
+    "name": "丰元股份",
+    "date": "20261103",
+    "day": 8,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002992.SZ",
+    "name": "宝明科技",
+    "date": "20261103",
+    "day": 8,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "301513.SZ",
+    "name": "尚水智能",
+    "date": "20261103",
+    "day": 8,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "600327.SH",
+    "name": "大东方",
+    "date": "20261103",
+    "day": 8,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "600358.SH",
+    "name": "国旅联合",
+    "date": "20261103",
+    "day": 8,
+    "fail": [
+      "d2_close"
+    ],
+    "stop": 5.04,
+    "zone": [
+      5.146,
+      5.252
+    ],
+    "raw2": [
+      5.15
+    ],
+    "raw189": [
+      5.15,
+      5.16
+    ]
+  },
+  {
+    "code": "600558.SH",
+    "name": "大西洋",
+    "date": "20261103",
+    "day": 8,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "600802.SH",
+    "name": "福建水泥",
+    "date": "20261103",
+    "day": 8,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "601123.SH",
+    "name": "马矿股份",
+    "date": "20261103",
+    "day": 8,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "601366.SH",
+    "name": "利群股份",
+    "date": "20261103",
+    "day": 8,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "601566.SH",
+    "name": "九牧王",
+    "date": "20261103",
+    "day": 8,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "603289.SH",
+    "name": "泰瑞机器",
+    "date": "20261103",
+    "day": 8,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "603381.SH",
+    "name": "永臻股份",
+    "date": "20261103",
+    "day": 8,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "603402.SH",
+    "name": "陕西旅游",
+    "date": "20261103",
+    "day": 8,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "603906.SH",
+    "name": "龙蟠科技",
+    "date": "20261103",
+    "day": 8,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "605378.SH",
+    "name": "野马电池",
+    "date": "20261103",
+    "day": 8,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "605388.SH",
+    "name": "均瑶健康",
+    "date": "20261103",
+    "day": 8,
+    "fail": [
+      "d2_close",
+      "d3_close",
+      "shadow",
+      "broken"
+    ],
+    "stop": 6.58,
+    "zone": [
+      6.58,
+      6.58
+    ],
+    "raw2": [],
+    "raw189": []
+  },
+  {
+    "code": "000525.SZ",
+    "name": "红太阳",
+    "date": "20261106",
+    "day": 5,
+    "fail": [
+      "prior7_unclean"
+    ],
+    "stop": 4.34,
+    "zone": [
+      4.476,
+      4.612
+    ],
+    "raw2": [],
+    "raw189": []
+  },
+  {
+    "code": "000595.SZ",
+    "name": "新能股份",
+    "date": "20261106",
+    "day": 5,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "001258.SZ",
+    "name": "立新能源",
+    "date": "20261106",
+    "day": 5,
+    "fail": [
+      "no_prior30_up",
+      "d2_close",
+      "shadow"
+    ],
+    "stop": 8.4,
+    "zone": [
+      8.634,
+      8.868
+    ],
+    "raw2": [],
+    "raw189": []
+  },
+  {
+    "code": "001308.SZ",
+    "name": "康冠科技",
+    "date": "20261106",
+    "day": 5,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "001316.SZ",
+    "name": "润贝航科",
+    "date": "20261106",
+    "day": 5,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002310.SZ",
+    "name": "东方新能",
+    "date": "20261106",
+    "day": 5,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002712.SZ",
+    "name": "思美传媒",
+    "date": "20261106",
+    "day": 5,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002889.SZ",
+    "name": "东方嘉盛",
+    "date": "20261106",
+    "day": 5,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002973.SZ",
+    "name": "侨银股份",
+    "date": "20261106",
+    "day": 5,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "300237.SZ",
+    "name": "美晨科技",
+    "date": "20261106",
+    "day": 5,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "300686.SZ",
+    "name": "智动力",
+    "date": "20261106",
+    "day": 5,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "600207.SH",
+    "name": "安彩高科",
+    "date": "20261106",
+    "day": 5,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "600229.SH",
+    "name": "城市传媒",
+    "date": "20261106",
+    "day": 5,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "600327.SH",
+    "name": "大东方",
+    "date": "20261106",
+    "day": 5,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "601595.SH",
+    "name": "上海电影",
+    "date": "20261106",
+    "day": 5,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "603366.SH",
+    "name": "日出东方",
+    "date": "20261106",
+    "day": 5,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "000593.SZ",
+    "name": "德龙汇能",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "000678.SZ",
+    "name": "襄阳轴承",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "000782.SZ",
+    "name": "恒申新材",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "000810.SZ",
+    "name": "创维数字",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "001308.SZ",
+    "name": "康冠科技",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "001314.SZ",
+    "name": "亿道信息",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "001318.SZ",
+    "name": "阳光乳业",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002009.SZ",
+    "name": "天奇股份",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002036.SZ",
+    "name": "联创电子",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002045.SZ",
+    "name": "国光电器",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002160.SZ",
+    "name": "常铝股份",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002238.SZ",
+    "name": "天威视讯",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "incomplete_D3_or_history"
+    ]
+  },
+  {
+    "code": "002303.SZ",
+    "name": "美盈森",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002324.SZ",
+    "name": "普利特",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002343.SZ",
+    "name": "慈文传媒",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002376.SZ",
+    "name": "新北洋",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002425.SZ",
+    "name": "凯撒文化",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002614.SZ",
+    "name": "奥佳华",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002631.SZ",
+    "name": "德尔未来",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002664.SZ",
+    "name": "信质集团",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002865.SZ",
+    "name": "钧达股份",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002870.SZ",
+    "name": "香山股份",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002876.SZ",
+    "name": "三利谱",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002905.SZ",
+    "name": "金逸影视",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002981.SZ",
+    "name": "朝阳科技",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "002995.SZ",
+    "name": "天地在线",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "300052.SZ",
+    "name": "中青宝",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "300426.SZ",
+    "name": "华智数媒",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "300613.SZ",
+    "name": "富瀚微",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "301255.SZ",
+    "name": "通力科技",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "600261.SH",
+    "name": "阳光照明",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "incomplete_D3_or_history"
+    ]
+  },
+  {
+    "code": "600510.SH",
+    "name": "黑牡丹",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "600829.SH",
+    "name": "人民同泰",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "601595.SH",
+    "name": "上海电影",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "603037.SH",
+    "name": "凯众股份",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "603058.SH",
+    "name": "永吉股份",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "603278.SH",
+    "name": "大业股份",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "603283.SH",
+    "name": "赛腾股份",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "603466.SH",
+    "name": "风语筑",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "603533.SH",
+    "name": "掌阅科技",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "603598.SH",
+    "name": "引力传媒",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "603666.SH",
+    "name": "亿嘉和",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "603679.SH",
+    "name": "华体科技",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "603809.SH",
+    "name": "豪能股份",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "603955.SH",
+    "name": "大千生态",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "605255.SH",
+    "name": "天普股份",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "605258.SH",
+    "name": "协和电子",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "605398.SH",
+    "name": "新炬网络",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "605488.SH",
+    "name": "福莱新材",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "605577.SH",
+    "name": "龙版传媒",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "605598.SH",
+    "name": "上海港湾",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "FileNotFoundError"
+    ]
+  },
+  {
+    "code": "688611.SH",
+    "name": "杭州柯林",
+    "date": "20261110",
+    "day": 3,
+    "fail": [
+      "incomplete_D3_or_history"
+    ]
+  }
+]

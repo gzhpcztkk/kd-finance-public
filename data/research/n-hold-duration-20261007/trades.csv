@@ -1,0 +1,475 @@
+﻿id,name,cohort,mode,status,net_return,activation_bar_end,deadline,exit_time,exit_reason
+20260113_001330.SZ,博纳影业,expanded,H1,no_trade,,,,,
+20260113_001330.SZ,博纳影业,expanded,H2,no_trade,,,,,
+20260113_001330.SZ,博纳影业,expanded,D1,no_trade,,,,,
+20260113_001330.SZ,博纳影业,expanded,D3,no_trade,,,,,
+20260113_001330.SZ,博纳影业,expanded,D5,no_trade,,,,,
+20260113_001330.SZ,博纳影业,expanded,D10,no_trade,,,,,
+20260113_002490.SZ,山东墨龙,expanded,H1,no_trade,,,,,
+20260113_002490.SZ,山东墨龙,expanded,H2,no_trade,,,,,
+20260113_002490.SZ,山东墨龙,expanded,D1,no_trade,,,,,
+20260113_002490.SZ,山东墨龙,expanded,D3,no_trade,,,,,
+20260113_002490.SZ,山东墨龙,expanded,D5,no_trade,,,,,
+20260113_002490.SZ,山东墨龙,expanded,D10,no_trade,,,,,
+20260122_603095.SH,越剑智能,expanded,H1,no_trade,,,,,
+20260122_603095.SH,越剑智能,expanded,H2,no_trade,,,,,
+20260122_603095.SH,越剑智能,expanded,D1,no_trade,,,,,
+20260122_603095.SH,越剑智能,expanded,D3,no_trade,,,,,
+20260122_603095.SH,越剑智能,expanded,D5,no_trade,,,,,
+20260122_603095.SH,越剑智能,expanded,D10,no_trade,,,,,
+20260122_605488.SH,福莱新材,expanded,H1,closed,0.054652384936009435,,,2026-01-28 09:35:00,gap_target
+20260122_605488.SH,福莱新材,expanded,H2,closed,4.7954424965857e-05,2026-01-28 09:35:00,,2026-01-28 10:40:00,breakeven_stop
+20260122_605488.SH,福莱新材,expanded,D1,closed,4.7954424965857e-05,2026-01-28 09:35:00,20260129,2026-01-28 10:40:00,breakeven_stop
+20260122_605488.SH,福莱新材,expanded,D3,closed,4.7954424965857e-05,2026-01-28 09:35:00,20260202,2026-01-28 10:40:00,breakeven_stop
+20260122_605488.SH,福莱新材,expanded,D5,closed,4.7954424965857e-05,2026-01-28 09:35:00,20260204,2026-01-28 10:40:00,breakeven_stop
+20260122_605488.SH,福莱新材,expanded,D10,closed,4.7954424965857e-05,2026-01-28 09:35:00,20260211,2026-01-28 10:40:00,breakeven_stop
+20260126_600589.SH,大位科技,expanded,H1,no_trade,,,,,
+20260126_600589.SH,大位科技,expanded,H2,no_trade,,,,,
+20260126_600589.SH,大位科技,expanded,D1,no_trade,,,,,
+20260126_600589.SH,大位科技,expanded,D3,no_trade,,,,,
+20260126_600589.SH,大位科技,expanded,D5,no_trade,,,,,
+20260126_600589.SH,大位科技,expanded,D10,no_trade,,,,,
+20260127_301396.SZ,宏景科技,expanded,H1,closed,0.058288137676701934,,,2026-02-06 13:05:00,gap_target
+20260127_301396.SZ,宏景科技,expanded,H2,closed,0.17373569278777756,2026-02-06 13:05:00,,2026-02-12 15:00:00,time_exit
+20260127_301396.SZ,宏景科技,expanded,D1,closed,0.046278872866324816,2026-02-06 13:05:00,20260209,2026-02-09 15:00:00,duration_exit
+20260127_301396.SZ,宏景科技,expanded,D3,closed,0.07007081258499626,2026-02-06 13:05:00,20260211,2026-02-11 15:00:00,duration_exit
+20260127_301396.SZ,宏景科技,expanded,D5,closed,0.11210323942131528,2026-02-06 13:05:00,20260213,2026-02-13 15:00:00,duration_exit
+20260127_301396.SZ,宏景科技,expanded,D10,closed,0.22709761472822576,2026-02-06 13:05:00,20260302,2026-03-02 15:00:00,duration_exit
+20260203_002165.SZ,红 宝 丽,expanded,H1,no_trade,,,,,
+20260203_002165.SZ,红 宝 丽,expanded,H2,no_trade,,,,,
+20260203_002165.SZ,红 宝 丽,expanded,D1,no_trade,,,,,
+20260203_002165.SZ,红 宝 丽,expanded,D3,no_trade,,,,,
+20260203_002165.SZ,红 宝 丽,expanded,D5,no_trade,,,,,
+20260203_002165.SZ,红 宝 丽,expanded,D10,no_trade,,,,,
+20260205_603655.SH,朗博科技,expanded,H1,closed,-0.039289963055712196,,,2026-02-27 14:55:00,structural_stop
+20260205_603655.SH,朗博科技,expanded,H2,closed,-0.039289963055712196,,,2026-02-27 14:55:00,structural_stop
+20260205_603655.SH,朗博科技,expanded,D1,closed,-0.039289963055712196,,20260302,2026-02-27 14:55:00,structural_stop
+20260205_603655.SH,朗博科技,expanded,D3,closed,-0.039289963055712196,,20260302,2026-02-27 14:55:00,structural_stop
+20260205_603655.SH,朗博科技,expanded,D5,closed,-0.039289963055712196,,20260302,2026-02-27 14:55:00,structural_stop
+20260205_603655.SH,朗博科技,expanded,D10,closed,-0.039289963055712196,,20260302,2026-02-27 14:55:00,structural_stop
+20260206_002339.SZ,积成电子,expanded,H1,closed,-0.03354108390933852,,,2026-02-27 09:50:00,structural_stop
+20260206_002339.SZ,积成电子,expanded,H2,closed,-0.03354108390933852,,,2026-02-27 09:50:00,structural_stop
+20260206_002339.SZ,积成电子,expanded,D1,closed,-0.03354108390933852,,20260302,2026-02-27 09:50:00,structural_stop
+20260206_002339.SZ,积成电子,expanded,D3,closed,-0.03354108390933852,,20260302,2026-02-27 09:50:00,structural_stop
+20260206_002339.SZ,积成电子,expanded,D5,closed,-0.03354108390933852,,20260302,2026-02-27 09:50:00,structural_stop
+20260206_002339.SZ,积成电子,expanded,D10,closed,-0.03354108390933852,,20260302,2026-02-27 09:50:00,structural_stop
+20260209_600477.SH,杭萧钢构,expanded,H1,no_trade,,,,,
+20260209_600477.SH,杭萧钢构,expanded,H2,no_trade,,,,,
+20260209_600477.SH,杭萧钢构,expanded,D1,no_trade,,,,,
+20260209_600477.SH,杭萧钢构,expanded,D3,no_trade,,,,,
+20260209_600477.SH,杭萧钢构,expanded,D5,no_trade,,,,,
+20260209_600477.SH,杭萧钢构,expanded,D10,no_trade,,,,,
+20260212_603950.SH,长源东谷,expanded,H1,no_trade,,,,,
+20260212_603950.SH,长源东谷,expanded,H2,no_trade,,,,,
+20260212_603950.SH,长源东谷,expanded,D1,no_trade,,,,,
+20260212_603950.SH,长源东谷,expanded,D3,no_trade,,,,,
+20260212_603950.SH,长源东谷,expanded,D5,no_trade,,,,,
+20260212_603950.SH,长源东谷,expanded,D10,no_trade,,,,,
+20260213_603331.SH,百达精工,expanded,H1,no_trade,,,,,
+20260213_603331.SH,百达精工,expanded,H2,no_trade,,,,,
+20260213_603331.SH,百达精工,expanded,D1,no_trade,,,,,
+20260213_603331.SH,百达精工,expanded,D3,no_trade,,,,,
+20260213_603331.SH,百达精工,expanded,D5,no_trade,,,,,
+20260213_603331.SH,百达精工,expanded,D10,no_trade,,,,,
+20260227_688118.SH,普元信息,expanded,H1,closed,-0.0449990926892756,,,2026-03-05 11:30:00,structural_stop
+20260227_688118.SH,普元信息,expanded,H2,closed,-0.0449990926892756,,,2026-03-05 11:30:00,structural_stop
+20260227_688118.SH,普元信息,expanded,D1,closed,-0.0449990926892756,,20260311,2026-03-05 11:30:00,structural_stop
+20260227_688118.SH,普元信息,expanded,D3,closed,-0.0449990926892756,,20260311,2026-03-05 11:30:00,structural_stop
+20260227_688118.SH,普元信息,expanded,D5,closed,-0.0449990926892756,,20260311,2026-03-05 11:30:00,structural_stop
+20260227_688118.SH,普元信息,expanded,D10,closed,-0.0449990926892756,,20260311,2026-03-05 11:30:00,structural_stop
+20260302_002629.SZ,仁智股份,expanded,H1,no_trade,,,,,
+20260302_002629.SZ,仁智股份,expanded,H2,no_trade,,,,,
+20260302_002629.SZ,仁智股份,expanded,D1,no_trade,,,,,
+20260302_002629.SZ,仁智股份,expanded,D3,no_trade,,,,,
+20260302_002629.SZ,仁智股份,expanded,D5,no_trade,,,,,
+20260302_002629.SZ,仁智股份,expanded,D10,no_trade,,,,,
+20260306_688176.SH,亚虹医药-U,expanded,H1,no_trade,,,,,
+20260306_688176.SH,亚虹医药-U,expanded,H2,no_trade,,,,,
+20260306_688176.SH,亚虹医药-U,expanded,D1,no_trade,,,,,
+20260306_688176.SH,亚虹医药-U,expanded,D3,no_trade,,,,,
+20260306_688176.SH,亚虹医药-U,expanded,D5,no_trade,,,,,
+20260306_688176.SH,亚虹医药-U,expanded,D10,no_trade,,,,,
+20260309_688316.SH,青云科技-U,expanded,H1,no_trade,,,,,
+20260309_688316.SH,青云科技-U,expanded,H2,no_trade,,,,,
+20260309_688316.SH,青云科技-U,expanded,D1,no_trade,,,,,
+20260309_688316.SH,青云科技-U,expanded,D3,no_trade,,,,,
+20260309_688316.SH,青云科技-U,expanded,D5,no_trade,,,,,
+20260309_688316.SH,青云科技-U,expanded,D10,no_trade,,,,,
+20260312_601015.SH,陕西黑猫,expanded,H1,no_trade,,,,,
+20260312_601015.SH,陕西黑猫,expanded,H2,no_trade,,,,,
+20260312_601015.SH,陕西黑猫,expanded,D1,no_trade,,,,,
+20260312_601015.SH,陕西黑猫,expanded,D3,no_trade,,,,,
+20260312_601015.SH,陕西黑猫,expanded,D5,no_trade,,,,,
+20260312_601015.SH,陕西黑猫,expanded,D10,no_trade,,,,,
+20260313_603607.SH,京华激光,expanded,H1,no_trade,,,,,
+20260313_603607.SH,京华激光,expanded,H2,no_trade,,,,,
+20260313_603607.SH,京华激光,expanded,D1,no_trade,,,,,
+20260313_603607.SH,京华激光,expanded,D3,no_trade,,,,,
+20260313_603607.SH,京华激光,expanded,D5,no_trade,,,,,
+20260313_603607.SH,京华激光,expanded,D10,no_trade,,,,,
+20260318_603316.SH,诚邦股份,expanded,H1,no_trade,,,,,
+20260318_603316.SH,诚邦股份,expanded,H2,no_trade,,,,,
+20260318_603316.SH,诚邦股份,expanded,D1,no_trade,,,,,
+20260318_603316.SH,诚邦股份,expanded,D3,no_trade,,,,,
+20260318_603316.SH,诚邦股份,expanded,D5,no_trade,,,,,
+20260318_603316.SH,诚邦股份,expanded,D10,no_trade,,,,,
+20260318_603757.SH,大元泵业,expanded,H1,no_trade,,,,,
+20260318_603757.SH,大元泵业,expanded,H2,no_trade,,,,,
+20260318_603757.SH,大元泵业,expanded,D1,no_trade,,,,,
+20260318_603757.SH,大元泵业,expanded,D3,no_trade,,,,,
+20260318_603757.SH,大元泵业,expanded,D5,no_trade,,,,,
+20260318_603757.SH,大元泵业,expanded,D10,no_trade,,,,,
+20260324_600744.SH,华银电力,expanded,H1,no_trade,,,,,
+20260324_600744.SH,华银电力,expanded,H2,no_trade,,,,,
+20260324_600744.SH,华银电力,expanded,D1,no_trade,,,,,
+20260324_600744.SH,华银电力,expanded,D3,no_trade,,,,,
+20260324_600744.SH,华银电力,expanded,D5,no_trade,,,,,
+20260324_600744.SH,华银电力,expanded,D10,no_trade,,,,,
+20260324_601858.SH,中国科传,expanded,H1,no_trade,,,,,
+20260324_601858.SH,中国科传,expanded,H2,no_trade,,,,,
+20260324_601858.SH,中国科传,expanded,D1,no_trade,,,,,
+20260324_601858.SH,中国科传,expanded,D3,no_trade,,,,,
+20260324_601858.SH,中国科传,expanded,D5,no_trade,,,,,
+20260324_601858.SH,中国科传,expanded,D10,no_trade,,,,,
+20260326_000968.SZ,蓝焰控股,expanded,H1,no_trade,,,,,
+20260326_000968.SZ,蓝焰控股,expanded,H2,no_trade,,,,,
+20260326_000968.SZ,蓝焰控股,expanded,D1,no_trade,,,,,
+20260326_000968.SZ,蓝焰控股,expanded,D3,no_trade,,,,,
+20260326_000968.SZ,蓝焰控股,expanded,D5,no_trade,,,,,
+20260326_000968.SZ,蓝焰控股,expanded,D10,no_trade,,,,,
+20260327_000546.SZ,金圆股份,expanded,H1,closed,0.04832092372288321,,,2026-04-13 11:30:00,target_5pct
+20260327_000546.SZ,金圆股份,expanded,H2,closed,0.07540887469570845,2026-04-13 11:30:00,,2026-04-14 15:00:00,time_exit
+20260327_000546.SZ,金圆股份,expanded,D1,closed,0.07540887469570845,2026-04-13 11:30:00,20260414,2026-04-14 15:00:00,duration_exit
+20260327_000546.SZ,金圆股份,expanded,D3,closed,0.14322745237922163,2026-04-13 11:30:00,20260416,2026-04-16 15:00:00,duration_exit
+20260327_000546.SZ,金圆股份,expanded,D5,closed,0.09478561117671225,2026-04-13 11:30:00,20260420,2026-04-20 15:00:00,duration_exit
+20260327_000546.SZ,金圆股份,expanded,D10,closed,0.1690631010205601,2026-04-13 11:30:00,20260427,2026-04-27 15:00:00,duration_exit
+20260327_002842.SZ,翔鹭钨业,expanded,H1,closed,0.04832092372288299,,,2026-04-07 10:00:00,target_5pct
+20260327_002842.SZ,翔鹭钨业,expanded,H2,closed,0.06839174600589182,2026-04-07 10:00:00,,2026-04-13 15:00:00,time_exit
+20260327_002842.SZ,翔鹭钨业,expanded,D1,closed,0.09957618128000734,2026-04-07 10:00:00,20260408,2026-04-08 15:00:00,duration_exit
+20260327_002842.SZ,翔鹭钨业,expanded,D3,closed,0.06774207027101431,2026-04-07 10:00:00,20260410,2026-04-10 15:00:00,duration_exit
+20260327_002842.SZ,翔鹭钨业,expanded,D5,closed,0.08333428790807207,2026-04-07 10:00:00,20260414,2026-04-14 15:00:00,duration_exit
+20260327_002842.SZ,翔鹭钨业,expanded,D10,closed,0.0839839636429498,2026-04-07 10:00:00,20260421,2026-04-21 15:00:00,duration_exit
+20260327_600470.SH,六国化工,expanded,H1,no_trade,,,,,
+20260327_600470.SH,六国化工,expanded,H2,no_trade,,,,,
+20260327_600470.SH,六国化工,expanded,D1,no_trade,,,,,
+20260327_600470.SH,六国化工,expanded,D3,no_trade,,,,,
+20260327_600470.SH,六国化工,expanded,D5,no_trade,,,,,
+20260327_600470.SH,六国化工,expanded,D10,no_trade,,,,,
+20260327_603978.SH,深圳新星,expanded,H1,closed,0.048320923722883435,,,2026-04-09 09:55:00,target_5pct
+20260327_603978.SH,深圳新星,expanded,H2,closed,0.1341531066261017,2026-04-09 09:55:00,,2026-04-14 15:00:00,time_exit
+20260327_603978.SH,深圳新星,expanded,D1,closed,0.0713332489237577,2026-04-09 09:55:00,20260410,2026-04-10 15:00:00,duration_exit
+20260327_603978.SH,深圳新星,expanded,D3,closed,0.1341531066261017,2026-04-09 09:55:00,20260414,2026-04-14 15:00:00,duration_exit
+20260327_603978.SH,深圳新星,expanded,D5,closed,0.07642675089962347,2026-04-09 09:55:00,20260416,2026-04-16 15:00:00,duration_exit
+20260327_603978.SH,深圳新星,expanded,D10,closed,0.029311857622865478,2026-04-09 09:55:00,20260423,2026-04-23 15:00:00,duration_exit
+20260401_601515.SH,衢州东峰,expanded,H1,no_trade,,,,,
+20260401_601515.SH,衢州东峰,expanded,H2,no_trade,,,,,
+20260401_601515.SH,衢州东峰,expanded,D1,no_trade,,,,,
+20260401_601515.SH,衢州东峰,expanded,D3,no_trade,,,,,
+20260401_601515.SH,衢州东峰,expanded,D5,no_trade,,,,,
+20260401_601515.SH,衢州东峰,expanded,D10,no_trade,,,,,
+20260413_000010.SZ,美丽生态,expanded,H1,no_trade,,,,,
+20260413_000010.SZ,美丽生态,expanded,H2,no_trade,,,,,
+20260413_000010.SZ,美丽生态,expanded,D1,no_trade,,,,,
+20260413_000010.SZ,美丽生态,expanded,D3,no_trade,,,,,
+20260413_000010.SZ,美丽生态,expanded,D5,no_trade,,,,,
+20260413_000010.SZ,美丽生态,expanded,D10,no_trade,,,,,
+20260413_301667.SZ,纳百川,expanded,H1,no_trade,,,,,
+20260413_301667.SZ,纳百川,expanded,H2,no_trade,,,,,
+20260413_301667.SZ,纳百川,expanded,D1,no_trade,,,,,
+20260413_301667.SZ,纳百川,expanded,D3,no_trade,,,,,
+20260413_301667.SZ,纳百川,expanded,D5,no_trade,,,,,
+20260413_301667.SZ,纳百川,expanded,D10,no_trade,,,,,
+20260507_600284.SH,浦东建设,expanded,H1,no_trade,,,,,
+20260507_600284.SH,浦东建设,expanded,H2,no_trade,,,,,
+20260507_600284.SH,浦东建设,expanded,D1,no_trade,,,,,
+20260507_600284.SH,浦东建设,expanded,D3,no_trade,,,,,
+20260507_600284.SH,浦东建设,expanded,D5,no_trade,,,,,
+20260507_600284.SH,浦东建设,expanded,D10,no_trade,,,,,
+20260508_002256.SZ,兆新股份,expanded,H1,no_trade,,,,,
+20260508_002256.SZ,兆新股份,expanded,H2,no_trade,,,,,
+20260508_002256.SZ,兆新股份,expanded,D1,no_trade,,,,,
+20260508_002256.SZ,兆新股份,expanded,D3,no_trade,,,,,
+20260508_002256.SZ,兆新股份,expanded,D5,no_trade,,,,,
+20260508_002256.SZ,兆新股份,expanded,D10,no_trade,,,,,
+20260512_002606.SZ,大连电瓷,expanded,H1,closed,-0.033737320713775554,,,2026-05-20 09:45:00,structural_stop
+20260512_002606.SZ,大连电瓷,expanded,H2,closed,-0.033737320713775554,,,2026-05-20 09:45:00,structural_stop
+20260512_002606.SZ,大连电瓷,expanded,D1,closed,-0.033737320713775554,,20260525,2026-05-20 09:45:00,structural_stop
+20260512_002606.SZ,大连电瓷,expanded,D3,closed,-0.033737320713775554,,20260525,2026-05-20 09:45:00,structural_stop
+20260512_002606.SZ,大连电瓷,expanded,D5,closed,-0.033737320713775554,,20260525,2026-05-20 09:45:00,structural_stop
+20260512_002606.SZ,大连电瓷,expanded,D10,closed,-0.033737320713775554,,20260525,2026-05-20 09:45:00,structural_stop
+20260513_603093.SH,南华期货,expanded,H1,no_trade,,,,,
+20260513_603093.SH,南华期货,expanded,H2,no_trade,,,,,
+20260513_603093.SH,南华期货,expanded,D1,no_trade,,,,,
+20260513_603093.SH,南华期货,expanded,D3,no_trade,,,,,
+20260513_603093.SH,南华期货,expanded,D5,no_trade,,,,,
+20260513_603093.SH,南华期货,expanded,D10,no_trade,,,,,
+20260518_002853.SZ,皮阿诺,expanded,H1,no_trade,,,,,
+20260518_002853.SZ,皮阿诺,expanded,H2,no_trade,,,,,
+20260518_002853.SZ,皮阿诺,expanded,D1,no_trade,,,,,
+20260518_002853.SZ,皮阿诺,expanded,D3,no_trade,,,,,
+20260518_002853.SZ,皮阿诺,expanded,D5,no_trade,,,,,
+20260518_002853.SZ,皮阿诺,expanded,D10,no_trade,,,,,
+20260521_603767.SH,中马传动,expanded,H1,no_trade,,,,,
+20260521_603767.SH,中马传动,expanded,H2,no_trade,,,,,
+20260521_603767.SH,中马传动,expanded,D1,no_trade,,,,,
+20260521_603767.SH,中马传动,expanded,D3,no_trade,,,,,
+20260521_603767.SH,中马传动,expanded,D5,no_trade,,,,,
+20260521_603767.SH,中马传动,expanded,D10,no_trade,,,,,
+20260522_002453.SZ,华软科技,expanded,H1,no_trade,,,,,
+20260522_002453.SZ,华软科技,expanded,H2,no_trade,,,,,
+20260522_002453.SZ,华软科技,expanded,D1,no_trade,,,,,
+20260522_002453.SZ,华软科技,expanded,D3,no_trade,,,,,
+20260522_002453.SZ,华软科技,expanded,D5,no_trade,,,,,
+20260522_002453.SZ,华软科技,expanded,D10,no_trade,,,,,
+20260522_688020.SH,方邦股份,expanded,H1,no_trade,,,,,
+20260522_688020.SH,方邦股份,expanded,H2,no_trade,,,,,
+20260522_688020.SH,方邦股份,expanded,D1,no_trade,,,,,
+20260522_688020.SH,方邦股份,expanded,D3,no_trade,,,,,
+20260522_688020.SH,方邦股份,expanded,D5,no_trade,,,,,
+20260522_688020.SH,方邦股份,expanded,D10,no_trade,,,,,
+20260525_300868.SZ,杰美特,expanded,H1,closed,-0.0113606577995915,,,2026-06-02 09:35:00,deferred_or_gap_stop
+20260525_300868.SZ,杰美特,expanded,H2,closed,-0.0113606577995915,,,2026-06-02 09:35:00,deferred_or_gap_stop
+20260525_300868.SZ,杰美特,expanded,D1,closed,-0.0113606577995915,,20260608,2026-06-02 09:35:00,deferred_or_gap_stop
+20260525_300868.SZ,杰美特,expanded,D3,closed,-0.0113606577995915,,20260608,2026-06-02 09:35:00,deferred_or_gap_stop
+20260525_300868.SZ,杰美特,expanded,D5,closed,-0.0113606577995915,,20260608,2026-06-02 09:35:00,deferred_or_gap_stop
+20260525_300868.SZ,杰美特,expanded,D10,closed,-0.0113606577995915,,20260608,2026-06-02 09:35:00,deferred_or_gap_stop
+20260526_600173.SH,卧龙新能,expanded,H1,no_trade,,,,,
+20260526_600173.SH,卧龙新能,expanded,H2,no_trade,,,,,
+20260526_600173.SH,卧龙新能,expanded,D1,no_trade,,,,,
+20260526_600173.SH,卧龙新能,expanded,D3,no_trade,,,,,
+20260526_600173.SH,卧龙新能,expanded,D5,no_trade,,,,,
+20260526_600173.SH,卧龙新能,expanded,D10,no_trade,,,,,
+20260528_000720.SZ,新能泰山,expanded,H1,no_trade,,,,,
+20260528_000720.SZ,新能泰山,expanded,H2,no_trade,,,,,
+20260528_000720.SZ,新能泰山,expanded,D1,no_trade,,,,,
+20260528_000720.SZ,新能泰山,expanded,D3,no_trade,,,,,
+20260528_000720.SZ,新能泰山,expanded,D5,no_trade,,,,,
+20260528_000720.SZ,新能泰山,expanded,D10,no_trade,,,,,
+20260528_000859.SZ,国风新材,expanded,H1,closed,0.048320923722883435,,,2026-06-05 10:05:00,target_5pct
+20260528_000859.SZ,国风新材,expanded,H2,closed,0.15319791166287056,2026-06-05 10:05:00,,2026-06-11 15:00:00,time_exit
+20260528_000859.SZ,国风新材,expanded,D1,closed,0.04899931669072588,2026-06-05 10:05:00,20260608,2026-06-08 15:00:00,duration_exit
+20260528_000859.SZ,国风新材,expanded,D3,closed,0.13917117772431253,2026-06-05 10:05:00,20260610,2026-06-10 15:00:00,duration_exit
+20260528_000859.SZ,国风新材,expanded,D5,closed,0.07805469413488164,2026-06-05 10:05:00,20260612,2026-06-12 15:00:00,duration_exit
+20260528_000859.SZ,国风新材,expanded,D10,closed,0.12915208205391382,2026-06-05 10:05:00,20260622,2026-06-22 15:00:00,duration_exit
+20260528_002210.SZ,飞马国际,expanded,H1,no_trade,,,,,
+20260528_002210.SZ,飞马国际,expanded,H2,no_trade,,,,,
+20260528_002210.SZ,飞马国际,expanded,D1,no_trade,,,,,
+20260528_002210.SZ,飞马国际,expanded,D3,no_trade,,,,,
+20260528_002210.SZ,飞马国际,expanded,D5,no_trade,,,,,
+20260528_002210.SZ,飞马国际,expanded,D10,no_trade,,,,,
+20260601_603344.SH,星德胜,expanded,H1,closed,-0.04689083414650941,,,2026-06-10 09:40:00,structural_stop
+20260601_603344.SH,星德胜,expanded,H2,closed,-0.04689083414650941,,,2026-06-10 09:40:00,structural_stop
+20260601_603344.SH,星德胜,expanded,D1,closed,-0.04689083414650941,,20260615,2026-06-10 09:40:00,structural_stop
+20260601_603344.SH,星德胜,expanded,D3,closed,-0.04689083414650941,,20260615,2026-06-10 09:40:00,structural_stop
+20260601_603344.SH,星德胜,expanded,D5,closed,-0.04689083414650941,,20260615,2026-06-10 09:40:00,structural_stop
+20260601_603344.SH,星德胜,expanded,D10,closed,-0.04689083414650941,,20260615,2026-06-10 09:40:00,structural_stop
+20260602_600936.SH,北投科技,expanded,H1,no_trade,,,,,
+20260602_600936.SH,北投科技,expanded,H2,no_trade,,,,,
+20260602_600936.SH,北投科技,expanded,D1,no_trade,,,,,
+20260602_600936.SH,北投科技,expanded,D3,no_trade,,,,,
+20260602_600936.SH,北投科技,expanded,D5,no_trade,,,,,
+20260602_600936.SH,北投科技,expanded,D10,no_trade,,,,,
+20260603_002787.SZ,华源控股,expanded,H1,no_trade,,,,,
+20260603_002787.SZ,华源控股,expanded,H2,no_trade,,,,,
+20260603_002787.SZ,华源控股,expanded,D1,no_trade,,,,,
+20260603_002787.SZ,华源控股,expanded,D3,no_trade,,,,,
+20260603_002787.SZ,华源控股,expanded,D5,no_trade,,,,,
+20260603_002787.SZ,华源控股,expanded,D10,no_trade,,,,,
+20260604_002072.SZ,凯瑞德,expanded,H1,no_trade,,,,,
+20260604_002072.SZ,凯瑞德,expanded,H2,no_trade,,,,,
+20260604_002072.SZ,凯瑞德,expanded,D1,no_trade,,,,,
+20260604_002072.SZ,凯瑞德,expanded,D3,no_trade,,,,,
+20260604_002072.SZ,凯瑞德,expanded,D5,no_trade,,,,,
+20260604_002072.SZ,凯瑞德,expanded,D10,no_trade,,,,,
+20260604_002395.SZ,双象股份,expanded,H1,closed,-0.04612315632117536,,,2026-06-11 09:35:00,structural_stop
+20260604_002395.SZ,双象股份,expanded,H2,closed,-0.04612315632117536,,,2026-06-11 09:35:00,structural_stop
+20260604_002395.SZ,双象股份,expanded,D1,closed,-0.04612315632117536,,20260617,2026-06-11 09:35:00,structural_stop
+20260604_002395.SZ,双象股份,expanded,D3,closed,-0.04612315632117536,,20260617,2026-06-11 09:35:00,structural_stop
+20260604_002395.SZ,双象股份,expanded,D5,closed,-0.04612315632117536,,20260617,2026-06-11 09:35:00,structural_stop
+20260604_002395.SZ,双象股份,expanded,D10,closed,-0.04612315632117536,,20260617,2026-06-11 09:35:00,structural_stop
+20260609_600611.SH,大众交通,expanded,H1,no_trade,,,,,
+20260609_600611.SH,大众交通,expanded,H2,no_trade,,,,,
+20260609_600611.SH,大众交通,expanded,D1,no_trade,,,,,
+20260609_600611.SH,大众交通,expanded,D3,no_trade,,,,,
+20260609_600611.SH,大众交通,expanded,D5,no_trade,,,,,
+20260609_600611.SH,大众交通,expanded,D10,no_trade,,,,,
+20260609_600903.SH,贵州燃气,expanded,H1,no_trade,,,,,
+20260609_600903.SH,贵州燃气,expanded,H2,no_trade,,,,,
+20260609_600903.SH,贵州燃气,expanded,D1,no_trade,,,,,
+20260609_600903.SH,贵州燃气,expanded,D3,no_trade,,,,,
+20260609_600903.SH,贵州燃气,expanded,D5,no_trade,,,,,
+20260609_600903.SH,贵州燃气,expanded,D10,no_trade,,,,,
+20260616_002700.SZ,万憬能源,expanded,H1,no_trade,,,,,
+20260616_002700.SZ,万憬能源,expanded,H2,no_trade,,,,,
+20260616_002700.SZ,万憬能源,expanded,D1,no_trade,,,,,
+20260616_002700.SZ,万憬能源,expanded,D3,no_trade,,,,,
+20260616_002700.SZ,万憬能源,expanded,D5,no_trade,,,,,
+20260616_002700.SZ,万憬能源,expanded,D10,no_trade,,,,,
+20260630_603335.SH,迪生力,expanded,H1,no_trade,,,,,
+20260630_603335.SH,迪生力,expanded,H2,no_trade,,,,,
+20260630_603335.SH,迪生力,expanded,D1,no_trade,,,,,
+20260630_603335.SH,迪生力,expanded,D3,no_trade,,,,,
+20260630_603335.SH,迪生力,expanded,D5,no_trade,,,,,
+20260630_603335.SH,迪生力,expanded,D10,no_trade,,,,,
+20260702_603135.SH,中重科技,development,H1,no_trade,,,,,
+20260702_603135.SH,中重科技,development,H2,no_trade,,,,,
+20260702_603135.SH,中重科技,development,D1,no_trade,,,,,
+20260702_603135.SH,中重科技,development,D3,no_trade,,,,,
+20260702_603135.SH,中重科技,development,D5,no_trade,,,,,
+20260702_603135.SH,中重科技,development,D10,no_trade,,,,,
+20260703_002283.SZ,天润工业,development,H1,closed,0.001063180921973217,,,2026-07-10 09:35:00,deferred_or_gap_stop
+20260703_002283.SZ,天润工业,development,H2,closed,0.001063180921973217,,,2026-07-10 09:35:00,deferred_or_gap_stop
+20260703_002283.SZ,天润工业,development,D1,closed,0.001063180921973217,,20260716,2026-07-10 09:35:00,deferred_or_gap_stop
+20260703_002283.SZ,天润工业,development,D3,closed,0.001063180921973217,,20260716,2026-07-10 09:35:00,deferred_or_gap_stop
+20260703_002283.SZ,天润工业,development,D5,closed,0.001063180921973217,,20260716,2026-07-10 09:35:00,deferred_or_gap_stop
+20260703_002283.SZ,天润工业,development,D10,closed,0.001063180921973217,,20260716,2026-07-10 09:35:00,deferred_or_gap_stop
+20260703_600530.SH,交大昂立,development,H1,no_trade,,,,,
+20260703_600530.SH,交大昂立,development,H2,no_trade,,,,,
+20260703_600530.SH,交大昂立,development,D1,no_trade,,,,,
+20260703_600530.SH,交大昂立,development,D3,no_trade,,,,,
+20260703_600530.SH,交大昂立,development,D5,no_trade,,,,,
+20260703_600530.SH,交大昂立,development,D10,no_trade,,,,,
+20260706_000593.SZ,德龙汇能,development,H1,no_trade,,,,,
+20260706_000593.SZ,德龙汇能,development,H2,no_trade,,,,,
+20260706_000593.SZ,德龙汇能,development,D1,no_trade,,,,,
+20260706_000593.SZ,德龙汇能,development,D3,no_trade,,,,,
+20260706_000593.SZ,德龙汇能,development,D5,no_trade,,,,,
+20260706_000593.SZ,德龙汇能,development,D10,no_trade,,,,,
+20260713_603313.SH,梦百合,development,H1,no_trade,,,,,
+20260713_603313.SH,梦百合,development,H2,no_trade,,,,,
+20260713_603313.SH,梦百合,development,D1,no_trade,,,,,
+20260713_603313.SH,梦百合,development,D3,no_trade,,,,,
+20260713_603313.SH,梦百合,development,D5,no_trade,,,,,
+20260713_603313.SH,梦百合,development,D10,no_trade,,,,,
+20260727_002365.SZ,永安药业,development,H1,no_trade,,,,,
+20260727_002365.SZ,永安药业,development,H2,no_trade,,,,,
+20260727_002365.SZ,永安药业,development,D1,no_trade,,,,,
+20260727_002365.SZ,永安药业,development,D3,no_trade,,,,,
+20260727_002365.SZ,永安药业,development,D5,no_trade,,,,,
+20260727_002365.SZ,永安药业,development,D10,no_trade,,,,,
+20260807_000506.SZ,招金黄金,development,H1,no_trade,,,,,
+20260807_000506.SZ,招金黄金,development,H2,no_trade,,,,,
+20260807_000506.SZ,招金黄金,development,D1,no_trade,,,,,
+20260807_000506.SZ,招金黄金,development,D3,no_trade,,,,,
+20260807_000506.SZ,招金黄金,development,D5,no_trade,,,,,
+20260807_000506.SZ,招金黄金,development,D10,no_trade,,,,,
+20260811_002235.SZ,安妮股份,development,H1,closed,-0.0356222121724844,,,2026-08-21 09:35:00,structural_stop
+20260811_002235.SZ,安妮股份,development,H2,closed,-0.0356222121724844,,,2026-08-21 09:35:00,structural_stop
+20260811_002235.SZ,安妮股份,development,D1,closed,-0.0356222121724844,,20260827,2026-08-21 09:35:00,structural_stop
+20260811_002235.SZ,安妮股份,development,D3,closed,-0.0356222121724844,,20260827,2026-08-21 09:35:00,structural_stop
+20260811_002235.SZ,安妮股份,development,D5,closed,-0.0356222121724844,,20260827,2026-08-21 09:35:00,structural_stop
+20260811_002235.SZ,安妮股份,development,D10,closed,-0.0356222121724844,,20260827,2026-08-21 09:35:00,structural_stop
+20260812_603191.SH,望变电气,development,H1,closed,0.0315082480224238,,,2026-08-28 15:00:00,time_exit
+20260812_603191.SH,望变电气,development,H2,closed,0.0315082480224238,,,2026-08-28 15:00:00,time_exit
+20260812_603191.SH,望变电气,development,D1,closed,0.0315082480224238,,20260828,2026-08-28 15:00:00,time_exit
+20260812_603191.SH,望变电气,development,D3,closed,0.0315082480224238,,20260828,2026-08-28 15:00:00,time_exit
+20260812_603191.SH,望变电气,development,D5,closed,0.0315082480224238,,20260828,2026-08-28 15:00:00,time_exit
+20260812_603191.SH,望变电气,development,D10,closed,0.0315082480224238,,20260828,2026-08-28 15:00:00,time_exit
+20260812_603696.SH,安记食品,development,H1,no_trade,,,,,
+20260812_603696.SH,安记食品,development,H2,no_trade,,,,,
+20260812_603696.SH,安记食品,development,D1,no_trade,,,,,
+20260812_603696.SH,安记食品,development,D3,no_trade,,,,,
+20260812_603696.SH,安记食品,development,D5,no_trade,,,,,
+20260812_603696.SH,安记食品,development,D10,no_trade,,,,,
+20260813_601026.SH,道生天合,development,H1,no_trade,,,,,
+20260813_601026.SH,道生天合,development,H2,no_trade,,,,,
+20260813_601026.SH,道生天合,development,D1,no_trade,,,,,
+20260813_601026.SH,道生天合,development,D3,no_trade,,,,,
+20260813_601026.SH,道生天合,development,D5,no_trade,,,,,
+20260813_601026.SH,道生天合,development,D10,no_trade,,,,,
+20260814_002951.SZ,金时科技,development,H1,no_trade,,,,,
+20260814_002951.SZ,金时科技,development,H2,no_trade,,,,,
+20260814_002951.SZ,金时科技,development,D1,no_trade,,,,,
+20260814_002951.SZ,金时科技,development,D3,no_trade,,,,,
+20260814_002951.SZ,金时科技,development,D5,no_trade,,,,,
+20260814_002951.SZ,金时科技,development,D10,no_trade,,,,,
+20260814_002989.SZ,中天精装,development,H1,no_trade,,,,,
+20260814_002989.SZ,中天精装,development,H2,no_trade,,,,,
+20260814_002989.SZ,中天精装,development,D1,no_trade,,,,,
+20260814_002989.SZ,中天精装,development,D3,no_trade,,,,,
+20260814_002989.SZ,中天精装,development,D5,no_trade,,,,,
+20260814_002989.SZ,中天精装,development,D10,no_trade,,,,,
+20260817_002258.SZ,利尔化学,development,H1,closed,0.04832092372288321,,,2026-09-01 09:35:00,target_5pct
+20260817_002258.SZ,利尔化学,development,H2,closed,0.04380682995368912,2026-09-01 09:35:00,,2026-09-01 15:00:00,time_exit
+20260817_002258.SZ,利尔化学,development,D1,closed,0.03109470347252108,2026-09-01 09:35:00,20260902,2026-09-02 15:00:00,duration_exit
+20260817_002258.SZ,利尔化学,development,D3,closed,0.049456663945319335,2026-09-01 09:35:00,20260904,2026-09-04 15:00:00,duration_exit
+20260817_002258.SZ,利尔化学,development,D5,closed,0.09818648212313041,2026-09-01 09:35:00,20260908,2026-09-08 15:00:00,duration_exit
+20260817_002258.SZ,利尔化学,development,D10,closed,0.04804420544741195,2026-09-01 09:35:00,20260915,2026-09-15 15:00:00,duration_exit
+20260825_002880.SZ,卫光生物,development,H1,closed,0.04832092372288321,,,2026-09-07 14:15:00,target_5pct
+20260825_002880.SZ,卫光生物,development,H2,closed,0.0002012419716284075,2026-09-07 14:15:00,,2026-09-10 09:45:00,breakeven_stop
+20260825_002880.SZ,卫光生物,development,D1,closed,0.04480791805036288,2026-09-07 14:15:00,20260908,2026-09-08 15:00:00,duration_exit
+20260825_002880.SZ,卫光生物,development,D3,closed,0.0002012419716284075,2026-09-07 14:15:00,20260910,2026-09-10 09:45:00,breakeven_stop
+20260825_002880.SZ,卫光生物,development,D5,closed,0.0002012419716284075,2026-09-07 14:15:00,20260914,2026-09-10 09:45:00,breakeven_stop
+20260825_002880.SZ,卫光生物,development,D10,closed,0.0002012419716284075,2026-09-07 14:15:00,20260921,2026-09-10 09:45:00,breakeven_stop
+20260827_603938.SH,三孚股份,development,H1,no_trade,,,,,
+20260827_603938.SH,三孚股份,development,H2,no_trade,,,,,
+20260827_603938.SH,三孚股份,development,D1,no_trade,,,,,
+20260827_603938.SH,三孚股份,development,D3,no_trade,,,,,
+20260827_603938.SH,三孚股份,development,D5,no_trade,,,,,
+20260827_603938.SH,三孚股份,development,D10,no_trade,,,,,
+20260902_603978.SH,深圳新星,development,H1,closed,-0.02704561944759909,,,2026-09-11 09:35:00,structural_stop
+20260902_603978.SH,深圳新星,development,H2,closed,-0.02704561944759909,,,2026-09-11 09:35:00,structural_stop
+20260902_603978.SH,深圳新星,development,D1,closed,-0.02704561944759909,,20260917,2026-09-11 09:35:00,structural_stop
+20260902_603978.SH,深圳新星,development,D3,closed,-0.02704561944759909,,20260917,2026-09-11 09:35:00,structural_stop
+20260902_603978.SH,深圳新星,development,D5,closed,-0.02704561944759909,,20260917,2026-09-11 09:35:00,structural_stop
+20260902_603978.SH,深圳新星,development,D10,closed,-0.02704561944759909,,20260917,2026-09-11 09:35:00,structural_stop
+20260904_002124.SZ,天邦食品,development,H1,no_trade,,,,,
+20260904_002124.SZ,天邦食品,development,H2,no_trade,,,,,
+20260904_002124.SZ,天邦食品,development,D1,no_trade,,,,,
+20260904_002124.SZ,天邦食品,development,D3,no_trade,,,,,
+20260904_002124.SZ,天邦食品,development,D5,no_trade,,,,,
+20260904_002124.SZ,天邦食品,development,D10,no_trade,,,,,
+20260907_002957.SZ,科瑞技术,development,H1,no_trade,,,,,
+20260907_002957.SZ,科瑞技术,development,H2,no_trade,,,,,
+20260907_002957.SZ,科瑞技术,development,D1,no_trade,,,,,
+20260907_002957.SZ,科瑞技术,development,D3,no_trade,,,,,
+20260907_002957.SZ,科瑞技术,development,D5,no_trade,,,,,
+20260907_002957.SZ,科瑞技术,development,D10,no_trade,,,,,
+20260908_000020.SZ,深华发Ａ,development,H1,no_trade,,,,,
+20260908_000020.SZ,深华发Ａ,development,H2,no_trade,,,,,
+20260908_000020.SZ,深华发Ａ,development,D1,no_trade,,,,,
+20260908_000020.SZ,深华发Ａ,development,D3,no_trade,,,,,
+20260908_000020.SZ,深华发Ａ,development,D5,no_trade,,,,,
+20260908_000020.SZ,深华发Ａ,development,D10,no_trade,,,,,
+20260909_002040.SZ,南 京 港,development,H1,no_trade,,,,,
+20260909_002040.SZ,南 京 港,development,H2,no_trade,,,,,
+20260909_002040.SZ,南 京 港,development,D1,no_trade,,,,,
+20260909_002040.SZ,南 京 港,development,D3,no_trade,,,,,
+20260909_002040.SZ,南 京 港,development,D5,no_trade,,,,,
+20260909_002040.SZ,南 京 港,development,D10,no_trade,,,,,
+20260910_600744.SH,华银电力,development,H1,no_trade,,,,,
+20260910_600744.SH,华银电力,development,H2,no_trade,,,,,
+20260910_600744.SH,华银电力,development,D1,no_trade,,,,,
+20260910_600744.SH,华银电力,development,D3,no_trade,,,,,
+20260910_600744.SH,华银电力,development,D5,no_trade,,,,,
+20260910_600744.SH,华银电力,development,D10,no_trade,,,,,
+20260910_603105.SH,芯能科技,development,H1,no_trade,,,,,
+20260910_603105.SH,芯能科技,development,H2,no_trade,,,,,
+20260910_603105.SH,芯能科技,development,D1,no_trade,,,,,
+20260910_603105.SH,芯能科技,development,D3,no_trade,,,,,
+20260910_603105.SH,芯能科技,development,D5,no_trade,,,,,
+20260910_603105.SH,芯能科技,development,D10,no_trade,,,,,
+20260918_002300.SZ,太阳电缆,development,H1,no_trade,,,,,
+20260918_002300.SZ,太阳电缆,development,H2,no_trade,,,,,
+20260918_002300.SZ,太阳电缆,development,D1,no_trade,,,,,
+20260918_002300.SZ,太阳电缆,development,D3,no_trade,,,,,
+20260918_002300.SZ,太阳电缆,development,D5,no_trade,,,,,
+20260918_002300.SZ,太阳电缆,development,D10,no_trade,,,,,
+20260918_603118.SH,共进股份,development,H1,no_trade,,,,,
+20260918_603118.SH,共进股份,development,H2,no_trade,,,,,
+20260918_603118.SH,共进股份,development,D1,no_trade,,,,,
+20260918_603118.SH,共进股份,development,D3,no_trade,,,,,
+20260918_603118.SH,共进股份,development,D5,no_trade,,,,,
+20260918_603118.SH,共进股份,development,D10,no_trade,,,,,
+20260918_603138.SH,海量数据,development,H1,no_trade,,,,,
+20260918_603138.SH,海量数据,development,H2,no_trade,,,,,
+20260918_603138.SH,海量数据,development,D1,no_trade,,,,,
+20260918_603138.SH,海量数据,development,D3,no_trade,,,,,
+20260918_603138.SH,海量数据,development,D5,no_trade,,,,,
+20260918_603138.SH,海量数据,development,D10,no_trade,,,,,
+20260922_002313.SZ,日海智能,development,H1,censored,,,,,
+20260922_002313.SZ,日海智能,development,H2,censored,,,,,
+20260922_002313.SZ,日海智能,development,D1,censored,,,20261013,,
+20260922_002313.SZ,日海智能,development,D3,censored,,,20261013,,
+20260922_002313.SZ,日海智能,development,D5,censored,,,20261013,,
+20260922_002313.SZ,日海智能,development,D10,censored,,,20261013,,

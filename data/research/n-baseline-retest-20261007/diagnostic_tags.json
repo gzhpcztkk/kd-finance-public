@@ -1,0 +1,353 @@
+[
+  {
+    "id": "20260702_603135.SH",
+    "name": "中重科技",
+    "net_rr": 0.9651336064040742,
+    "context_tags": {
+      "M": true,
+      "E": false,
+      "S": true,
+      "T": true,
+      "C": false
+    },
+    "role": "diagnostic_only"
+  },
+  {
+    "id": "20260703_002283.SZ",
+    "name": "天润工业",
+    "net_rr": 2.182467693315743,
+    "context_tags": {
+      "M": false,
+      "E": true,
+      "S": true,
+      "T": true,
+      "C": false
+    },
+    "role": "diagnostic_only"
+  },
+  {
+    "id": "20260703_600530.SH",
+    "name": "交大昂立",
+    "net_rr": 1.4268065954780464,
+    "context_tags": {
+      "M": true,
+      "E": false,
+      "S": false,
+      "T": false,
+      "C": false
+    },
+    "role": "diagnostic_only"
+  },
+  {
+    "id": "20260706_000593.SZ",
+    "name": "德龙汇能",
+    "net_rr": 0.9425019632341487,
+    "context_tags": {
+      "M": false,
+      "E": true,
+      "S": false,
+      "T": false,
+      "C": false
+    },
+    "role": "diagnostic_only"
+  },
+  {
+    "id": "20260713_603313.SH",
+    "name": "梦百合",
+    "net_rr": 1.3807581064718917,
+    "context_tags": {
+      "M": false,
+      "E": false,
+      "S": false,
+      "T": false,
+      "C": false
+    },
+    "role": "diagnostic_only"
+  },
+  {
+    "id": "20260727_002365.SZ",
+    "name": "永安药业",
+    "net_rr": 1.8113370618494928,
+    "context_tags": {
+      "M": false,
+      "E": false,
+      "S": true,
+      "T": false,
+      "C": false
+    },
+    "role": "diagnostic_only"
+  },
+  {
+    "id": "20260807_000506.SZ",
+    "name": "招金黄金",
+    "net_rr": 1.1423950139110253,
+    "context_tags": {
+      "M": false,
+      "E": false,
+      "S": false,
+      "T": true,
+      "C": false
+    },
+    "role": "diagnostic_only"
+  },
+  {
+    "id": "20260811_002235.SZ",
+    "name": "安妮股份",
+    "net_rr": 1.7960048797765333,
+    "context_tags": {
+      "M": false,
+      "E": false,
+      "S": false,
+      "T": false,
+      "C": false
+    },
+    "role": "diagnostic_only"
+  },
+  {
+    "id": "20260812_603191.SH",
+    "name": "望变电气",
+    "net_rr": 1.3278541732560019,
+    "context_tags": {
+      "M": true,
+      "E": false,
+      "S": true,
+      "T": false,
+      "C": false
+    },
+    "role": "diagnostic_only"
+  },
+  {
+    "id": "20260812_603696.SH",
+    "name": "安记食品",
+    "net_rr": 1.3063329047688892,
+    "context_tags": {
+      "M": true,
+      "E": true,
+      "S": false,
+      "T": false,
+      "C": false
+    },
+    "role": "diagnostic_only"
+  },
+  {
+    "id": "20260813_601026.SH",
+    "name": "道生天合",
+    "net_rr": 1.5608691628596978,
+    "context_tags": {
+      "M": false,
+      "E": false,
+      "S": false,
+      "T": false,
+      "C": false
+    },
+    "role": "diagnostic_only"
+  },
+  {
+    "id": "20260814_002951.SZ",
+    "name": "金时科技",
+    "net_rr": 1.708639401335441,
+    "context_tags": {
+      "M": false,
+      "E": false,
+      "S": false,
+      "T": true,
+      "C": false
+    },
+    "role": "diagnostic_only"
+  },
+  {
+    "id": "20260814_002989.SZ",
+    "name": "中天精装",
+    "net_rr": 2.0093082748769437,
+    "context_tags": {
+      "M": false,
+      "E": false,
+      "S": false,
+      "T": false,
+      "C": false
+    },
+    "role": "diagnostic_only"
+  },
+  {
+    "id": "20260817_002258.SZ",
+    "name": "利尔化学",
+    "net_rr": 1.3138921690685887,
+    "context_tags": {
+      "M": false,
+      "E": true,
+      "S": false,
+      "T": false,
+      "C": false
+    },
+    "role": "diagnostic_only"
+  },
+  {
+    "id": "20260825_002880.SZ",
+    "name": "卫光生物",
+    "net_rr": 2.4001519675858445,
+    "context_tags": {
+      "M": false,
+      "E": false,
+      "S": false,
+      "T": false,
+      "C": false
+    },
+    "role": "diagnostic_only"
+  },
+  {
+    "id": "20260827_603938.SH",
+    "name": "三孚股份",
+    "net_rr": 1.738084874972985,
+    "context_tags": {
+      "M": false,
+      "E": false,
+      "S": true,
+      "T": false,
+      "C": false
+    },
+    "role": "diagnostic_only"
+  },
+  {
+    "id": "20260902_603978.SH",
+    "name": "深圳新星",
+    "net_rr": 1.156352839983292,
+    "context_tags": {
+      "M": false,
+      "E": false,
+      "S": true,
+      "T": false,
+      "C": false
+    },
+    "role": "diagnostic_only"
+  },
+  {
+    "id": "20260904_002124.SZ",
+    "name": "天邦食品",
+    "net_rr": 1.4942679067725522,
+    "context_tags": {
+      "M": true,
+      "E": false,
+      "S": false,
+      "T": false,
+      "C": false
+    },
+    "role": "diagnostic_only"
+  },
+  {
+    "id": "20260907_002957.SZ",
+    "name": "科瑞技术",
+    "net_rr": 2.346563532842786,
+    "context_tags": {
+      "M": false,
+      "E": false,
+      "S": false,
+      "T": false,
+      "C": false
+    },
+    "role": "diagnostic_only"
+  },
+  {
+    "id": "20260908_000020.SZ",
+    "name": "深华发Ａ",
+    "net_rr": 1.5926170784702218,
+    "context_tags": {
+      "M": true,
+      "E": false,
+      "S": false,
+      "T": false,
+      "C": false
+    },
+    "role": "diagnostic_only"
+  },
+  {
+    "id": "20260909_002040.SZ",
+    "name": "南 京 港",
+    "net_rr": 1.5396515953209526,
+    "context_tags": {
+      "M": false,
+      "E": false,
+      "S": false,
+      "T": false,
+      "C": false
+    },
+    "role": "diagnostic_only"
+  },
+  {
+    "id": "20260910_600744.SH",
+    "name": "华银电力",
+    "net_rr": 1.117687149803805,
+    "context_tags": {
+      "M": true,
+      "E": true,
+      "S": true,
+      "T": false,
+      "C": true
+    },
+    "role": "diagnostic_only"
+  },
+  {
+    "id": "20260910_603105.SH",
+    "name": "芯能科技",
+    "net_rr": 1.2431561554183392,
+    "context_tags": {
+      "M": false,
+      "E": true,
+      "S": true,
+      "T": false,
+      "C": false
+    },
+    "role": "diagnostic_only"
+  },
+  {
+    "id": "20260918_002300.SZ",
+    "name": "太阳电缆",
+    "net_rr": 1.1355320118178056,
+    "context_tags": {
+      "M": false,
+      "E": false,
+      "S": false,
+      "T": false,
+      "C": false
+    },
+    "role": "diagnostic_only"
+  },
+  {
+    "id": "20260918_603118.SH",
+    "name": "共进股份",
+    "net_rr": 1.2832369375263848,
+    "context_tags": {
+      "M": false,
+      "E": true,
+      "S": true,
+      "T": false,
+      "C": false
+    },
+    "role": "diagnostic_only"
+  },
+  {
+    "id": "20260918_603138.SH",
+    "name": "海量数据",
+    "net_rr": 1.6602338933113554,
+    "context_tags": {
+      "M": false,
+      "E": true,
+      "S": true,
+      "T": false,
+      "C": false
+    },
+    "role": "diagnostic_only"
+  },
+  {
+    "id": "20260922_002313.SZ",
+    "name": "日海智能",
+    "net_rr": 1.9115696462287783,
+    "context_tags": {
+      "M": false,
+      "E": false,
+      "S": false,
+      "T": true,
+      "C": false
+    },
+    "role": "diagnostic_only"
+  }
+]

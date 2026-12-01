@@ -1,0 +1,115 @@
+[
+  {
+    "id": "20261012_600192.SH",
+    "name": "长城电工",
+    "zone": [
+      7.33,
+      7.4799999999999995
+    ],
+    "stop": 7.18,
+    "max_fee_scenario_R": 1.8536285746618895,
+    "best": {
+      "quoted_price": 7.33,
+      "quantity": 400,
+      "buy_outlay": 2938.466,
+      "reward": 135.1332303500003,
+      "risk": 72.90199999999959,
+      "R": 1.8536285746618895
+    },
+    "accepted_price_count": 0,
+    "cost_scope": "minimum commission 5 CNY per side ASSUMED, slip 5bp each; stamp/transfer excluded so optimistic bound under this fee hypothesis"
+  },
+  {
+    "id": "20261013_001229.SZ",
+    "name": "魅视科技",
+    "zone": [
+      37.632,
+      38.664
+    ],
+    "stop": 36.6,
+    "max_fee_scenario_R": null,
+    "best": null,
+    "accepted_price_count": 0,
+    "cost_scope": "minimum commission 5 CNY per side ASSUMED, slip 5bp each; stamp/transfer excluded so optimistic bound under this fee hypothesis"
+  },
+  {
+    "id": "20261014_001299.SZ",
+    "name": "美能能源",
+    "zone": [
+      10.040000000000001,
+      10.26
+    ],
+    "stop": 9.82,
+    "max_fee_scenario_R": 1.5967469170864212,
+    "best": {
+      "quoted_price": 10.04,
+      "quantity": 200,
+      "buy_outlay": 2014.004,
+      "reward": 89.39547290000019,
+      "risk": 55.985999999999876,
+      "R": 1.5967469170864212
+    },
+    "accepted_price_count": 0,
+    "cost_scope": "minimum commission 5 CNY per side ASSUMED, slip 5bp each; stamp/transfer excluded so optimistic bound under this fee hypothesis"
+  },
+  {
+    "id": "20261016_000576.SZ",
+    "name": "甘化科工",
+    "zone": [
+      8.129999999999999,
+      8.29
+    ],
+    "stop": 7.97,
+    "max_fee_scenario_R": 1.832820653190454,
+    "best": {
+      "quoted_price": 8.13,
+      "quantity": 300,
+      "buy_outlay": 2445.2194999999997,
+      "reward": 110.72985976250038,
+      "risk": 60.41499999999951,
+      "R": 1.832820653190454
+    },
+    "accepted_price_count": 0,
+    "cost_scope": "minimum commission 5 CNY per side ASSUMED, slip 5bp each; stamp/transfer excluded so optimistic bound under this fee hypothesis"
+  },
+  {
+    "id": "20261016_600802.SH",
+    "name": "福建水泥",
+    "zone": [
+      6.156,
+      6.312
+    ],
+    "stop": 6.0,
+    "max_fee_scenario_R": 1.4649276899727983,
+    "best": {
+      "quoted_price": 6.16,
+      "quantity": 400,
+      "buy_outlay": 2470.232,
+      "reward": 111.96735320000062,
+      "risk": 76.43199999999979,
+      "R": 1.4649276899727983
+    },
+    "accepted_price_count": 0,
+    "cost_scope": "minimum commission 5 CNY per side ASSUMED, slip 5bp each; stamp/transfer excluded so optimistic bound under this fee hypothesis"
+  },
+  {
+    "id": "20261016_600843.SH",
+    "name": "上工申贝",
+    "zone": [
+      8.244,
+      8.418
+    ],
+    "stop": 8.07,
+    "max_fee_scenario_R": 1.6932315541852374,
+    "best": {
+      "quoted_price": 8.25,
+      "quantity": 300,
+      "buy_outlay": 2481.2375,
+      "reward": 112.51185031250043,
+      "risk": 66.44799999999987,
+      "R": 1.6932315541852374
+    },
+    "accepted_price_count": 0,
+    "cost_scope": "minimum commission 5 CNY per side ASSUMED, slip 5bp each; stamp/transfer excluded so optimistic bound under this fee hypothesis"
+  }
+]

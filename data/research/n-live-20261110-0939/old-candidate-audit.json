@@ -1,0 +1,441 @@
+[
+  {
+    "code": "000676.SZ",
+    "name": "智度股份",
+    "date": "20261030",
+    "zone": [
+      6.45,
+      6.49
+    ],
+    "stop": 6.41,
+    "close": 6.85,
+    "low": 6.75,
+    "raw_189": [
+      6.45,
+      6.48
+    ],
+    "all_gates": "reject_M",
+    "history": "pass",
+    "current": {
+      "code": "000676",
+      "name": "智度股份",
+      "price": 6.92,
+      "prev": 6.77,
+      "open": 6.82,
+      "time": "20261110093912",
+      "pct": 2.22,
+      "high": 6.92,
+      "low": 6.79,
+      "vol": 81564.0,
+      "amount": 5603.0,
+      "up": 7.45,
+      "down": 6.09
+    },
+    "previous_close": {
+      "ts_code": "000676.SZ",
+      "trade_date": "20261109",
+      "open": 6.9,
+      "high": 7.01,
+      "low": 6.76,
+      "close": 6.77,
+      "pre_close": 6.85,
+      "change": -0.08,
+      "pct_chg": -1.1679,
+      "vol": 565981.37,
+      "amount": 388770.88668
+    }
+  },
+  {
+    "code": "301520.SZ",
+    "name": "万邦医药",
+    "date": "20261030",
+    "zone": [
+      49.660000000000004,
+      52.260000000000005
+    ],
+    "stop": 47.06,
+    "close": 57.8,
+    "low": 57.08,
+    "raw_189": null,
+    "all_gates": "reject_M",
+    "history": "pass",
+    "current": {
+      "code": "301520",
+      "name": "万邦医药",
+      "price": 60.81,
+      "prev": 61.21,
+      "open": 60.62,
+      "time": "20261110093912",
+      "pct": -0.65,
+      "high": 62.0,
+      "low": 60.38,
+      "vol": 21532.0,
+      "amount": 13167.0,
+      "up": 73.45,
+      "down": 48.97
+    },
+    "previous_close": {
+      "ts_code": "301520.SZ",
+      "trade_date": "20261109",
+      "open": 58.21,
+      "high": 61.75,
+      "low": 57.94,
+      "close": 61.21,
+      "pre_close": 57.8,
+      "change": 3.41,
+      "pct_chg": 5.8997,
+      "vol": 108841.67,
+      "amount": 657435.58298
+    }
+  },
+  {
+    "code": "600721.SH",
+    "name": "百花医药",
+    "date": "20261030",
+    "zone": [
+      8.725999999999999,
+      9.001999999999999
+    ],
+    "stop": 8.45,
+    "close": 9.71,
+    "low": 9.62,
+    "raw_189": null,
+    "all_gates": "reject_M",
+    "history": "pass",
+    "current": {
+      "code": "600721",
+      "name": "百花医药",
+      "price": 10.14,
+      "prev": 9.97,
+      "open": 10.07,
+      "time": "20261110093912",
+      "pct": 1.71,
+      "high": 10.28,
+      "low": 10.01,
+      "vol": 126751.0,
+      "amount": 12855.0,
+      "up": 10.97,
+      "down": 8.97
+    },
+    "previous_close": {
+      "ts_code": "600721.SH",
+      "trade_date": "20261109",
+      "open": 9.71,
+      "high": 10.23,
+      "low": 9.71,
+      "close": 9.97,
+      "pre_close": 9.71,
+      "change": 0.26,
+      "pct_chg": 2.6777,
+      "vol": 726588.6,
+      "amount": 728994.193
+    }
+  },
+  {
+    "code": "603258.SH",
+    "name": "电魂网络",
+    "date": "20261102",
+    "zone": [
+      13.729999999999999,
+      14.09
+    ],
+    "stop": 13.37,
+    "close": 15.85,
+    "low": 15.52,
+    "raw_189": null,
+    "all_gates": "reject_M",
+    "history": "pass",
+    "current": {
+      "code": "603258",
+      "name": "电魂网络",
+      "price": 16.29,
+      "prev": 16.0,
+      "open": 15.77,
+      "time": "20261110093912",
+      "pct": 1.81,
+      "high": 16.47,
+      "low": 15.71,
+      "vol": 49691.0,
+      "amount": 8055.0,
+      "up": 17.6,
+      "down": 14.4
+    },
+    "previous_close": {
+      "ts_code": "603258.SH",
+      "trade_date": "20261109",
+      "open": 15.83,
+      "high": 16.55,
+      "low": 15.65,
+      "close": 16.0,
+      "pre_close": 15.85,
+      "change": 0.15,
+      "pct_chg": 0.9464,
+      "vol": 218551.0,
+      "amount": 351591.48
+    }
+  },
+  {
+    "code": "301513.SZ",
+    "name": "尚水智能",
+    "date": "20261103",
+    "zone": [
+      46.476,
+      48.552
+    ],
+    "stop": 44.4,
+    "close": 55.39,
+    "low": 55.06,
+    "raw_189": null,
+    "all_gates": "reject_M",
+    "history": "pass",
+    "current": {
+      "code": "301513",
+      "name": "尚水智能",
+      "price": 59.0,
+      "prev": 58.16,
+      "open": 57.95,
+      "time": "20261110093912",
+      "pct": 1.44,
+      "high": 59.08,
+      "low": 56.94,
+      "vol": 10104.0,
+      "amount": 5847.0,
+      "up": 69.79,
+      "down": 46.53
+    },
+    "previous_close": {
+      "ts_code": "301513.SZ",
+      "trade_date": "20261109",
+      "open": 56.17,
+      "high": 59.49,
+      "low": 55.01,
+      "close": 58.16,
+      "pre_close": 55.39,
+      "change": 2.77,
+      "pct_chg": 5.0009,
+      "vol": 63153.36,
+      "amount": 365763.16271
+    }
+  },
+  {
+    "code": "601123.SH",
+    "name": "马矿股份",
+    "date": "20261103",
+    "zone": [
+      13.83,
+      14.14
+    ],
+    "stop": 13.52,
+    "close": 14.9,
+    "low": 14.88,
+    "raw_189": [
+      13.83,
+      13.84
+    ],
+    "all_gates": "reject_M",
+    "history": "pass",
+    "current": {
+      "code": "601123",
+      "name": "马矿股份",
+      "price": 15.14,
+      "prev": 15.13,
+      "open": 15.16,
+      "time": "20261110093914",
+      "pct": 0.07,
+      "high": 15.36,
+      "low": 15.03,
+      "vol": 26580.0,
+      "amount": 4039.0,
+      "up": 16.64,
+      "down": 13.62
+    },
+    "previous_close": {
+      "ts_code": "601123.SH",
+      "trade_date": "20261109",
+      "open": 15.0,
+      "high": 15.45,
+      "low": 15.0,
+      "close": 15.13,
+      "pre_close": 14.9,
+      "change": 0.23,
+      "pct_chg": 1.5436,
+      "vol": 156853.47,
+      "amount": 237637.758
+    }
+  },
+  {
+    "code": "301583.SZ",
+    "name": "托伦斯",
+    "date": "20261104",
+    "zone": [
+      83.238,
+      86.476
+    ],
+    "stop": 80.0,
+    "close": 101.4,
+    "low": 98.8,
+    "raw_189": null,
+    "all_gates": "reject_M",
+    "history": "pass",
+    "current": {
+      "code": "301583",
+      "name": "托伦斯",
+      "price": 104.1,
+      "prev": 104.38,
+      "open": 110.16,
+      "time": "20261110093912",
+      "pct": -0.27,
+      "high": 112.11,
+      "low": 103.9,
+      "vol": 28872.0,
+      "amount": 30878.0,
+      "up": 125.26,
+      "down": 83.5
+    },
+    "previous_close": {
+      "ts_code": "301583.SZ",
+      "trade_date": "20261109",
+      "open": 102.18,
+      "high": 104.5,
+      "low": 99.5,
+      "close": 104.38,
+      "pre_close": 101.4,
+      "change": 2.98,
+      "pct_chg": 2.9389,
+      "vol": 77704.03,
+      "amount": 796258.16344
+    }
+  },
+  {
+    "code": "001359.SZ",
+    "name": "平安电工",
+    "date": "20261104",
+    "zone": [
+      63.404,
+      64.958
+    ],
+    "stop": 61.85,
+    "close": 66.66,
+    "low": 66.6,
+    "raw_189": null,
+    "all_gates": "reject_M",
+    "history": "pass",
+    "current": {
+      "code": "001359",
+      "name": "平安电工",
+      "price": 68.47,
+      "prev": 66.53,
+      "open": 68.8,
+      "time": "20261110093912",
+      "pct": 2.92,
+      "high": 70.12,
+      "low": 68.3,
+      "vol": 5645.0,
+      "amount": 3895.0,
+      "up": 73.18,
+      "down": 59.88
+    },
+    "previous_close": {
+      "ts_code": "001359.SZ",
+      "trade_date": "20261109",
+      "open": 67.31,
+      "high": 68.58,
+      "low": 66.36,
+      "close": 66.53,
+      "pre_close": 66.66,
+      "change": -0.13,
+      "pct_chg": -0.195,
+      "vol": 21606.27,
+      "amount": 145636.92765
+    }
+  },
+  {
+    "code": "603767.SH",
+    "name": "中马传动",
+    "date": "20261104",
+    "zone": [
+      14.242,
+      14.584
+    ],
+    "stop": 13.9,
+    "close": 15.58,
+    "low": 15.51,
+    "raw_189": null,
+    "all_gates": "reject_M",
+    "history": "pass",
+    "current": {
+      "code": "603767",
+      "name": "中马传动",
+      "price": 16.16,
+      "prev": 16.07,
+      "open": 16.12,
+      "time": "20261110093912",
+      "pct": 0.56,
+      "high": 16.31,
+      "low": 16.03,
+      "vol": 23093.0,
+      "amount": 3732.0,
+      "up": 17.68,
+      "down": 14.46
+    },
+    "previous_close": {
+      "ts_code": "603767.SH",
+      "trade_date": "20261109",
+      "open": 15.89,
+      "high": 16.25,
+      "low": 15.76,
+      "close": 16.07,
+      "pre_close": 15.58,
+      "change": 0.49,
+      "pct_chg": 3.1451,
+      "vol": 151979.6,
+      "amount": 243483.469
+    }
+  },
+  {
+    "code": "603248.SH",
+    "name": "锡华科技",
+    "date": "20261104",
+    "zone": [
+      16.608,
+      16.956
+    ],
+    "stop": 16.26,
+    "close": 17.64,
+    "low": 17.37,
+    "raw_189": [
+      16.6,
+      16.65
+    ],
+    "all_gates": "reject_M",
+    "history": "pass",
+    "current": {
+      "code": "603248",
+      "name": "锡华科技",
+      "price": 17.52,
+      "prev": 17.56,
+      "open": 17.69,
+      "time": "20261110093913",
+      "pct": -0.23,
+      "high": 17.78,
+      "low": 17.48,
+      "vol": 8698.0,
+      "amount": 1530.0,
+      "up": 19.32,
+      "down": 15.8
+    },
+    "previous_close": {
+      "ts_code": "603248.SH",
+      "trade_date": "20261109",
+      "open": 17.66,
+      "high": 17.96,
+      "low": 17.42,
+      "close": 17.56,
+      "pre_close": 17.64,
+      "change": -0.08,
+      "pct_chg": -0.4535,
+      "vol": 57250.12,
+      "amount": 101085.892
+    }
+  }
+]

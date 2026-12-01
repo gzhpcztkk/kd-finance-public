@@ -1,0 +1,2242 @@
+[
+  {
+    "code": "002322.SZ",
+    "name": "理工能科",
+    "industry": "软件开发",
+    "history_reason": "continuity_mismatch",
+    "prior7_limitdown_dates": [],
+    "quote": {
+      "code": "002322",
+      "name": "理工能科",
+      "close": 13.08,
+      "open": 13.08,
+      "high": 13.08,
+      "low": 12.67,
+      "asof": "20261013131400",
+      "pct": 10.01
+    },
+    "pool": {
+      "c": "002322",
+      "m": 0,
+      "n": "理工能科",
+      "p": 13080,
+      "zdp": 10.008410453796387,
+      "amount": 311624832,
+      "ltsz": 4596062551.32,
+      "tshare": 4781105821.44,
+      "hs": 6.835588455200195,
+      "lbc": 1,
+      "fbt": 93000,
+      "lbt": 100703,
+      "fund": 136854732,
+      "zbc": 1,
+      "hybk": "软件开发",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      },
+      "quote": {
+        "code": "002322",
+        "name": "理工能科",
+        "close": 13.08,
+        "open": 13.08,
+        "high": 13.08,
+        "low": 12.67,
+        "asof": "20261013131400",
+        "pct": 10.01
+      }
+    },
+    "source_paths": [
+      "data/research/n-r189-recent-20261007/daily/002322.SZ.json",
+      "data/research/n-screen-20261013-1313/history_daily_002322.SZ.json",
+      "data/research/n-r189-recent-20261007/stk_limit/002322.SZ.json",
+      "data/research/n-screen-20261013-1313/history_stk_limit_002322.SZ.json"
+    ]
+  },
+  {
+    "code": "600318.SH",
+    "name": "新力金融",
+    "industry": "多元金融",
+    "history_reason": "pass",
+    "prior7_limitdown_dates": [],
+    "quote": {
+      "code": "600318",
+      "name": "新力金融",
+      "close": 7.59,
+      "open": 7.1,
+      "high": 7.59,
+      "low": 7.03,
+      "asof": "20261013131407",
+      "pct": 10.0
+    },
+    "pool": {
+      "c": "600318",
+      "m": 1,
+      "n": "新力金融",
+      "p": 7590,
+      "zdp": 10.0,
+      "amount": 424782400,
+      "ltsz": 3891602726.88,
+      "tshare": 3891602726.88,
+      "hs": 11.064229965209961,
+      "lbc": 1,
+      "fbt": 93143,
+      "lbt": 112525,
+      "fund": 115736874,
+      "zbc": 2,
+      "hybk": "多元金融",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      },
+      "quote": {
+        "code": "600318",
+        "name": "新力金融",
+        "close": 7.59,
+        "open": 7.1,
+        "high": 7.59,
+        "low": 7.03,
+        "asof": "20261013131407",
+        "pct": 10.0
+      }
+    },
+    "source_paths": [
+      "data/research/n-r189-recent-20261007/daily/600318.SH.json",
+      "data/research/n-r189-recent-20261007/stk_limit/600318.SH.json"
+    ],
+    "provisional_zone": [
+      7.142,
+      7.2540000000000004
+    ],
+    "provisional_stop": 7.03,
+    "r2_raw_prices": [
+      7.15,
+      7.16,
+      7.17,
+      7.18
+    ]
+  },
+  {
+    "code": "000823.SZ",
+    "name": "超声电子",
+    "industry": "元件",
+    "history_reason": "prior7_unclean",
+    "prior7_limitdown_dates": [
+      "20260924"
+    ],
+    "quote": {
+      "code": "000823",
+      "name": "超声电子",
+      "close": 22.32,
+      "open": 21.14,
+      "high": 22.32,
+      "low": 21.14,
+      "asof": "20261013131409",
+      "pct": 10.0
+    },
+    "pool": {
+      "c": "000823",
+      "m": 0,
+      "n": "超声电子",
+      "p": 22320,
+      "zdp": 10.004928588867188,
+      "amount": 868477296,
+      "ltsz": 13278885967.44,
+      "tshare": 13279393635.84,
+      "hs": 6.709610939025879,
+      "lbc": 1,
+      "fbt": 93154,
+      "lbt": 93154,
+      "fund": 1450031745,
+      "zbc": 0,
+      "hybk": "元件",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      },
+      "quote": {
+        "code": "000823",
+        "name": "超声电子",
+        "close": 22.32,
+        "open": 21.14,
+        "high": 22.32,
+        "low": 21.14,
+        "asof": "20261013131409",
+        "pct": 10.0
+      }
+    },
+    "source_paths": [
+      "data/research/n-r189-recent-20261007/daily/000823.SZ.json",
+      "data/research/n-screen-20261013-1313/history_daily_000823.SZ.json",
+      "data/research/n-r189-recent-20261007/stk_limit/000823.SZ.json",
+      "data/research/n-screen-20261013-1313/history_stk_limit_000823.SZ.json"
+    ]
+  },
+  {
+    "code": "002184.SZ",
+    "name": "海得控制",
+    "industry": "自动化设",
+    "history_reason": "no_prior30_limit_up",
+    "prior7_limitdown_dates": [],
+    "quote": {
+      "code": "002184",
+      "name": "海得控制",
+      "close": 11.07,
+      "open": 9.92,
+      "high": 11.07,
+      "low": 9.86,
+      "asof": "20261013131400",
+      "pct": 10.04
+    },
+    "pool": {
+      "c": "002184",
+      "m": 0,
+      "n": "海得控制",
+      "p": 11070,
+      "zdp": 10.039761543273926,
+      "amount": 175795425,
+      "ltsz": 2748562794.54,
+      "tshare": 3895625633.76,
+      "hs": 6.470039367675781,
+      "lbc": 1,
+      "fbt": 93212,
+      "lbt": 93248,
+      "fund": 85585623,
+      "zbc": 1,
+      "hybk": "自动化设",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      },
+      "quote": {
+        "code": "002184",
+        "name": "海得控制",
+        "close": 11.07,
+        "open": 9.92,
+        "high": 11.07,
+        "low": 9.86,
+        "asof": "20261013131400",
+        "pct": 10.04
+      }
+    },
+    "source_paths": [
+      "data/research/n-r189-recent-20261007/daily/002184.SZ.json",
+      "data/research/n-r189-recent-20261007/stk_limit/002184.SZ.json"
+    ]
+  },
+  {
+    "code": "002917.SZ",
+    "name": "金奥博",
+    "industry": "化学制品",
+    "history_reason": "no_prior30_limit_up",
+    "prior7_limitdown_dates": [],
+    "quote": {
+      "code": "002917",
+      "name": "金奥博",
+      "close": 11.0,
+      "open": 11.0,
+      "high": 11.0,
+      "low": 10.51,
+      "asof": "20261013131403",
+      "pct": 10.0
+    },
+    "pool": {
+      "c": "002917",
+      "m": 0,
+      "n": "金奥博",
+      "p": 11000,
+      "zdp": 10.0,
+      "amount": 140500066,
+      "ltsz": 2866014041.0,
+      "tshare": 3823756112.0,
+      "hs": 4.947856903076172,
+      "lbc": 1,
+      "fbt": 92500,
+      "lbt": 93648,
+      "fund": 71794800,
+      "zbc": 1,
+      "hybk": "化学制品",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      },
+      "quote": {
+        "code": "002917",
+        "name": "金奥博",
+        "close": 11.0,
+        "open": 11.0,
+        "high": 11.0,
+        "low": 10.51,
+        "asof": "20261013131403",
+        "pct": 10.0
+      }
+    },
+    "source_paths": []
+  },
+  {
+    "code": "000833.SZ",
+    "name": "粤桂股份",
+    "industry": "综合Ⅱ",
+    "history_reason": "pass",
+    "prior7_limitdown_dates": [],
+    "quote": {
+      "code": "000833",
+      "name": "粤桂股份",
+      "close": 20.65,
+      "open": 19.67,
+      "high": 20.65,
+      "low": 19.67,
+      "asof": "20261013131409",
+      "pct": 10.02
+    },
+    "pool": {
+      "c": "000833",
+      "m": 0,
+      "n": "粤桂股份",
+      "p": 20650,
+      "zdp": 10.015983581542969,
+      "amount": 695006208,
+      "ltsz": 9369042363.8,
+      "tshare": 17658165884.8,
+      "hs": 7.503756523132324,
+      "lbc": 1,
+      "fbt": 93412,
+      "lbt": 93412,
+      "fund": 323299786,
+      "zbc": 0,
+      "hybk": "综合Ⅱ",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      },
+      "quote": {
+        "code": "000833",
+        "name": "粤桂股份",
+        "close": 20.65,
+        "open": 19.67,
+        "high": 20.65,
+        "low": 19.67,
+        "asof": "20261013131409",
+        "pct": 10.02
+      }
+    },
+    "source_paths": [
+      "data/research/n-r189-recent-20261007/daily/000833.SZ.json",
+      "data/research/n-r189-recent-20261007/stk_limit/000833.SZ.json"
+    ],
+    "provisional_zone": [
+      19.866,
+      20.062
+    ],
+    "provisional_stop": 19.67,
+    "r2_raw_prices": [
+      19.87,
+      19.88,
+      19.89,
+      19.9,
+      19.91,
+      19.92,
+      19.93,
+      19.94,
+      19.95,
+      19.96,
+      19.97,
+      19.98,
+      19.99,
+      20.0,
+      20.01,
+      20.02,
+      20.03,
+      20.04,
+      20.05
+    ]
+  },
+  {
+    "code": "603767.SH",
+    "name": "中马传动",
+    "industry": "汽车零部",
+    "history_reason": "pass",
+    "prior7_limitdown_dates": [],
+    "quote": {
+      "code": "603767",
+      "name": "中马传动",
+      "close": 15.72,
+      "open": 14.18,
+      "high": 15.72,
+      "low": 14.06,
+      "asof": "20261013131407",
+      "pct": 10.01
+    },
+    "pool": {
+      "c": "603767",
+      "m": 1,
+      "n": "中马传动",
+      "p": 15720,
+      "zdp": 10.006998062133789,
+      "amount": 201561934,
+      "ltsz": 4851687180.0,
+      "tshare": 4851687242.88,
+      "hs": 4.233124732971191,
+      "lbc": 1,
+      "fbt": 93434,
+      "lbt": 93534,
+      "fund": 128113959,
+      "zbc": 1,
+      "hybk": "汽车零部",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      },
+      "quote": {
+        "code": "603767",
+        "name": "中马传动",
+        "close": 15.72,
+        "open": 14.18,
+        "high": 15.72,
+        "low": 14.06,
+        "asof": "20261013131407",
+        "pct": 10.01
+      }
+    },
+    "source_paths": [
+      "data/research/n-r189-recent-20261007/daily/603767.SH.json",
+      "data/research/n-r189-recent-20261007/stk_limit/603767.SH.json"
+    ],
+    "provisional_zone": [
+      14.392,
+      14.724
+    ],
+    "provisional_stop": 14.06,
+    "r2_raw_prices": []
+  },
+  {
+    "code": "000668.SZ",
+    "name": "荣丰控股",
+    "industry": "房地产开",
+    "history_reason": "flat_D1",
+    "prior7_limitdown_dates": [],
+    "quote": {
+      "code": "000668",
+      "name": "荣丰控股",
+      "close": 20.56,
+      "open": 20.56,
+      "high": 20.56,
+      "low": 20.56,
+      "asof": "20261013131354",
+      "pct": 10.01
+    },
+    "pool": {
+      "c": "000668",
+      "m": 0,
+      "n": "荣丰控股",
+      "p": 20560,
+      "zdp": 10.005350112915039,
+      "amount": 16195112,
+      "ltsz": 3019069258.3999996,
+      "tshare": 3089974098.64,
+      "hs": 0.5364273190498352,
+      "lbc": 1,
+      "fbt": 92500,
+      "lbt": 92500,
+      "fund": 103235872,
+      "zbc": 0,
+      "hybk": "房地产开",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      },
+      "quote": {
+        "code": "000668",
+        "name": "荣丰控股",
+        "close": 20.56,
+        "open": 20.56,
+        "high": 20.56,
+        "low": 20.56,
+        "asof": "20261013131354",
+        "pct": 10.01
+      }
+    },
+    "source_paths": []
+  },
+  {
+    "code": "600408.SH",
+    "name": "安泰集团",
+    "industry": "焦炭Ⅱ",
+    "history_reason": "prior7_unclean",
+    "prior7_limitdown_dates": [],
+    "quote": {
+      "code": "600408",
+      "name": "安泰集团",
+      "close": 3.88,
+      "open": 3.45,
+      "high": 3.88,
+      "low": 3.4,
+      "asof": "20261013131410",
+      "pct": 9.92
+    },
+    "pool": {
+      "c": "600408",
+      "m": 1,
+      "n": "安泰集团",
+      "p": 3880,
+      "zdp": 9.915014266967773,
+      "amount": 555364320,
+      "ltsz": 3906384000.0,
+      "tshare": 3906384000.0,
+      "hs": 14.742103576660156,
+      "lbc": 1,
+      "fbt": 93919,
+      "lbt": 93919,
+      "fund": 156562652,
+      "zbc": 0,
+      "hybk": "焦炭Ⅱ",
+      "zttj": {
+        "days": 4,
+        "ct": 3
+      },
+      "quote": {
+        "code": "600408",
+        "name": "安泰集团",
+        "close": 3.88,
+        "open": 3.45,
+        "high": 3.88,
+        "low": 3.4,
+        "asof": "20261013131410",
+        "pct": 9.92
+      }
+    },
+    "source_paths": [
+      "data/research/n-screen-20261012/history_daily_600408.SH.json",
+      "data/research/n-screen-20261012/history_stk_limit_600408.SH.json"
+    ]
+  },
+  {
+    "code": "002549.SZ",
+    "name": "凯美特气",
+    "industry": "化学制品",
+    "history_reason": "no_prior30_limit_up",
+    "prior7_limitdown_dates": [],
+    "quote": {
+      "code": "002549",
+      "name": "凯美特气",
+      "close": 14.25,
+      "open": 12.62,
+      "high": 14.25,
+      "low": 12.38,
+      "asof": "20261013131409",
+      "pct": 10.04
+    },
+    "pool": {
+      "c": "002549",
+      "m": 0,
+      "n": "凯美特气",
+      "p": 14250,
+      "zdp": 10.038609504699707,
+      "amount": 871664032,
+      "ltsz": 9866123245.5,
+      "tshare": 9908707632.0,
+      "hs": 9.21487045288086,
+      "lbc": 1,
+      "fbt": 95406,
+      "lbt": 103527,
+      "fund": 479755989,
+      "zbc": 1,
+      "hybk": "化学制品",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      },
+      "quote": {
+        "code": "002549",
+        "name": "凯美特气",
+        "close": 14.25,
+        "open": 12.62,
+        "high": 14.25,
+        "low": 12.38,
+        "asof": "20261013131409",
+        "pct": 10.04
+      }
+    },
+    "source_paths": []
+  },
+  {
+    "code": "002693.SZ",
+    "name": "双成药业",
+    "industry": "化学制药",
+    "history_reason": "no_prior30_limit_up",
+    "prior7_limitdown_dates": [],
+    "quote": {
+      "code": "002693",
+      "name": "双成药业",
+      "close": 10.32,
+      "open": 9.3,
+      "high": 10.32,
+      "low": 9.15,
+      "asof": "20261013131400",
+      "pct": 10.02
+    },
+    "pool": {
+      "c": "002693",
+      "m": 0,
+      "n": "双成药业",
+      "p": 10320,
+      "zdp": 10.021322250366211,
+      "amount": 303143056,
+      "ltsz": 4241330070.7200003,
+      "tshare": 4279598158.08,
+      "hs": 7.45198917388916,
+      "lbc": 1,
+      "fbt": 95803,
+      "lbt": 95803,
+      "fund": 185689566,
+      "zbc": 0,
+      "hybk": "化学制药",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      },
+      "quote": {
+        "code": "002693",
+        "name": "双成药业",
+        "close": 10.32,
+        "open": 9.3,
+        "high": 10.32,
+        "low": 9.15,
+        "asof": "20261013131400",
+        "pct": 10.02
+      }
+    },
+    "source_paths": [
+      "data/research/n-r189-recent-20261007/daily/002693.SZ.json",
+      "data/research/n-r189-recent-20261007/stk_limit/002693.SZ.json"
+    ]
+  },
+  {
+    "code": "003037.SZ",
+    "name": "三和管桩",
+    "industry": "水泥",
+    "history_reason": "no_prior30_limit_up",
+    "prior7_limitdown_dates": [],
+    "quote": {
+      "code": "003037",
+      "name": "三和管桩",
+      "close": 6.45,
+      "open": 5.86,
+      "high": 6.45,
+      "low": 5.77,
+      "asof": "20261013131400",
+      "pct": 10.07
+    },
+    "pool": {
+      "c": "003037",
+      "m": 0,
+      "n": "三和管桩",
+      "p": 6450,
+      "zdp": 10.068259239196777,
+      "amount": 71608487,
+      "ltsz": 3864031673.1,
+      "tshare": 3864031634.4,
+      "hs": 1.878192663192749,
+      "lbc": 1,
+      "fbt": 93509,
+      "lbt": 93530,
+      "fund": 98479393,
+      "zbc": 1,
+      "hybk": "水泥",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      },
+      "quote": {
+        "code": "003037",
+        "name": "三和管桩",
+        "close": 6.45,
+        "open": 5.86,
+        "high": 6.45,
+        "low": 5.77,
+        "asof": "20261013131400",
+        "pct": 10.07
+      }
+    },
+    "source_paths": []
+  },
+  {
+    "code": "603188.SH",
+    "name": "亚邦股份",
+    "industry": "化学制品",
+    "history_reason": "prior7_unclean",
+    "prior7_limitdown_dates": [],
+    "quote": {
+      "code": "603188",
+      "name": "亚邦股份",
+      "close": 5.46,
+      "open": 5.0,
+      "high": 5.46,
+      "low": 5.0,
+      "asof": "20261013131403",
+      "pct": 10.08
+    },
+    "pool": {
+      "c": "603188",
+      "m": 1,
+      "n": "亚邦股份",
+      "p": 5460,
+      "zdp": 10.080645561218262,
+      "amount": 163751523,
+      "ltsz": 3113128200.0,
+      "tshare": 3113128200.0,
+      "hs": 5.413385391235352,
+      "lbc": 1,
+      "fbt": 93257,
+      "lbt": 93257,
+      "fund": 97278090,
+      "zbc": 0,
+      "hybk": "化学制品",
+      "zttj": {
+        "days": 6,
+        "ct": 3
+      },
+      "quote": {
+        "code": "603188",
+        "name": "亚邦股份",
+        "close": 5.46,
+        "open": 5.0,
+        "high": 5.46,
+        "low": 5.0,
+        "asof": "20261013131403",
+        "pct": 10.08
+      }
+    },
+    "source_paths": []
+  },
+  {
+    "code": "002640.SZ",
+    "name": "跨境通",
+    "industry": "互联网电",
+    "history_reason": "pass",
+    "prior7_limitdown_dates": [],
+    "quote": {
+      "code": "002640",
+      "name": "跨境通",
+      "close": 3.89,
+      "open": 3.52,
+      "high": 3.89,
+      "low": 3.47,
+      "asof": "20261013131409",
+      "pct": 9.89
+    },
+    "pool": {
+      "c": "002640",
+      "m": 0,
+      "n": "跨境通",
+      "p": 3890,
+      "zdp": 9.887005805969238,
+      "amount": 969074736,
+      "ltsz": 6022738324.2,
+      "tshare": 6060780765.92,
+      "hs": 16.68000602722168,
+      "lbc": 1,
+      "fbt": 101324,
+      "lbt": 105330,
+      "fund": 275989276,
+      "zbc": 2,
+      "hybk": "互联网电",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      },
+      "quote": {
+        "code": "002640",
+        "name": "跨境通",
+        "close": 3.89,
+        "open": 3.52,
+        "high": 3.89,
+        "low": 3.47,
+        "asof": "20261013131409",
+        "pct": 9.89
+      }
+    },
+    "source_paths": [
+      "data/research/n-r189-recent-20261007/daily/002640.SZ.json",
+      "data/research/n-r189-recent-20261007/stk_limit/002640.SZ.json"
+    ],
+    "provisional_zone": [
+      3.5540000000000003,
+      3.6380000000000003
+    ],
+    "provisional_stop": 3.47,
+    "r2_raw_prices": []
+  },
+  {
+    "code": "300107.SZ",
+    "name": "建新股份",
+    "industry": "化学制品",
+    "history_reason": "no_prior30_limit_up",
+    "prior7_limitdown_dates": [],
+    "quote": {
+      "code": "300107",
+      "name": "建新股份",
+      "close": 8.63,
+      "open": 7.14,
+      "high": 8.63,
+      "low": 7.01,
+      "asof": "20261013131409",
+      "pct": 20.03
+    },
+    "pool": {
+      "c": "300107",
+      "m": 0,
+      "n": "建新股份",
+      "p": 8630,
+      "zdp": 20.027816772460938,
+      "amount": 565135056,
+      "ltsz": 3001057205.4700003,
+      "tshare": 4856811007.360001,
+      "hs": 19.840679168701172,
+      "lbc": 1,
+      "fbt": 95957,
+      "lbt": 100354,
+      "fund": 158711741,
+      "zbc": 1,
+      "hybk": "化学制品",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      },
+      "quote": {
+        "code": "300107",
+        "name": "建新股份",
+        "close": 8.63,
+        "open": 7.14,
+        "high": 8.63,
+        "low": 7.01,
+        "asof": "20261013131409",
+        "pct": 20.03
+      }
+    },
+    "source_paths": []
+  },
+  {
+    "code": "605058.SH",
+    "name": "澳弘电子",
+    "industry": "元件",
+    "history_reason": "prior7_unclean",
+    "prior7_limitdown_dates": [
+      "20260928",
+      "20260930"
+    ],
+    "quote": {
+      "code": "605058",
+      "name": "澳弘电子",
+      "close": 60.39,
+      "open": 55.28,
+      "high": 60.39,
+      "low": 54.01,
+      "asof": "20261013131410",
+      "pct": 10.0
+    },
+    "pool": {
+      "c": "605058",
+      "m": 1,
+      "n": "澳弘电子",
+      "p": 60390,
+      "zdp": 10.0,
+      "amount": 1055360592,
+      "ltsz": 8631483034.68,
+      "tshare": 8631483034.68,
+      "hs": 12.76160717010498,
+      "lbc": 1,
+      "fbt": 102007,
+      "lbt": 103658,
+      "fund": 136994715,
+      "zbc": 2,
+      "hybk": "元件",
+      "zttj": {
+        "days": 17,
+        "ct": 10
+      },
+      "quote": {
+        "code": "605058",
+        "name": "澳弘电子",
+        "close": 60.39,
+        "open": 55.28,
+        "high": 60.39,
+        "low": 54.01,
+        "asof": "20261013131410",
+        "pct": 10.0
+      }
+    },
+    "source_paths": [
+      "data/research/n-r189-recent-20261007/daily/605058.SH.json",
+      "data/research/n-screen-20261012/history_daily_605058.SH.json",
+      "data/research/n-r189-recent-20261007/stk_limit/605058.SH.json",
+      "data/research/n-screen-20261012/history_stk_limit_605058.SH.json"
+    ]
+  },
+  {
+    "code": "605258.SH",
+    "name": "协和电子",
+    "industry": "元件",
+    "history_reason": "prior7_unclean",
+    "prior7_limitdown_dates": [
+      "20260930"
+    ],
+    "quote": {
+      "code": "605258",
+      "name": "协和电子",
+      "close": 40.55,
+      "open": 36.15,
+      "high": 40.55,
+      "low": 35.22,
+      "asof": "20261013131409",
+      "pct": 10.01
+    },
+    "pool": {
+      "c": "605258",
+      "m": 1,
+      "n": "协和电子",
+      "p": 40550,
+      "zdp": 10.010851860046387,
+      "amount": 205452948,
+      "ltsz": 3568399999.9999995,
+      "tshare": 3568399999.9999995,
+      "hs": 6.15864896774292,
+      "lbc": 1,
+      "fbt": 103918,
+      "lbt": 104027,
+      "fund": 83626265,
+      "zbc": 1,
+      "hybk": "元件",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      },
+      "quote": {
+        "code": "605258",
+        "name": "协和电子",
+        "close": 40.55,
+        "open": 36.15,
+        "high": 40.55,
+        "low": 35.22,
+        "asof": "20261013131409",
+        "pct": 10.01
+      }
+    },
+    "source_paths": [
+      "data/research/n-r189-recent-20261007/daily/605258.SH.json",
+      "data/research/n-r189-recent-20261007/stk_limit/605258.SH.json"
+    ]
+  },
+  {
+    "code": "000530.SZ",
+    "name": "冰山冷热",
+    "industry": "通用设备",
+    "history_reason": "no_prior30_limit_up",
+    "prior7_limitdown_dates": [],
+    "quote": {
+      "code": "000530",
+      "name": "冰山冷热",
+      "close": 5.73,
+      "open": 5.16,
+      "high": 5.73,
+      "low": 5.1,
+      "asof": "20261013131409",
+      "pct": 9.98
+    },
+    "pool": {
+      "c": "000530",
+      "m": 0,
+      "n": "冰山冷热",
+      "p": 5730,
+      "zdp": 9.980806350708008,
+      "amount": 278383264,
+      "ltsz": 3438668834.2500005,
+      "tshare": 4831607693.76,
+      "hs": 8.233673095703125,
+      "lbc": 1,
+      "fbt": 100906,
+      "lbt": 102012,
+      "fund": 274091685,
+      "zbc": 1,
+      "hybk": "通用设备",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      },
+      "quote": {
+        "code": "000530",
+        "name": "冰山冷热",
+        "close": 5.73,
+        "open": 5.16,
+        "high": 5.73,
+        "low": 5.1,
+        "asof": "20261013131409",
+        "pct": 9.98
+      }
+    },
+    "source_paths": []
+  },
+  {
+    "code": "601188.SH",
+    "name": "龙江交通",
+    "industry": "铁路公路",
+    "history_reason": "no_prior30_limit_up",
+    "prior7_limitdown_dates": [],
+    "quote": {
+      "code": "601188",
+      "name": "龙江交通",
+      "close": 3.21,
+      "open": 2.91,
+      "high": 3.21,
+      "low": 2.88,
+      "asof": "20261013131407",
+      "pct": 9.93
+    },
+    "pool": {
+      "c": "601188",
+      "m": 1,
+      "n": "龙江交通",
+      "p": 3210,
+      "zdp": 9.931507110595703,
+      "amount": 204711453,
+      "ltsz": 4190558427.15,
+      "tshare": 4190558443.2,
+      "hs": 5.060182094573975,
+      "lbc": 1,
+      "fbt": 104837,
+      "lbt": 104837,
+      "fund": 106653572,
+      "zbc": 0,
+      "hybk": "铁路公路",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      },
+      "quote": {
+        "code": "601188",
+        "name": "龙江交通",
+        "close": 3.21,
+        "open": 2.91,
+        "high": 3.21,
+        "low": 2.88,
+        "asof": "20261013131407",
+        "pct": 9.93
+      }
+    },
+    "source_paths": []
+  },
+  {
+    "code": "600593.SH",
+    "name": "大连圣亚",
+    "industry": "旅游及景",
+    "history_reason": "pass",
+    "prior7_limitdown_dates": [],
+    "quote": {
+      "code": "600593",
+      "name": "大连圣亚",
+      "close": 49.83,
+      "open": 45.24,
+      "high": 49.83,
+      "low": 44.45,
+      "asof": "20261013131411",
+      "pct": 10.0
+    },
+    "pool": {
+      "c": "600593",
+      "m": 1,
+      "n": "大连圣亚",
+      "p": 49830,
+      "zdp": 10.0,
+      "amount": 553398064,
+      "ltsz": 6418104000.0,
+      "tshare": 6500074350.0,
+      "hs": 9.037888526916504,
+      "lbc": 1,
+      "fbt": 105614,
+      "lbt": 105614,
+      "fund": 304202184,
+      "zbc": 0,
+      "hybk": "旅游及景",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      },
+      "quote": {
+        "code": "600593",
+        "name": "大连圣亚",
+        "close": 49.83,
+        "open": 45.24,
+        "high": 49.83,
+        "low": 44.45,
+        "asof": "20261013131411",
+        "pct": 10.0
+      }
+    },
+    "source_paths": [
+      "data/research/n-r189-recent-20261007/daily/600593.SH.json",
+      "data/research/n-r189-recent-20261007/stk_limit/600593.SH.json"
+    ],
+    "provisional_zone": [
+      45.526,
+      46.602000000000004
+    ],
+    "provisional_stop": 44.45,
+    "r2_raw_prices": []
+  },
+  {
+    "code": "603328.SH",
+    "name": "依顿电子",
+    "industry": "元件",
+    "history_reason": "pass",
+    "prior7_limitdown_dates": [],
+    "quote": {
+      "code": "603328",
+      "name": "依顿电子",
+      "close": 13.34,
+      "open": 11.8,
+      "high": 13.34,
+      "low": 11.57,
+      "asof": "20261013131410",
+      "pct": 9.98
+    },
+    "pool": {
+      "c": "603328",
+      "m": 1,
+      "n": "依顿电子",
+      "p": 13340,
+      "zdp": 9.975268363952637,
+      "amount": 657237632,
+      "ltsz": 13319224430.74,
+      "tshare": 13319224390.72,
+      "hs": 5.246856689453125,
+      "lbc": 1,
+      "fbt": 110004,
+      "lbt": 110004,
+      "fund": 241930238,
+      "zbc": 0,
+      "hybk": "元件",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      },
+      "quote": {
+        "code": "603328",
+        "name": "依顿电子",
+        "close": 13.34,
+        "open": 11.8,
+        "high": 13.34,
+        "low": 11.57,
+        "asof": "20261013131410",
+        "pct": 9.98
+      }
+    },
+    "source_paths": [
+      "data/research/n-r189-recent-20261007/daily/603328.SH.json",
+      "data/research/n-r189-recent-20261007/stk_limit/603328.SH.json"
+    ],
+    "provisional_zone": [
+      11.924,
+      12.278
+    ],
+    "provisional_stop": 11.57,
+    "r2_raw_prices": []
+  },
+  {
+    "code": "002748.SZ",
+    "name": "世龙实业",
+    "industry": "化学原料",
+    "history_reason": "no_prior30_limit_up",
+    "prior7_limitdown_dates": [],
+    "quote": {
+      "code": "002748",
+      "name": "世龙实业",
+      "close": 13.1,
+      "open": 11.77,
+      "high": 13.1,
+      "low": 11.75,
+      "asof": "20261013131409",
+      "pct": 9.99
+    },
+    "pool": {
+      "c": "002748",
+      "m": 0,
+      "n": "世龙实业",
+      "p": 13100,
+      "zdp": 9.991602897644043,
+      "amount": 164626452,
+      "ltsz": 3144000000.0,
+      "tshare": 3144000000.0,
+      "hs": 5.4460835456848145,
+      "lbc": 1,
+      "fbt": 101406,
+      "lbt": 101636,
+      "fund": 106311740,
+      "zbc": 1,
+      "hybk": "化学原料",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      },
+      "quote": {
+        "code": "002748",
+        "name": "世龙实业",
+        "close": 13.1,
+        "open": 11.77,
+        "high": 13.1,
+        "low": 11.75,
+        "asof": "20261013131409",
+        "pct": 9.99
+      }
+    },
+    "source_paths": []
+  },
+  {
+    "code": "603386.SH",
+    "name": "骏亚科技",
+    "industry": "元件",
+    "history_reason": "pass",
+    "prior7_limitdown_dates": [],
+    "quote": {
+      "code": "603386",
+      "name": "骏亚科技",
+      "close": 17.47,
+      "open": 15.75,
+      "high": 17.47,
+      "low": 14.92,
+      "asof": "20261013131408",
+      "pct": 10.01
+    },
+    "pool": {
+      "c": "603386",
+      "m": 1,
+      "n": "骏亚科技",
+      "p": 17470,
+      "zdp": 10.012594223022461,
+      "amount": 185959759,
+      "ltsz": 5700855123.2,
+      "tshare": 5700855123.2,
+      "hs": 3.5124449729919434,
+      "lbc": 1,
+      "fbt": 111014,
+      "lbt": 111014,
+      "fund": 76936133,
+      "zbc": 0,
+      "hybk": "元件",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      },
+      "quote": {
+        "code": "603386",
+        "name": "骏亚科技",
+        "close": 17.47,
+        "open": 15.75,
+        "high": 17.47,
+        "low": 14.92,
+        "asof": "20261013131408",
+        "pct": 10.01
+      }
+    },
+    "source_paths": [
+      "data/research/n-r189-recent-20261007/daily/603386.SH.json",
+      "data/research/n-r189-recent-20261007/stk_limit/603386.SH.json"
+    ],
+    "provisional_zone": [
+      15.43,
+      15.94
+    ],
+    "provisional_stop": 14.92,
+    "r2_raw_prices": []
+  },
+  {
+    "code": "002639.SZ",
+    "name": "雪人集团",
+    "industry": "通用设备",
+    "history_reason": "pass",
+    "prior7_limitdown_dates": [],
+    "quote": {
+      "code": "002639",
+      "name": "雪人集团",
+      "close": 14.59,
+      "open": 13.0,
+      "high": 14.59,
+      "low": 12.94,
+      "asof": "20261013131409",
+      "pct": 10.03
+    },
+    "pool": {
+      "c": "002639",
+      "m": 0,
+      "n": "雪人集团",
+      "p": 14590,
+      "zdp": 10.030165672302246,
+      "amount": 1237690832,
+      "ltsz": 9630932767.039999,
+      "tshare": 11371816936.16,
+      "hs": 13.513166427612305,
+      "lbc": 1,
+      "fbt": 111806,
+      "lbt": 111806,
+      "fund": 902893264,
+      "zbc": 0,
+      "hybk": "通用设备",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      },
+      "quote": {
+        "code": "002639",
+        "name": "雪人集团",
+        "close": 14.59,
+        "open": 13.0,
+        "high": 14.59,
+        "low": 12.94,
+        "asof": "20261013131409",
+        "pct": 10.03
+      }
+    },
+    "source_paths": [
+      "data/research/n-r189-recent-20261007/daily/002639.SZ.json",
+      "data/research/n-r189-recent-20261007/stk_limit/002639.SZ.json"
+    ],
+    "provisional_zone": [
+      13.27,
+      13.6
+    ],
+    "provisional_stop": 12.94,
+    "r2_raw_prices": []
+  },
+  {
+    "code": "001229.SZ",
+    "name": "魅视科技",
+    "industry": "计算机设",
+    "history_reason": "pass",
+    "prior7_limitdown_dates": [],
+    "quote": {
+      "code": "001229",
+      "name": "魅视科技",
+      "close": 41.76,
+      "open": 37.0,
+      "high": 41.76,
+      "low": 36.6,
+      "asof": "20261013131409",
+      "pct": 10.01
+    },
+    "pool": {
+      "c": "001229",
+      "m": 0,
+      "n": "魅视科技",
+      "p": 41760,
+      "zdp": 10.010537147521973,
+      "amount": 276471616,
+      "ltsz": 3079850362.56,
+      "tshare": 5989724496.0,
+      "hs": 9.359169006347656,
+      "lbc": 1,
+      "fbt": 111818,
+      "lbt": 111818,
+      "fund": 94632503,
+      "zbc": 0,
+      "hybk": "计算机设",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      },
+      "quote": {
+        "code": "001229",
+        "name": "魅视科技",
+        "close": 41.76,
+        "open": 37.0,
+        "high": 41.76,
+        "low": 36.6,
+        "asof": "20261013131409",
+        "pct": 10.01
+      }
+    },
+    "source_paths": [
+      "data/research/n-r189-recent-20261007/daily/001229.SZ.json",
+      "data/research/n-r189-recent-20261007/stk_limit/001229.SZ.json"
+    ],
+    "provisional_zone": [
+      37.632,
+      38.664
+    ],
+    "provisional_stop": 36.6,
+    "r2_raw_prices": []
+  },
+  {
+    "code": "603956.SH",
+    "name": "威派格",
+    "industry": "专用设备",
+    "history_reason": "pass",
+    "prior7_limitdown_dates": [],
+    "quote": {
+      "code": "603956",
+      "name": "威派格",
+      "close": 8.15,
+      "open": 7.2,
+      "high": 8.15,
+      "low": 7.0,
+      "asof": "20261013131409",
+      "pct": 9.99
+    },
+    "pool": {
+      "c": "603956",
+      "m": 1,
+      "n": "威派格",
+      "p": 8150,
+      "zdp": 9.986504554748535,
+      "amount": 538167040,
+      "ltsz": 4644736230.900001,
+      "tshare": 4644736247.2,
+      "hs": 12.329756736755371,
+      "lbc": 1,
+      "fbt": 112406,
+      "lbt": 130754,
+      "fund": 78509430,
+      "zbc": 2,
+      "hybk": "专用设备",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      },
+      "quote": {
+        "code": "603956",
+        "name": "威派格",
+        "close": 8.15,
+        "open": 7.2,
+        "high": 8.15,
+        "low": 7.0,
+        "asof": "20261013131409",
+        "pct": 9.99
+      }
+    },
+    "source_paths": [
+      "data/research/n-r189-recent-20261007/daily/603956.SH.json",
+      "data/research/n-r189-recent-20261007/stk_limit/603956.SH.json"
+    ],
+    "provisional_zone": [
+      7.23,
+      7.46
+    ],
+    "provisional_stop": 7.0,
+    "r2_raw_prices": []
+  },
+  {
+    "code": "000715.SZ",
+    "name": "中兴商业",
+    "industry": "一般零售",
+    "history_reason": "no_prior30_limit_up",
+    "prior7_limitdown_dates": [],
+    "quote": {
+      "code": "000715",
+      "name": "中兴商业",
+      "close": 5.78,
+      "open": 5.2,
+      "high": 5.78,
+      "low": 5.18,
+      "asof": "20261013131409",
+      "pct": 10.1
+    },
+    "pool": {
+      "c": "000715",
+      "m": 0,
+      "n": "中兴商业",
+      "p": 5780,
+      "zdp": 10.095237731933594,
+      "amount": 143018707,
+      "ltsz": 2810415497.9,
+      "tshare": 3123712126.7200003,
+      "hs": 5.294308662414551,
+      "lbc": 1,
+      "fbt": 105224,
+      "lbt": 105224,
+      "fund": 106396939,
+      "zbc": 0,
+      "hybk": "一般零售",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      },
+      "quote": {
+        "code": "000715",
+        "name": "中兴商业",
+        "close": 5.78,
+        "open": 5.2,
+        "high": 5.78,
+        "low": 5.18,
+        "asof": "20261013131409",
+        "pct": 10.1
+      }
+    },
+    "source_paths": []
+  },
+  {
+    "code": "002579.SZ",
+    "name": "中京电子",
+    "industry": "元件",
+    "history_reason": "prior7_unclean",
+    "prior7_limitdown_dates": [
+      "20260928"
+    ],
+    "quote": {
+      "code": "002579",
+      "name": "中京电子",
+      "close": 16.43,
+      "open": 14.5,
+      "high": 16.43,
+      "low": 14.06,
+      "asof": "20261013131409",
+      "pct": 9.97
+    },
+    "pool": {
+      "c": "002579",
+      "m": 0,
+      "n": "中京电子",
+      "p": 16430,
+      "zdp": 9.973226547241211,
+      "amount": 1206959040,
+      "ltsz": 9585890562.51,
+      "tshare": 10065323992.32,
+      "hs": 13.475499153137207,
+      "lbc": 1,
+      "fbt": 112736,
+      "lbt": 112736,
+      "fund": 783656288,
+      "zbc": 0,
+      "hybk": "元件",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      },
+      "quote": {
+        "code": "002579",
+        "name": "中京电子",
+        "close": 16.43,
+        "open": 14.5,
+        "high": 16.43,
+        "low": 14.06,
+        "asof": "20261013131409",
+        "pct": 9.97
+      }
+    },
+    "source_paths": [
+      "data/research/n-r189-recent-20261007/daily/002579.SZ.json",
+      "data/research/n-r189-recent-20261007/stk_limit/002579.SZ.json"
+    ]
+  },
+  {
+    "code": "688655.SH",
+    "name": "迅捷兴",
+    "industry": "元件",
+    "history_reason": "pass",
+    "prior7_limitdown_dates": [],
+    "quote": {
+      "code": "688655",
+      "name": "迅捷兴",
+      "close": 70.79,
+      "open": 56.83,
+      "high": 70.79,
+      "low": 55.08,
+      "asof": "20261013131410",
+      "pct": 20.0
+    },
+    "pool": {
+      "c": "688655",
+      "m": 1,
+      "n": "迅捷兴",
+      "p": 70790,
+      "zdp": 20.00339126586914,
+      "amount": 884268656,
+      "ltsz": 9442678100.0,
+      "tshare": 9442678100.0,
+      "hs": 10.548637390136719,
+      "lbc": 1,
+      "fbt": 112931,
+      "lbt": 112931,
+      "fund": 260582449,
+      "zbc": 0,
+      "hybk": "元件",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      },
+      "quote": {
+        "code": "688655",
+        "name": "迅捷兴",
+        "close": 70.79,
+        "open": 56.83,
+        "high": 70.79,
+        "low": 55.08,
+        "asof": "20261013131410",
+        "pct": 20.0
+      }
+    },
+    "source_paths": [
+      "data/research/n-r189-recent-20261007/daily/688655.SH.json",
+      "data/research/n-r189-recent-20261007/stk_limit/688655.SH.json"
+    ],
+    "provisional_zone": [
+      58.222,
+      61.364000000000004
+    ],
+    "provisional_stop": 55.08,
+    "r2_raw_prices": []
+  },
+  {
+    "code": "603353.SH",
+    "name": "和顺石油",
+    "industry": "炼化及贸",
+    "history_reason": "pass",
+    "prior7_limitdown_dates": [],
+    "quote": {
+      "code": "603353",
+      "name": "和顺石油",
+      "close": 37.9,
+      "open": 33.26,
+      "high": 37.9,
+      "low": 32.85,
+      "asof": "20261013131410",
+      "pct": 10.01
+    },
+    "pool": {
+      "c": "603353",
+      "m": 1,
+      "n": "和顺石油",
+      "p": 37900,
+      "zdp": 10.014513969421387,
+      "amount": 326871744,
+      "ltsz": 6458842200.0,
+      "tshare": 6458842200.0,
+      "hs": 5.397258281707764,
+      "lbc": 1,
+      "fbt": 130010,
+      "lbt": 130010,
+      "fund": 133233660,
+      "zbc": 0,
+      "hybk": "炼化及贸",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      },
+      "quote": {
+        "code": "603353",
+        "name": "和顺石油",
+        "close": 37.9,
+        "open": 33.26,
+        "high": 37.9,
+        "low": 32.85,
+        "asof": "20261013131410",
+        "pct": 10.01
+      }
+    },
+    "source_paths": [
+      "data/research/n-r189-recent-20261007/daily/603353.SH.json",
+      "data/research/n-r189-recent-20261007/stk_limit/603353.SH.json"
+    ],
+    "provisional_zone": [
+      33.86,
+      34.87
+    ],
+    "provisional_stop": 32.85,
+    "r2_raw_prices": []
+  },
+  {
+    "code": "600237.SH",
+    "name": "铜峰电子",
+    "industry": "元件",
+    "history_reason": "pass",
+    "prior7_limitdown_dates": [],
+    "quote": {
+      "code": "600237",
+      "name": "铜峰电子",
+      "close": 9.03,
+      "open": 8.15,
+      "high": 9.03,
+      "low": 7.99,
+      "asof": "20261013131409",
+      "pct": 9.99
+    },
+    "pool": {
+      "c": "600237",
+      "m": 1,
+      "n": "铜峰电子",
+      "p": 9030,
+      "zdp": 9.98781967163086,
+      "amount": 385358576,
+      "ltsz": 5640280628.849999,
+      "tshare": 5693322532.799999,
+      "hs": 7.216325759887695,
+      "lbc": 1,
+      "fbt": 130042,
+      "lbt": 130042,
+      "fund": 216140274,
+      "zbc": 0,
+      "hybk": "元件",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      },
+      "quote": {
+        "code": "600237",
+        "name": "铜峰电子",
+        "close": 9.03,
+        "open": 8.15,
+        "high": 9.03,
+        "low": 7.99,
+        "asof": "20261013131409",
+        "pct": 9.99
+      }
+    },
+    "source_paths": [
+      "data/research/n-r189-recent-20261007/daily/600237.SH.json",
+      "data/research/n-r189-recent-20261007/stk_limit/600237.SH.json"
+    ],
+    "provisional_zone": [
+      8.198,
+      8.406
+    ],
+    "provisional_stop": 7.99,
+    "r2_raw_prices": []
+  },
+  {
+    "code": "600228.SH",
+    "name": "返利科技",
+    "industry": "数字媒体",
+    "history_reason": "pass",
+    "prior7_limitdown_dates": [],
+    "quote": {
+      "code": "600228",
+      "name": "返利科技",
+      "close": 10.14,
+      "open": 9.16,
+      "high": 10.14,
+      "low": 8.83,
+      "asof": "20261013131412",
+      "pct": 9.98
+    },
+    "pool": {
+      "c": "600228",
+      "m": 1,
+      "n": "返利科技",
+      "p": 10140,
+      "zdp": 9.978307723999023,
+      "amount": 229403160,
+      "ltsz": 4218616974.78,
+      "tshare": 4225058460.48,
+      "hs": 5.807846546173096,
+      "lbc": 1,
+      "fbt": 130136,
+      "lbt": 130136,
+      "fund": 96023772,
+      "zbc": 0,
+      "hybk": "数字媒体",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      },
+      "quote": {
+        "code": "600228",
+        "name": "返利科技",
+        "close": 10.14,
+        "open": 9.16,
+        "high": 10.14,
+        "low": 8.83,
+        "asof": "20261013131412",
+        "pct": 9.98
+      }
+    },
+    "source_paths": [
+      "data/research/n-r189-recent-20261007/daily/600228.SH.json",
+      "data/research/n-r189-recent-20261007/stk_limit/600228.SH.json"
+    ],
+    "provisional_zone": [
+      9.092,
+      9.354000000000001
+    ],
+    "provisional_stop": 8.83,
+    "r2_raw_prices": []
+  },
+  {
+    "code": "603466.SH",
+    "name": "风语筑",
+    "industry": "数字媒体",
+    "history_reason": "pass",
+    "prior7_limitdown_dates": [],
+    "quote": {
+      "code": "603466",
+      "name": "风语筑",
+      "close": 13.57,
+      "open": 12.3,
+      "high": 13.57,
+      "low": 11.94,
+      "asof": "20261013131408",
+      "pct": 9.97
+    },
+    "pool": {
+      "c": "603466",
+      "m": 1,
+      "n": "风语筑",
+      "p": 13570,
+      "zdp": 9.967584609985352,
+      "amount": 1218108032,
+      "ltsz": 8071869751.4800005,
+      "tshare": 8071869805.76,
+      "hs": 15.920546531677246,
+      "lbc": 1,
+      "fbt": 130153,
+      "lbt": 130153,
+      "fund": 593077609,
+      "zbc": 0,
+      "hybk": "数字媒体",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      },
+      "quote": {
+        "code": "603466",
+        "name": "风语筑",
+        "close": 13.57,
+        "open": 12.3,
+        "high": 13.57,
+        "low": 11.94,
+        "asof": "20261013131408",
+        "pct": 9.97
+      }
+    },
+    "source_paths": [
+      "data/research/n-r189-recent-20261007/daily/603466.SH.json",
+      "data/research/n-r189-recent-20261007/stk_limit/603466.SH.json"
+    ],
+    "provisional_zone": [
+      12.266,
+      12.592
+    ],
+    "provisional_stop": 11.94,
+    "r2_raw_prices": []
+  },
+  {
+    "code": "603001.SH",
+    "name": "奥康国际",
+    "industry": "服装家纺",
+    "history_reason": "pass",
+    "prior7_limitdown_dates": [],
+    "quote": {
+      "code": "603001",
+      "name": "奥康国际",
+      "close": 11.91,
+      "open": 10.5,
+      "high": 11.91,
+      "low": 10.5,
+      "asof": "20261013131405",
+      "pct": 9.97
+    },
+    "pool": {
+      "c": "603001",
+      "m": 1,
+      "n": "奥康国际",
+      "p": 11910,
+      "zdp": 9.972298622131348,
+      "amount": 136417892,
+      "ltsz": 4775671800.0,
+      "tshare": 4775671800.0,
+      "hs": 3.0122275352478027,
+      "lbc": 1,
+      "fbt": 130323,
+      "lbt": 130323,
+      "fund": 89116575,
+      "zbc": 0,
+      "hybk": "服装家纺",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      },
+      "quote": {
+        "code": "603001",
+        "name": "奥康国际",
+        "close": 11.91,
+        "open": 10.5,
+        "high": 11.91,
+        "low": 10.5,
+        "asof": "20261013131405",
+        "pct": 9.97
+      }
+    },
+    "source_paths": [
+      "data/research/n-r189-recent-20261007/daily/603001.SH.json",
+      "data/research/n-r189-recent-20261007/stk_limit/603001.SH.json"
+    ],
+    "provisional_zone": [
+      10.782,
+      11.064
+    ],
+    "provisional_stop": 10.5,
+    "r2_raw_prices": []
+  },
+  {
+    "code": "600853.SH",
+    "name": "龙建股份",
+    "industry": "基础建设",
+    "history_reason": "no_prior30_limit_up",
+    "prior7_limitdown_dates": [],
+    "quote": {
+      "code": "600853",
+      "name": "龙建股份",
+      "close": 3.65,
+      "open": 3.3,
+      "high": 3.65,
+      "low": 3.27,
+      "asof": "20261013131409",
+      "pct": 9.94
+    },
+    "pool": {
+      "c": "600853",
+      "m": 1,
+      "n": "龙建股份",
+      "p": 3650,
+      "zdp": 9.939759254455566,
+      "amount": 231575033,
+      "ltsz": 3700021498.0,
+      "tshare": 3700021527.2,
+      "hs": 6.416826248168945,
+      "lbc": 1,
+      "fbt": 110751,
+      "lbt": 111742,
+      "fund": 59162017,
+      "zbc": 2,
+      "hybk": "基础建设",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      },
+      "quote": {
+        "code": "600853",
+        "name": "龙建股份",
+        "close": 3.65,
+        "open": 3.3,
+        "high": 3.65,
+        "low": 3.27,
+        "asof": "20261013131409",
+        "pct": 9.94
+      }
+    },
+    "source_paths": []
+  },
+  {
+    "code": "603980.SH",
+    "name": "吉华集团",
+    "industry": "化学制品",
+    "history_reason": "pass",
+    "prior7_limitdown_dates": [],
+    "quote": {
+      "code": "603980",
+      "name": "吉华集团",
+      "close": 10.67,
+      "open": 9.54,
+      "high": 10.67,
+      "low": 9.25,
+      "asof": "20261013131409",
+      "pct": 10.0
+    },
+    "pool": {
+      "c": "603980",
+      "m": 1,
+      "n": "吉华集团",
+      "p": 10670,
+      "zdp": 10.0,
+      "amount": 867807744,
+      "ltsz": 7221811951.2,
+      "tshare": 7221811951.2,
+      "hs": 12.727001190185547,
+      "lbc": 1,
+      "fbt": 130557,
+      "lbt": 130557,
+      "fund": 204215402,
+      "zbc": 0,
+      "hybk": "化学制品",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      },
+      "quote": {
+        "code": "603980",
+        "name": "吉华集团",
+        "close": 10.67,
+        "open": 9.54,
+        "high": 10.67,
+        "low": 9.25,
+        "asof": "20261013131409",
+        "pct": 10.0
+      }
+    },
+    "source_paths": [
+      "data/research/n-r189-recent-20261007/daily/603980.SH.json",
+      "data/research/n-screen-20261012/history_daily_603980.SH.json",
+      "data/research/n-r189-recent-20261007/stk_limit/603980.SH.json",
+      "data/research/n-screen-20261012/history_stk_limit_603980.SH.json"
+    ],
+    "provisional_zone": [
+      9.534,
+      9.818
+    ],
+    "provisional_stop": 9.25,
+    "r2_raw_prices": []
+  },
+  {
+    "code": "603099.SH",
+    "name": "长白山",
+    "industry": "旅游及景",
+    "history_reason": "no_prior30_limit_up",
+    "prior7_limitdown_dates": [],
+    "quote": {
+      "code": "603099",
+      "name": "长白山",
+      "close": 45.85,
+      "open": 41.25,
+      "high": 45.85,
+      "low": 40.88,
+      "asof": "20261013131409",
+      "pct": 10.0
+    },
+    "pool": {
+      "c": "603099",
+      "m": 1,
+      "n": "长白山",
+      "p": 45850,
+      "zdp": 10.00479793548584,
+      "amount": 863833632,
+      "ltsz": 12487516181.0,
+      "tshare": 12487515997.6,
+      "hs": 7.248603343963623,
+      "lbc": 1,
+      "fbt": 130445,
+      "lbt": 130445,
+      "fund": 345771447,
+      "zbc": 0,
+      "hybk": "旅游及景",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      },
+      "quote": {
+        "code": "603099",
+        "name": "长白山",
+        "close": 45.85,
+        "open": 41.25,
+        "high": 45.85,
+        "low": 40.88,
+        "asof": "20261013131409",
+        "pct": 10.0
+      }
+    },
+    "source_paths": []
+  },
+  {
+    "code": "001318.SZ",
+    "name": "阳光乳业",
+    "industry": "饮料乳品",
+    "history_reason": "pass",
+    "prior7_limitdown_dates": [],
+    "quote": {
+      "code": "001318",
+      "name": "阳光乳业",
+      "close": 14.03,
+      "open": 12.63,
+      "high": 14.03,
+      "low": 12.41,
+      "asof": "20261013131409",
+      "pct": 10.04
+    },
+    "pool": {
+      "c": "001318",
+      "m": 0,
+      "n": "阳光乳业",
+      "p": 14030,
+      "zdp": 10.039215087890625,
+      "amount": 319313232,
+      "ltsz": 3965719800.0,
+      "tshare": 3965719800.0,
+      "hs": 8.530721664428711,
+      "lbc": 1,
+      "fbt": 130903,
+      "lbt": 130951,
+      "fund": 118361289,
+      "zbc": 1,
+      "hybk": "饮料乳品",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      },
+      "quote": {
+        "code": "001318",
+        "name": "阳光乳业",
+        "close": 14.03,
+        "open": 12.63,
+        "high": 14.03,
+        "low": 12.41,
+        "asof": "20261013131409",
+        "pct": 10.04
+      }
+    },
+    "source_paths": [
+      "data/research/n-r189-recent-20261007/daily/001318.SZ.json",
+      "data/research/n-r189-recent-20261007/stk_limit/001318.SZ.json"
+    ],
+    "provisional_zone": [
+      12.734,
+      13.058
+    ],
+    "provisional_stop": 12.41,
+    "r2_raw_prices": []
+  },
+  {
+    "code": "600391.SH",
+    "name": "航发科技",
+    "industry": "航空装备",
+    "history_reason": "no_prior30_limit_up",
+    "prior7_limitdown_dates": [],
+    "quote": {
+      "code": "600391",
+      "name": "航发科技",
+      "close": 38.78,
+      "open": 34.88,
+      "high": 38.78,
+      "low": 33.6,
+      "asof": "20261013131412",
+      "pct": 10.01
+    },
+    "pool": {
+      "c": "600391",
+      "m": 1,
+      "n": "航发科技",
+      "p": 38780,
+      "zdp": 10.014184951782227,
+      "amount": 771292720,
+      "ltsz": 12802416852.26,
+      "tshare": 12802416580.800001,
+      "hs": 6.350914478302002,
+      "lbc": 1,
+      "fbt": 130906,
+      "lbt": 131300,
+      "fund": 270688278,
+      "zbc": 2,
+      "hybk": "航空装备",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      },
+      "quote": {
+        "code": "600391",
+        "name": "航发科技",
+        "close": 38.78,
+        "open": 34.88,
+        "high": 38.78,
+        "low": 33.6,
+        "asof": "20261013131412",
+        "pct": 10.01
+      }
+    },
+    "source_paths": [
+      "data/research/n-r189-recent-20261007/daily/600391.SH.json",
+      "data/research/n-r189-recent-20261007/stk_limit/600391.SH.json"
+    ]
+  },
+  {
+    "code": "301041.SZ",
+    "name": "金百泽",
+    "industry": "元件",
+    "history_reason": "no_prior30_limit_up",
+    "prior7_limitdown_dates": [],
+    "quote": {
+      "code": "301041",
+      "name": "金百泽",
+      "close": 40.14,
+      "open": 32.58,
+      "high": 40.14,
+      "low": 32.18,
+      "asof": "20261013131409",
+      "pct": 20.0
+    },
+    "pool": {
+      "c": "301041",
+      "m": 0,
+      "n": "金百泽",
+      "p": 40140,
+      "zdp": 20.0,
+      "amount": 362190848,
+      "ltsz": 3171173957.46,
+      "tshare": 4282135200.0,
+      "hs": 12.934309005737305,
+      "lbc": 1,
+      "fbt": 112715,
+      "lbt": 112715,
+      "fund": 252486982,
+      "zbc": 0,
+      "hybk": "元件",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      },
+      "quote": {
+        "code": "301041",
+        "name": "金百泽",
+        "close": 40.14,
+        "open": 32.58,
+        "high": 40.14,
+        "low": 32.18,
+        "asof": "20261013131409",
+        "pct": 20.0
+      }
+    },
+    "source_paths": []
+  },
+  {
+    "code": "002878.SZ",
+    "name": "元隆雅图",
+    "industry": "广告营销",
+    "history_reason": "no_prior30_limit_up",
+    "prior7_limitdown_dates": [],
+    "quote": {
+      "code": "002878",
+      "name": "元隆雅图",
+      "close": 14.33,
+      "open": 12.85,
+      "high": 14.33,
+      "low": 12.65,
+      "asof": "20261013131409",
+      "pct": 9.98
+    },
+    "pool": {
+      "c": "002878",
+      "m": 0,
+      "n": "元隆雅图",
+      "p": 14330,
+      "zdp": 9.97697639465332,
+      "amount": 271665264,
+      "ltsz": 3380895844.26,
+      "tshare": 3754341447.91,
+      "hs": 8.455977439880371,
+      "lbc": 1,
+      "fbt": 130639,
+      "lbt": 130718,
+      "fund": 118660998,
+      "zbc": 1,
+      "hybk": "广告营销",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      },
+      "quote": {
+        "code": "002878",
+        "name": "元隆雅图",
+        "close": 14.33,
+        "open": 12.85,
+        "high": 14.33,
+        "low": 12.65,
+        "asof": "20261013131409",
+        "pct": 9.98
+      }
+    },
+    "source_paths": []
+  }
+]

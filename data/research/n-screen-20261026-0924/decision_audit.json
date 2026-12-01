@@ -1,0 +1,196 @@
+{
+  "strategy": "frozen H1 / H1-L30K paper",
+  "asof": "2026-10-26 09:25:00–02; 605258 quote stale-to-auction 09:24:53 open=0",
+  "scope": "217 prior screened events rollforward with Friday daily; 70 Friday new firstboards inventory only, D2 today",
+  "mature": [
+    {
+      "id": "20261016_000576.SZ",
+      "code": "000576.SZ",
+      "name": "甘化科工",
+      "zone": [
+        8.129999999999999,
+        8.29
+      ],
+      "stop": 7.97,
+      "quote": {
+        "code": "000576",
+        "name": "甘化科工",
+        "price": 9.15,
+        "prev": 9.57,
+        "open": 9.15,
+        "asof": "20261026092500",
+        "pct": -4.39,
+        "high": 9.15,
+        "low": 9.15
+      },
+      "limit": {
+        "trade_date": "20261026",
+        "ts_code": "000576.SZ",
+        "up_limit": 10.53,
+        "down_limit": 8.61
+      },
+      "opening_eligible": false,
+      "approved_entry": null
+    },
+    {
+      "id": "20261016_600802.SH",
+      "code": "600802.SH",
+      "name": "福建水泥",
+      "zone": [
+        6.156,
+        6.312
+      ],
+      "stop": 6.0,
+      "quote": {
+        "code": "600802",
+        "name": "福建水泥",
+        "price": 6.87,
+        "prev": 7.2,
+        "open": 6.87,
+        "asof": "20261026092500",
+        "pct": -4.58,
+        "high": 6.87,
+        "low": 6.87
+      },
+      "limit": {
+        "trade_date": "20261026",
+        "ts_code": "600802.SH",
+        "up_limit": 7.92,
+        "down_limit": 6.48
+      },
+      "opening_eligible": false,
+      "approved_entry": null
+    },
+    {
+      "id": "20261019_605258.SH",
+      "code": "605258.SH",
+      "name": "协和电子",
+      "zone": [
+        38.572,
+        39.654
+      ],
+      "stop": 37.49,
+      "quote": {
+        "code": "605258",
+        "name": "协和电子",
+        "price": 41.19,
+        "prev": 41.19,
+        "open": 0.0,
+        "asof": "20261026092453",
+        "pct": 0.0,
+        "high": 0.0,
+        "low": 0.0
+      },
+      "limit": {
+        "trade_date": "20261026",
+        "ts_code": "605258.SH",
+        "up_limit": 45.31,
+        "down_limit": 37.07
+      },
+      "opening_eligible": null,
+      "approved_entry": null
+    },
+    {
+      "id": "20261020_603636.SH",
+      "code": "603636.SH",
+      "name": "南威软件",
+      "zone": [
+        8.114,
+        8.308
+      ],
+      "stop": 7.92,
+      "quote": {
+        "code": "603636",
+        "name": "南威软件",
+        "price": 8.45,
+        "prev": 8.54,
+        "open": 8.45,
+        "asof": "20261026092500",
+        "pct": -1.05,
+        "high": 8.45,
+        "low": 8.45
+      },
+      "limit": {
+        "trade_date": "20261026",
+        "ts_code": "603636.SH",
+        "up_limit": 9.39,
+        "down_limit": 7.69
+      },
+      "opening_eligible": false,
+      "approved_entry": null
+    },
+    {
+      "id": "20261020_603696.SH",
+      "code": "603696.SH",
+      "name": "安记食品",
+      "zone": [
+        12.607999999999999,
+        12.856
+      ],
+      "stop": 12.36,
+      "quote": {
+        "code": "603696",
+        "name": "安记食品",
+        "price": 14.26,
+        "prev": 14.54,
+        "open": 14.26,
+        "asof": "20261026092502",
+        "pct": -1.93,
+        "high": 14.26,
+        "low": 14.26
+      },
+      "limit": {
+        "trade_date": "20261026",
+        "ts_code": "603696.SH",
+        "up_limit": 15.99,
+        "down_limit": 13.09
+      },
+      "opening_eligible": false,
+      "approved_entry": null
+    },
+    {
+      "id": "20261021_603138.SH",
+      "code": "603138.SH",
+      "name": "海量数据",
+      "zone": [
+        14.996,
+        15.092
+      ],
+      "stop": 14.9,
+      "quote": {
+        "code": "603138",
+        "name": "海量数据",
+        "price": 15.36,
+        "prev": 15.45,
+        "open": 15.36,
+        "asof": "20261026092500",
+        "pct": -0.58,
+        "high": 15.36,
+        "low": 15.36
+      },
+      "limit": {
+        "trade_date": "20261026",
+        "ts_code": "603138.SH",
+        "up_limit": 17.0,
+        "down_limit": 13.91
+      },
+      "opening_eligible": false,
+      "approved_entry": null
+    }
+  ],
+  "main_attack": [],
+  "backup_actionable": [],
+  "new_d3_pending": [
+    "20261022_000678.SZ",
+    "20261022_600192.SH",
+    "20261022_603528.SH"
+  ],
+  "data_issues": [
+    "Eastmoney requested20261023 returned qdate20261026: excluded; Tushare same-date U/D/Z used",
+    "industry net-flow all zero preopen: excluded from directional inference",
+    "rt_k unavailable preopen; Tencent auction quotes used",
+    "no completed intraday confirmation or current order-flow",
+    "2 suspended-history gaps retained"
+  ],
+  "performance_improvement_claimed": false
+}

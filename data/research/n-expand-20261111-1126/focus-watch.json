@@ -1,0 +1,120 @@
+[
+  {
+    "code": "600792.SH",
+    "name": "云煤能源",
+    "pool": {
+      "trade_date": "20261109",
+      "ts_code": "600792.SH",
+      "industry": "焦炭Ⅱ",
+      "name": "云煤能源",
+      "close": 4.2,
+      "pct_chg": 9.95,
+      "amount": 548034656.0,
+      "limit_amount": null,
+      "float_mv": 4661679120.0,
+      "total_mv": 4661679120.0,
+      "turnover_ratio": 12.06,
+      "fd_amount": 8386140.0,
+      "first_time": "105319",
+      "last_time": "145513",
+      "open_times": 1,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    },
+    "branch": "D3-intraday-research",
+    "zone": [
+      3.928,
+      3.996
+    ],
+    "stop": 3.86,
+    "current": {
+      "code": "600792",
+      "name": "云煤能源",
+      "price": 4.11,
+      "prev": 4.3,
+      "open": 4.24,
+      "time": "20261111112638",
+      "pct": -4.42,
+      "high": 4.35,
+      "low": 4.07,
+      "vol": 659353.0,
+      "amount": 27668.0,
+      "up": 4.73,
+      "down": 3.87
+    },
+    "fail": [],
+    "history": {
+      "up": [
+        "20260924"
+      ],
+      "down": [],
+      "pairs": [],
+      "missing": []
+    },
+    "history_pass": true,
+    "raw2": [
+      3.93,
+      3.94
+    ]
+  },
+  {
+    "code": "600853.SH",
+    "name": "龙建股份",
+    "pool": {
+      "trade_date": "20261109",
+      "ts_code": "600853.SH",
+      "industry": "基础建设",
+      "name": "龙建股份",
+      "close": 3.85,
+      "pct_chg": 10.0,
+      "amount": 288488624.0,
+      "limit_amount": null,
+      "float_mv": 3902762402.0,
+      "total_mv": 3902762432.8,
+      "turnover_ratio": 7.54,
+      "fd_amount": 35108827.0,
+      "first_time": "95517",
+      "last_time": "95705",
+      "open_times": 1,
+      "up_stat": "1/1",
+      "limit_times": 1.0,
+      "limit": "U"
+    },
+    "branch": "D3-intraday-research",
+    "zone": [
+      3.65,
+      3.7
+    ],
+    "stop": 3.6,
+    "current": {
+      "code": "600853",
+      "name": "龙建股份",
+      "price": 3.81,
+      "prev": 3.92,
+      "open": 3.88,
+      "time": "20261111112635",
+      "pct": -2.81,
+      "high": 3.91,
+      "low": 3.76,
+      "vol": 545255.0,
+      "amount": 20800.0,
+      "up": 4.31,
+      "down": 3.53
+    },
+    "fail": [],
+    "history": {
+      "up": [
+        "20261013"
+      ],
+      "down": [],
+      "pairs": [],
+      "missing": []
+    },
+    "history_pass": true,
+    "raw2": [
+      3.65,
+      3.68
+    ]
+  }
+]

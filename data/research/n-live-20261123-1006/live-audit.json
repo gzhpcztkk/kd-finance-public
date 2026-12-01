@@ -1,0 +1,112 @@
+[
+  {
+    "name": "新能股份",
+    "code": "000595.SZ",
+    "D1": "20261113",
+    "status": "waiting_data_missing",
+    "zone": [
+      5.05,
+      5.17
+    ],
+    "stop": 4.93,
+    "quote": {
+      "price": 4.93,
+      "open": 4.85,
+      "high": 5.05,
+      "low": 4.7,
+      "time": "20261123100606"
+    },
+    "open_in_zone": false,
+    "R_at_open": null,
+    "max_raw_2R": 5.041460523549633,
+    "history_entry": null
+  },
+  {
+    "name": "紫竹高科",
+    "code": "002058.SZ",
+    "D1": "20261116",
+    "status": "candidate",
+    "zone": [
+      20.376,
+      20.882
+    ],
+    "stop": 19.87,
+    "quote": {
+      "price": 18.72,
+      "open": 18.01,
+      "high": 18.97,
+      "low": 17.98,
+      "time": "20261123100606"
+    },
+    "open_in_zone": false,
+    "R_at_open": null,
+    "max_raw_2R": 20.319233388018503,
+    "history_entry": "20261119"
+  },
+  {
+    "name": "野马电池",
+    "code": "605378.SH",
+    "D1": "20261116",
+    "status": "waiting_data_missing",
+    "zone": [
+      14.304,
+      14.608
+    ],
+    "stop": 14.0,
+    "quote": {
+      "price": 16.33,
+      "open": 15.37,
+      "high": 16.49,
+      "low": 15.22,
+      "time": "20261123100606"
+    },
+    "open_in_zone": false,
+    "R_at_open": 0.5307324059480453,
+    "max_raw_2R": 14.316520756530396,
+    "history_entry": null
+  },
+  {
+    "name": "中嘉博创",
+    "code": "000889.SZ",
+    "D1": "20261118",
+    "status": "waiting_data_missing",
+    "zone": [
+      3.124,
+      3.188
+    ],
+    "stop": 3.06,
+    "quote": {
+      "price": 3.62,
+      "open": 3.51,
+      "high": 3.68,
+      "low": 3.44,
+      "time": "20261123100606"
+    },
+    "open_in_zone": false,
+    "R_at_open": 0.37160160787375757,
+    "max_raw_2R": 3.129182393927359,
+    "history_entry": null
+  },
+  {
+    "name": "华升股份",
+    "code": "600156.SH",
+    "D1": "20261118",
+    "status": "waiting_data_missing",
+    "zone": [
+      7.202,
+      7.424
+    ],
+    "stop": 6.98,
+    "quote": {
+      "price": 8.32,
+      "open": 7.23,
+      "high": 8.58,
+      "low": 7.23,
+      "time": "20261123100607"
+    },
+    "open_in_zone": true,
+    "R_at_open": 1.320111430402591,
+    "max_raw_2R": 7.137808205755871,
+    "history_entry": null
+  }
+]

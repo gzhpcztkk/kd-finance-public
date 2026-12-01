@@ -1,0 +1,356 @@
+{
+  "frozen_id": "20260910-1848-watch-v1",
+  "fetched_at": "2026-09-11T09:26:07.791725+08:00",
+  "source": "Tencent qt.gtimg.cn",
+  "data_mode": "auction_final_snapshot",
+  "rows": [
+    {
+      "code": "600318",
+      "name": "新力金融",
+      "C0": 8.09,
+      "P0": 7.7,
+      "last": 7.7,
+      "pct": -4.82,
+      "as_of": "20260911092546",
+      "volume_hands": 82021,
+      "amount_wan": 6316,
+      "limitup": 8.9
+    },
+    {
+      "code": "600488",
+      "name": "津药药业",
+      "C0": 5.9,
+      "P0": 5.65,
+      "last": 5.65,
+      "pct": -4.24,
+      "as_of": "20260911092600",
+      "volume_hands": 90727,
+      "amount_wan": 5126,
+      "limitup": 6.49
+    },
+    {
+      "code": "002912",
+      "name": "中新赛克",
+      "C0": 21.37,
+      "P0": 23.51,
+      "last": 23.51,
+      "pct": 10.01,
+      "as_of": "20260911092500",
+      "volume_hands": 12508,
+      "amount_wan": 2941,
+      "limitup": 23.51
+    },
+    {
+      "code": "600667",
+      "name": "太极实业",
+      "C0": 19.98,
+      "P0": 19.44,
+      "last": 19.44,
+      "pct": -2.7,
+      "as_of": "20260911092554",
+      "volume_hands": 65074,
+      "amount_wan": 12650,
+      "limitup": 21.98
+    },
+    {
+      "code": "002201",
+      "name": "九鼎新材",
+      "C0": 10.08,
+      "P0": 9.97,
+      "last": 9.97,
+      "pct": -1.09,
+      "as_of": "20260911092500",
+      "volume_hands": 22990,
+      "amount_wan": 2292,
+      "limitup": 11.09
+    },
+    {
+      "code": "603318",
+      "name": "水发燃气",
+      "C0": 10.35,
+      "P0": 11,
+      "last": 11,
+      "pct": 6.28,
+      "as_of": "20260911092548",
+      "volume_hands": 41928,
+      "amount_wan": 4612,
+      "limitup": 11.39
+    },
+    {
+      "code": "002661",
+      "name": "克明食品",
+      "C0": 9.6,
+      "P0": 8.93,
+      "last": 8.93,
+      "pct": -6.98,
+      "as_of": "20260911092500",
+      "volume_hands": 14474,
+      "amount_wan": 1293,
+      "limitup": 10.56
+    },
+    {
+      "code": "603316",
+      "name": "诚邦股份",
+      "C0": 15.72,
+      "P0": 15.22,
+      "last": 15.22,
+      "pct": -3.18,
+      "as_of": "20260911092545",
+      "volume_hands": 10621,
+      "amount_wan": 1617,
+      "limitup": 17.29
+    },
+    {
+      "code": "600876",
+      "name": "凯盛新能",
+      "C0": 7.91,
+      "P0": 8.47,
+      "last": 8.47,
+      "pct": 7.08,
+      "as_of": "20260911092603",
+      "volume_hands": 8986,
+      "amount_wan": 761,
+      "limitup": 8.7
+    },
+    {
+      "code": "601231",
+      "name": "环旭电子",
+      "C0": 27.92,
+      "P0": 27.72,
+      "last": 27.72,
+      "pct": -0.72,
+      "as_of": "20260911092557",
+      "volume_hands": 7194,
+      "amount_wan": 1994,
+      "limitup": 30.71
+    },
+    {
+      "code": "603105",
+      "name": "芯能科技",
+      "C0": 8.38,
+      "P0": 8.6,
+      "last": 8.6,
+      "pct": 2.63,
+      "as_of": "20260911092539",
+      "volume_hands": 25329,
+      "amount_wan": 2178,
+      "limitup": 9.22
+    },
+    {
+      "code": "001299",
+      "name": "美能能源",
+      "C0": 11.83,
+      "P0": 12.07,
+      "last": 12.07,
+      "pct": 2.03,
+      "as_of": "20260911092603",
+      "volume_hands": 15364,
+      "amount_wan": 1854,
+      "limitup": 13.01
+    },
+    {
+      "code": "000722",
+      "name": "湖南发展",
+      "C0": 14.74,
+      "P0": 15.12,
+      "last": 15.12,
+      "pct": 2.58,
+      "as_of": "20260911092500",
+      "volume_hands": 17997,
+      "amount_wan": 2721,
+      "limitup": 16.21
+    },
+    {
+      "code": "002543",
+      "name": "万和电气",
+      "C0": 7.9,
+      "P0": 7.7,
+      "last": 7.7,
+      "pct": -2.53,
+      "as_of": "20260911092500",
+      "volume_hands": 14328,
+      "amount_wan": 1103,
+      "limitup": 8.69
+    },
+    {
+      "code": "600744",
+      "name": "华银电力",
+      "C0": 7,
+      "P0": 7.16,
+      "last": 7.16,
+      "pct": 2.29,
+      "as_of": "20260911092545",
+      "volume_hands": 73764,
+      "amount_wan": 5282,
+      "limitup": 7.7
+    },
+    {
+      "code": "002636",
+      "name": "金安国纪",
+      "C0": 76.45,
+      "P0": 76,
+      "last": 76,
+      "pct": -0.59,
+      "as_of": "20260911092500",
+      "volume_hands": 15010,
+      "amount_wan": 11408,
+      "limitup": 84.1
+    },
+    {
+      "code": "002204",
+      "name": "大连重工",
+      "C0": 5.89,
+      "P0": 5.76,
+      "last": 5.76,
+      "pct": -2.21,
+      "as_of": "20260911092500",
+      "volume_hands": 44990,
+      "amount_wan": 2591,
+      "limitup": 6.48
+    },
+    {
+      "code": "000823",
+      "name": "超声电子",
+      "C0": 18.7,
+      "P0": 18.63,
+      "last": 18.63,
+      "pct": -0.37,
+      "as_of": "20260911092600",
+      "volume_hands": 36711,
+      "amount_wan": 6839,
+      "limitup": 20.57
+    },
+    {
+      "code": "603601",
+      "name": "再升科技",
+      "C0": 9.96,
+      "P0": 9.96,
+      "last": 9.96,
+      "pct": 0,
+      "as_of": "20260911092601",
+      "volume_hands": 49128,
+      "amount_wan": 4893,
+      "limitup": 10.96
+    },
+    {
+      "code": "002174",
+      "name": "游族网络",
+      "C0": 13.64,
+      "P0": 13.33,
+      "last": 13.33,
+      "pct": -2.27,
+      "as_of": "20260911092500",
+      "volume_hands": 25687,
+      "amount_wan": 3424,
+      "limitup": 15
+    },
+    {
+      "code": "002531",
+      "name": "天顺风能",
+      "C0": 6.91,
+      "P0": 7.12,
+      "last": 7.12,
+      "pct": 3.04,
+      "as_of": "20260911092500",
+      "volume_hands": 58302,
+      "amount_wan": 4151,
+      "limitup": 7.6
+    },
+    {
+      "code": "600712",
+      "name": "南宁百货",
+      "C0": 6.83,
+      "P0": 7.51,
+      "last": 7.51,
+      "pct": 9.96,
+      "as_of": "20260911092540",
+      "volume_hands": 81625,
+      "amount_wan": 6130,
+      "limitup": 7.51
+    },
+    {
+      "code": "600644",
+      "name": "乐山电力",
+      "C0": 10.12,
+      "P0": 10,
+      "last": 10,
+      "pct": -1.19,
+      "as_of": "20260911092603",
+      "volume_hands": 12059,
+      "amount_wan": 1206,
+      "limitup": 11.13
+    },
+    {
+      "code": "000048",
+      "name": "京基智农",
+      "C0": 23.2,
+      "P0": 22.95,
+      "last": 22.95,
+      "pct": -1.08,
+      "as_of": "20260911092500",
+      "volume_hands": 4424,
+      "amount_wan": 1015,
+      "limitup": 25.52
+    },
+    {
+      "code": "000532",
+      "name": "华金资本",
+      "C0": 12.43,
+      "P0": 12.05,
+      "last": 12.05,
+      "pct": -3.06,
+      "as_of": "20260911092500",
+      "volume_hands": 12869,
+      "amount_wan": 1551,
+      "limitup": 13.67
+    }
+  ],
+  "summary": {
+    "count": 25,
+    "positive": 9,
+    "negative": 15,
+    "flat": 1,
+    "opening_at_upper_limit": 2
+  },
+  "crosscheck": {
+    "source": "Sina hq.sinajs.cn",
+    "mode": "auction_final",
+    "rows": [
+      {
+        "code": "000722",
+        "as_of": "2026-09-11 09:25:00",
+        "P0": 15.12,
+        "amount_yuan": 27211464,
+        "volume_shares": 1799700
+      },
+      {
+        "code": "002204",
+        "as_of": "2026-09-11 09:25:00",
+        "P0": 5.76,
+        "amount_yuan": 25914240,
+        "volume_shares": 4499000
+      },
+      {
+        "code": "600744",
+        "as_of": "2026-09-11 09:25:14",
+        "P0": 7.16,
+        "amount_yuan": 52815024,
+        "volume_shares": 7376400
+      }
+    ],
+    "result": "Three focus opening prices match Tencent"
+  },
+  "coverage": {
+    "primary_quote": "stock_research_client quote failed ValueError; Tencent and Sina fallback succeeded",
+    "historical_prices": "180 qfq daily rows through 2026-09-10",
+    "fund_flow": "push2 and 82.push2 ConnectionError; no current order-flow confirmation",
+    "industry": "Tonghuashun 90 rows, as_of null; snapshot_unverified, not current sector flow",
+    "continuous_minutes": "Not yet occurred at evidence cutoff",
+    "cninfo": "2026-09-10~11 search by code and secCode filter: Dalian two Sep10 notices, Hunan/Huayin no matching returned notices; no proof of all-news completeness"
+  },
+  "plan_states": {
+    "1848-000722-v1": "observe: +2% to <5% opening tier only; actual first pullback, 5MIN repair, sector confirmation, E/S/T and net2R pending",
+    "1848-002204-v1": "original plan rejected: final gap -2.21% < -2%; later recovery must be separately versioned",
+    "1848-600744-v1": "strength control only, financial-risk restriction retained"
+  }
+}

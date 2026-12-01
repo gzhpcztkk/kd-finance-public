@@ -1,0 +1,83 @@
+{
+  "mature": [
+    {
+      "code": "002795",
+      "asof": "20261029095148",
+      "price": 6.97,
+      "open": 6.89,
+      "open_slippage": 6.893444999999999,
+      "zone": [
+        6.26,
+        6.42
+      ],
+      "S": 6.1,
+      "open_pass": false,
+      "S_intact": true,
+      "actionable": false
+    },
+    {
+      "code": "300369",
+      "asof": "20261029095148",
+      "price": 10.71,
+      "open": 11.27,
+      "open_slippage": 11.275635,
+      "zone": [
+        10.014,
+        10.438
+      ],
+      "S": 9.59,
+      "open_pass": false,
+      "S_intact": true,
+      "actionable": false
+    },
+    {
+      "code": "601519",
+      "asof": "20261029095148",
+      "price": 8.86,
+      "open": 8.71,
+      "open_slippage": 8.714355000000001,
+      "zone": [
+        8.418,
+        8.626
+      ],
+      "S": 8.21,
+      "open_pass": false,
+      "S_intact": true,
+      "actionable": false
+    },
+    {
+      "code": "603466",
+      "asof": "20261029095148",
+      "price": 14.05,
+      "open": 13.9,
+      "open_slippage": 13.90695,
+      "zone": [
+        13.01,
+        13.43
+      ],
+      "S": 12.59,
+      "open_pass": false,
+      "S_intact": true,
+      "actionable": false
+    },
+    {
+      "code": "603859",
+      "asof": "20261029095146",
+      "price": 42.98,
+      "open": 41.7,
+      "open_slippage": 41.72085,
+      "zone": [
+        39.928,
+        40.836
+      ],
+      "S": 39.02,
+      "open_pass": false,
+      "S_intact": true,
+      "actionable": false
+    }
+  ],
+  "main_attack": 0,
+  "executable_backup": 0,
+  "fills": [],
+  "yonghe_gross_R_upper": 1.9562499999999983
+}

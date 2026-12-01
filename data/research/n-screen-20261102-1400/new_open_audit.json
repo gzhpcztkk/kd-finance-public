@@ -1,0 +1,94 @@
+[
+  {
+    "code": "002696.SZ",
+    "name": "百洋股份",
+    "reasons": [],
+    "zone": [
+      10.274000000000001,
+      10.648
+    ],
+    "stop": 9.9,
+    "quote": {
+      "name": "百洋股份",
+      "code": "002696",
+      "price": 11.33,
+      "prev": 11.12,
+      "open": 10.61,
+      "asof": "20261102135821",
+      "pct": 1.89,
+      "high": 11.59,
+      "low": 10.02
+    },
+    "open_ok": true,
+    "broken": false
+  },
+  {
+    "code": "002943.SZ",
+    "name": "宇晶股份",
+    "reasons": [],
+    "zone": [
+      23.246000000000002,
+      23.712
+    ],
+    "stop": 22.78,
+    "quote": {
+      "name": "宇晶股份",
+      "code": "002943",
+      "price": 26.52,
+      "prev": 25.66,
+      "open": 25.73,
+      "asof": "20261102135818",
+      "pct": 3.35,
+      "high": 26.64,
+      "low": 24.46
+    },
+    "open_ok": false,
+    "broken": false
+  },
+  {
+    "code": "003028.SZ",
+    "name": "振邦智能",
+    "reasons": [],
+    "zone": [
+      23.974,
+      24.458
+    ],
+    "stop": 23.49,
+    "quote": {
+      "name": "振邦智能",
+      "code": "003028",
+      "price": 22.83,
+      "prev": 23.94,
+      "open": 22.5,
+      "asof": "20261102135815",
+      "pct": -4.64,
+      "high": 23.0,
+      "low": 21.55
+    },
+    "open_ok": false,
+    "broken": true
+  },
+  {
+    "code": "603612.SH",
+    "name": "索通发展",
+    "reasons": [],
+    "zone": [
+      15.624,
+      15.688
+    ],
+    "stop": 15.56,
+    "quote": {
+      "name": "索通发展",
+      "code": "603612",
+      "price": 16.62,
+      "prev": 16.18,
+      "open": 16.34,
+      "asof": "20261102135818",
+      "pct": 2.72,
+      "high": 16.68,
+      "low": 15.86
+    },
+    "open_ok": false,
+    "broken": false
+  }
+]

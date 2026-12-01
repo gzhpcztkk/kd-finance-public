@@ -1,0 +1,149 @@
+{
+  "quote_asof": "2026-10-23 10:50:52—54",
+  "main_attack": 0,
+  "actionable_backup": 0,
+  "mature": [
+    {
+      "id": "20261014_001299.SZ",
+      "code": "001299.SZ",
+      "quote": {
+        "code": "001299",
+        "name": "美能能源",
+        "price": 9.0,
+        "prev": 9.87,
+        "open": 9.7,
+        "low": 8.88,
+        "high": 9.9,
+        "asof": "20261023105054",
+        "pct": -8.81
+      },
+      "zone": [
+        10.040000000000001,
+        10.26
+      ],
+      "stop": 9.82,
+      "candidate_day": false,
+      "broken": true,
+      "approved_entry": null
+    },
+    {
+      "id": "20261016_000576.SZ",
+      "code": "000576.SZ",
+      "quote": {
+        "code": "000576",
+        "name": "甘化科工",
+        "price": 9.25,
+        "prev": 10.28,
+        "open": 9.78,
+        "low": 9.25,
+        "high": 9.84,
+        "asof": "20261023105054",
+        "pct": -10.02
+      },
+      "zone": [
+        8.129999999999999,
+        8.29
+      ],
+      "stop": 7.97,
+      "candidate_day": false,
+      "broken": false,
+      "approved_entry": null
+    },
+    {
+      "id": "20261016_600802.SH",
+      "code": "600802.SH",
+      "quote": {
+        "code": "600802",
+        "name": "福建水泥",
+        "price": 6.67,
+        "prev": 7.02,
+        "open": 6.88,
+        "low": 6.62,
+        "high": 7.38,
+        "asof": "20261023105054",
+        "pct": -4.99
+      },
+      "zone": [
+        6.156,
+        6.312
+      ],
+      "stop": 6.0,
+      "candidate_day": false,
+      "broken": false,
+      "approved_entry": null
+    },
+    {
+      "id": "20261019_605258.SH",
+      "code": "605258.SH",
+      "quote": {
+        "code": "605258",
+        "name": "协和电子",
+        "price": 38.99,
+        "prev": 42.86,
+        "open": 41.91,
+        "low": 38.57,
+        "high": 42.65,
+        "asof": "20261023105054",
+        "pct": -9.03
+      },
+      "zone": [
+        38.572,
+        39.654
+      ],
+      "stop": 37.49,
+      "candidate_day": false,
+      "broken": false,
+      "approved_entry": null
+    },
+    {
+      "id": "20261020_603636.SH",
+      "code": "603636.SH",
+      "quote": {
+        "code": "603636",
+        "name": "南威软件",
+        "price": 8.02,
+        "prev": 8.8,
+        "open": 8.05,
+        "low": 7.96,
+        "high": 8.7,
+        "asof": "20261023105052",
+        "pct": -8.86
+      },
+      "zone": [
+        8.114,
+        8.308
+      ],
+      "stop": 7.92,
+      "candidate_day": false,
+      "broken": false,
+      "approved_entry": null
+    },
+    {
+      "id": "20261020_603696.SH",
+      "code": "603696.SH",
+      "quote": {
+        "code": "603696",
+        "name": "安记食品",
+        "price": 14.22,
+        "prev": 13.94,
+        "open": 13.72,
+        "low": 13.6,
+        "high": 15.01,
+        "asof": "20261023105052",
+        "pct": 2.01
+      },
+      "zone": [
+        12.607999999999999,
+        12.856
+      ],
+      "stop": 12.36,
+      "candidate_day": false,
+      "broken": false,
+      "approved_entry": null
+    }
+  ],
+  "huaci": "at_up_limit_D3_price_and_shadow_currently_fail_not_final",
+  "xiehe": "opened_from_down_limit_not_H1_confirmation",
+  "orders": 0,
+  "fills": 0
+}

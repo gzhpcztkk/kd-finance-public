@@ -1,0 +1,31 @@
+test_corrupt_cache_is_preserved_and_refetched (test_n_course_ten.TenRunsTests.test_corrupt_cache_is_preserved_and_refetched) ... ok
+test_ignored_offset_fails_closed (test_n_course_ten.TenRunsTests.test_ignored_offset_fails_closed) ... ok
+test_missing_pool_blocks_full_population_contribution (test_n_course_ten.TenRunsTests.test_missing_pool_blocks_full_population_contribution) ... ok
+test_no_trades_not_a_win (test_n_course_ten.TenRunsTests.test_no_trades_not_a_win) ... ok
+test_pagination_uses_returned_offset (test_n_course_ten.TenRunsTests.test_pagination_uses_returned_offset) ... ok
+test_profit_factor_and_kd_filter (test_n_course_ten.TenRunsTests.test_profit_factor_and_kd_filter) ... ok
+test_ten_unique_months_exclude_previous_samples (test_n_course_ten.TenRunsTests.test_ten_unique_months_exclude_previous_samples) ... ok
+test_unknown_stays_in_denominator (test_n_course_ten.TenRunsTests.test_unknown_stays_in_denominator) ... ok
+test_wrong_date_fails_closed (test_n_course_ten.TenRunsTests.test_wrong_date_fails_closed) ... ok
+test_confirmation_cannot_revive_broken_structure (test_n_course_v2.ExecutionTests.test_confirmation_cannot_revive_broken_structure) ... ok
+test_confirmed_entry_uses_next_bar_open (test_n_course_v2.ExecutionTests.test_confirmed_entry_uses_next_bar_open) ... ok
+test_locked_down_cannot_sell (test_n_course_v2.ExecutionTests.test_locked_down_cannot_sell) ... ok
+test_missing_candidate_not_removed_from_denominator (test_n_course_v2.ExecutionTests.test_missing_candidate_not_removed_from_denominator) ... ok
+test_open_exit_excludes_later_low_from_mae (test_n_course_v2.ExecutionTests.test_open_exit_excludes_later_low_from_mae) ... ok
+test_open_partial_precedes_intrabar_stop (test_n_course_v2.ExecutionTests.test_open_partial_precedes_intrabar_stop) ... ok
+test_same_bar_unknown_order_stop_first (test_n_course_v2.ExecutionTests.test_same_bar_unknown_order_stop_first) ... ok
+test_t1_break_not_erased_by_rebound (test_n_course_v2.ExecutionTests.test_t1_break_not_erased_by_rebound) ... ok
+test_unresolved_candidate_not_scored_as_zero (test_n_course_v2.ExecutionTests.test_unresolved_candidate_not_scored_as_zero) ... ok
+test_valid_prefix_preserved_after_missing_future_day (test_n_course_v2.ExecutionTests.test_valid_prefix_preserved_after_missing_future_day) ... ok
+test_cannot_sell_entry_day_target (test_n_course_validation.CourseExecutionTests.test_cannot_sell_entry_day_target) ... ok
+test_dual_touch_conservatively_stops_first (test_n_course_validation.CourseExecutionTests.test_dual_touch_conservatively_stops_first) ... ok
+test_entry_day_stop_deferred_to_next_open (test_n_course_validation.CourseExecutionTests.test_entry_day_stop_deferred_to_next_open) ... ok
+test_incomplete_window_can_have_completed_trade (test_n_course_validation.CourseExecutionTests.test_incomplete_window_can_have_completed_trade) ... ok
+test_limit_price_decimal_rounding (test_n_course_validation.CourseExecutionTests.test_limit_price_decimal_rounding) ... ok
+test_locked_down_limit_defers_exit (test_n_course_validation.CourseExecutionTests.test_locked_down_limit_defers_exit) ... ok
+test_unresolved_short_window_is_censored (test_n_course_validation.CourseExecutionTests.test_unresolved_short_window_is_censored) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.015s
+
+OK

@@ -1,0 +1,126 @@
+﻿id,name,date,entry_date,mode,M,E,S,T,C,status,reason,net_rr_before_entry,entry,net_return,entry_day_structure_break,exit_time,exit_reason
+20250604_002657.SZ,中科金财,20250604,20250611,A,False,False,False,False,False,closed,,1.309550841965856,23.811899999999998,-0.03689885277790772,False,2025-06-13 13:05:00,structural_stop
+20250604_002657.SZ,中科金财,20250604,20250611,C,False,False,False,False,False,no_trade,context_or_R_rejected,1.309550841965856,,,,,
+20250604_002657.SZ,中科金财,20250604,20250611,R189,False,False,False,False,False,no_trade,context_or_R_rejected,1.309550841965856,,,,,
+20250604_002657.SZ,中科金财,20250604,20250611,R200,False,False,False,False,False,no_trade,context_or_R_rejected,1.309550841965856,,,,,
+20250604_002657.SZ,中科金财,20250604,20250611,R189_200,False,False,False,False,False,no_trade,band_filter,1.309550841965856,,,,,
+20250604_603256.SH,宏和科技,20250604,20250609,A,True,False,False,False,False,closed,,1.2762367018843555,11.44572,0.02319839374929744,False,2025-06-16 15:00:00,time_exit
+20250604_603256.SH,宏和科技,20250604,20250609,C,True,False,False,False,False,no_trade,context_or_R_rejected,1.2762367018843555,,,,,
+20250604_603256.SH,宏和科技,20250604,20250609,R189,True,False,False,False,False,no_trade,context_or_R_rejected,1.2762367018843555,,,,,
+20250604_603256.SH,宏和科技,20250604,20250609,R200,True,False,False,False,False,no_trade,context_or_R_rejected,1.2762367018843555,,,,,
+20250604_603256.SH,宏和科技,20250604,20250609,R189_200,True,False,False,False,False,no_trade,band_filter,1.2762367018843555,,,,,
+20250609_002793.SZ,罗欣药业,20250609,20250616,A,False,False,True,True,False,closed,,1.244401376513193,4.8924449999999995,-0.038830657563460935,False,2025-06-18 10:20:00,structural_stop
+20250609_002793.SZ,罗欣药业,20250609,20250616,C,False,False,True,True,False,no_trade,context_or_R_rejected,1.244401376513193,,,,,
+20250609_002793.SZ,罗欣药业,20250609,20250616,R189,False,False,True,True,False,no_trade,context_or_R_rejected,1.244401376513193,,,,,
+20250609_002793.SZ,罗欣药业,20250609,20250616,R200,False,False,True,True,False,no_trade,context_or_R_rejected,1.244401376513193,,,,,
+20250609_002793.SZ,罗欣药业,20250609,20250616,R189_200,False,False,True,True,False,no_trade,band_filter,1.244401376513193,,,,,
+20250611_600250.SH,南京商旅,20250611,20250617,A,True,True,False,True,True,closed,,1.0448749500022314,11.98599,-0.06706998311828327,True,2025-06-18 09:35:00,deferred_or_gap_stop
+20250611_600250.SH,南京商旅,20250611,20250617,C,True,True,False,True,True,closed,,1.0448749500022314,11.98599,-0.06706998311828327,True,2025-06-18 09:35:00,deferred_or_gap_stop
+20250611_600250.SH,南京商旅,20250611,20250617,R189,True,True,False,True,True,no_trade,context_or_R_rejected,1.0448749500022314,,,,,
+20250611_600250.SH,南京商旅,20250611,20250617,R200,True,True,False,True,True,no_trade,context_or_R_rejected,1.0448749500022314,,,,,
+20250611_600250.SH,南京商旅,20250611,20250617,R189_200,True,True,False,True,True,no_trade,band_filter,1.0448749500022314,,,,,
+20250616_002657.SZ,中科金财,20250616,20250623,A,False,True,False,True,False,closed,,1.230841794025396,23.911949999999997,0.10729536196758604,False,2025-06-24 09:35:00,gap_target
+20250616_002657.SZ,中科金财,20250616,20250623,C,False,True,False,True,False,no_trade,context_or_R_rejected,1.230841794025396,,,,,
+20250616_002657.SZ,中科金财,20250616,20250623,R189,False,True,False,True,False,no_trade,context_or_R_rejected,1.230841794025396,,,,,
+20250616_002657.SZ,中科金财,20250616,20250623,R200,False,True,False,True,False,no_trade,context_or_R_rejected,1.230841794025396,,,,,
+20250616_002657.SZ,中科金财,20250616,20250623,R189_200,False,True,False,True,False,no_trade,band_filter,1.230841794025396,,,,,
+20250616_603086.SH,先达股份,20250616,20250623,A,False,True,False,False,False,closed,,1.5515804919465586,9.624809999999998,-0.02284447307387194,True,2025-06-24 09:35:00,deferred_or_gap_stop
+20250616_603086.SH,先达股份,20250616,20250623,C,False,True,False,False,False,no_trade,context_or_R_rejected,1.5515804919465586,,,,,
+20250616_603086.SH,先达股份,20250616,20250623,R189,False,True,False,False,False,no_trade,context_or_R_rejected,1.5515804919465586,,,,,
+20250616_603086.SH,先达股份,20250616,20250623,R200,False,True,False,False,False,no_trade,context_or_R_rejected,1.5515804919465586,,,,,
+20250616_603086.SH,先达股份,20250616,20250623,R189_200,False,True,False,False,False,no_trade,band_filter,1.5515804919465586,,,,,
+20250618_002109.SZ,兴化股份,20250618,20250623,A,False,True,True,True,False,closed,,2.161039299624068,3.9419699999999995,0.020696642880691396,True,2025-06-24 09:35:00,deferred_or_gap_stop
+20250618_002109.SZ,兴化股份,20250618,20250623,C,False,True,True,True,False,no_trade,context_or_R_rejected,2.161039299624068,,,,,
+20250618_002109.SZ,兴化股份,20250618,20250623,R189,False,True,True,True,False,no_trade,context_or_R_rejected,2.161039299624068,,,,,
+20250618_002109.SZ,兴化股份,20250618,20250623,R200,False,True,True,True,False,no_trade,context_or_R_rejected,2.161039299624068,,,,,
+20250618_002109.SZ,兴化股份,20250618,20250623,R189_200,False,True,True,True,False,no_trade,band_filter,2.161039299624068,,,,,
+20250627_600666.SH,奥瑞德,20250627,20250702,A,True,False,True,False,False,closed,,1.615901299020894,3.2316149999999997,-0.029903388129065678,False,2025-07-03 09:35:00,structural_stop
+20250627_600666.SH,奥瑞德,20250627,20250702,C,True,False,True,False,False,no_trade,context_or_R_rejected,1.615901299020894,,,,,
+20250627_600666.SH,奥瑞德,20250627,20250702,R189,True,False,True,False,False,no_trade,context_or_R_rejected,1.615901299020894,,,,,
+20250627_600666.SH,奥瑞德,20250627,20250702,R200,True,False,True,False,False,no_trade,context_or_R_rejected,1.615901299020894,,,,,
+20250627_600666.SH,奥瑞德,20250627,20250702,R189_200,True,False,True,False,False,no_trade,band_filter,1.615901299020894,,,,,
+20250630_002103.SZ,广博股份,20250630,20250707,A,False,False,False,False,False,closed,,1.5048484578937578,10.64532,-0.007725337743936245,False,2025-07-14 15:00:00,time_exit
+20250630_002103.SZ,广博股份,20250630,20250707,C,False,False,False,False,False,no_trade,context_or_R_rejected,1.5048484578937578,,,,,
+20250630_002103.SZ,广博股份,20250630,20250707,R189,False,False,False,False,False,no_trade,context_or_R_rejected,1.5048484578937578,,,,,
+20250630_002103.SZ,广博股份,20250630,20250707,R200,False,False,False,False,False,no_trade,context_or_R_rejected,1.5048484578937578,,,,,
+20250630_002103.SZ,广博股份,20250630,20250707,R189_200,False,False,False,False,False,no_trade,band_filter,1.5048484578937578,,,,,
+20250702_000078.SZ,海王生物,20250702,20250710,A,False,False,False,True,False,closed,,2.778407897592454,2.6113049999999998,-0.017391587378064344,False,2025-07-15 10:20:00,structural_stop
+20250702_000078.SZ,海王生物,20250702,20250710,C,False,False,False,True,False,no_trade,context_or_R_rejected,2.778407897592454,,,,,
+20250702_000078.SZ,海王生物,20250702,20250710,R189,False,False,False,True,False,no_trade,context_or_R_rejected,2.778407897592454,,,,,
+20250702_000078.SZ,海王生物,20250702,20250710,R200,False,False,False,True,False,no_trade,context_or_R_rejected,2.778407897592454,,,,,
+20250702_000078.SZ,海王生物,20250702,20250710,R189_200,False,False,False,True,False,no_trade,band_filter,2.778407897592454,,,,,
+20250707_002537.SZ,海联金汇,20250707,20250714,A,True,True,False,True,True,closed,,1.7172601767407811,10.735365,-0.004888104579951702,True,2025-07-15 09:35:00,deferred_or_gap_stop
+20250707_002537.SZ,海联金汇,20250707,20250714,C,True,True,False,True,True,closed,,1.7172601767407811,10.735365,-0.004888104579951702,True,2025-07-15 09:35:00,deferred_or_gap_stop
+20250707_002537.SZ,海联金汇,20250707,20250714,R189,True,True,False,True,True,no_trade,context_or_R_rejected,1.7172601767407811,,,,,
+20250707_002537.SZ,海联金汇,20250707,20250714,R200,True,True,False,True,True,no_trade,context_or_R_rejected,1.7172601767407811,,,,,
+20250707_002537.SZ,海联金汇,20250707,20250714,R189_200,True,True,False,True,True,no_trade,band_filter,1.7172601767407811,,,,,
+20250708_001269.SZ,欧晶科技,20250708,20250716,A,False,False,True,False,False,closed,,1.0881429614959912,27.373679999999997,-0.014498899290527834,False,2025-07-23 15:00:00,time_exit
+20250708_001269.SZ,欧晶科技,20250708,20250716,C,False,False,True,False,False,no_trade,context_or_R_rejected,1.0881429614959912,,,,,
+20250708_001269.SZ,欧晶科技,20250708,20250716,R189,False,False,True,False,False,no_trade,context_or_R_rejected,1.0881429614959912,,,,,
+20250708_001269.SZ,欧晶科技,20250708,20250716,R200,False,False,True,False,False,no_trade,context_or_R_rejected,1.0881429614959912,,,,,
+20250708_001269.SZ,欧晶科技,20250708,20250716,R189_200,False,False,True,False,False,no_trade,band_filter,1.0881429614959912,,,,,
+20250708_301176.SZ,逸豪新材,20250708,20250716,A,False,False,True,False,False,closed,,1.0176207286568075,33.656819999999996,0.04832092372288321,False,2025-07-17 10:20:00,target_5pct
+20250708_301176.SZ,逸豪新材,20250708,20250716,C,False,False,True,False,False,no_trade,context_or_R_rejected,1.0176207286568075,,,,,
+20250708_301176.SZ,逸豪新材,20250708,20250716,R189,False,False,True,False,False,no_trade,context_or_R_rejected,1.0176207286568075,,,,,
+20250708_301176.SZ,逸豪新材,20250708,20250716,R200,False,False,True,False,False,no_trade,context_or_R_rejected,1.0176207286568075,,,,,
+20250708_301176.SZ,逸豪新材,20250708,20250716,R189_200,False,False,True,False,False,no_trade,band_filter,1.0176207286568075,,,,,
+20250725_002942.SZ,新农股份,20250725,20250804,A,True,False,False,True,False,closed,,1.17347829847401,18.139065,0.040834278713332894,False,2025-08-11 15:00:00,time_exit
+20250725_002942.SZ,新农股份,20250725,20250804,C,True,False,False,True,False,no_trade,context_or_R_rejected,1.17347829847401,,,,,
+20250725_002942.SZ,新农股份,20250725,20250804,R189,True,False,False,True,False,no_trade,context_or_R_rejected,1.17347829847401,,,,,
+20250725_002942.SZ,新农股份,20250725,20250804,R200,True,False,False,True,False,no_trade,context_or_R_rejected,1.17347829847401,,,,,
+20250725_002942.SZ,新农股份,20250725,20250804,R189_200,True,False,False,True,False,no_trade,band_filter,1.17347829847401,,,,,
+20250730_600684.SH,珠江股份,20250730,20250805,A,True,True,False,False,False,closed,,1.2912426036354112,4.522259999999999,0.017771657441926658,False,2025-08-12 15:00:00,time_exit
+20250730_600684.SH,珠江股份,20250730,20250805,C,True,True,False,False,False,no_trade,context_or_R_rejected,1.2912426036354112,,,,,
+20250730_600684.SH,珠江股份,20250730,20250805,R189,True,True,False,False,False,no_trade,context_or_R_rejected,1.2912426036354112,,,,,
+20250730_600684.SH,珠江股份,20250730,20250805,R200,True,True,False,False,False,no_trade,context_or_R_rejected,1.2912426036354112,,,,,
+20250730_600684.SH,珠江股份,20250730,20250805,R189_200,True,True,False,False,False,no_trade,band_filter,1.2912426036354112,,,,,
+20250808_002706.SZ,良信股份,20250808,20250815,A,False,False,False,False,False,closed,,1.6905670476176498,10.555275,0.0868145176859485,False,2025-08-18 09:35:00,gap_target
+20250808_002706.SZ,良信股份,20250808,20250815,C,False,False,False,False,False,no_trade,context_or_R_rejected,1.6905670476176498,,,,,
+20250808_002706.SZ,良信股份,20250808,20250815,R189,False,False,False,False,False,no_trade,context_or_R_rejected,1.6905670476176498,,,,,
+20250808_002706.SZ,良信股份,20250808,20250815,R200,False,False,False,False,False,no_trade,context_or_R_rejected,1.6905670476176498,,,,,
+20250808_002706.SZ,良信股份,20250808,20250815,R189_200,False,False,False,False,False,no_trade,band_filter,1.6905670476176498,,,,,
+20250808_002908.SZ,德生科技,20250808,20250814,A,True,True,True,False,True,closed,,3.6751280390299006,11.74587,-0.030998127087112026,False,2025-08-15 09:35:00,deferred_or_gap_stop
+20250808_002908.SZ,德生科技,20250808,20250814,C,True,True,True,False,True,closed,,3.6751280390299006,11.74587,-0.030998127087112026,False,2025-08-15 09:35:00,deferred_or_gap_stop
+20250808_002908.SZ,德生科技,20250808,20250814,R189,True,True,True,False,True,closed,,3.6751280390299006,11.74587,-0.030998127087112026,False,2025-08-15 09:35:00,deferred_or_gap_stop
+20250808_002908.SZ,德生科技,20250808,20250814,R200,True,True,True,False,True,closed,,3.6751280390299006,11.74587,-0.030998127087112026,False,2025-08-15 09:35:00,deferred_or_gap_stop
+20250808_002908.SZ,德生科技,20250808,20250814,R189_200,True,True,True,False,True,no_trade,band_filter,3.6751280390299006,,,,,
+20250811_002240.SZ,盛新锂能,20250811,20250815,A,False,False,False,False,False,closed,,2.8665919903164556,17.588789999999996,0.048320923722883435,False,2025-08-18 09:35:00,target_5pct
+20250811_002240.SZ,盛新锂能,20250811,20250815,C,False,False,False,False,False,no_trade,context_or_R_rejected,2.8665919903164556,,,,,
+20250811_002240.SZ,盛新锂能,20250811,20250815,R189,False,False,False,False,False,no_trade,context_or_R_rejected,2.8665919903164556,,,,,
+20250811_002240.SZ,盛新锂能,20250811,20250815,R200,False,False,False,False,False,no_trade,context_or_R_rejected,2.8665919903164556,,,,,
+20250811_002240.SZ,盛新锂能,20250811,20250815,R189_200,False,False,False,False,False,no_trade,band_filter,2.8665919903164556,,,,,
+20250815_002782.SZ,可立克,20250815,20250820,A,True,False,True,True,False,closed,,1.469472728891003,17.188589999999998,-0.032883171475628914,False,2025-08-21 09:45:00,structural_stop
+20250815_002782.SZ,可立克,20250815,20250820,C,True,False,True,True,False,no_trade,context_or_R_rejected,1.469472728891003,,,,,
+20250815_002782.SZ,可立克,20250815,20250820,R189,True,False,True,True,False,no_trade,context_or_R_rejected,1.469472728891003,,,,,
+20250815_002782.SZ,可立克,20250815,20250820,R200,True,False,True,True,False,no_trade,context_or_R_rejected,1.469472728891003,,,,,
+20250815_002782.SZ,可立克,20250815,20250820,R189_200,True,False,True,True,False,no_trade,band_filter,1.469472728891003,,,,,
+20250815_601208.SH,东材科技,20250815,20250821,A,True,False,True,False,False,closed,,1.9603184775571076,17.708849999999998,-0.019575449641822118,True,2025-08-22 09:35:00,deferred_or_gap_stop
+20250815_601208.SH,东材科技,20250815,20250821,C,True,False,True,False,False,no_trade,context_or_R_rejected,1.9603184775571076,,,,,
+20250815_601208.SH,东材科技,20250815,20250821,R189,True,False,True,False,False,no_trade,context_or_R_rejected,1.9603184775571076,,,,,
+20250815_601208.SH,东材科技,20250815,20250821,R200,True,False,True,False,False,no_trade,context_or_R_rejected,1.9603184775571076,,,,,
+20250815_601208.SH,东材科技,20250815,20250821,R189_200,True,False,True,False,False,no_trade,band_filter,1.9603184775571076,,,,,
+20250818_000892.SZ,欢瑞世纪,20250818,20250821,A,True,False,False,False,False,closed,,1.8959495304988025,5.12256,-0.02548639768389327,False,2025-08-27 14:30:00,structural_stop
+20250818_000892.SZ,欢瑞世纪,20250818,20250821,C,True,False,False,False,False,no_trade,context_or_R_rejected,1.8959495304988025,,,,,
+20250818_000892.SZ,欢瑞世纪,20250818,20250821,R189,True,False,False,False,False,no_trade,context_or_R_rejected,1.8959495304988025,,,,,
+20250818_000892.SZ,欢瑞世纪,20250818,20250821,R200,True,False,False,False,False,no_trade,context_or_R_rejected,1.8959495304988025,,,,,
+20250818_000892.SZ,欢瑞世纪,20250818,20250821,R189_200,True,False,False,False,False,no_trade,band_filter,1.8959495304988025,,,,,
+20250819_600503.SH,华丽家族,20250819,20250827,A,True,True,True,True,True,closed,,1.9327798587717373,3.051525,-0.018457119240957387,True,2025-08-28 09:35:00,deferred_or_gap_stop
+20250819_600503.SH,华丽家族,20250819,20250827,C,True,True,True,True,True,closed,,1.9327798587717373,3.051525,-0.018457119240957387,True,2025-08-28 09:35:00,deferred_or_gap_stop
+20250819_600503.SH,华丽家族,20250819,20250827,R189,True,True,True,True,True,closed,,1.9327798587717373,3.051525,-0.018457119240957387,True,2025-08-28 09:35:00,deferred_or_gap_stop
+20250819_600503.SH,华丽家族,20250819,20250827,R200,True,True,True,True,True,no_trade,context_or_R_rejected,1.9327798587717373,,,,,
+20250819_600503.SH,华丽家族,20250819,20250827,R189_200,True,True,True,True,True,closed,,1.9327798587717373,3.051525,-0.018457119240957387,True,2025-08-28 09:35:00,deferred_or_gap_stop
+20250822_603031.SH,安孚科技,20250822,20250828,A,False,False,False,True,False,closed,,1.2328090468460335,37.408695,-0.03919578936130086,False,2025-09-01 09:40:00,structural_stop
+20250822_603031.SH,安孚科技,20250822,20250828,C,False,False,False,True,False,no_trade,context_or_R_rejected,1.2328090468460335,,,,,
+20250822_603031.SH,安孚科技,20250822,20250828,R189,False,False,False,True,False,no_trade,context_or_R_rejected,1.2328090468460335,,,,,
+20250822_603031.SH,安孚科技,20250822,20250828,R200,False,False,False,True,False,no_trade,context_or_R_rejected,1.2328090468460335,,,,,
+20250822_603031.SH,安孚科技,20250822,20250828,R189_200,False,False,False,True,False,no_trade,band_filter,1.2328090468460335,,,,,
+20250825_000016.SZ,深康佳Ａ,20250825,20250901,A,False,False,False,True,False,closed,,2.4878508493720863,5.762879999999999,-0.019422757491703746,False,2025-09-02 09:55:00,structural_stop
+20250825_000016.SZ,深康佳Ａ,20250825,20250901,C,False,False,False,True,False,no_trade,context_or_R_rejected,2.4878508493720863,,,,,
+20250825_000016.SZ,深康佳Ａ,20250825,20250901,R189,False,False,False,True,False,no_trade,context_or_R_rejected,2.4878508493720863,,,,,
+20250825_000016.SZ,深康佳Ａ,20250825,20250901,R200,False,False,False,True,False,no_trade,context_or_R_rejected,2.4878508493720863,,,,,
+20250825_000016.SZ,深康佳Ａ,20250825,20250901,R189_200,False,False,False,True,False,no_trade,band_filter,2.4878508493720863,,,,,
+20250828_301123.SZ,奕东电子,20250828,20250903,A,False,False,True,False,False,closed,,0.9960589080404976,43.021499999999996,0.04832092372288321,False,2025-09-04 09:35:00,target_5pct
+20250828_301123.SZ,奕东电子,20250828,20250903,C,False,False,True,False,False,no_trade,context_or_R_rejected,0.9960589080404976,,,,,
+20250828_301123.SZ,奕东电子,20250828,20250903,R189,False,False,True,False,False,no_trade,context_or_R_rejected,0.9960589080404976,,,,,
+20250828_301123.SZ,奕东电子,20250828,20250903,R200,False,False,True,False,False,no_trade,context_or_R_rejected,0.9960589080404976,,,,,
+20250828_301123.SZ,奕东电子,20250828,20250903,R189_200,False,False,True,False,False,no_trade,band_filter,0.9960589080404976,,,,,

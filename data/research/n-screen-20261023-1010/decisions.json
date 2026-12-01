@@ -1,0 +1,252 @@
+{
+  "mature": [
+    {
+      "id": "20261014_001299.SZ",
+      "code": "001299.SZ",
+      "name": "美能能源",
+      "d1": "20261014",
+      "stage": 8,
+      "d8": "20261023",
+      "zone": [
+        10.040000000000001,
+        10.26
+      ],
+      "stop": 9.82,
+      "reason": "strict_waiting",
+      "asof": "20261023100951",
+      "current": 9.13,
+      "open": 9.7,
+      "low": 9.02,
+      "opening_day_eligible": false,
+      "structure_broken": true,
+      "down_limit": 8.88,
+      "approved_entry": null
+    },
+    {
+      "id": "20261016_000576.SZ",
+      "code": "000576.SZ",
+      "name": "甘化科工",
+      "d1": "20261016",
+      "stage": 6,
+      "d8": "20261027",
+      "zone": [
+        8.129999999999999,
+        8.29
+      ],
+      "stop": 7.97,
+      "reason": "strict_waiting",
+      "asof": "20261023100951",
+      "current": 9.33,
+      "open": 9.78,
+      "low": 9.25,
+      "opening_day_eligible": false,
+      "structure_broken": false,
+      "down_limit": 9.25,
+      "approved_entry": null
+    },
+    {
+      "id": "20261016_600802.SH",
+      "code": "600802.SH",
+      "name": "福建水泥",
+      "d1": "20261016",
+      "stage": 6,
+      "d8": "20261027",
+      "zone": [
+        6.156,
+        6.312
+      ],
+      "stop": 6.0,
+      "reason": "strict_waiting",
+      "asof": "20261023100951",
+      "current": 6.81,
+      "open": 6.88,
+      "low": 6.72,
+      "opening_day_eligible": false,
+      "structure_broken": false,
+      "down_limit": 6.32,
+      "approved_entry": null
+    },
+    {
+      "id": "20261019_605258.SH",
+      "code": "605258.SH",
+      "name": "协和电子",
+      "d1": "20261019",
+      "stage": 5,
+      "d8": "20261028",
+      "zone": [
+        38.572,
+        39.654
+      ],
+      "stop": 37.49,
+      "reason": "strict_waiting",
+      "asof": "20261023100951",
+      "current": 39.3,
+      "open": 41.91,
+      "low": 38.68,
+      "opening_day_eligible": false,
+      "structure_broken": false,
+      "down_limit": 38.57,
+      "approved_entry": null
+    },
+    {
+      "id": "20261020_603636.SH",
+      "code": "603636.SH",
+      "name": "南威软件",
+      "d1": "20261020",
+      "stage": 4,
+      "d8": "20261029",
+      "zone": [
+        8.114,
+        8.308
+      ],
+      "stop": 7.92,
+      "reason": "strict_waiting",
+      "asof": "20261023100952",
+      "current": 8.29,
+      "open": 8.05,
+      "low": 8.05,
+      "opening_day_eligible": false,
+      "structure_broken": false,
+      "down_limit": 7.92,
+      "approved_entry": null
+    },
+    {
+      "id": "20261020_603696.SH",
+      "code": "603696.SH",
+      "name": "安记食品",
+      "d1": "20261020",
+      "stage": 4,
+      "d8": "20261029",
+      "zone": [
+        12.607999999999999,
+        12.856
+      ],
+      "stop": 12.36,
+      "reason": "strict_waiting",
+      "asof": "20261023100952",
+      "current": 14.71,
+      "open": 13.72,
+      "low": 13.6,
+      "opening_day_eligible": false,
+      "structure_broken": false,
+      "down_limit": 12.55,
+      "approved_entry": null
+    }
+  ],
+  "forming_focus": [
+    {
+      "id": "20261021_001216.SZ",
+      "code": "001216.SZ",
+      "name": "华瓷股份",
+      "d1": "20261021",
+      "zone": [
+        22.808,
+        23.406
+      ],
+      "stop": 22.21,
+      "d4": "20261026",
+      "d8": "20261030",
+      "d2": {
+        "ts_code": "001216.SZ",
+        "trade_date": "20261022",
+        "open": 26.39,
+        "high": 27.72,
+        "low": 25.0,
+        "close": 25.56,
+        "pre_close": 25.2,
+        "change": 0.36,
+        "pct_chg": 1.4286,
+        "vol": 507440.53,
+        "amount": 1354752.31376
+      },
+      "reason": "pending_d3_close",
+      "asof": "20261023100951",
+      "current": 23.9,
+      "d3_price_provisional": true,
+      "d3_shadow_provisional": true,
+      "amount_ratio_provisional": 0.3496338741694979,
+      "approved_entry": null,
+      "optimistic_fee_hypothesis_best": {
+        "quote": 22.81,
+        "quantity": 100,
+        "R": 1.4243249399662454
+      }
+    },
+    {
+      "id": "20261021_002368.SZ",
+      "code": "002368.SZ",
+      "name": "太极股份",
+      "d1": "20261021",
+      "zone": [
+        13.686,
+        13.932
+      ],
+      "stop": 13.44,
+      "d4": "20261026",
+      "d8": "20261030",
+      "d2": {
+        "ts_code": "002368.SZ",
+        "trade_date": "20261022",
+        "open": 14.9,
+        "high": 16.14,
+        "low": 14.89,
+        "close": 15.33,
+        "pre_close": 14.67,
+        "change": 0.66,
+        "pct_chg": 4.499,
+        "vol": 749441.94,
+        "amount": 1164506.22886
+      },
+      "reason": "pending_d3_close",
+      "asof": "20261023100951",
+      "current": 14.29,
+      "d3_price_provisional": true,
+      "d3_shadow_provisional": true,
+      "amount_ratio_provisional": 0.3820549765848335,
+      "approved_entry": null,
+      "optimistic_fee_hypothesis_best": {
+        "quote": 13.69,
+        "quantity": 200,
+        "R": 2.0016628334635755
+      }
+    },
+    {
+      "id": "20261021_603138.SH",
+      "code": "603138.SH",
+      "name": "海量数据",
+      "d1": "20261021",
+      "zone": [
+        14.996,
+        15.092
+      ],
+      "stop": 14.9,
+      "d4": "20261026",
+      "d8": "20261030",
+      "d2": {
+        "ts_code": "603138.SH",
+        "trade_date": "20261022",
+        "open": 16.92,
+        "high": 16.92,
+        "low": 15.95,
+        "close": 16.92,
+        "pre_close": 15.38,
+        "change": 1.54,
+        "pct_chg": 10.013,
+        "vol": 597978.28,
+        "amount": 995402.435
+      },
+      "reason": "pending_d3_close",
+      "asof": "20261023100951",
+      "current": 15.38,
+      "d3_price_provisional": true,
+      "d3_shadow_provisional": true,
+      "amount_ratio_provisional": 0.37035774380037556,
+      "approved_entry": null,
+      "optimistic_fee_hypothesis_best": {
+        "quote": 15.0,
+        "quantity": 100,
+        "R": 2.9890489067225423
+      }
+    }
+  ]
+}

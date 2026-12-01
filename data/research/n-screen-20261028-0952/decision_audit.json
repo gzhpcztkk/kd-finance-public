@@ -1,0 +1,72 @@
+{
+  "mature_candidates": [
+    {
+      "code": "300369",
+      "as_of": "20261028095239",
+      "price": 10.9,
+      "open": 11.09,
+      "zone": [
+        10.014,
+        10.438
+      ],
+      "stop": 9.59,
+      "open_with_slippage": 11.095545,
+      "open_pass": false,
+      "classification": "observe_only",
+      "actionable": false
+    },
+    {
+      "code": "601519",
+      "as_of": "20261028095238",
+      "price": 8.86,
+      "open": 8.97,
+      "zone": [
+        8.418,
+        8.626
+      ],
+      "stop": 8.21,
+      "open_with_slippage": 8.974485,
+      "open_pass": false,
+      "classification": "observe_only",
+      "actionable": false
+    },
+    {
+      "code": "603466",
+      "as_of": "20261028095240",
+      "price": 14.5,
+      "open": 14.0,
+      "zone": [
+        13.01,
+        13.43
+      ],
+      "stop": 12.59,
+      "open_with_slippage": 14.007,
+      "open_pass": false,
+      "classification": "observe_only",
+      "actionable": false
+    },
+    {
+      "code": "603859",
+      "as_of": "20261028095240",
+      "price": 42.13,
+      "open": 41.94,
+      "zone": [
+        39.928,
+        40.836
+      ],
+      "stop": 39.02,
+      "open_with_slippage": 41.96097,
+      "open_pass": false,
+      "classification": "observe_only",
+      "actionable": false
+    }
+  ],
+  "invalidated": {
+    "code": "603636",
+    "low": 7.62,
+    "stop": 7.92
+  },
+  "main_attack": 0,
+  "backup_executable": 0,
+  "fills": []
+}

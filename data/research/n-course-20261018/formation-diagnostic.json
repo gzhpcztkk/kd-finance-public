@@ -1,0 +1,69 @@
+{
+  "scope": "20260701-20260930 known development data; formation counts only; no performance test",
+  "original_first_board_events": 3689,
+  "original_reasons": {
+    "d2_close": 409,
+    "universe_cap_open_times": 1373,
+    "corporate_action_history": 366,
+    "shadow": 80,
+    "broken_by_d3": 13,
+    "no_prior30_limit_up": 785,
+    "prior7_unclean": 220,
+    "broken_before_entry": 26,
+    "d3_close": 210,
+    "history_missing": 38,
+    "candidate": 27,
+    "no_open_in_zone": 57,
+    "amount": 13,
+    "corporate_action_wait": 2,
+    "entry_pending_at_asof": 9,
+    "formation_pending_at_asof": 61
+  },
+  "complete_post_history_events": 846,
+  "counts": {
+    "F0": {
+      "formation_pass": 121,
+      "added_vs_F0": 0,
+      "removed_vs_F0": 0,
+      "months": {
+        "202607": 29,
+        "202608": 41,
+        "202609": 51
+      }
+    },
+    "F1": {
+      "formation_pass": 173,
+      "added_vs_F0": 52,
+      "removed_vs_F0": 0,
+      "months": {
+        "202607": 44,
+        "202608": 64,
+        "202609": 65
+      }
+    },
+    "F2": {
+      "formation_pass": 178,
+      "added_vs_F0": 57,
+      "removed_vs_F0": 0,
+      "months": {
+        "202607": 47,
+        "202608": 65,
+        "202609": 66
+      }
+    },
+    "F12": {
+      "formation_pass": 280,
+      "added_vs_F0": 159,
+      "removed_vs_F0": 0,
+      "months": {
+        "202607": 73,
+        "202608": 108,
+        "202609": 99
+      }
+    }
+  },
+  "checks": {
+    "F0_matches_original_post_formation_ids": true
+  },
+  "protocol_sha256": "dbb85d0f515cee09cd72e65bf6ffa854d4cb92b0d057441b9b0dd21f7fe5a744"
+}

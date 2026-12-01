@@ -1,0 +1,28 @@
+﻿id,name,entry_date,exit_deadline,status,net_return,mark_to_market_net,exit_time,exit_reason,stop,net_rr,touch_status,first_touch,entry_day_touch,first_touch_after_exit,full_touch_window,M,E,S,T,C
+20260702_603135.SH,中重科技,20260713,20260720,closed,-0.12083975069601793,,2026-07-14 09:35:00,deferred_or_gap_stop,12.08,0.9651336064040742,not_touched,,False,False,True,True,False,True,True,False
+20260703_002283.SZ,天润工业,20260709,20260716,closed,0.0021213872443008874,,2026-07-10 09:35:00,deferred_or_gap_stop,9.27,2.182467693315743,not_touched,,False,False,True,False,True,True,True,False
+20260703_600530.SH,交大昂立,20260713,20260720,closed,-0.0319977544873834,,2026-07-14 09:35:00,deferred_or_gap_stop,5.17,1.4268065954780464,not_touched,,False,False,True,True,False,False,False,False
+20260706_000593.SZ,德龙汇能,20260709,20260716,closed,-0.05170780195914737,,2026-07-10 09:35:00,deferred_or_gap_stop,21.61,0.9425019632341487,touched,2026-07-09 11:20:00,True,False,True,False,True,False,False,False
+20260713_603313.SH,梦百合,20260717,20260724,closed,-0.05966933634975036,,2026-07-20 09:35:00,deferred_or_gap_stop,7.04,1.3807581064718917,not_touched,,False,False,True,False,False,False,False,False
+20260727_002365.SZ,永安药业,20260731,20260807,closed,0.04832092372288321,,2026-08-04 09:35:00,target_5pct,11.88,1.8113370618494928,touched,2026-08-04 09:35:00,False,False,True,False,False,True,False,False
+20260807_000506.SZ,招金黄金,20260814,20260821,closed,0.054063470971521976,,2026-08-17 09:35:00,gap_target,16.2,1.1423950139110253,touched,2026-08-17 09:35:00,False,False,True,False,False,False,True,False
+20260811_002235.SZ,安妮股份,20260820,20260827,closed,-0.026904672847489985,,2026-08-21 09:35:00,structural_stop,8.63,1.7960048797765333,not_touched,,False,False,True,False,False,False,False,False
+20260812_603191.SH,望变电气,20260821,20260828,closed,0.0315082480224238,,2026-08-28 15:00:00,time_exit,14.05,1.3278541732560019,not_touched,,False,False,True,True,False,True,False,False
+20260812_603696.SH,安记食品,20260818,20260825,closed,-0.05722691904156796,,2026-08-19 09:35:00,deferred_or_gap_stop,13.8,1.3063329047688892,touched,2026-08-18 09:50:00,True,False,True,True,True,False,False,False
+20260813_601026.SH,道生天合,20260824,20260831,closed,0.006880480830050439,,2026-08-31 15:00:00,time_exit,15.11,1.5608691628596978,not_touched,,False,False,True,False,False,False,False,False
+20260814_002951.SZ,金时科技,20260819,20260826,closed,-0.047917062591109394,,2026-08-20 09:35:00,deferred_or_gap_stop,16.33,1.708639401335441,not_touched,,False,False,True,False,False,False,True,False
+20260814_002989.SZ,中天精装,20260820,20260827,closed,0.04095861097757858,,2026-08-21 09:35:00,deferred_or_gap_stop,23.12,2.0093082748769437,touched,2026-08-20 11:05:00,True,False,True,False,False,False,False,False
+20260817_002258.SZ,利尔化学,20260825,20260901,closed,0.04832092372288321,,2026-09-01 09:35:00,target_5pct,13.61,1.3138921690685887,touched,2026-09-01 09:35:00,False,False,True,False,True,False,False,False
+20260825_002880.SZ,卫光生物,20260903,20260910,closed,0.04832092372288321,,2026-09-07 11:00:00,target_5pct,21.19,2.4001519675858445,touched,2026-09-07 11:00:00,False,False,True,False,False,False,False,False
+20260827_603938.SH,三孚股份,20260904,20260911,closed,-0.04231877858876809,,2026-09-07 09:35:00,deferred_or_gap_stop,40.85,1.738084874972985,touched,2026-09-08 09:35:00,False,True,True,False,False,True,False,False
+20260902_603978.SH,深圳新星,20260910,20260917,closed,-0.041787352486271745,,2026-09-11 09:35:00,structural_stop,20.28,1.156352839983292,touched,2026-09-17 14:40:00,False,True,True,False,False,True,False,False
+20260904_002124.SZ,天邦食品,20260915,20260922,closed,-0.04097736715447631,,2026-09-16 09:35:00,deferred_or_gap_stop,2.24,1.4942679067725522,not_touched,,False,False,True,True,False,False,False,False
+20260907_002957.SZ,科瑞技术,20260914,20260921,closed,0.0015486599131198098,,2026-09-15 09:35:00,deferred_or_gap_stop,37.6,2.346563532842786,touched,2026-09-15 09:40:00,False,True,True,False,False,False,False,False
+20260908_000020.SZ,深华发Ａ,20260915,20260922,closed,-0.027202522266588258,,2026-09-16 09:35:00,deferred_or_gap_stop,12.36,1.5926170784702218,touched,2026-09-18 10:55:00,False,True,True,True,False,False,False,False
+20260909_002040.SZ,南 京 港,20260914,20260921,closed,0.057559109296088096,,2026-09-15 09:35:00,gap_target,8.93,1.5396515953209526,touched,2026-09-14 09:35:00,True,False,True,False,False,False,False,False
+20260910_600744.SH,华银电力,20260917,20260924,closed,-0.040185931105088724,,2026-09-18 09:35:00,deferred_or_gap_stop,6.28,1.117687149803805,not_touched,,False,False,True,True,True,True,False,True
+20260910_603105.SH,芯能科技,20260918,20260928,closed,0.048320923722883435,,2026-09-21 09:35:00,target_5pct,7.58,1.2431561554183392,touched,2026-09-18 09:50:00,True,False,True,False,True,True,False,False
+20260918_002300.SZ,太阳电缆,20260923,20261008,closed,-0.04255355482715906,,2026-09-24 09:35:00,structural_stop,7.81,1.1355320118178056,unknown,,False,False,False,False,False,False,False,False
+20260918_603118.SH,共进股份,20260928,20261012,closed,-0.06633083905728876,,2026-09-29 09:35:00,deferred_or_gap_stop,16.78,1.2832369375263848,unknown,,False,False,False,False,True,True,False,False
+20260918_603138.SH,海量数据,20260928,20261012,closed,0.007354315106472553,,2026-09-29 09:35:00,deferred_or_gap_stop,14.38,1.6602338933113554,unknown,,False,False,False,False,True,True,False,False
+20260922_002313.SZ,日海智能,20260929,20261013,censored,,0.015286979795590572,,,8.41,1.9115696462287783,touched,2026-09-29 10:25:00,True,False,False,False,False,False,True,False

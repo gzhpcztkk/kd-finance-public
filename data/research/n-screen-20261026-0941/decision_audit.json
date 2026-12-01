@@ -1,0 +1,218 @@
+{
+  "asof": "2026-10-26 09:41:03–07",
+  "strategy": "H1 frozen / H1-L30K paper stage",
+  "historical_scope": "217 prior events rolled at09:25; same six mature events refreshed; Friday70firstboards D2 cannot become H1 today",
+  "mature": [
+    {
+      "id": "20261016_000576.SZ",
+      "code": "000576.SZ",
+      "name": "甘化科工",
+      "zone": [
+        8.129999999999999,
+        8.29
+      ],
+      "stop": 7.97,
+      "quote": {
+        "code": "000576",
+        "name": "甘化科工",
+        "price": 9.3,
+        "prev": 9.57,
+        "open": 9.15,
+        "asof": "20261026094106",
+        "pct": -2.82,
+        "high": 9.49,
+        "low": 8.85
+      },
+      "limit": {
+        "trade_date": "20261026",
+        "ts_code": "000576.SZ",
+        "up_limit": 10.53,
+        "down_limit": 8.61
+      },
+      "opening_eligible": false,
+      "approved_entry": null,
+      "state": "no_open_in_zone"
+    },
+    {
+      "id": "20261016_600802.SH",
+      "code": "600802.SH",
+      "name": "福建水泥",
+      "zone": [
+        6.156,
+        6.312
+      ],
+      "stop": 6.0,
+      "quote": {
+        "code": "600802",
+        "name": "福建水泥",
+        "price": 6.85,
+        "prev": 7.2,
+        "open": 6.87,
+        "asof": "20261026094106",
+        "pct": -4.86,
+        "high": 7.07,
+        "low": 6.65
+      },
+      "limit": {
+        "trade_date": "20261026",
+        "ts_code": "600802.SH",
+        "up_limit": 7.92,
+        "down_limit": 6.48
+      },
+      "opening_eligible": false,
+      "approved_entry": null,
+      "state": "no_open_in_zone"
+    },
+    {
+      "id": "20261019_605258.SH",
+      "code": "605258.SH",
+      "name": "协和电子",
+      "zone": [
+        38.572,
+        39.654
+      ],
+      "stop": 37.49,
+      "quote": {
+        "code": "605258",
+        "name": "协和电子",
+        "price": 41.19,
+        "prev": 41.19,
+        "open": 0.0,
+        "asof": "20261026094053",
+        "pct": 0.0,
+        "high": 0.0,
+        "low": 0.0
+      },
+      "limit": {
+        "trade_date": "20261026",
+        "ts_code": "605258.SH",
+        "up_limit": 45.31,
+        "down_limit": 37.07
+      },
+      "opening_eligible": null,
+      "approved_entry": null,
+      "state": "suspended"
+    },
+    {
+      "id": "20261020_603636.SH",
+      "code": "603636.SH",
+      "name": "南威软件",
+      "zone": [
+        8.114,
+        8.308
+      ],
+      "stop": 7.92,
+      "quote": {
+        "code": "603636",
+        "name": "南威软件",
+        "price": 8.64,
+        "prev": 8.54,
+        "open": 8.45,
+        "asof": "20261026094106",
+        "pct": 1.17,
+        "high": 8.79,
+        "low": 8.15
+      },
+      "limit": {
+        "trade_date": "20261026",
+        "ts_code": "603636.SH",
+        "up_limit": 9.39,
+        "down_limit": 7.69
+      },
+      "opening_eligible": false,
+      "approved_entry": null,
+      "state": "no_open_in_zone"
+    },
+    {
+      "id": "20261020_603696.SH",
+      "code": "603696.SH",
+      "name": "安记食品",
+      "zone": [
+        12.607999999999999,
+        12.856
+      ],
+      "stop": 12.36,
+      "quote": {
+        "code": "603696",
+        "name": "安记食品",
+        "price": 14.61,
+        "prev": 14.54,
+        "open": 14.26,
+        "asof": "20261026094105",
+        "pct": 0.48,
+        "high": 14.93,
+        "low": 14.22
+      },
+      "limit": {
+        "trade_date": "20261026",
+        "ts_code": "603696.SH",
+        "up_limit": 15.99,
+        "down_limit": 13.09
+      },
+      "opening_eligible": false,
+      "approved_entry": null,
+      "state": "no_open_in_zone"
+    },
+    {
+      "id": "20261021_603138.SH",
+      "code": "603138.SH",
+      "name": "海量数据",
+      "zone": [
+        14.996,
+        15.092
+      ],
+      "stop": 14.9,
+      "quote": {
+        "code": "603138",
+        "name": "海量数据",
+        "price": 15.99,
+        "prev": 15.45,
+        "open": 15.36,
+        "asof": "20261026094106",
+        "pct": 3.5,
+        "high": 16.22,
+        "low": 14.54
+      },
+      "limit": {
+        "trade_date": "20261026",
+        "ts_code": "603138.SH",
+        "up_limit": 17.0,
+        "down_limit": 13.91
+      },
+      "opening_eligible": false,
+      "approved_entry": null,
+      "state": "invalid_structure"
+    }
+  ],
+  "market": {
+    "breadth": {
+      "total": 5573,
+      "covered": 5573,
+      "up": 2568,
+      "down": 2780,
+      "flat": 225,
+      "failed_batches": 0
+    },
+    "pools": {
+      "zt": 29,
+      "dt": 12,
+      "zb": 7
+    }
+  },
+  "primary_changes": [
+    "603138 structure invalid at09:33 low14.54 below14.90; later rally does not reset event",
+    "605258 suspended effectiveOct26; previous open_missing classification corrected"
+  ],
+  "suspension_source": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620941.PDF",
+  "main_attack": [],
+  "actionable_backup": [],
+  "approved_entry": null,
+  "limitations": [
+    "no completed09:45+ signal yet",
+    "full18D and CVD/orderflow not verified",
+    "industry only fetch time",
+    "actual fees unverified",
+    "605258 no live price/minute because suspended"
+  ],
+  "performance_claimed": false
+}

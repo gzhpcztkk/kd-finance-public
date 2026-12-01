@@ -1,0 +1,19 @@
+{
+  "portfolios": 48,
+  "audited_buy_sell_legs": 2079,
+  "account_days": 11616,
+  "minute_points_per_base_portfolio": 58322,
+  "corporate_actions_while_held": [],
+  "suspended_while_held": [],
+  "hashes": {
+    "protocol.md": "b18e095da3ca11500df81ee601ae6c56e569ed491e68cd50283226cb74308ac6",
+    "selection.py": "75170c487af611d38851bd2ef6680d8aa4eb619d8a35f5ffbfd6fbf233a4ece3",
+    "full_signals.py": "4d027c70a34990f79f3b1c3283336bbade131a4e90cde7b02ec8aa5c26307d4b",
+    "replay.py": "c4998fe21853c4409cf2ef6a80733861d868d2a9ffa6d6fe4d35ea7236a96da2",
+    "orders-frozen.json": "bd30c3545ec3751d607b36be14e37b512012686feb21b0dc256580b8d6bd6c60",
+    "orders-frozen-hs.json": "cd66c52649c3ff0c1b480d4ddf22da30738eafa68e35b77774d8e17680a46e8a",
+    "summary.csv": "0bc3436fa0e0bc93c70a7ef287f7940e73d4e71a74a6859ee1923b2870b9ec26",
+    "trades.csv": "b5f565131c7482ff470c29fd34c8aae3ae91df91633cd7b65cfb0c286213e255",
+    "equity.csv": "83a2c07142aa2b93a82fbf84fea6fb58ea21c7bae74761dfd09462791a38054b"
+  }
+}

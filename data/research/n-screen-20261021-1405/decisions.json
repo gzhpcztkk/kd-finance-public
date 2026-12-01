@@ -1,0 +1,116 @@
+[
+  {
+    "event_id": "20261012_600192.SH",
+    "code": "600192.SH",
+    "name": "长城电工",
+    "asof": "20261021140537",
+    "price": 7.62,
+    "low": 7.55,
+    "open": 7.6,
+    "zone": [
+      7.33,
+      7.4799999999999995
+    ],
+    "stop": 7.18,
+    "d8": "20261021",
+    "opening_day_eligible": false,
+    "structure_intact": true,
+    "minute_last": "2026-10-21 09:30:00",
+    "approved_entry": null
+  },
+  {
+    "event_id": "20261013_001229.SZ",
+    "code": "001229.SZ",
+    "name": "魅视科技",
+    "asof": "20261021140542",
+    "price": 43.21,
+    "low": 40.1,
+    "open": 43.2,
+    "zone": [
+      37.632,
+      38.664
+    ],
+    "stop": 36.6,
+    "d8": "20261022",
+    "opening_day_eligible": false,
+    "structure_intact": true,
+    "minute_last": "2026-10-21 09:30:00",
+    "approved_entry": null
+  },
+  {
+    "event_id": "20261014_001299.SZ",
+    "code": "001299.SZ",
+    "name": "美能能源",
+    "asof": "20261021140542",
+    "price": 10.49,
+    "low": 10.27,
+    "open": 10.27,
+    "zone": [
+      10.040000000000001,
+      10.26
+    ],
+    "stop": 9.82,
+    "d8": "20261023",
+    "opening_day_eligible": false,
+    "structure_intact": true,
+    "minute_last": "2026-10-21 09:30:00",
+    "approved_entry": null
+  },
+  {
+    "event_id": "20261016_000576.SZ",
+    "code": "000576.SZ",
+    "name": "甘化科工",
+    "asof": "20261021140542",
+    "price": 9.58,
+    "low": 9.0,
+    "open": 9.11,
+    "zone": [
+      8.129999999999999,
+      8.29
+    ],
+    "stop": 7.97,
+    "d8": "20261027",
+    "opening_day_eligible": false,
+    "structure_intact": true,
+    "minute_last": "2026-10-21 09:30:00",
+    "approved_entry": null
+  },
+  {
+    "event_id": "20261016_600802.SH",
+    "code": "600802.SH",
+    "name": "福建水泥",
+    "asof": "20261021140540",
+    "price": 7.04,
+    "low": 6.25,
+    "open": 6.4,
+    "zone": [
+      6.156,
+      6.312
+    ],
+    "stop": 6.0,
+    "d8": "20261027",
+    "opening_day_eligible": false,
+    "structure_intact": true,
+    "minute_last": "2026-10-21 09:30:00",
+    "approved_entry": null
+  },
+  {
+    "event_id": "20261016_600843.SH",
+    "code": "600843.SH",
+    "name": "上工申贝",
+    "asof": "20261021140541",
+    "price": 8.75,
+    "low": 8.44,
+    "open": 8.53,
+    "zone": [
+      8.244,
+      8.418
+    ],
+    "stop": 8.07,
+    "d8": "20261027",
+    "opening_day_eligible": false,
+    "structure_intact": true,
+    "minute_last": "2026-10-21 09:30:00",
+    "approved_entry": null
+  }
+]

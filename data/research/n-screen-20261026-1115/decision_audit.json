@@ -1,0 +1,45 @@
+{
+  "asof": "2026-10-26 11:15:12–18",
+  "main_attack": [],
+  "actionable_backup": [],
+  "approved_entry": null,
+  "scope": "reuse217old_events and70Friday_firstboard_screen; refreshed24stocks+2indices",
+  "d2_provisional_pass": 7,
+  "changcheng": {
+    "d2_shadow": 0.04999999999999982,
+    "d3_shadow_provisional": 0.28000000000000025,
+    "d3_shadow_pass_provisional": false,
+    "final_close_pending": true
+  },
+  "rejected_control": {
+    "603138.SH": {
+      "first_breach": "09:33",
+      "low": 14.54,
+      "stop": 14.9,
+      "later_price": 17.0,
+      "note": "missed rally observation; not executed profit, not proof filter works or fails"
+    }
+  },
+  "market": {
+    "breadth": {
+      "total": 5573,
+      "covered": 5573,
+      "up": 1955,
+      "down": 3454,
+      "flat": 164,
+      "failed_batches": 0
+    },
+    "pools": {
+      "zt": 38,
+      "dt": 18,
+      "zb": 19
+    }
+  },
+  "unchanged_rules": [
+    "frozenH1 opening eligibility",
+    "structure failure invalidates original event",
+    "no mixing intraday touch/reclaim branch",
+    "net2R and3000perstock test cap"
+  ],
+  "performance_claimed": false
+}

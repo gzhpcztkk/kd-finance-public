@@ -1,0 +1,1247 @@
+[
+  {
+    "id": "20250604_002657.SZ",
+    "name": "中科金财",
+    "date": "20250604",
+    "entry_date": "20250611",
+    "net_rr_before_entry": 1.309550841965856,
+    "path_issue": null,
+    "strategies": {
+      "A": {
+        "status": "closed",
+        "entry": 23.811899999999998,
+        "entry_bar_end": "2025-06-11 09:35:00",
+        "signal_time": null,
+        "net_return": -0.03689885277790772,
+        "net_rr": 1.309550841965856,
+        "kd2r": false,
+        "legs": [
+          {
+            "time": "2025-06-13 13:05:00",
+            "weight": 1.0,
+            "price": 22.958515,
+            "reason": "structural_stop"
+          }
+        ],
+        "mae_5min_proxy": -0.0382959780613894,
+        "entry_day_structure_break": false
+      },
+      "C": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R200": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189_200": {
+        "status": "no_trade",
+        "reason": "band_filter"
+      }
+    }
+  },
+  {
+    "id": "20250604_603256.SH",
+    "name": "宏和科技",
+    "date": "20250604",
+    "entry_date": "20250609",
+    "net_rr_before_entry": 1.2762367018843555,
+    "path_issue": null,
+    "strategies": {
+      "A": {
+        "status": "closed",
+        "entry": 11.44572,
+        "entry_bar_end": "2025-06-09 09:35:00",
+        "signal_time": null,
+        "net_return": 0.02319839374929744,
+        "net_rr": 1.2762367018843555,
+        "kd2r": false,
+        "legs": [
+          {
+            "time": "2025-06-16 15:00:00",
+            "weight": 1.0,
+            "price": 11.724135,
+            "reason": "time_exit"
+          }
+        ],
+        "mae_5min_proxy": -0.03544731130938028,
+        "entry_day_structure_break": false
+      },
+      "C": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R200": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189_200": {
+        "status": "no_trade",
+        "reason": "band_filter"
+      }
+    }
+  },
+  {
+    "id": "20250609_002793.SZ",
+    "name": "罗欣药业",
+    "date": "20250609",
+    "entry_date": "20250616",
+    "net_rr_before_entry": 1.244401376513193,
+    "path_issue": null,
+    "strategies": {
+      "A": {
+        "status": "closed",
+        "entry": 4.8924449999999995,
+        "entry_bar_end": "2025-06-16 09:35:00",
+        "signal_time": null,
+        "net_return": -0.038830657563460935,
+        "net_rr": 1.244401376513193,
+        "kd2r": false,
+        "legs": [
+          {
+            "time": "2025-06-18 10:20:00",
+            "weight": 1.0,
+            "price": 4.707645,
+            "reason": "structural_stop"
+          }
+        ],
+        "mae_5min_proxy": -0.03729117036573726,
+        "entry_day_structure_break": false
+      },
+      "C": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R200": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189_200": {
+        "status": "no_trade",
+        "reason": "band_filter"
+      }
+    }
+  },
+  {
+    "id": "20250611_600250.SH",
+    "name": "南京商旅",
+    "date": "20250611",
+    "entry_date": "20250617",
+    "net_rr_before_entry": 1.0448749500022314,
+    "path_issue": null,
+    "strategies": {
+      "A": {
+        "status": "closed",
+        "entry": 11.98599,
+        "entry_bar_end": "2025-06-17 09:35:00",
+        "signal_time": null,
+        "net_return": -0.06706998311828327,
+        "net_rr": 1.0448749500022314,
+        "kd2r": false,
+        "legs": [
+          {
+            "time": "2025-06-18 09:35:00",
+            "weight": 1.0,
+            "price": 11.1944,
+            "reason": "deferred_or_gap_stop"
+          }
+        ],
+        "mae_5min_proxy": -0.06557572632715358,
+        "entry_day_structure_break": true
+      },
+      "C": {
+        "status": "closed",
+        "entry": 11.98599,
+        "entry_bar_end": "2025-06-17 09:35:00",
+        "signal_time": null,
+        "net_return": -0.06706998311828327,
+        "net_rr": 1.0448749500022314,
+        "kd2r": false,
+        "legs": [
+          {
+            "time": "2025-06-18 09:35:00",
+            "weight": 1.0,
+            "price": 11.1944,
+            "reason": "deferred_or_gap_stop"
+          }
+        ],
+        "mae_5min_proxy": -0.06557572632715358,
+        "entry_day_structure_break": true
+      },
+      "R189": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R200": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189_200": {
+        "status": "no_trade",
+        "reason": "band_filter"
+      }
+    }
+  },
+  {
+    "id": "20250616_002657.SZ",
+    "name": "中科金财",
+    "date": "20250616",
+    "entry_date": "20250623",
+    "net_rr_before_entry": 1.230841794025396,
+    "path_issue": null,
+    "strategies": {
+      "A": {
+        "status": "closed",
+        "entry": 23.911949999999997,
+        "entry_bar_end": "2025-06-23 09:35:00",
+        "signal_time": null,
+        "net_return": 0.10729536196758604,
+        "net_rr": 1.230841794025396,
+        "kd2r": false,
+        "legs": [
+          {
+            "time": "2025-06-24 09:35:00",
+            "weight": 1.0,
+            "price": 26.50674,
+            "reason": "gap_target"
+          }
+        ],
+        "mae_5min_proxy": -0.0017543529490483545,
+        "entry_day_structure_break": false
+      },
+      "C": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R200": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189_200": {
+        "status": "no_trade",
+        "reason": "band_filter"
+      }
+    }
+  },
+  {
+    "id": "20250616_603086.SH",
+    "name": "先达股份",
+    "date": "20250616",
+    "entry_date": "20250623",
+    "net_rr_before_entry": 1.5515804919465586,
+    "path_issue": null,
+    "strategies": {
+      "A": {
+        "status": "closed",
+        "entry": 9.624809999999998,
+        "entry_bar_end": "2025-06-23 09:35:00",
+        "signal_time": null,
+        "net_return": -0.02284447307387194,
+        "net_rr": 1.5515804919465586,
+        "kd2r": false,
+        "legs": [
+          {
+            "time": "2025-06-24 09:35:00",
+            "weight": 1.0,
+            "price": 9.41529,
+            "reason": "deferred_or_gap_stop"
+          }
+        ],
+        "mae_5min_proxy": -0.045175956720184485,
+        "entry_day_structure_break": true
+      },
+      "C": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R200": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189_200": {
+        "status": "no_trade",
+        "reason": "band_filter"
+      }
+    }
+  },
+  {
+    "id": "20250618_002109.SZ",
+    "name": "兴化股份",
+    "date": "20250618",
+    "entry_date": "20250623",
+    "net_rr_before_entry": 2.161039299624068,
+    "path_issue": null,
+    "strategies": {
+      "A": {
+        "status": "closed",
+        "entry": 3.9419699999999995,
+        "entry_bar_end": "2025-06-23 09:35:00",
+        "signal_time": null,
+        "net_return": 0.020696642880691396,
+        "net_rr": 2.161039299624068,
+        "kd2r": true,
+        "legs": [
+          {
+            "time": "2025-06-24 09:35:00",
+            "weight": 1.0,
+            "price": 4.027985,
+            "reason": "deferred_or_gap_stop"
+          }
+        ],
+        "mae_5min_proxy": -0.02079417144219764,
+        "entry_day_structure_break": true
+      },
+      "C": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R200": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189_200": {
+        "status": "no_trade",
+        "reason": "band_filter"
+      }
+    }
+  },
+  {
+    "id": "20250627_600666.SH",
+    "name": "奥瑞德",
+    "date": "20250627",
+    "entry_date": "20250702",
+    "net_rr_before_entry": 1.615901299020894,
+    "path_issue": null,
+    "strategies": {
+      "A": {
+        "status": "closed",
+        "entry": 3.2316149999999997,
+        "entry_bar_end": "2025-07-02 09:35:00",
+        "signal_time": null,
+        "net_return": -0.029903388129065678,
+        "net_rr": 1.615901299020894,
+        "kd2r": false,
+        "legs": [
+          {
+            "time": "2025-07-03 09:35:00",
+            "weight": 1.0,
+            "price": 3.1384300000000005,
+            "reason": "structural_stop"
+          }
+        ],
+        "mae_5min_proxy": -0.040727314361394984,
+        "entry_day_structure_break": false
+      },
+      "C": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R200": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189_200": {
+        "status": "no_trade",
+        "reason": "band_filter"
+      }
+    }
+  },
+  {
+    "id": "20250630_002103.SZ",
+    "name": "广博股份",
+    "date": "20250630",
+    "entry_date": "20250707",
+    "net_rr_before_entry": 1.5048484578937578,
+    "path_issue": null,
+    "strategies": {
+      "A": {
+        "status": "closed",
+        "entry": 10.64532,
+        "entry_bar_end": "2025-07-07 09:35:00",
+        "signal_time": null,
+        "net_return": -0.007725337743936245,
+        "net_rr": 1.5048484578937578,
+        "kd2r": false,
+        "legs": [
+          {
+            "time": "2025-07-14 15:00:00",
+            "weight": 1.0,
+            "price": 10.574710000000001,
+            "reason": "time_exit"
+          }
+        ],
+        "mae_5min_proxy": -0.008014789597682315,
+        "entry_day_structure_break": false
+      },
+      "C": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R200": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189_200": {
+        "status": "no_trade",
+        "reason": "band_filter"
+      }
+    }
+  },
+  {
+    "id": "20250702_000078.SZ",
+    "name": "海王生物",
+    "date": "20250702",
+    "entry_date": "20250710",
+    "net_rr_before_entry": 2.778407897592454,
+    "path_issue": null,
+    "strategies": {
+      "A": {
+        "status": "closed",
+        "entry": 2.6113049999999998,
+        "entry_bar_end": "2025-07-10 09:35:00",
+        "signal_time": null,
+        "net_return": -0.017391587378064344,
+        "net_rr": 2.778407897592454,
+        "kd2r": true,
+        "legs": [
+          {
+            "time": "2025-07-15 10:20:00",
+            "weight": 1.0,
+            "price": 2.568715,
+            "reason": "structural_stop"
+          }
+        ],
+        "mae_5min_proxy": -0.01581776161727566,
+        "entry_day_structure_break": false
+      },
+      "C": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R200": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189_200": {
+        "status": "no_trade",
+        "reason": "band_filter"
+      }
+    }
+  },
+  {
+    "id": "20250707_002537.SZ",
+    "name": "海联金汇",
+    "date": "20250707",
+    "entry_date": "20250714",
+    "net_rr_before_entry": 1.7172601767407811,
+    "path_issue": null,
+    "strategies": {
+      "A": {
+        "status": "closed",
+        "entry": 10.735365,
+        "entry_bar_end": "2025-07-14 09:35:00",
+        "signal_time": null,
+        "net_return": -0.004888104579951702,
+        "net_rr": 1.7172601767407811,
+        "kd2r": false,
+        "legs": [
+          {
+            "time": "2025-07-15 09:35:00",
+            "weight": 1.0,
+            "price": 10.69465,
+            "reason": "deferred_or_gap_stop"
+          }
+        ],
+        "mae_5min_proxy": -0.035896776681556775,
+        "entry_day_structure_break": true
+      },
+      "C": {
+        "status": "closed",
+        "entry": 10.735365,
+        "entry_bar_end": "2025-07-14 09:35:00",
+        "signal_time": null,
+        "net_return": -0.004888104579951702,
+        "net_rr": 1.7172601767407811,
+        "kd2r": false,
+        "legs": [
+          {
+            "time": "2025-07-15 09:35:00",
+            "weight": 1.0,
+            "price": 10.69465,
+            "reason": "deferred_or_gap_stop"
+          }
+        ],
+        "mae_5min_proxy": -0.035896776681556775,
+        "entry_day_structure_break": true
+      },
+      "R189": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R200": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189_200": {
+        "status": "no_trade",
+        "reason": "band_filter"
+      }
+    }
+  },
+  {
+    "id": "20250708_001269.SZ",
+    "name": "欧晶科技",
+    "date": "20250708",
+    "entry_date": "20250716",
+    "net_rr_before_entry": 1.0881429614959912,
+    "path_issue": null,
+    "strategies": {
+      "A": {
+        "status": "closed",
+        "entry": 27.373679999999997,
+        "entry_bar_end": "2025-07-16 09:35:00",
+        "signal_time": null,
+        "net_return": -0.014498899290527834,
+        "net_rr": 1.0881429614959912,
+        "kd2r": false,
+        "legs": [
+          {
+            "time": "2025-07-23 15:00:00",
+            "weight": 1.0,
+            "price": 27.00649,
+            "reason": "time_exit"
+          }
+        ],
+        "mae_5min_proxy": -0.02716770269835833,
+        "entry_day_structure_break": false
+      },
+      "C": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R200": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189_200": {
+        "status": "no_trade",
+        "reason": "band_filter"
+      }
+    }
+  },
+  {
+    "id": "20250708_301176.SZ",
+    "name": "逸豪新材",
+    "date": "20250708",
+    "entry_date": "20250716",
+    "net_rr_before_entry": 1.0176207286568075,
+    "path_issue": null,
+    "strategies": {
+      "A": {
+        "status": "closed",
+        "entry": 33.656819999999996,
+        "entry_bar_end": "2025-07-16 09:35:00",
+        "signal_time": null,
+        "net_return": 0.04832092372288321,
+        "net_rr": 1.0176207286568075,
+        "kd2r": false,
+        "legs": [
+          {
+            "time": "2025-07-17 10:20:00",
+            "weight": 1.0,
+            "price": 35.3219911695,
+            "reason": "target_5pct"
+          }
+        ],
+        "mae_5min_proxy": -0.042690307640472214,
+        "entry_day_structure_break": false
+      },
+      "C": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R200": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189_200": {
+        "status": "no_trade",
+        "reason": "band_filter"
+      }
+    }
+  },
+  {
+    "id": "20250725_002942.SZ",
+    "name": "新农股份",
+    "date": "20250725",
+    "entry_date": "20250804",
+    "net_rr_before_entry": 1.17347829847401,
+    "path_issue": null,
+    "strategies": {
+      "A": {
+        "status": "closed",
+        "entry": 18.139065,
+        "entry_bar_end": "2025-08-04 09:35:00",
+        "signal_time": null,
+        "net_return": 0.040834278713332894,
+        "net_rr": 1.17347829847401,
+        "kd2r": false,
+        "legs": [
+          {
+            "time": "2025-08-11 15:00:00",
+            "weight": 1.0,
+            "price": 18.900545,
+            "reason": "time_exit"
+          }
+        ],
+        "mae_5min_proxy": -0.004358824448779441,
+        "entry_day_structure_break": false
+      },
+      "C": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R200": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189_200": {
+        "status": "no_trade",
+        "reason": "band_filter"
+      }
+    }
+  },
+  {
+    "id": "20250730_600684.SH",
+    "name": "珠江股份",
+    "date": "20250730",
+    "entry_date": "20250805",
+    "net_rr_before_entry": 1.2912426036354112,
+    "path_issue": null,
+    "strategies": {
+      "A": {
+        "status": "closed",
+        "entry": 4.522259999999999,
+        "entry_bar_end": "2025-08-05 09:35:00",
+        "signal_time": null,
+        "net_return": 0.017771657441926658,
+        "net_rr": 1.2912426036354112,
+        "kd2r": false,
+        "legs": [
+          {
+            "time": "2025-08-12 15:00:00",
+            "weight": 1.0,
+            "price": 4.6076950000000005,
+            "reason": "time_exit"
+          }
+        ],
+        "mae_5min_proxy": -0.013767452556907256,
+        "entry_day_structure_break": false
+      },
+      "C": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R200": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189_200": {
+        "status": "no_trade",
+        "reason": "band_filter"
+      }
+    }
+  },
+  {
+    "id": "20250808_002706.SZ",
+    "name": "良信股份",
+    "date": "20250808",
+    "entry_date": "20250815",
+    "net_rr_before_entry": 1.6905670476176498,
+    "path_issue": null,
+    "strategies": {
+      "A": {
+        "status": "closed",
+        "entry": 10.555275,
+        "entry_bar_end": "2025-08-15 09:35:00",
+        "signal_time": null,
+        "net_return": 0.0868145176859485,
+        "net_rr": 1.6905670476176498,
+        "kd2r": false,
+        "legs": [
+          {
+            "time": "2025-08-18 09:35:00",
+            "weight": 1.0,
+            "price": 11.484255000000001,
+            "reason": "gap_target"
+          }
+        ],
+        "mae_5min_proxy": -0.011868473346265285,
+        "entry_day_structure_break": false
+      },
+      "C": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R200": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189_200": {
+        "status": "no_trade",
+        "reason": "band_filter"
+      }
+    }
+  },
+  {
+    "id": "20250808_002908.SZ",
+    "name": "德生科技",
+    "date": "20250808",
+    "entry_date": "20250814",
+    "net_rr_before_entry": 3.6751280390299006,
+    "path_issue": null,
+    "strategies": {
+      "A": {
+        "status": "closed",
+        "entry": 11.74587,
+        "entry_bar_end": "2025-08-14 09:35:00",
+        "signal_time": null,
+        "net_return": -0.030998127087112026,
+        "net_rr": 3.6751280390299006,
+        "kd2r": true,
+        "legs": [
+          {
+            "time": "2025-08-15 09:35:00",
+            "weight": 1.0,
+            "price": 11.394300000000001,
+            "reason": "deferred_or_gap_stop"
+          }
+        ],
+        "mae_5min_proxy": -0.029446094669871137,
+        "entry_day_structure_break": false
+      },
+      "C": {
+        "status": "closed",
+        "entry": 11.74587,
+        "entry_bar_end": "2025-08-14 09:35:00",
+        "signal_time": null,
+        "net_return": -0.030998127087112026,
+        "net_rr": 3.6751280390299006,
+        "kd2r": true,
+        "legs": [
+          {
+            "time": "2025-08-15 09:35:00",
+            "weight": 1.0,
+            "price": 11.394300000000001,
+            "reason": "deferred_or_gap_stop"
+          }
+        ],
+        "mae_5min_proxy": -0.029446094669871137,
+        "entry_day_structure_break": false
+      },
+      "R189": {
+        "status": "closed",
+        "entry": 11.74587,
+        "entry_bar_end": "2025-08-14 09:35:00",
+        "signal_time": null,
+        "net_return": -0.030998127087112026,
+        "net_rr": 3.6751280390299006,
+        "kd2r": true,
+        "legs": [
+          {
+            "time": "2025-08-15 09:35:00",
+            "weight": 1.0,
+            "price": 11.394300000000001,
+            "reason": "deferred_or_gap_stop"
+          }
+        ],
+        "mae_5min_proxy": -0.029446094669871137,
+        "entry_day_structure_break": false
+      },
+      "R200": {
+        "status": "closed",
+        "entry": 11.74587,
+        "entry_bar_end": "2025-08-14 09:35:00",
+        "signal_time": null,
+        "net_return": -0.030998127087112026,
+        "net_rr": 3.6751280390299006,
+        "kd2r": true,
+        "legs": [
+          {
+            "time": "2025-08-15 09:35:00",
+            "weight": 1.0,
+            "price": 11.394300000000001,
+            "reason": "deferred_or_gap_stop"
+          }
+        ],
+        "mae_5min_proxy": -0.029446094669871137,
+        "entry_day_structure_break": false
+      },
+      "R189_200": {
+        "status": "no_trade",
+        "reason": "band_filter"
+      }
+    }
+  },
+  {
+    "id": "20250811_002240.SZ",
+    "name": "盛新锂能",
+    "date": "20250811",
+    "entry_date": "20250815",
+    "net_rr_before_entry": 2.8665919903164556,
+    "path_issue": null,
+    "strategies": {
+      "A": {
+        "status": "closed",
+        "entry": 17.588789999999996,
+        "entry_bar_end": "2025-08-15 09:35:00",
+        "signal_time": null,
+        "net_return": 0.048320923722883435,
+        "net_rr": 2.8665919903164556,
+        "kd2r": true,
+        "legs": [
+          {
+            "time": "2025-08-18 09:35:00",
+            "weight": 1.0,
+            "price": 18.45899538525,
+            "reason": "target_5pct"
+          }
+        ],
+        "mae_5min_proxy": -0.001636838008754249,
+        "entry_day_structure_break": false
+      },
+      "C": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R200": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189_200": {
+        "status": "no_trade",
+        "reason": "band_filter"
+      }
+    }
+  },
+  {
+    "id": "20250815_002782.SZ",
+    "name": "可立克",
+    "date": "20250815",
+    "entry_date": "20250820",
+    "net_rr_before_entry": 1.469472728891003,
+    "path_issue": null,
+    "strategies": {
+      "A": {
+        "status": "closed",
+        "entry": 17.188589999999998,
+        "entry_bar_end": "2025-08-20 09:35:00",
+        "signal_time": null,
+        "net_return": -0.032883171475628914,
+        "net_rr": 1.469472728891003,
+        "kd2r": false,
+        "legs": [
+          {
+            "time": "2025-08-21 09:45:00",
+            "weight": 1.0,
+            "price": 16.641675,
+            "reason": "structural_stop"
+          }
+        ],
+        "mae_5min_proxy": -0.0330795021581175,
+        "entry_day_structure_break": false
+      },
+      "C": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R200": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189_200": {
+        "status": "no_trade",
+        "reason": "band_filter"
+      }
+    }
+  },
+  {
+    "id": "20250815_601208.SH",
+    "name": "东材科技",
+    "date": "20250815",
+    "entry_date": "20250821",
+    "net_rr_before_entry": 1.9603184775571076,
+    "path_issue": null,
+    "strategies": {
+      "A": {
+        "status": "closed",
+        "entry": 17.708849999999998,
+        "entry_bar_end": "2025-08-21 09:35:00",
+        "signal_time": null,
+        "net_return": -0.019575449641822118,
+        "net_rr": 1.9603184775571076,
+        "kd2r": false,
+        "legs": [
+          {
+            "time": "2025-08-22 09:35:00",
+            "weight": 1.0,
+            "price": 17.381305,
+            "reason": "deferred_or_gap_stop"
+          }
+        ],
+        "mae_5min_proxy": -0.029863599273809327,
+        "entry_day_structure_break": true
+      },
+      "C": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R200": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189_200": {
+        "status": "no_trade",
+        "reason": "band_filter"
+      }
+    }
+  },
+  {
+    "id": "20250818_000892.SZ",
+    "name": "欢瑞世纪",
+    "date": "20250818",
+    "entry_date": "20250821",
+    "net_rr_before_entry": 1.8959495304988025,
+    "path_issue": null,
+    "strategies": {
+      "A": {
+        "status": "closed",
+        "entry": 5.12256,
+        "entry_bar_end": "2025-08-21 09:35:00",
+        "signal_time": null,
+        "net_return": -0.02548639768389327,
+        "net_rr": 1.8959495304988025,
+        "kd2r": false,
+        "legs": [
+          {
+            "time": "2025-08-27 14:30:00",
+            "weight": 1.0,
+            "price": 4.9975000000000005,
+            "reason": "structural_stop"
+          }
+        ],
+        "mae_5min_proxy": -0.03173413293353322,
+        "entry_day_structure_break": false
+      },
+      "C": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R200": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189_200": {
+        "status": "no_trade",
+        "reason": "band_filter"
+      }
+    }
+  },
+  {
+    "id": "20250819_600503.SH",
+    "name": "华丽家族",
+    "date": "20250819",
+    "entry_date": "20250827",
+    "net_rr_before_entry": 1.9327798587717373,
+    "path_issue": null,
+    "strategies": {
+      "A": {
+        "status": "closed",
+        "entry": 3.051525,
+        "entry_bar_end": "2025-08-27 09:35:00",
+        "signal_time": null,
+        "net_return": -0.018457119240957387,
+        "net_rr": 1.9327798587717373,
+        "kd2r": false,
+        "legs": [
+          {
+            "time": "2025-08-28 09:35:00",
+            "weight": 1.0,
+            "price": 2.9985,
+            "reason": "deferred_or_gap_stop"
+          }
+        ],
+        "mae_5min_proxy": -0.023439100122070067,
+        "entry_day_structure_break": true
+      },
+      "C": {
+        "status": "closed",
+        "entry": 3.051525,
+        "entry_bar_end": "2025-08-27 09:35:00",
+        "signal_time": null,
+        "net_return": -0.018457119240957387,
+        "net_rr": 1.9327798587717373,
+        "kd2r": false,
+        "legs": [
+          {
+            "time": "2025-08-28 09:35:00",
+            "weight": 1.0,
+            "price": 2.9985,
+            "reason": "deferred_or_gap_stop"
+          }
+        ],
+        "mae_5min_proxy": -0.023439100122070067,
+        "entry_day_structure_break": true
+      },
+      "R189": {
+        "status": "closed",
+        "entry": 3.051525,
+        "entry_bar_end": "2025-08-27 09:35:00",
+        "signal_time": null,
+        "net_return": -0.018457119240957387,
+        "net_rr": 1.9327798587717373,
+        "kd2r": false,
+        "legs": [
+          {
+            "time": "2025-08-28 09:35:00",
+            "weight": 1.0,
+            "price": 2.9985,
+            "reason": "deferred_or_gap_stop"
+          }
+        ],
+        "mae_5min_proxy": -0.023439100122070067,
+        "entry_day_structure_break": true
+      },
+      "R200": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189_200": {
+        "status": "closed",
+        "entry": 3.051525,
+        "entry_bar_end": "2025-08-27 09:35:00",
+        "signal_time": null,
+        "net_return": -0.018457119240957387,
+        "net_rr": 1.9327798587717373,
+        "kd2r": false,
+        "legs": [
+          {
+            "time": "2025-08-28 09:35:00",
+            "weight": 1.0,
+            "price": 2.9985,
+            "reason": "deferred_or_gap_stop"
+          }
+        ],
+        "mae_5min_proxy": -0.023439100122070067,
+        "entry_day_structure_break": true
+      }
+    }
+  },
+  {
+    "id": "20250822_603031.SH",
+    "name": "安孚科技",
+    "date": "20250822",
+    "entry_date": "20250828",
+    "net_rr_before_entry": 1.2328090468460335,
+    "path_issue": null,
+    "strategies": {
+      "A": {
+        "status": "closed",
+        "entry": 37.408695,
+        "entry_bar_end": "2025-08-28 09:35:00",
+        "signal_time": null,
+        "net_return": -0.03919578936130086,
+        "net_rr": 1.2328090468460335,
+        "kd2r": false,
+        "legs": [
+          {
+            "time": "2025-09-01 09:40:00",
+            "weight": 1.0,
+            "price": 35.982,
+            "reason": "structural_stop"
+          }
+        ],
+        "mae_5min_proxy": -0.04246860255349727,
+        "entry_day_structure_break": false
+      },
+      "C": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R200": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189_200": {
+        "status": "no_trade",
+        "reason": "band_filter"
+      }
+    }
+  },
+  {
+    "id": "20250825_000016.SZ",
+    "name": "深康佳Ａ",
+    "date": "20250825",
+    "entry_date": "20250901",
+    "net_rr_before_entry": 2.4878508493720863,
+    "path_issue": null,
+    "strategies": {
+      "A": {
+        "status": "closed",
+        "entry": 5.762879999999999,
+        "entry_bar_end": "2025-09-01 09:35:00",
+        "signal_time": null,
+        "net_return": -0.019422757491703746,
+        "net_rr": 2.4878508493720863,
+        "kd2r": true,
+        "legs": [
+          {
+            "time": "2025-09-02 09:55:00",
+            "weight": 1.0,
+            "price": 5.657170000000001,
+            "reason": "structural_stop"
+          }
+        ],
+        "mae_5min_proxy": -0.02132267199733462,
+        "entry_day_structure_break": false
+      },
+      "C": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R200": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189_200": {
+        "status": "no_trade",
+        "reason": "band_filter"
+      }
+    }
+  },
+  {
+    "id": "20250828_301123.SZ",
+    "name": "奕东电子",
+    "date": "20250828",
+    "entry_date": "20250903",
+    "net_rr_before_entry": 0.9960589080404976,
+    "path_issue": null,
+    "strategies": {
+      "A": {
+        "status": "closed",
+        "entry": 43.021499999999996,
+        "entry_bar_end": "2025-09-03 09:35:00",
+        "signal_time": null,
+        "net_return": 0.04832092372288321,
+        "net_rr": 0.9960589080404976,
+        "kd2r": false,
+        "legs": [
+          {
+            "time": "2025-09-04 09:35:00",
+            "weight": 1.0,
+            "price": 45.1499887125,
+            "reason": "target_5pct"
+          }
+        ],
+        "mae_5min_proxy": -0.04233929546854465,
+        "entry_day_structure_break": false
+      },
+      "C": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R200": {
+        "status": "no_trade",
+        "reason": "context_or_R_rejected"
+      },
+      "R189_200": {
+        "status": "no_trade",
+        "reason": "band_filter"
+      }
+    }
+  }
+]

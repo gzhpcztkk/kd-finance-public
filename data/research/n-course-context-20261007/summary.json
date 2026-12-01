@@ -1,0 +1,1498 @@
+{
+  "exploration": {
+    "A": {
+      "candidates": 90,
+      "n": 90,
+      "wins": 37,
+      "win_rate": 0.4111111111111111,
+      "mean_net": -0.008539719122483205,
+      "mean_per_candidate": -0.008539719122483205,
+      "worst_net": -0.12083975069601793,
+      "profit_factor": 0.6765231525756741,
+      "no_trade": 0,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 0,
+      "blocked_losers": 0,
+      "entry_day_breaks": 37
+    },
+    "A_kd2r": {
+      "candidates": 90,
+      "n": 8,
+      "wins": 4,
+      "win_rate": 0.5,
+      "mean_net": 0.005159209723643546,
+      "mean_per_candidate": 0.0004585964198794263,
+      "worst_net": -0.043957240689988075,
+      "profit_factor": 1.4428341846642545,
+      "no_trade": 0,
+      "unresolved": 0,
+      "net2r_rejected": 82,
+      "blocked_winners": 0,
+      "blocked_losers": 0,
+      "entry_day_breaks": 7
+    },
+    "M": {
+      "candidates": 90,
+      "n": 27,
+      "wins": 9,
+      "win_rate": 0.3333333333333333,
+      "mean_net": -0.015006291873472376,
+      "mean_per_candidate": -0.004501887562041713,
+      "worst_net": -0.12083975069601793,
+      "profit_factor": 0.4985204575306314,
+      "no_trade": 63,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 28,
+      "blocked_losers": 35,
+      "entry_day_breaks": 12
+    },
+    "M_kd2r": {
+      "candidates": 90,
+      "n": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "mean_net": -0.043957240689988075,
+      "mean_per_candidate": -0.000488413785444312,
+      "worst_net": -0.043957240689988075,
+      "profit_factor": 0.0,
+      "no_trade": 63,
+      "unresolved": 0,
+      "net2r_rejected": 26,
+      "blocked_winners": 28,
+      "blocked_losers": 35,
+      "entry_day_breaks": 1
+    },
+    "E": {
+      "candidates": 90,
+      "n": 22,
+      "wins": 10,
+      "win_rate": 0.45454545454545453,
+      "mean_net": -0.007734388168352964,
+      "mean_per_candidate": -0.0018906282189307246,
+      "worst_net": -0.09146242305860741,
+      "profit_factor": 0.7054503742319952,
+      "no_trade": 68,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 27,
+      "blocked_losers": 41,
+      "entry_day_breaks": 7
+    },
+    "E_kd2r": {
+      "candidates": 90,
+      "n": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "mean_net": 0.0021213872443008874,
+      "mean_per_candidate": 2.357096938112097e-05,
+      "worst_net": 0.0021213872443008874,
+      "profit_factor": null,
+      "no_trade": 68,
+      "unresolved": 0,
+      "net2r_rejected": 21,
+      "blocked_winners": 27,
+      "blocked_losers": 41,
+      "entry_day_breaks": 1
+    },
+    "S": {
+      "candidates": 90,
+      "n": 44,
+      "wins": 16,
+      "win_rate": 0.36363636363636365,
+      "mean_net": -0.01447927743480807,
+      "mean_per_candidate": -0.007078757857017279,
+      "worst_net": -0.12083975069601793,
+      "profit_factor": 0.49706554450889046,
+      "no_trade": 46,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 21,
+      "blocked_losers": 25,
+      "entry_day_breaks": 20
+    },
+    "S_kd2r": {
+      "candidates": 90,
+      "n": 4,
+      "wins": 1,
+      "win_rate": 0.25,
+      "mean_net": -0.020312081673701743,
+      "mean_per_candidate": -0.0009027591854978552,
+      "worst_net": -0.043957240689988075,
+      "profit_factor": 0.025445538242464413,
+      "no_trade": 46,
+      "unresolved": 0,
+      "net2r_rejected": 40,
+      "blocked_winners": 21,
+      "blocked_losers": 25,
+      "entry_day_breaks": 4
+    },
+    "T": {
+      "candidates": 90,
+      "n": 44,
+      "wins": 18,
+      "win_rate": 0.4090909090909091,
+      "mean_net": -0.012194644921459651,
+      "mean_per_candidate": -0.00596182640604694,
+      "worst_net": -0.12083975069601793,
+      "profit_factor": 0.5734633287909521,
+      "no_trade": 46,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 19,
+      "blocked_losers": 27,
+      "entry_day_breaks": 21
+    },
+    "T_kd2r": {
+      "candidates": 90,
+      "n": 5,
+      "wins": 3,
+      "win_rate": 0.6,
+      "mean_net": 0.009637477918148974,
+      "mean_per_candidate": 0.0005354154398971652,
+      "worst_net": -0.043957240689988075,
+      "profit_factor": 1.6667200146556578,
+      "no_trade": 46,
+      "unresolved": 0,
+      "net2r_rejected": 39,
+      "blocked_winners": 19,
+      "blocked_losers": 27,
+      "entry_day_breaks": 4
+    },
+    "C": {
+      "candidates": 90,
+      "n": 11,
+      "wins": 3,
+      "win_rate": 0.2727272727272727,
+      "mean_net": -0.0233129215652749,
+      "mean_per_candidate": -0.0028493570802002655,
+      "worst_net": -0.07703209884669393,
+      "profit_factor": 0.27997322356684556,
+      "no_trade": 79,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 34,
+      "blocked_losers": 45,
+      "entry_day_breaks": 5
+    },
+    "C_kd2r": {
+      "candidates": 90,
+      "n": 0,
+      "wins": 0,
+      "win_rate": null,
+      "mean_net": null,
+      "mean_per_candidate": 0.0,
+      "worst_net": null,
+      "profit_factor": null,
+      "no_trade": 79,
+      "unresolved": 0,
+      "net2r_rejected": 11,
+      "blocked_winners": 34,
+      "blocked_losers": 45,
+      "entry_day_breaks": 0
+    },
+    "CI": {
+      "candidates": 90,
+      "n": 3,
+      "wins": 1,
+      "win_rate": 0.3333333333333333,
+      "mean_net": -0.0038404660777446864,
+      "mean_per_candidate": -0.00012801553592482287,
+      "worst_net": -0.03704089120972576,
+      "profit_factor": 0.8074707354824439,
+      "no_trade": 87,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 36,
+      "blocked_losers": 51,
+      "entry_day_breaks": 0
+    },
+    "CI_kd2r": {
+      "candidates": 90,
+      "n": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "mean_net": -0.022801430746391516,
+      "mean_per_candidate": -0.0002533492305154613,
+      "worst_net": -0.022801430746391516,
+      "profit_factor": 0.0,
+      "no_trade": 87,
+      "unresolved": 0,
+      "net2r_rejected": 2,
+      "blocked_winners": 36,
+      "blocked_losers": 51,
+      "entry_day_breaks": 0
+    }
+  },
+  "September": {
+    "A": {
+      "candidates": 11,
+      "n": 11,
+      "wins": 2,
+      "win_rate": 0.18181818181818182,
+      "mean_net": -0.015577890000035703,
+      "mean_per_candidate": -0.015577890000035703,
+      "worst_net": -0.04711620335334543,
+      "profit_factor": 0.36060574175561527,
+      "no_trade": 0,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 0,
+      "blocked_losers": 0,
+      "entry_day_breaks": 4,
+      "known_candidate_contribution": -0.015577890000035703
+    },
+    "A_kd2r": {
+      "candidates": 11,
+      "n": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "mean_net": -0.020312203520449934,
+      "mean_per_candidate": -0.0018465639564045394,
+      "worst_net": -0.020312203520449934,
+      "profit_factor": 0.0,
+      "no_trade": 0,
+      "unresolved": 0,
+      "net2r_rejected": 10,
+      "blocked_winners": 0,
+      "blocked_losers": 0,
+      "entry_day_breaks": 0,
+      "known_candidate_contribution": -0.0018465639564045394
+    },
+    "M": {
+      "candidates": 11,
+      "n": 3,
+      "wins": 1,
+      "win_rate": 0.3333333333333333,
+      "mean_net": -0.006369161050304051,
+      "mean_per_candidate": -0.0017370439228101956,
+      "worst_net": -0.04711620335334543,
+      "profit_factor": 0.7166256176469464,
+      "no_trade": 8,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 1,
+      "blocked_losers": 7,
+      "entry_day_breaks": 1,
+      "known_candidate_contribution": -0.0017370439228101956
+    },
+    "M_kd2r": {
+      "candidates": 11,
+      "n": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "mean_net": -0.020312203520449934,
+      "mean_per_candidate": -0.0018465639564045394,
+      "worst_net": -0.020312203520449934,
+      "profit_factor": 0.0,
+      "no_trade": 8,
+      "unresolved": 0,
+      "net2r_rejected": 2,
+      "blocked_winners": 1,
+      "blocked_losers": 7,
+      "entry_day_breaks": 0,
+      "known_candidate_contribution": -0.0018465639564045394
+    },
+    "E": {
+      "candidates": 11,
+      "n": 5,
+      "wins": 1,
+      "win_rate": 0.2,
+      "mean_net": -0.01983492467016599,
+      "mean_per_candidate": -0.00901587485007545,
+      "worst_net": -0.04711620335334543,
+      "profit_factor": 0.3276093731747311,
+      "no_trade": 6,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 1,
+      "blocked_losers": 5,
+      "entry_day_breaks": 3,
+      "known_candidate_contribution": -0.00901587485007545
+    },
+    "E_kd2r": {
+      "candidates": 11,
+      "n": 0,
+      "wins": 0,
+      "win_rate": null,
+      "mean_net": null,
+      "mean_per_candidate": 0.0,
+      "worst_net": null,
+      "profit_factor": null,
+      "no_trade": 6,
+      "unresolved": 0,
+      "net2r_rejected": 5,
+      "blocked_winners": 1,
+      "blocked_losers": 5,
+      "entry_day_breaks": 0,
+      "known_candidate_contribution": 0.0
+    },
+    "S": {
+      "candidates": 11,
+      "n": 7,
+      "wins": 2,
+      "win_rate": 0.2857142857142857,
+      "mean_net": -0.007373439619166636,
+      "mean_per_candidate": -0.004692188848560586,
+      "worst_net": -0.039993081181662005,
+      "profit_factor": 0.6518582484256127,
+      "no_trade": 4,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 0,
+      "blocked_losers": 4,
+      "entry_day_breaks": 2,
+      "known_candidate_contribution": -0.004692188848560586
+    },
+    "S_kd2r": {
+      "candidates": 11,
+      "n": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "mean_net": -0.020312203520449934,
+      "mean_per_candidate": -0.0018465639564045394,
+      "worst_net": -0.020312203520449934,
+      "profit_factor": 0.0,
+      "no_trade": 4,
+      "unresolved": 0,
+      "net2r_rejected": 6,
+      "blocked_winners": 0,
+      "blocked_losers": 4,
+      "entry_day_breaks": 0,
+      "known_candidate_contribution": -0.0018465639564045394
+    },
+    "T": {
+      "candidates": 11,
+      "n": 8,
+      "wins": 2,
+      "win_rate": 0.25,
+      "mean_net": -0.009190129665400906,
+      "mean_per_candidate": -0.006683730665746113,
+      "worst_net": -0.039993081181662005,
+      "profit_factor": 0.5679372888921982,
+      "no_trade": 3,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 0,
+      "blocked_losers": 3,
+      "entry_day_breaks": 3,
+      "known_candidate_contribution": -0.006683730665746113
+    },
+    "T_kd2r": {
+      "candidates": 11,
+      "n": 0,
+      "wins": 0,
+      "win_rate": null,
+      "mean_net": null,
+      "mean_per_candidate": 0.0,
+      "worst_net": null,
+      "profit_factor": null,
+      "no_trade": 3,
+      "unresolved": 0,
+      "net2r_rejected": 8,
+      "blocked_winners": 0,
+      "blocked_losers": 3,
+      "entry_day_breaks": 0,
+      "known_candidate_contribution": 0.0
+    },
+    "C": {
+      "candidates": 11,
+      "n": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "mean_net": 0.04832092372288321,
+      "mean_per_candidate": 0.004392811247534837,
+      "worst_net": 0.04832092372288321,
+      "profit_factor": null,
+      "no_trade": 10,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 1,
+      "blocked_losers": 9,
+      "entry_day_breaks": 0,
+      "known_candidate_contribution": 0.004392811247534837
+    },
+    "C_kd2r": {
+      "candidates": 11,
+      "n": 0,
+      "wins": 0,
+      "win_rate": null,
+      "mean_net": null,
+      "mean_per_candidate": 0.0,
+      "worst_net": null,
+      "profit_factor": null,
+      "no_trade": 10,
+      "unresolved": 0,
+      "net2r_rejected": 1,
+      "blocked_winners": 1,
+      "blocked_losers": 9,
+      "entry_day_breaks": 0,
+      "known_candidate_contribution": 0.0
+    },
+    "CI": {
+      "candidates": 11,
+      "n": 0,
+      "wins": 0,
+      "win_rate": null,
+      "mean_net": null,
+      "mean_per_candidate": 0.0,
+      "worst_net": null,
+      "profit_factor": null,
+      "no_trade": 11,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 2,
+      "blocked_losers": 9,
+      "entry_day_breaks": 0,
+      "known_candidate_contribution": 0.0
+    },
+    "CI_kd2r": {
+      "candidates": 11,
+      "n": 0,
+      "wins": 0,
+      "win_rate": null,
+      "mean_net": null,
+      "mean_per_candidate": 0.0,
+      "worst_net": null,
+      "profit_factor": null,
+      "no_trade": 11,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 2,
+      "blocked_losers": 9,
+      "entry_day_breaks": 0,
+      "known_candidate_contribution": 0.0
+    }
+  },
+  "September_first": {
+    "A": {
+      "candidates": 6,
+      "n": 6,
+      "wins": 2,
+      "win_rate": 0.3333333333333333,
+      "mean_net": -0.00099392976707167,
+      "mean_per_candidate": -0.00099392976707167,
+      "worst_net": -0.03349273865033775,
+      "profit_factor": 0.9418785259989196,
+      "no_trade": 0,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 0,
+      "blocked_losers": 0,
+      "entry_day_breaks": 2,
+      "known_candidate_contribution": -0.00099392976707167
+    },
+    "A_kd2r": {
+      "candidates": 6,
+      "n": 0,
+      "wins": 0,
+      "win_rate": null,
+      "mean_net": null,
+      "mean_per_candidate": 0.0,
+      "worst_net": null,
+      "profit_factor": null,
+      "no_trade": 0,
+      "unresolved": 0,
+      "net2r_rejected": 6,
+      "blocked_winners": 0,
+      "blocked_losers": 0,
+      "entry_day_breaks": 0,
+      "known_candidate_contribution": 0.0
+    },
+    "M": {
+      "candidates": 6,
+      "n": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "mean_net": 0.04832092372288321,
+      "mean_per_candidate": 0.008053487287147202,
+      "worst_net": 0.04832092372288321,
+      "profit_factor": null,
+      "no_trade": 5,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 1,
+      "blocked_losers": 4,
+      "entry_day_breaks": 0,
+      "known_candidate_contribution": 0.008053487287147202
+    },
+    "M_kd2r": {
+      "candidates": 6,
+      "n": 0,
+      "wins": 0,
+      "win_rate": null,
+      "mean_net": null,
+      "mean_per_candidate": 0.0,
+      "worst_net": null,
+      "profit_factor": null,
+      "no_trade": 5,
+      "unresolved": 0,
+      "net2r_rejected": 1,
+      "blocked_winners": 1,
+      "blocked_losers": 4,
+      "entry_day_breaks": 0,
+      "known_candidate_contribution": 0.0
+    },
+    "E": {
+      "candidates": 6,
+      "n": 2,
+      "wins": 1,
+      "win_rate": 0.5,
+      "mean_net": 0.009171003493783803,
+      "mean_per_candidate": 0.0030570011645946007,
+      "worst_net": -0.02997891673531561,
+      "profit_factor": 1.6118302121957746,
+      "no_trade": 4,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 1,
+      "blocked_losers": 3,
+      "entry_day_breaks": 1,
+      "known_candidate_contribution": 0.0030570011645946007
+    },
+    "E_kd2r": {
+      "candidates": 6,
+      "n": 0,
+      "wins": 0,
+      "win_rate": null,
+      "mean_net": null,
+      "mean_per_candidate": 0.0,
+      "worst_net": null,
+      "profit_factor": null,
+      "no_trade": 4,
+      "unresolved": 0,
+      "net2r_rejected": 2,
+      "blocked_winners": 1,
+      "blocked_losers": 3,
+      "entry_day_breaks": 0,
+      "known_candidate_contribution": 0.0
+    },
+    "S": {
+      "candidates": 6,
+      "n": 3,
+      "wins": 2,
+      "win_rate": 0.6666666666666666,
+      "mean_net": 0.022220976903483607,
+      "mean_per_candidate": 0.011110488451741804,
+      "worst_net": -0.02997891673531561,
+      "profit_factor": 3.223660424391549,
+      "no_trade": 3,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 0,
+      "blocked_losers": 3,
+      "entry_day_breaks": 1,
+      "known_candidate_contribution": 0.011110488451741804
+    },
+    "S_kd2r": {
+      "candidates": 6,
+      "n": 0,
+      "wins": 0,
+      "win_rate": null,
+      "mean_net": null,
+      "mean_per_candidate": 0.0,
+      "worst_net": null,
+      "profit_factor": null,
+      "no_trade": 3,
+      "unresolved": 0,
+      "net2r_rejected": 3,
+      "blocked_winners": 0,
+      "blocked_losers": 3,
+      "entry_day_breaks": 0,
+      "known_candidate_contribution": 0.0
+    },
+    "T": {
+      "candidates": 6,
+      "n": 6,
+      "wins": 2,
+      "win_rate": 0.3333333333333333,
+      "mean_net": -0.00099392976707167,
+      "mean_per_candidate": -0.00099392976707167,
+      "worst_net": -0.03349273865033775,
+      "profit_factor": 0.9418785259989196,
+      "no_trade": 0,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 0,
+      "blocked_losers": 0,
+      "entry_day_breaks": 2,
+      "known_candidate_contribution": -0.00099392976707167
+    },
+    "T_kd2r": {
+      "candidates": 6,
+      "n": 0,
+      "wins": 0,
+      "win_rate": null,
+      "mean_net": null,
+      "mean_per_candidate": 0.0,
+      "worst_net": null,
+      "profit_factor": null,
+      "no_trade": 0,
+      "unresolved": 0,
+      "net2r_rejected": 6,
+      "blocked_winners": 0,
+      "blocked_losers": 0,
+      "entry_day_breaks": 0,
+      "known_candidate_contribution": 0.0
+    },
+    "C": {
+      "candidates": 6,
+      "n": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "mean_net": 0.04832092372288321,
+      "mean_per_candidate": 0.008053487287147202,
+      "worst_net": 0.04832092372288321,
+      "profit_factor": null,
+      "no_trade": 5,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 1,
+      "blocked_losers": 4,
+      "entry_day_breaks": 0,
+      "known_candidate_contribution": 0.008053487287147202
+    },
+    "C_kd2r": {
+      "candidates": 6,
+      "n": 0,
+      "wins": 0,
+      "win_rate": null,
+      "mean_net": null,
+      "mean_per_candidate": 0.0,
+      "worst_net": null,
+      "profit_factor": null,
+      "no_trade": 5,
+      "unresolved": 0,
+      "net2r_rejected": 1,
+      "blocked_winners": 1,
+      "blocked_losers": 4,
+      "entry_day_breaks": 0,
+      "known_candidate_contribution": 0.0
+    },
+    "CI": {
+      "candidates": 6,
+      "n": 0,
+      "wins": 0,
+      "win_rate": null,
+      "mean_net": null,
+      "mean_per_candidate": 0.0,
+      "worst_net": null,
+      "profit_factor": null,
+      "no_trade": 6,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 2,
+      "blocked_losers": 4,
+      "entry_day_breaks": 0,
+      "known_candidate_contribution": 0.0
+    },
+    "CI_kd2r": {
+      "candidates": 6,
+      "n": 0,
+      "wins": 0,
+      "win_rate": null,
+      "mean_net": null,
+      "mean_per_candidate": 0.0,
+      "worst_net": null,
+      "profit_factor": null,
+      "no_trade": 6,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 2,
+      "blocked_losers": 4,
+      "entry_day_breaks": 0,
+      "known_candidate_contribution": 0.0
+    }
+  },
+  "September_second": {
+    "A": {
+      "candidates": 5,
+      "n": 5,
+      "wins": 0,
+      "win_rate": 0.0,
+      "mean_net": -0.03307864227959254,
+      "mean_per_candidate": -0.03307864227959254,
+      "worst_net": -0.04711620335334543,
+      "profit_factor": 0.0,
+      "no_trade": 0,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 0,
+      "blocked_losers": 0,
+      "entry_day_breaks": 2,
+      "known_candidate_contribution": -0.03307864227959254
+    },
+    "A_kd2r": {
+      "candidates": 5,
+      "n": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "mean_net": -0.020312203520449934,
+      "mean_per_candidate": -0.0040624407040899865,
+      "worst_net": -0.020312203520449934,
+      "profit_factor": 0.0,
+      "no_trade": 0,
+      "unresolved": 0,
+      "net2r_rejected": 4,
+      "blocked_winners": 0,
+      "blocked_losers": 0,
+      "entry_day_breaks": 0,
+      "known_candidate_contribution": -0.0040624407040899865
+    },
+    "M": {
+      "candidates": 5,
+      "n": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "mean_net": -0.03371420343689768,
+      "mean_per_candidate": -0.013485681374759074,
+      "worst_net": -0.04711620335334543,
+      "profit_factor": 0.0,
+      "no_trade": 3,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 0,
+      "blocked_losers": 3,
+      "entry_day_breaks": 1,
+      "known_candidate_contribution": -0.013485681374759074
+    },
+    "M_kd2r": {
+      "candidates": 5,
+      "n": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "mean_net": -0.020312203520449934,
+      "mean_per_candidate": -0.0040624407040899865,
+      "worst_net": -0.020312203520449934,
+      "profit_factor": 0.0,
+      "no_trade": 3,
+      "unresolved": 0,
+      "net2r_rejected": 1,
+      "blocked_winners": 0,
+      "blocked_losers": 3,
+      "entry_day_breaks": 0,
+      "known_candidate_contribution": -0.0040624407040899865
+    },
+    "E": {
+      "candidates": 5,
+      "n": 3,
+      "wins": 0,
+      "win_rate": 0.0,
+      "mean_net": -0.03917221011279918,
+      "mean_per_candidate": -0.02350332606767951,
+      "worst_net": -0.04711620335334543,
+      "profit_factor": 0.0,
+      "no_trade": 2,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 0,
+      "blocked_losers": 2,
+      "entry_day_breaks": 2,
+      "known_candidate_contribution": -0.02350332606767951
+    },
+    "E_kd2r": {
+      "candidates": 5,
+      "n": 0,
+      "wins": 0,
+      "win_rate": null,
+      "mean_net": null,
+      "mean_per_candidate": 0.0,
+      "worst_net": null,
+      "profit_factor": null,
+      "no_trade": 2,
+      "unresolved": 0,
+      "net2r_rejected": 3,
+      "blocked_winners": 0,
+      "blocked_losers": 2,
+      "entry_day_breaks": 0,
+      "known_candidate_contribution": 0.0
+    },
+    "S": {
+      "candidates": 5,
+      "n": 4,
+      "wins": 0,
+      "win_rate": 0.0,
+      "mean_net": -0.029569252011154318,
+      "mean_per_candidate": -0.023655401608923453,
+      "worst_net": -0.039993081181662005,
+      "profit_factor": 0.0,
+      "no_trade": 1,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 0,
+      "blocked_losers": 1,
+      "entry_day_breaks": 1,
+      "known_candidate_contribution": -0.023655401608923453
+    },
+    "S_kd2r": {
+      "candidates": 5,
+      "n": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "mean_net": -0.020312203520449934,
+      "mean_per_candidate": -0.0040624407040899865,
+      "worst_net": -0.020312203520449934,
+      "profit_factor": 0.0,
+      "no_trade": 1,
+      "unresolved": 0,
+      "net2r_rejected": 3,
+      "blocked_winners": 0,
+      "blocked_losers": 1,
+      "entry_day_breaks": 0,
+      "known_candidate_contribution": -0.0040624407040899865
+    },
+    "T": {
+      "candidates": 5,
+      "n": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "mean_net": -0.033778729360388615,
+      "mean_per_candidate": -0.013511491744155446,
+      "worst_net": -0.039993081181662005,
+      "profit_factor": 0.0,
+      "no_trade": 3,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 0,
+      "blocked_losers": 3,
+      "entry_day_breaks": 1,
+      "known_candidate_contribution": -0.013511491744155446
+    },
+    "T_kd2r": {
+      "candidates": 5,
+      "n": 0,
+      "wins": 0,
+      "win_rate": null,
+      "mean_net": null,
+      "mean_per_candidate": 0.0,
+      "worst_net": null,
+      "profit_factor": null,
+      "no_trade": 3,
+      "unresolved": 0,
+      "net2r_rejected": 2,
+      "blocked_winners": 0,
+      "blocked_losers": 3,
+      "entry_day_breaks": 0,
+      "known_candidate_contribution": 0.0
+    },
+    "C": {
+      "candidates": 5,
+      "n": 0,
+      "wins": 0,
+      "win_rate": null,
+      "mean_net": null,
+      "mean_per_candidate": 0.0,
+      "worst_net": null,
+      "profit_factor": null,
+      "no_trade": 5,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 0,
+      "blocked_losers": 5,
+      "entry_day_breaks": 0,
+      "known_candidate_contribution": 0.0
+    },
+    "C_kd2r": {
+      "candidates": 5,
+      "n": 0,
+      "wins": 0,
+      "win_rate": null,
+      "mean_net": null,
+      "mean_per_candidate": 0.0,
+      "worst_net": null,
+      "profit_factor": null,
+      "no_trade": 5,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 0,
+      "blocked_losers": 5,
+      "entry_day_breaks": 0,
+      "known_candidate_contribution": 0.0
+    },
+    "CI": {
+      "candidates": 5,
+      "n": 0,
+      "wins": 0,
+      "win_rate": null,
+      "mean_net": null,
+      "mean_per_candidate": 0.0,
+      "worst_net": null,
+      "profit_factor": null,
+      "no_trade": 5,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 0,
+      "blocked_losers": 5,
+      "entry_day_breaks": 0,
+      "known_candidate_contribution": 0.0
+    },
+    "CI_kd2r": {
+      "candidates": 5,
+      "n": 0,
+      "wins": 0,
+      "win_rate": null,
+      "mean_net": null,
+      "mean_per_candidate": 0.0,
+      "worst_net": null,
+      "profit_factor": null,
+      "no_trade": 5,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 0,
+      "blocked_losers": 5,
+      "entry_day_breaks": 0,
+      "known_candidate_contribution": 0.0
+    }
+  },
+  "selection_coverage": {
+    "complete": true,
+    "firstboards": 1080,
+    "rejections": {
+      "d2_close": 122,
+      "no_prior30_limit_up": 277,
+      "universe_cap_open_times": 453,
+      "history_missing": 14,
+      "prior7_unclean": 40,
+      "d3_close": 62,
+      "shadow": 34,
+      "no_open_in_zone": 32,
+      "corporate_action_history": 26,
+      "broken_before_entry": 9,
+      "candidate": 11
+    },
+    "excluded_history": 14,
+    "unexplained": [],
+    "missing_pool_days": [],
+    "collection_errors": [],
+    "recovered_collection_errors": [
+      {
+        "key": [
+          "stk_limit",
+          "20250708"
+        ],
+        "error": "RuntimeError"
+      }
+    ],
+    "details": [
+      {
+        "id": "20250901_001267.SZ",
+        "reason": "history_missing",
+        "missing": [
+          {
+            "api": "daily",
+            "date": "20250722",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250723",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250724",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250725",
+            "reason": "suspended"
+          }
+        ],
+        "explained": true
+      },
+      {
+        "id": "20250901_300486.SZ",
+        "reason": "history_missing",
+        "missing": [
+          {
+            "api": "daily",
+            "date": "20250820",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250821",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250822",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250825",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250826",
+            "reason": "suspended"
+          }
+        ],
+        "explained": true
+      },
+      {
+        "id": "20250905_001267.SZ",
+        "reason": "history_missing",
+        "missing": [
+          {
+            "api": "daily",
+            "date": "20250725",
+            "reason": "suspended"
+          }
+        ],
+        "explained": true
+      },
+      {
+        "id": "20250908_002176.SZ",
+        "reason": "history_missing",
+        "missing": [
+          {
+            "api": "daily",
+            "date": "20250728",
+            "reason": "suspended"
+          }
+        ],
+        "explained": true
+      },
+      {
+        "id": "20250908_002516.SZ",
+        "reason": "history_missing",
+        "missing": [
+          {
+            "api": "daily",
+            "date": "20250901",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250902",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250903",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250904",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250905",
+            "reason": "suspended"
+          }
+        ],
+        "explained": true
+      },
+      {
+        "id": "20250909_605255.SH",
+        "reason": "history_missing",
+        "missing": [
+          {
+            "api": "daily",
+            "date": "20250815",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250818",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250819",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250820",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250821",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250904",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250905",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250908",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250911",
+            "reason": "suspended"
+          }
+        ],
+        "explained": true
+      },
+      {
+        "id": "20250910_002516.SZ",
+        "reason": "history_missing",
+        "missing": [
+          {
+            "api": "daily",
+            "date": "20250901",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250902",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250903",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250904",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250905",
+            "reason": "suspended"
+          }
+        ],
+        "explained": true
+      },
+      {
+        "id": "20250910_603359.SH",
+        "reason": "history_missing",
+        "missing": [
+          {
+            "api": "daily",
+            "date": "20250827",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250828",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250829",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250901",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250902",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250903",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250904",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250905",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250908",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250909",
+            "reason": "suspended"
+          }
+        ],
+        "explained": true
+      },
+      {
+        "id": "20250916_002172.SZ",
+        "reason": "history_missing",
+        "missing": [
+          {
+            "api": "daily",
+            "date": "20250909",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250910",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250911",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250912",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250915",
+            "reason": "suspended"
+          }
+        ],
+        "explained": true
+      },
+      {
+        "id": "20250918_605255.SH",
+        "reason": "history_missing",
+        "missing": [
+          {
+            "api": "daily",
+            "date": "20250815",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250818",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250819",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250820",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250821",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250904",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250905",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250908",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250911",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250912",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250915",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250916",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250917",
+            "reason": "suspended"
+          }
+        ],
+        "explained": true
+      },
+      {
+        "id": "20250922_300111.SZ",
+        "reason": "history_missing",
+        "missing": [
+          {
+            "api": "daily",
+            "date": "20250908",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250909",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250910",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250911",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250912",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250915",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250916",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250917",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250918",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250919",
+            "reason": "suspended"
+          }
+        ],
+        "explained": true
+      },
+      {
+        "id": "20250925_688109.SH",
+        "reason": "history_missing",
+        "missing": [
+          {
+            "api": "daily",
+            "date": "20250918",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250919",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250922",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250923",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250924",
+            "reason": "suspended"
+          }
+        ],
+        "explained": true
+      },
+      {
+        "id": "20250930_603496.SH",
+        "reason": "history_missing",
+        "missing": [
+          {
+            "api": "daily",
+            "date": "20250917",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250918",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250919",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250922",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250923",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250924",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250925",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250926",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20250929",
+            "reason": "suspended"
+          }
+        ],
+        "explained": true
+      },
+      {
+        "id": "20250930_605178.SH",
+        "reason": "history_missing",
+        "missing": [
+          {
+            "api": "daily",
+            "date": "20251009",
+            "reason": "suspended"
+          },
+          {
+            "api": "daily",
+            "date": "20251010",
+            "reason": "suspended"
+          }
+        ],
+        "explained": true
+      }
+    ]
+  }
+}

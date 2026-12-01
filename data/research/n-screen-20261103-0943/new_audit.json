@@ -1,0 +1,502 @@
+[
+  {
+    "code": "000530.SZ",
+    "name": "冰山冷热",
+    "reason": [
+      "D2close",
+      "D3close",
+      "shadow"
+    ],
+    "zone": [
+      7.686,
+      7.822
+    ],
+    "stop": 7.55,
+    "quote": {
+      "name": "冰山冷热",
+      "code": "000530",
+      "price": 9.0,
+      "prev": 8.71,
+      "open": 8.66,
+      "asof": "20261103094227",
+      "pct": 3.33,
+      "high": 9.05,
+      "low": 8.66
+    },
+    "open_ok": false
+  },
+  {
+    "code": "000701.SZ",
+    "name": "厦门信达",
+    "reason": [
+      "D3close"
+    ],
+    "zone": [
+      5.156,
+      5.272
+    ],
+    "stop": 5.04,
+    "quote": {
+      "name": "厦门信达",
+      "code": "000701",
+      "price": 5.8,
+      "prev": 5.85,
+      "open": 5.7,
+      "asof": "20261103094227",
+      "pct": -0.85,
+      "high": 5.84,
+      "low": 5.65
+    },
+    "open_ok": false
+  },
+  {
+    "code": "002086.SZ",
+    "name": "东方海洋",
+    "reason": [
+      "D3close",
+      "shadow"
+    ],
+    "zone": [
+      2.362,
+      2.414
+    ],
+    "stop": 2.31,
+    "quote": {
+      "name": "东方海洋",
+      "code": "002086",
+      "price": 3.42,
+      "prev": 3.11,
+      "open": 3.42,
+      "asof": "20261103094227",
+      "pct": 9.97,
+      "high": 3.42,
+      "low": 3.42
+    },
+    "open_ok": false
+  },
+  {
+    "code": "002149.SZ",
+    "name": "西部材料",
+    "reason": [
+      "D3close",
+      "shadow"
+    ],
+    "zone": [
+      29.566,
+      30.252
+    ],
+    "stop": 28.88,
+    "quote": {
+      "name": "西部材料",
+      "code": "002149",
+      "price": 33.69,
+      "prev": 34.66,
+      "open": 34.0,
+      "asof": "20261103094227",
+      "pct": -2.8,
+      "high": 34.17,
+      "low": 33.18
+    },
+    "open_ok": false
+  },
+  {
+    "code": "002275.SZ",
+    "name": "桂林三金",
+    "reason": [
+      "D3close"
+    ],
+    "zone": [
+      12.86,
+      13.049999999999999
+    ],
+    "stop": 12.67,
+    "quote": {
+      "name": "桂林三金",
+      "code": "002275",
+      "price": 17.38,
+      "prev": 16.48,
+      "open": 17.0,
+      "asof": "20261103094227",
+      "pct": 5.46,
+      "high": 17.88,
+      "low": 16.96
+    },
+    "open_ok": false
+  },
+  {
+    "code": "002565.SZ",
+    "name": "顺灏股份",
+    "reason": [
+      "D3close",
+      "shadow"
+    ],
+    "zone": [
+      7.468,
+      7.636
+    ],
+    "stop": 7.3,
+    "quote": {
+      "name": "顺灏股份",
+      "code": "002565",
+      "price": 8.22,
+      "prev": 8.21,
+      "open": 8.12,
+      "asof": "20261103094227",
+      "pct": 0.12,
+      "high": 8.24,
+      "low": 7.96
+    },
+    "open_ok": false
+  },
+  {
+    "code": "002865.SZ",
+    "name": "钧达股份",
+    "reason": [
+      "shadow"
+    ],
+    "zone": [
+      35.452,
+      36.244
+    ],
+    "stop": 34.66,
+    "quote": {
+      "name": "钧达股份",
+      "code": "002865",
+      "price": 41.14,
+      "prev": 39.56,
+      "open": 39.59,
+      "asof": "20261103094227",
+      "pct": 3.99,
+      "high": 41.14,
+      "low": 39.3
+    },
+    "open_ok": false
+  },
+  {
+    "code": "003032.SZ",
+    "name": "传智教育",
+    "reason": [
+      "amount"
+    ],
+    "zone": [
+      8.418,
+      8.576
+    ],
+    "stop": 8.26,
+    "quote": {
+      "name": "传智教育",
+      "code": "003032",
+      "price": 9.19,
+      "prev": 9.57,
+      "open": 8.92,
+      "asof": "20261103094227",
+      "pct": -3.97,
+      "high": 9.28,
+      "low": 8.73
+    },
+    "open_ok": false
+  },
+  {
+    "code": "301079.SZ",
+    "name": "邵阳液压",
+    "reason": [
+      "shadow"
+    ],
+    "zone": [
+      28.904,
+      30.178
+    ],
+    "stop": 27.63,
+    "quote": {
+      "name": "邵阳液压",
+      "code": "301079",
+      "price": 35.63,
+      "prev": 34.09,
+      "open": 32.11,
+      "asof": "20261103094227",
+      "pct": 4.52,
+      "high": 36.1,
+      "low": 32.11
+    },
+    "open_ok": false
+  },
+  {
+    "code": "600261.SH",
+    "name": "阳光照明",
+    "reason": [
+      "D3close",
+      "shadow"
+    ],
+    "zone": [
+      3.432,
+      3.504
+    ],
+    "stop": 3.36,
+    "quote": {
+      "name": "阳光照明",
+      "code": "600261",
+      "price": 4.95,
+      "prev": 4.5,
+      "open": 4.95,
+      "asof": "20261103094229",
+      "pct": 10.0,
+      "high": 4.95,
+      "low": 4.79
+    },
+    "open_ok": false
+  },
+  {
+    "code": "600501.SH",
+    "name": "航天晨光",
+    "reason": [
+      "D2close",
+      "D3close",
+      "shadow"
+    ],
+    "zone": [
+      15.298,
+      15.696
+    ],
+    "stop": 14.9,
+    "quote": {
+      "name": "航天晨光",
+      "code": "600501",
+      "price": 16.36,
+      "prev": 16.54,
+      "open": 16.21,
+      "asof": "20261103094226",
+      "pct": -1.09,
+      "high": 16.48,
+      "low": 16.11
+    },
+    "open_ok": false
+  },
+  {
+    "code": "600576.SH",
+    "name": "祥源文旅",
+    "reason": [
+      "D2close",
+      "D3close",
+      "shadow"
+    ],
+    "zone": [
+      4.8839999999999995,
+      5.008
+    ],
+    "stop": 4.76,
+    "quote": {
+      "name": "祥源文旅",
+      "code": "600576",
+      "price": 6.18,
+      "prev": 5.62,
+      "open": 5.99,
+      "asof": "20261103094226",
+      "pct": 9.96,
+      "high": 6.18,
+      "low": 5.88
+    },
+    "open_ok": false
+  },
+  {
+    "code": "600592.SH",
+    "name": "龙溪股份",
+    "reason": [
+      "D2close",
+      "shadow",
+      "structure"
+    ],
+    "zone": [
+      16.762,
+      16.924
+    ],
+    "stop": 16.6,
+    "quote": {
+      "name": "龙溪股份",
+      "code": "600592",
+      "price": 15.64,
+      "prev": 15.55,
+      "open": 15.3,
+      "asof": "20261103094226",
+      "pct": 0.58,
+      "high": 15.76,
+      "low": 15.26
+    },
+    "open_ok": false
+  },
+  {
+    "code": "601188.SH",
+    "name": "龙江交通",
+    "reason": [
+      "D2close",
+      "D3close",
+      "structure"
+    ],
+    "zone": [
+      3.244,
+      3.3080000000000003
+    ],
+    "stop": 3.18,
+    "quote": {
+      "name": "龙江交通",
+      "code": "601188",
+      "price": 3.33,
+      "prev": 3.36,
+      "open": 3.3,
+      "asof": "20261103094227",
+      "pct": -0.89,
+      "high": 3.37,
+      "low": 3.26
+    },
+    "open_ok": true
+  },
+  {
+    "code": "603103.SH",
+    "name": "横店影视",
+    "reason": [
+      "D2close",
+      "D3close",
+      "shadow",
+      "amount",
+      "structure"
+    ],
+    "zone": [
+      16.128,
+      16.456
+    ],
+    "stop": 15.8,
+    "quote": {
+      "name": "横店影视",
+      "code": "603103",
+      "price": 16.27,
+      "prev": 16.48,
+      "open": 16.42,
+      "asof": "20261103094227",
+      "pct": -1.27,
+      "high": 16.52,
+      "low": 15.96
+    },
+    "open_ok": true
+  },
+  {
+    "code": "603382.SH",
+    "name": "海阳科技",
+    "reason": [
+      "shadow"
+    ],
+    "zone": [
+      17.974,
+      18.448
+    ],
+    "stop": 17.5,
+    "quote": {
+      "name": "海阳科技",
+      "code": "603382",
+      "price": 20.0,
+      "prev": 19.71,
+      "open": 19.52,
+      "asof": "20261103094228",
+      "pct": 1.47,
+      "high": 20.18,
+      "low": 19.16
+    },
+    "open_ok": false
+  },
+  {
+    "code": "603703.SH",
+    "name": "盛洋科技",
+    "reason": [
+      "shadow",
+      "amount"
+    ],
+    "zone": [
+      9.98,
+      10.2
+    ],
+    "stop": 9.76,
+    "quote": {
+      "name": "盛洋科技",
+      "code": "603703",
+      "price": 11.05,
+      "prev": 11.74,
+      "open": 10.57,
+      "asof": "20261103094227",
+      "pct": -5.88,
+      "high": 11.14,
+      "low": 10.57
+    },
+    "open_ok": false
+  },
+  {
+    "code": "605179.SH",
+    "name": "一鸣食品",
+    "reason": [
+      "D2close",
+      "D3close",
+      "structure"
+    ],
+    "zone": [
+      21.201999999999998,
+      21.843999999999998
+    ],
+    "stop": 20.56,
+    "quote": {
+      "name": "XD一鸣食",
+      "code": "605179",
+      "price": 23.04,
+      "prev": 23.34,
+      "open": 22.35,
+      "asof": "20261103094227",
+      "pct": -1.29,
+      "high": 23.07,
+      "low": 21.81
+    },
+    "open_ok": false
+  },
+  {
+    "code": "605338.SH",
+    "name": "巴比食品",
+    "reason": [
+      "D3close",
+      "shadow"
+    ],
+    "zone": [
+      17.876,
+      18.152
+    ],
+    "stop": 17.6,
+    "quote": {
+      "name": "巴比食品",
+      "code": "605338",
+      "price": 20.55,
+      "prev": 21.07,
+      "open": 20.7,
+      "asof": "20261103094228",
+      "pct": -2.47,
+      "high": 20.85,
+      "low": 20.36
+    },
+    "open_ok": false
+  },
+  {
+    "code": "605598.SH",
+    "name": "上海港湾",
+    "reason": [],
+    "zone": [
+      22.86,
+      23.37
+    ],
+    "stop": 22.35,
+    "quote": {
+      "name": "上海港湾",
+      "code": "605598",
+      "price": 25.3,
+      "prev": 25.52,
+      "open": 25.13,
+      "asof": "20261103094228",
+      "pct": -0.86,
+      "high": 25.5,
+      "low": 24.66
+    },
+    "open_ok": false
+  }
+]

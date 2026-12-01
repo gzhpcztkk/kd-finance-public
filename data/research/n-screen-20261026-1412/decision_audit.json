@@ -1,0 +1,50 @@
+{
+  "asof": "2026-10-26 14:11:45–50",
+  "scope": "217 old events and70Friday firstboards cached screening; refresh25stocks+2indices",
+  "strategy": "frozenH1/H1-L30K paper",
+  "main_attack": [],
+  "actionable_backup": [],
+  "approved_entry": null,
+  "new_d2_provisional_pass": 8,
+  "changcheng_shadow": {
+    "D2": 0.05,
+    "D3_provisional": 0.2,
+    "pass_provisional": false
+  },
+  "leikai": {
+    "quote": {
+      "code": "600135",
+      "name": "乐凯胶片",
+      "price": 7.09,
+      "prev": 7.1,
+      "open": 7.07,
+      "asof": "20261026141148",
+      "pct": -0.14,
+      "high": 7.13,
+      "low": 6.96
+    },
+    "H1_eligible": false,
+    "last_verified_up_limit": "20260916",
+    "repair_observation7_19_not_crossed": true
+  },
+  "breadth": {
+    "total": 5573,
+    "covered": 5573,
+    "up": 2377,
+    "down": 3042,
+    "flat": 154,
+    "failed_batches": 0
+  },
+  "pools": {
+    "zt": 56,
+    "dt": 18,
+    "zb": 20
+  },
+  "fund_flow_limitation": "three current snapshot components degraded; direct retries all returned historical20261023 stale=True; not current confirmation",
+  "unchanged_rules": [
+    "opening candidate eligibility",
+    "event invalidation on structural breach",
+    "stage and net2R checks"
+  ],
+  "performance_claimed": false
+}

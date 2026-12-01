@@ -1,0 +1,51 @@
+{
+  "main_attack": 0,
+  "executable_backup": 0,
+  "new_D3": [
+    {
+      "code": "002086.SZ",
+      "asof": "20261028142030",
+      "D3_final": false,
+      "D2_shadow": 0.06,
+      "D3_shadow_provisional": 0.09,
+      "price_pass_provisional": true,
+      "shadow_pass_provisional": false,
+      "S_intact": true,
+      "actionable": false
+    },
+    {
+      "code": "002795.SZ",
+      "asof": "20261028142027",
+      "D3_final": false,
+      "D2_shadow": 0.17,
+      "D3_shadow_provisional": 0.11,
+      "price_pass_provisional": true,
+      "shadow_pass_provisional": true,
+      "S_intact": true,
+      "actionable": false
+    },
+    {
+      "code": "002093.SZ",
+      "asof": "20261028142030",
+      "D3_final": false,
+      "D2_shadow": 0.07,
+      "D3_shadow_provisional": 0.44,
+      "price_pass_provisional": false,
+      "shadow_pass_provisional": false,
+      "S_intact": true,
+      "actionable": false
+    },
+    {
+      "code": "603683.SH",
+      "asof": "20261028142032",
+      "D3_final": false,
+      "D2_shadow": 0.17,
+      "D3_shadow_provisional": 0.38,
+      "price_pass_provisional": false,
+      "shadow_pass_provisional": false,
+      "S_intact": true,
+      "actionable": false
+    }
+  ],
+  "fills": []
+}

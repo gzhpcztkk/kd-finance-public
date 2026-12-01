@@ -1,0 +1,76 @@
+{
+  "new_D3": [
+    {
+      "code": "002086.SZ",
+      "price": 2.26,
+      "as_of": "20261028102848",
+      "zone": [
+        2.092,
+        2.144
+      ],
+      "S": 2.04,
+      "D2_shadow": 0.06,
+      "provisional_D3_shadow": 0.01,
+      "provisional_price_pass": true,
+      "provisional_shadow_pass": true,
+      "S_intact": true,
+      "D3_final": false,
+      "actionable": false
+    },
+    {
+      "code": "002795.SZ",
+      "price": 6.82,
+      "as_of": "20261028102848",
+      "zone": [
+        6.26,
+        6.42
+      ],
+      "S": 6.1,
+      "D2_shadow": 0.17,
+      "provisional_D3_shadow": 0.0,
+      "provisional_price_pass": true,
+      "provisional_shadow_pass": true,
+      "S_intact": true,
+      "D3_final": false,
+      "actionable": false
+    },
+    {
+      "code": "002093.SZ",
+      "price": 7.92,
+      "as_of": "20261028102848",
+      "zone": [
+        6.617999999999999,
+        6.766
+      ],
+      "S": 6.47,
+      "D2_shadow": 0.07,
+      "provisional_D3_shadow": 0.44,
+      "provisional_price_pass": true,
+      "provisional_shadow_pass": false,
+      "S_intact": true,
+      "D3_final": false,
+      "actionable": false
+    },
+    {
+      "code": "603683.SH",
+      "price": 18.28,
+      "as_of": "20261028102850",
+      "zone": [
+        15.456,
+        15.882
+      ],
+      "S": 15.03,
+      "D2_shadow": 0.17,
+      "provisional_D3_shadow": 0.38,
+      "provisional_price_pass": false,
+      "provisional_shadow_pass": false,
+      "S_intact": true,
+      "D3_final": false,
+      "actionable": false
+    }
+  ],
+  "main_attack": 0,
+  "executable_backup": 0,
+  "mature_open_failure_unchanged": true,
+  "fills": []
+}

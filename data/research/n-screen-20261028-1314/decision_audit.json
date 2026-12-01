@@ -1,0 +1,14 @@
+{
+  "main_attack": 0,
+  "executable_backup": 0,
+  "breadth": {
+    "baseline": 5571,
+    "usable": 5569,
+    "excluded": 2,
+    "up": 4396,
+    "down": 1007,
+    "flat": 166
+  },
+  "fills": [],
+  "industry_market_time": "unverified"
+}

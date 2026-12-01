@@ -1,0 +1,72 @@
+{
+  "id": "20261027-1322-v39",
+  "scope": "refresh14stocks2indices; frozen historical screen reused",
+  "main_attack": [],
+  "actionable_backup": [],
+  "fills": [],
+  "forming": [
+    {
+      "code": "002979",
+      "price": 56.62,
+      "D2_shadow": 0.42,
+      "D3_shadow_provisional": 0.79,
+      "price_pass": false,
+      "shadow_pass": false,
+      "final_pending": true
+    },
+    {
+      "code": "300369",
+      "price": 11.27,
+      "D2_shadow": 0.36,
+      "D3_shadow_provisional": 0.01,
+      "price_pass": true,
+      "shadow_pass": true,
+      "final_pending": true
+    },
+    {
+      "code": "600785",
+      "price": 13.28,
+      "D2_shadow": 0.33,
+      "D3_shadow_provisional": 0.0,
+      "price_pass": false,
+      "shadow_pass": true,
+      "final_pending": true
+    },
+    {
+      "code": "601519",
+      "price": 8.98,
+      "D2_shadow": 0.01,
+      "D3_shadow_provisional": 0.02,
+      "price_pass": true,
+      "shadow_pass": false,
+      "final_pending": true
+    },
+    {
+      "code": "603286",
+      "price": 53.46,
+      "D2_shadow": 0.58,
+      "D3_shadow_provisional": 0.96,
+      "price_pass": false,
+      "shadow_pass": false,
+      "final_pending": true
+    },
+    {
+      "code": "603466",
+      "price": 14.11,
+      "D2_shadow": 0.27,
+      "D3_shadow_provisional": 0.02,
+      "price_pass": true,
+      "shadow_pass": true,
+      "final_pending": true
+    },
+    {
+      "code": "603859",
+      "price": 42.75,
+      "D2_shadow": 0.54,
+      "D3_shadow_provisional": 0.29,
+      "price_pass": true,
+      "shadow_pass": true,
+      "final_pending": true
+    }
+  ]
+}

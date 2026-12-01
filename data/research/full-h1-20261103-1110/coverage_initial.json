@@ -1,0 +1,57 @@
+[
+  {
+    "date": "20261023",
+    "daily": 5573,
+    "limit_up": 84,
+    "pool": 82,
+    "daily_not_pool": [
+      "600187.SH",
+      "600745.SH"
+    ],
+    "pool_not_daily": []
+  },
+  {
+    "date": "20261026",
+    "daily": 5574,
+    "limit_up": 59,
+    "pool": 55,
+    "daily_not_pool": [
+      "000639.SZ",
+      "600180.SH",
+      "600476.SH",
+      "603021.SH"
+    ],
+    "pool_not_daily": []
+  },
+  {
+    "date": "20261027",
+    "daily": 5571,
+    "limit_up": 44,
+    "pool": 41,
+    "daily_not_pool": [
+      "600826.SH",
+      "600865.SH",
+      "603843.SH"
+    ],
+    "pool_not_daily": []
+  },
+  {
+    "date": "20261028",
+    "daily": 5571,
+    "limit_up": 74,
+    "pool": 72,
+    "daily_not_pool": [
+      "002816.SZ",
+      "605488.SH"
+    ],
+    "pool_not_daily": []
+  },
+  {
+    "date": "20261029",
+    "daily": 5572,
+    "limit_up": 39,
+    "pool": 39,
+    "daily_not_pool": [],
+    "pool_not_daily": []
+  }
+]

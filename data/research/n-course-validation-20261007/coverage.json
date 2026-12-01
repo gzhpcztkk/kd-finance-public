@@ -1,0 +1,102 @@
+[
+  {
+    "date": "2026-09-07",
+    "reported": 93,
+    "rows": 93,
+    "price_matches": 92,
+    "response_date": "20260907",
+    "source": "/Users/local-user/Documents/金融/data/research/one-to-two/2026-09-09-pool-evidence.json",
+    "metadata_match": true,
+    "cohort": "archived_dated"
+  },
+  {
+    "date": "2026-09-08",
+    "reported": 73,
+    "rows": 73,
+    "price_matches": 72,
+    "response_date": "20260908",
+    "source": "/Users/local-user/Documents/金融/data/research/one-to-two/2026-09-09-pool-evidence.json",
+    "metadata_match": true,
+    "cohort": "archived_dated"
+  },
+  {
+    "date": "2026-09-09",
+    "reported": 48,
+    "rows": 48,
+    "price_matches": 48,
+    "response_date": "20260909",
+    "source": "/Users/local-user/Documents/金融/data/research/one-to-two/2026-09-09-close-pools.json",
+    "metadata_match": true,
+    "cohort": "archived_dated"
+  },
+  {
+    "date": "2026-09-10",
+    "reported": 35,
+    "rows": 35,
+    "price_matches": 34,
+    "response_date": "20260910",
+    "source": "/Users/local-user/Documents/金融/data/research/one-to-two/2026-09-10-close-pools.json",
+    "metadata_match": true,
+    "cohort": "archived_dated"
+  },
+  {
+    "date": "2026-09-11",
+    "reported": 40,
+    "rows": 40,
+    "price_matches": 40,
+    "response_date": "20260930",
+    "source": "https://push2ex.eastmoney.com/getTopicZTPool",
+    "metadata_match": false,
+    "cohort": "requested_date_price_correlated"
+  },
+  {
+    "date": "2026-09-14",
+    "reported": 55,
+    "rows": 55,
+    "price_matches": 55,
+    "response_date": "20260930",
+    "source": "https://push2ex.eastmoney.com/getTopicZTPool",
+    "metadata_match": false,
+    "cohort": "requested_date_price_correlated"
+  },
+  {
+    "date": "2026-09-15",
+    "reported": 32,
+    "rows": 32,
+    "price_matches": 32,
+    "response_date": "20260930",
+    "source": "https://push2ex.eastmoney.com/getTopicZTPool",
+    "metadata_match": false,
+    "cohort": "requested_date_price_correlated"
+  },
+  {
+    "date": "2026-09-16",
+    "reported": 89,
+    "rows": 89,
+    "price_matches": 89,
+    "response_date": "20260930",
+    "source": "https://push2ex.eastmoney.com/getTopicZTPool",
+    "metadata_match": false,
+    "cohort": "requested_date_price_correlated"
+  },
+  {
+    "date": "2026-09-17",
+    "reported": 47,
+    "rows": 47,
+    "price_matches": 47,
+    "response_date": "20260930",
+    "source": "https://push2ex.eastmoney.com/getTopicZTPool",
+    "metadata_match": false,
+    "cohort": "requested_date_price_correlated"
+  },
+  {
+    "date": "2026-09-18",
+    "reported": 78,
+    "rows": 78,
+    "price_matches": 77,
+    "response_date": "20260930",
+    "source": "https://push2ex.eastmoney.com/getTopicZTPool",
+    "metadata_match": false,
+    "cohort": "requested_date_price_correlated"
+  }
+]

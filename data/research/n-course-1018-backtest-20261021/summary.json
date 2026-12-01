@@ -1,0 +1,2240 @@
+{
+  "F0": {
+    "all": {
+      "candidates": 27,
+      "closed": 26,
+      "wins": 12,
+      "losses": 14,
+      "win_rate": 0.46153846153846156,
+      "mean_net": -0.011628525623269928,
+      "avg_win": 0.03293983143775744,
+      "avg_loss": -0.049829974532721956,
+      "profit_factor": 0.566609585839201,
+      "worst_net": -0.12083975069601793,
+      "mean_per_candidate": null,
+      "open_at_asof": 1,
+      "unverified": 0,
+      "target_exits": 6,
+      "exit_reasons": {
+        "deferred_or_gap_stop": 15,
+        "target_5pct": 4,
+        "gap_target": 2,
+        "structural_stop": 3,
+        "time_exit": 2
+      },
+      "entry_day_breaks": 13,
+      "observed_touch_5": 14,
+      "touch_unknown": 3,
+      "first_touch_on_entry_day": 6,
+      "first_touch_after_exit": 4,
+      "win_rate_wilson95": [
+        0.2875585353039122,
+        0.6454206125314121
+      ],
+      "realized_payoff": 0.6610445168124011,
+      "break_even_win_rate": 0.6020308245073605,
+      "mean_without_best": -0.01439603102004425,
+      "extra_30bp_mean": -0.01462852562326993,
+      "extra_30bp_pf": 0.4873753310179324,
+      "cluster": {
+        "independent_dates": 20,
+        "interval95": [
+          -0.029512516645635402,
+          0.006690371693589359
+        ],
+        "iterations": 5000,
+        "seed": 189
+      },
+      "median_planned_rr": 1.4942679067725522,
+      "entry_months": [
+        "202607",
+        "202608",
+        "202609"
+      ]
+    },
+    "added_vs_F0": {
+      "candidates": 0,
+      "closed": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null,
+      "mean_net": null,
+      "avg_win": null,
+      "avg_loss": null,
+      "profit_factor": null,
+      "worst_net": null,
+      "mean_per_candidate": null,
+      "open_at_asof": 0,
+      "unverified": 0,
+      "target_exits": 0,
+      "exit_reasons": {},
+      "entry_day_breaks": 0,
+      "observed_touch_5": 0,
+      "touch_unknown": 0,
+      "first_touch_on_entry_day": 0,
+      "first_touch_after_exit": 0,
+      "win_rate_wilson95": null,
+      "realized_payoff": null,
+      "break_even_win_rate": null,
+      "mean_without_best": null,
+      "extra_30bp_mean": null,
+      "extra_30bp_pf": null,
+      "cluster": {
+        "independent_dates": 0,
+        "interval95": null,
+        "reason": "fewer_than_10_entry_dates"
+      },
+      "median_planned_rr": null,
+      "entry_months": []
+    },
+    "202607": {
+      "candidates": 6,
+      "closed": 6,
+      "wins": 2,
+      "losses": 4,
+      "win_rate": 0.3333333333333333,
+      "mean_net": -0.03562872208751916,
+      "avg_win": 0.02522115548359205,
+      "avg_loss": -0.06605366087307477,
+      "profit_factor": 0.19091413821904357,
+      "worst_net": -0.12083975069601793,
+      "mean_per_candidate": -0.03562872208751916,
+      "open_at_asof": 0,
+      "unverified": 0,
+      "target_exits": 1,
+      "exit_reasons": {
+        "deferred_or_gap_stop": 5,
+        "target_5pct": 1
+      },
+      "entry_day_breaks": 4,
+      "observed_touch_5": 2,
+      "touch_unknown": 0,
+      "first_touch_on_entry_day": 1,
+      "first_touch_after_exit": 0,
+      "win_rate_wilson95": [
+        0.09677141110578041,
+        0.700006684861608
+      ],
+      "realized_payoff": 0.38182827643808714,
+      "break_even_win_rate": 0.7236789238223444,
+      "mean_without_best": -0.052418651249599636,
+      "extra_30bp_mean": -0.03862872208751916,
+      "extra_30bp_pf": 0.16355837863596734,
+      "cluster": {
+        "independent_dates": 4,
+        "interval95": null,
+        "reason": "fewer_than_10_entry_dates"
+      },
+      "median_planned_rr": 1.4037823509749692,
+      "entry_months": [
+        "202607"
+      ]
+    },
+    "202608": {
+      "candidates": 10,
+      "closed": 10,
+      "wins": 6,
+      "losses": 4,
+      "win_rate": 0.6,
+      "mean_net": 0.00556852251784058,
+      "avg_win": 0.038342109707890204,
+      "avg_loss": -0.04359185826723386,
+      "profit_factor": 1.3193556514443319,
+      "worst_net": -0.05722691904156796,
+      "mean_per_candidate": 0.00556852251784058,
+      "open_at_asof": 0,
+      "unverified": 0,
+      "target_exits": 3,
+      "exit_reasons": {
+        "gap_target": 1,
+        "structural_stop": 1,
+        "time_exit": 2,
+        "deferred_or_gap_stop": 4,
+        "target_5pct": 2
+      },
+      "entry_day_breaks": 3,
+      "observed_touch_5": 6,
+      "touch_unknown": 0,
+      "first_touch_on_entry_day": 2,
+      "first_touch_after_exit": 1,
+      "win_rate_wilson95": [
+        0.31267376973365824,
+        0.8318196702937638
+      ],
+      "realized_payoff": 0.8795704342962212,
+      "break_even_win_rate": 0.5320364599023053,
+      "mean_without_best": 0.00018019491187597984,
+      "extra_30bp_mean": 0.002568522517840578,
+      "extra_30bp_pf": 1.1378203517398078,
+      "cluster": {
+        "independent_dates": 9,
+        "interval95": null,
+        "reason": "fewer_than_10_entry_dates"
+      },
+      "median_planned_rr": 1.6347542820975693,
+      "entry_months": [
+        "202608",
+        "202609"
+      ]
+    },
+    "202609": {
+      "candidates": 11,
+      "closed": 10,
+      "wins": 4,
+      "losses": 6,
+      "win_rate": 0.4,
+      "mean_net": -0.014425455885830895,
+      "avg_win": 0.028695752009640974,
+      "avg_loss": -0.04317292781614548,
+      "profit_factor": 0.4431133654226335,
+      "worst_net": -0.06633083905728876,
+      "mean_per_candidate": null,
+      "open_at_asof": 1,
+      "unverified": 0,
+      "target_exits": 2,
+      "exit_reasons": {
+        "structural_stop": 2,
+        "deferred_or_gap_stop": 6,
+        "gap_target": 1,
+        "target_5pct": 1
+      },
+      "entry_day_breaks": 6,
+      "observed_touch_5": 6,
+      "touch_unknown": 3,
+      "first_touch_on_entry_day": 3,
+      "first_touch_after_exit": 3,
+      "win_rate_wilson95": [
+        0.16818032970623614,
+        0.6873262302663417
+      ],
+      "realized_payoff": 0.6646700481339503,
+      "break_even_win_rate": 0.6007196447854473,
+      "mean_without_best": -0.022423740906044116,
+      "extra_30bp_mean": -0.017425455885830898,
+      "extra_30bp_pf": 0.37428545809734914,
+      "cluster": {
+        "independent_dates": 7,
+        "interval95": null,
+        "reason": "fewer_than_10_entry_dates"
+      },
+      "median_planned_rr": 1.4942679067725522,
+      "entry_months": [
+        "202609"
+      ]
+    },
+    "by_entry_month": {
+      "202607": {
+        "candidates": 6,
+        "closed": 6,
+        "wins": 2,
+        "losses": 4,
+        "win_rate": 0.3333333333333333,
+        "mean_net": -0.03562872208751916,
+        "avg_win": 0.02522115548359205,
+        "avg_loss": -0.06605366087307477,
+        "profit_factor": 0.19091413821904357,
+        "worst_net": -0.12083975069601793,
+        "mean_per_candidate": -0.03562872208751916,
+        "open_at_asof": 0,
+        "unverified": 0,
+        "target_exits": 1,
+        "exit_reasons": {
+          "deferred_or_gap_stop": 5,
+          "target_5pct": 1
+        },
+        "entry_day_breaks": 4,
+        "observed_touch_5": 2,
+        "touch_unknown": 0,
+        "first_touch_on_entry_day": 1,
+        "first_touch_after_exit": 0,
+        "win_rate_wilson95": [
+          0.09677141110578041,
+          0.700006684861608
+        ],
+        "realized_payoff": 0.38182827643808714,
+        "break_even_win_rate": 0.7236789238223444,
+        "mean_without_best": -0.052418651249599636,
+        "extra_30bp_mean": -0.03862872208751916,
+        "extra_30bp_pf": 0.16355837863596734,
+        "cluster": {
+          "independent_dates": 4,
+          "interval95": null,
+          "reason": "fewer_than_10_entry_dates"
+        },
+        "median_planned_rr": 1.4037823509749692,
+        "entry_months": [
+          "202607"
+        ]
+      },
+      "202608": {
+        "candidates": 8,
+        "closed": 8,
+        "wins": 5,
+        "losses": 3,
+        "win_rate": 0.625,
+        "mean_net": 0.006210385005536334,
+        "avg_win": 0.0363463469048916,
+        "avg_loss": -0.04401621816005578,
+        "profit_factor": 1.376248286965716,
+        "worst_net": -0.05722691904156796,
+        "mean_per_candidate": 0.006210385005536334,
+        "open_at_asof": 0,
+        "unverified": 0,
+        "target_exits": 2,
+        "exit_reasons": {
+          "gap_target": 1,
+          "structural_stop": 1,
+          "time_exit": 2,
+          "deferred_or_gap_stop": 3,
+          "target_5pct": 1
+        },
+        "entry_day_breaks": 2,
+        "observed_touch_5": 4,
+        "touch_unknown": 0,
+        "first_touch_on_entry_day": 2,
+        "first_touch_after_exit": 0,
+        "win_rate_wilson95": [
+          0.30574239460262737,
+          0.8631557141764026
+        ],
+        "realized_payoff": 0.8257489721794296,
+        "break_even_win_rate": 0.5477204233648189,
+        "mean_without_best": -0.0006257701324616148,
+        "extra_30bp_mean": 0.0032103850055363327,
+        "extra_30bp_pf": 1.1820866717158363,
+        "cluster": {
+          "independent_dates": 7,
+          "interval95": null,
+          "reason": "fewer_than_10_entry_dates"
+        },
+        "median_planned_rr": 1.4443616680578497,
+        "entry_months": [
+          "202608"
+        ]
+      },
+      "202609": {
+        "candidates": 13,
+        "closed": 12,
+        "wins": 5,
+        "losses": 7,
+        "win_rate": 0.4166666666666667,
+        "mean_net": -0.011521034477016153,
+        "avg_win": 0.03262078635228942,
+        "avg_loss": -0.0430509064979487,
+        "profit_factor": 0.5412327770918588,
+        "worst_net": -0.06633083905728876,
+        "mean_per_candidate": null,
+        "open_at_asof": 1,
+        "unverified": 0,
+        "target_exits": 3,
+        "exit_reasons": {
+          "target_5pct": 2,
+          "deferred_or_gap_stop": 7,
+          "structural_stop": 2,
+          "gap_target": 1
+        },
+        "entry_day_breaks": 7,
+        "observed_touch_5": 8,
+        "touch_unknown": 3,
+        "first_touch_on_entry_day": 3,
+        "first_touch_after_exit": 4,
+        "win_rate_wilson95": [
+          0.19326031365875665,
+          0.6804886874504503
+        ],
+        "realized_payoff": 0.7577258879286024,
+        "break_even_win_rate": 0.5689169209304035,
+        "mean_without_best": -0.017801047547298356,
+        "extra_30bp_mean": -0.014521034477016154,
+        "extra_30bp_pf": 0.4618644909057674,
+        "cluster": {
+          "independent_dates": 9,
+          "interval95": null,
+          "reason": "fewer_than_10_entry_dates"
+        },
+        "median_planned_rr": 1.5396515953209526,
+        "entry_months": [
+          "202609"
+        ]
+      }
+    },
+    "no_same_stock_overlap": {
+      "rejected_ids": [],
+      "metrics": {
+        "candidates": 27,
+        "closed": 26,
+        "wins": 12,
+        "losses": 14,
+        "win_rate": 0.46153846153846156,
+        "mean_net": -0.011628525623269928,
+        "avg_win": 0.03293983143775744,
+        "avg_loss": -0.049829974532721956,
+        "profit_factor": 0.566609585839201,
+        "worst_net": -0.12083975069601793,
+        "mean_per_candidate": null,
+        "open_at_asof": 1,
+        "unverified": 0,
+        "target_exits": 6,
+        "exit_reasons": {
+          "deferred_or_gap_stop": 15,
+          "target_5pct": 4,
+          "gap_target": 2,
+          "structural_stop": 3,
+          "time_exit": 2
+        },
+        "entry_day_breaks": 13,
+        "observed_touch_5": 14,
+        "touch_unknown": 3,
+        "first_touch_on_entry_day": 6,
+        "first_touch_after_exit": 4,
+        "win_rate_wilson95": [
+          0.2875585353039122,
+          0.6454206125314121
+        ],
+        "realized_payoff": 0.6610445168124011,
+        "break_even_win_rate": 0.6020308245073605,
+        "mean_without_best": -0.01439603102004425,
+        "extra_30bp_mean": -0.01462852562326993,
+        "extra_30bp_pf": 0.4873753310179324,
+        "cluster": {
+          "independent_dates": 20,
+          "interval95": [
+            -0.028972854878289215,
+            0.006885514010432417
+          ],
+          "iterations": 5000,
+          "seed": 189
+        },
+        "median_planned_rr": 1.4942679067725522,
+        "entry_months": [
+          "202607",
+          "202608",
+          "202609"
+        ]
+      }
+    },
+    "selection_reasons": {
+      "d2_close": 409,
+      "universe_cap_open_times": 1373,
+      "corporate_action_history": 366,
+      "shadow": 80,
+      "broken_by_d3": 13,
+      "no_prior30_limit_up": 785,
+      "prior7_unclean": 220,
+      "broken_before_entry": 26,
+      "d3_close": 210,
+      "history_missing": 38,
+      "candidate": 27,
+      "no_open_in_zone": 57,
+      "amount": 13,
+      "corporate_action_wait": 2,
+      "entry_pending_at_asof": 9,
+      "formation_pending_at_asof": 61
+    },
+    "C": {
+      "metrics": {
+        "candidates": 1,
+        "closed": 1,
+        "wins": 0,
+        "losses": 1,
+        "win_rate": 0.0,
+        "mean_net": -0.040185931105088724,
+        "avg_win": null,
+        "avg_loss": -0.040185931105088724,
+        "profit_factor": 0.0,
+        "worst_net": -0.040185931105088724,
+        "mean_per_candidate": -0.040185931105088724,
+        "open_at_asof": 0,
+        "unverified": 0,
+        "target_exits": 0,
+        "exit_reasons": {
+          "deferred_or_gap_stop": 1
+        },
+        "entry_day_breaks": 1,
+        "observed_touch_5": 0,
+        "touch_unknown": 0,
+        "first_touch_on_entry_day": 0,
+        "first_touch_after_exit": 0,
+        "win_rate_wilson95": [
+          0.0,
+          0.7934506856227626
+        ],
+        "realized_payoff": null,
+        "break_even_win_rate": null,
+        "mean_without_best": null,
+        "extra_30bp_mean": -0.043185931105088726,
+        "extra_30bp_pf": 0.0,
+        "cluster": {
+          "independent_dates": 1,
+          "interval95": null,
+          "reason": "fewer_than_10_entry_dates"
+        },
+        "median_planned_rr": 1.117687149803805,
+        "entry_months": [
+          "202609"
+        ]
+      },
+      "unknown_ids": [],
+      "excluded": 26,
+      "accepted_ids": [
+        "20260910_600744.SH"
+      ]
+    },
+    "R189": {
+      "metrics": {
+        "candidates": 0,
+        "closed": 0,
+        "wins": 0,
+        "losses": 0,
+        "win_rate": null,
+        "mean_net": null,
+        "avg_win": null,
+        "avg_loss": null,
+        "profit_factor": null,
+        "worst_net": null,
+        "mean_per_candidate": null,
+        "open_at_asof": 0,
+        "unverified": 0,
+        "target_exits": 0,
+        "exit_reasons": {},
+        "entry_day_breaks": 0,
+        "observed_touch_5": 0,
+        "touch_unknown": 0,
+        "first_touch_on_entry_day": 0,
+        "first_touch_after_exit": 0,
+        "win_rate_wilson95": null,
+        "realized_payoff": null,
+        "break_even_win_rate": null,
+        "mean_without_best": null,
+        "extra_30bp_mean": null,
+        "extra_30bp_pf": null,
+        "cluster": {
+          "independent_dates": 0,
+          "interval95": null,
+          "reason": "fewer_than_10_entry_dates"
+        },
+        "median_planned_rr": null,
+        "entry_months": []
+      },
+      "unknown_ids": [],
+      "excluded": 27,
+      "accepted_ids": []
+    }
+  },
+  "F1": {
+    "all": {
+      "candidates": 46,
+      "closed": 45,
+      "wins": 22,
+      "losses": 23,
+      "win_rate": 0.4888888888888889,
+      "mean_net": -0.0033737393220783373,
+      "avg_win": 0.04095584954170984,
+      "avg_loss": -0.04577595475700617,
+      "profit_factor": 0.8558021485112733,
+      "worst_net": -0.12083975069601793,
+      "mean_per_candidate": null,
+      "open_at_asof": 1,
+      "unverified": 0,
+      "target_exits": 15,
+      "exit_reasons": {
+        "target_5pct": 10,
+        "deferred_or_gap_stop": 19,
+        "structural_stop": 9,
+        "gap_target": 5,
+        "time_exit": 2
+      },
+      "entry_day_breaks": 17,
+      "observed_touch_5": 26,
+      "touch_unknown": 4,
+      "first_touch_on_entry_day": 10,
+      "first_touch_after_exit": 6,
+      "win_rate_wilson95": [
+        0.349570237528785,
+        0.6299553535541681
+      ],
+      "realized_payoff": 0.8947022461708766,
+      "break_even_win_rate": 0.5277874146299045,
+      "mean_without_best": -0.005049852788662538,
+      "extra_30bp_mean": -0.0063737393220783395,
+      "extra_30bp_pf": 0.7448637608839347,
+      "cluster": {
+        "independent_dates": 29,
+        "interval95": [
+          -0.018274070719346582,
+          0.010993020890917896
+        ],
+        "iterations": 5000,
+        "seed": 189
+      },
+      "median_planned_rr": 1.3939866060132662,
+      "entry_months": [
+        "202607",
+        "202608",
+        "202609"
+      ]
+    },
+    "added_vs_F0": {
+      "candidates": 19,
+      "closed": 19,
+      "wins": 10,
+      "losses": 9,
+      "win_rate": 0.5263157894736842,
+      "mean_net": 0.007922284037446997,
+      "avg_win": 0.050575071266452734,
+      "avg_loss": -0.039469701772559374,
+      "profit_factor": 1.4237382373246152,
+      "worst_net": -0.0782925534744211,
+      "mean_per_candidate": 0.007922284037446997,
+      "open_at_asof": 0,
+      "unverified": 0,
+      "target_exits": 9,
+      "exit_reasons": {
+        "target_5pct": 6,
+        "deferred_or_gap_stop": 4,
+        "structural_stop": 6,
+        "gap_target": 3
+      },
+      "entry_day_breaks": 4,
+      "observed_touch_5": 12,
+      "touch_unknown": 1,
+      "first_touch_on_entry_day": 4,
+      "first_touch_after_exit": 2,
+      "win_rate_wilson95": [
+        0.3170780924511316,
+        0.7267019483882042
+      ],
+      "realized_payoff": 1.2813644135921538,
+      "break_even_win_rate": 0.43833418021342596,
+      "mean_without_best": 0.004452674639103692,
+      "extra_30bp_mean": 0.004922284037446995,
+      "extra_30bp_pf": 1.2446800445915396,
+      "cluster": {
+        "independent_dates": 15,
+        "interval95": [
+          -0.016909592384887893,
+          0.028023220310599894
+        ],
+        "iterations": 5000,
+        "seed": 189
+      },
+      "median_planned_rr": 1.2067828116258814,
+      "entry_months": [
+        "202607",
+        "202608",
+        "202609"
+      ]
+    },
+    "202607": {
+      "candidates": 11,
+      "closed": 11,
+      "wins": 5,
+      "losses": 6,
+      "win_rate": 0.45454545454545453,
+      "mean_net": -0.018614841365958538,
+      "avg_win": 0.034836315908384076,
+      "avg_loss": -0.06315747242791071,
+      "profit_factor": 0.45964890837141226,
+      "worst_net": -0.12083975069601793,
+      "mean_per_candidate": -0.018614841365958538,
+      "open_at_asof": 0,
+      "unverified": 0,
+      "target_exits": 3,
+      "exit_reasons": {
+        "target_5pct": 3,
+        "deferred_or_gap_stop": 7,
+        "structural_stop": 1
+      },
+      "entry_day_breaks": 6,
+      "observed_touch_5": 5,
+      "touch_unknown": 0,
+      "first_touch_on_entry_day": 1,
+      "first_touch_after_exit": 1,
+      "win_rate_wilson95": [
+        0.21271271622459764,
+        0.719908462590678
+      ],
+      "realized_payoff": 0.5515786900456947,
+      "break_even_win_rate": 0.6445048558707323,
+      "mean_without_best": -0.025308417874842736,
+      "extra_30bp_mean": -0.02161484136595854,
+      "extra_30bp_pf": 0.40233976497518503,
+      "cluster": {
+        "independent_dates": 8,
+        "interval95": null,
+        "reason": "fewer_than_10_entry_dates"
+      },
+      "median_planned_rr": 1.3261266894508108,
+      "entry_months": [
+        "202607"
+      ]
+    },
+    "202608": {
+      "candidates": 19,
+      "closed": 19,
+      "wins": 10,
+      "losses": 9,
+      "win_rate": 0.5263157894736842,
+      "mean_net": 0.003289738780724302,
+      "avg_win": 0.042956681265943986,
+      "avg_loss": -0.04078464175840868,
+      "profit_factor": 1.1702847884205902,
+      "worst_net": -0.05722691904156796,
+      "mean_per_candidate": 0.003289738780724302,
+      "open_at_asof": 0,
+      "unverified": 0,
+      "target_exits": 7,
+      "exit_reasons": {
+        "structural_stop": 5,
+        "gap_target": 2,
+        "time_exit": 2,
+        "deferred_or_gap_stop": 5,
+        "target_5pct": 5
+      },
+      "entry_day_breaks": 4,
+      "observed_touch_5": 11,
+      "touch_unknown": 0,
+      "first_touch_on_entry_day": 2,
+      "first_touch_after_exit": 2,
+      "win_rate_wilson95": [
+        0.3170780924511316,
+        0.7267019483882042
+      ],
+      "realized_payoff": 1.0532563095785312,
+      "break_even_win_rate": 0.48703125631951355,
+      "mean_without_best": 0.00044186964390626377,
+      "extra_30bp_mean": 0.00028973878072429993,
+      "extra_30bp_pf": 1.0139699843310785,
+      "cluster": {
+        "independent_dates": 11,
+        "interval95": [
+          -0.011704919326810902,
+          0.02142048873944428
+        ],
+        "iterations": 5000,
+        "seed": 189
+      },
+      "median_planned_rr": 1.4072151055546407,
+      "entry_months": [
+        "202608",
+        "202609"
+      ]
+    },
+    "202609": {
+      "candidates": 16,
+      "closed": 15,
+      "wins": 7,
+      "losses": 8,
+      "win_rate": 0.4666666666666667,
+      "mean_net": -0.0006373367534495319,
+      "avg_win": 0.04246861395946518,
+      "avg_loss": -0.03835504362724991,
+      "profit_factor": 0.9688435652861868,
+      "worst_net": -0.06633083905728876,
+      "mean_per_candidate": null,
+      "open_at_asof": 1,
+      "unverified": 0,
+      "target_exits": 5,
+      "exit_reasons": {
+        "structural_stop": 3,
+        "gap_target": 3,
+        "deferred_or_gap_stop": 7,
+        "target_5pct": 2
+      },
+      "entry_day_breaks": 7,
+      "observed_touch_5": 10,
+      "touch_unknown": 4,
+      "first_touch_on_entry_day": 7,
+      "first_touch_after_exit": 3,
+      "win_rate_wilson95": [
+        0.24809535365737387,
+        0.698830199745016
+      ],
+      "realized_payoff": 1.1072497888984991,
+      "break_even_win_rate": 0.474552188956545,
+      "mean_without_best": -0.005709664607812105,
+      "extra_30bp_mean": -0.003637336753449534,
+      "extra_30bp_pf": 0.8358067532512903,
+      "cluster": {
+        "independent_dates": 11,
+        "interval95": [
+          -0.02600339296300844,
+          0.02519029424591248
+        ],
+        "iterations": 5000,
+        "seed": 189
+      },
+      "median_planned_rr": 1.4759096002686953,
+      "entry_months": [
+        "202609"
+      ]
+    },
+    "by_entry_month": {
+      "202607": {
+        "candidates": 11,
+        "closed": 11,
+        "wins": 5,
+        "losses": 6,
+        "win_rate": 0.45454545454545453,
+        "mean_net": -0.018614841365958538,
+        "avg_win": 0.034836315908384076,
+        "avg_loss": -0.06315747242791071,
+        "profit_factor": 0.45964890837141226,
+        "worst_net": -0.12083975069601793,
+        "mean_per_candidate": -0.018614841365958538,
+        "open_at_asof": 0,
+        "unverified": 0,
+        "target_exits": 3,
+        "exit_reasons": {
+          "target_5pct": 3,
+          "deferred_or_gap_stop": 7,
+          "structural_stop": 1
+        },
+        "entry_day_breaks": 6,
+        "observed_touch_5": 5,
+        "touch_unknown": 0,
+        "first_touch_on_entry_day": 1,
+        "first_touch_after_exit": 1,
+        "win_rate_wilson95": [
+          0.21271271622459764,
+          0.719908462590678
+        ],
+        "realized_payoff": 0.5515786900456947,
+        "break_even_win_rate": 0.6445048558707323,
+        "mean_without_best": -0.025308417874842736,
+        "extra_30bp_mean": -0.02161484136595854,
+        "extra_30bp_pf": 0.40233976497518503,
+        "cluster": {
+          "independent_dates": 8,
+          "interval95": null,
+          "reason": "fewer_than_10_entry_dates"
+        },
+        "median_planned_rr": 1.3261266894508108,
+        "entry_months": [
+          "202607"
+        ]
+      },
+      "202608": {
+        "candidates": 13,
+        "closed": 13,
+        "wins": 6,
+        "losses": 7,
+        "win_rate": 0.46153846153846156,
+        "mean_net": -0.004289365315082992,
+        "avg_win": 0.0393805196279845,
+        "avg_loss": -0.0417206952662837,
+        "profit_factor": 0.8090644437792881,
+        "worst_net": -0.05722691904156796,
+        "mean_per_candidate": -0.004289365315082992,
+        "open_at_asof": 0,
+        "unverified": 0,
+        "target_exits": 3,
+        "exit_reasons": {
+          "structural_stop": 4,
+          "gap_target": 2,
+          "time_exit": 2,
+          "deferred_or_gap_stop": 4,
+          "target_5pct": 1
+        },
+        "entry_day_breaks": 3,
+        "observed_touch_5": 6,
+        "touch_unknown": 0,
+        "first_touch_on_entry_day": 2,
+        "first_touch_after_exit": 1,
+        "win_rate_wilson95": [
+          0.23206067809538303,
+          0.7085620428549398
+        ],
+        "realized_payoff": 0.9439085177425028,
+        "break_even_win_rate": 0.5144275005087784,
+        "mean_without_best": -0.009192761028293991,
+        "extra_30bp_mean": -0.0072893653150829935,
+        "extra_30bp_pf": 0.6972901998190192,
+        "cluster": {
+          "independent_dates": 8,
+          "interval95": null,
+          "reason": "fewer_than_10_entry_dates"
+        },
+        "median_planned_rr": 1.3278541732560019,
+        "entry_months": [
+          "202608"
+        ]
+      },
+      "202609": {
+        "candidates": 22,
+        "closed": 21,
+        "wins": 11,
+        "losses": 10,
+        "win_rate": 0.5238095238095238,
+        "mean_net": 0.005176511172766555,
+        "avg_win": 0.044596726600708105,
+        "avg_loss": -0.03818572579796915,
+        "profit_factor": 1.2846789797927032,
+        "worst_net": -0.06633083905728876,
+        "mean_per_candidate": null,
+        "open_at_asof": 1,
+        "unverified": 0,
+        "target_exits": 9,
+        "exit_reasons": {
+          "target_5pct": 6,
+          "deferred_or_gap_stop": 8,
+          "structural_stop": 4,
+          "gap_target": 3
+        },
+        "entry_day_breaks": 8,
+        "observed_touch_5": 15,
+        "touch_unknown": 4,
+        "first_touch_on_entry_day": 7,
+        "first_touch_after_exit": 4,
+        "win_rate_wilson95": [
+          0.3236953458284443,
+          0.7165599389846583
+        ],
+        "realized_payoff": 1.1678899816297301,
+        "break_even_win_rate": 0.4612780207823283,
+        "mean_without_best": 0.001916574071023558,
+        "extra_30bp_mean": 0.002176511172766553,
+        "extra_30bp_pf": 1.110587427510365,
+        "cluster": {
+          "independent_dates": 13,
+          "interval95": [
+            -0.016238048040969073,
+            0.025753389489085263
+          ],
+          "iterations": 5000,
+          "seed": 189
+        },
+        "median_planned_rr": 1.4682421711582316,
+        "entry_months": [
+          "202609"
+        ]
+      }
+    },
+    "no_same_stock_overlap": {
+      "rejected_ids": [],
+      "metrics": {
+        "candidates": 46,
+        "closed": 45,
+        "wins": 22,
+        "losses": 23,
+        "win_rate": 0.4888888888888889,
+        "mean_net": -0.0033737393220783373,
+        "avg_win": 0.04095584954170984,
+        "avg_loss": -0.04577595475700617,
+        "profit_factor": 0.8558021485112733,
+        "worst_net": -0.12083975069601793,
+        "mean_per_candidate": null,
+        "open_at_asof": 1,
+        "unverified": 0,
+        "target_exits": 15,
+        "exit_reasons": {
+          "target_5pct": 10,
+          "deferred_or_gap_stop": 19,
+          "structural_stop": 9,
+          "gap_target": 5,
+          "time_exit": 2
+        },
+        "entry_day_breaks": 17,
+        "observed_touch_5": 26,
+        "touch_unknown": 4,
+        "first_touch_on_entry_day": 10,
+        "first_touch_after_exit": 6,
+        "win_rate_wilson95": [
+          0.349570237528785,
+          0.6299553535541681
+        ],
+        "realized_payoff": 0.8947022461708766,
+        "break_even_win_rate": 0.5277874146299045,
+        "mean_without_best": -0.005049852788662538,
+        "extra_30bp_mean": -0.0063737393220783395,
+        "extra_30bp_pf": 0.7448637608839347,
+        "cluster": {
+          "independent_dates": 29,
+          "interval95": [
+            -0.018716667205758455,
+            0.01174797424712412
+          ],
+          "iterations": 5000,
+          "seed": 189
+        },
+        "median_planned_rr": 1.3939866060132662,
+        "entry_months": [
+          "202607",
+          "202608",
+          "202609"
+        ]
+      }
+    },
+    "selection_reasons": {
+      "d3_close": 344,
+      "universe_cap_open_times": 1373,
+      "corporate_action_history": 366,
+      "shadow": 155,
+      "broken_by_d3": 39,
+      "no_prior30_limit_up": 785,
+      "candidate": 46,
+      "broken_before_entry": 43,
+      "prior7_unclean": 220,
+      "d2_close": 122,
+      "history_missing": 38,
+      "no_open_in_zone": 73,
+      "amount": 13,
+      "corporate_action_wait": 2,
+      "entry_pending_at_asof": 9,
+      "formation_pending_at_asof": 61
+    },
+    "C": {
+      "metrics": {
+        "candidates": 2,
+        "closed": 2,
+        "wins": 1,
+        "losses": 1,
+        "win_rate": 0.5,
+        "mean_net": 0.004067496308897356,
+        "avg_win": 0.048320923722883435,
+        "avg_loss": -0.040185931105088724,
+        "profit_factor": 1.2024338467241482,
+        "worst_net": -0.040185931105088724,
+        "mean_per_candidate": 0.004067496308897356,
+        "open_at_asof": 0,
+        "unverified": 0,
+        "target_exits": 1,
+        "exit_reasons": {
+          "target_5pct": 1,
+          "deferred_or_gap_stop": 1
+        },
+        "entry_day_breaks": 1,
+        "observed_touch_5": 1,
+        "touch_unknown": 0,
+        "first_touch_on_entry_day": 0,
+        "first_touch_after_exit": 0,
+        "win_rate_wilson95": [
+          0.09453120573423074,
+          0.9054687942657693
+        ],
+        "realized_payoff": 1.2024338467241482,
+        "break_even_win_rate": 0.4540431493492429,
+        "mean_without_best": -0.040185931105088724,
+        "extra_30bp_mean": 0.0010674963088973533,
+        "extra_30bp_pf": 1.049437225576992,
+        "cluster": {
+          "independent_dates": 2,
+          "interval95": null,
+          "reason": "fewer_than_10_entry_dates"
+        },
+        "median_planned_rr": 1.032397159068748,
+        "entry_months": [
+          "202607",
+          "202609"
+        ]
+      },
+      "unknown_ids": [],
+      "excluded": 44,
+      "accepted_ids": [
+        "20260701_001269.SZ",
+        "20260910_600744.SH"
+      ]
+    },
+    "R189": {
+      "metrics": {
+        "candidates": 0,
+        "closed": 0,
+        "wins": 0,
+        "losses": 0,
+        "win_rate": null,
+        "mean_net": null,
+        "avg_win": null,
+        "avg_loss": null,
+        "profit_factor": null,
+        "worst_net": null,
+        "mean_per_candidate": null,
+        "open_at_asof": 0,
+        "unverified": 0,
+        "target_exits": 0,
+        "exit_reasons": {},
+        "entry_day_breaks": 0,
+        "observed_touch_5": 0,
+        "touch_unknown": 0,
+        "first_touch_on_entry_day": 0,
+        "first_touch_after_exit": 0,
+        "win_rate_wilson95": null,
+        "realized_payoff": null,
+        "break_even_win_rate": null,
+        "mean_without_best": null,
+        "extra_30bp_mean": null,
+        "extra_30bp_pf": null,
+        "cluster": {
+          "independent_dates": 0,
+          "interval95": null,
+          "reason": "fewer_than_10_entry_dates"
+        },
+        "median_planned_rr": null,
+        "entry_months": []
+      },
+      "unknown_ids": [],
+      "excluded": 46,
+      "accepted_ids": []
+    }
+  },
+  "F2": {
+    "all": {
+      "candidates": 43,
+      "closed": 41,
+      "wins": 17,
+      "losses": 24,
+      "win_rate": 0.4146341463414634,
+      "mean_net": -0.011081911902655346,
+      "avg_win": 0.042278714608324566,
+      "avg_loss": -0.04887902234793279,
+      "profit_factor": 0.6126845711927335,
+      "worst_net": -0.12083975069601793,
+      "mean_per_candidate": null,
+      "open_at_asof": 2,
+      "unverified": 0,
+      "target_exits": 11,
+      "exit_reasons": {
+        "structural_stop": 6,
+        "deferred_or_gap_stop": 22,
+        "target_5pct": 7,
+        "gap_target": 4,
+        "time_exit": 2
+      },
+      "entry_day_breaks": 19,
+      "observed_touch_5": 22,
+      "touch_unknown": 4,
+      "first_touch_on_entry_day": 10,
+      "first_touch_after_exit": 6,
+      "win_rate_wilson95": [
+        0.27756549454252133,
+        0.5663289686596986
+      ],
+      "realized_payoff": 0.8649664534485648,
+      "break_even_win_rate": 0.5362026743971026,
+      "mean_without_best": -0.014383078353624675,
+      "extra_30bp_mean": -0.014081911902655349,
+      "extra_30bp_pf": 0.537160391405191,
+      "cluster": {
+        "independent_dates": 30,
+        "interval95": [
+          -0.028168494313858785,
+          0.006691635454992041
+        ],
+        "iterations": 5000,
+        "seed": 189
+      },
+      "median_planned_rr": 1.5375955463688318,
+      "entry_months": [
+        "202607",
+        "202608",
+        "202609"
+      ]
+    },
+    "added_vs_F0": {
+      "candidates": 16,
+      "closed": 15,
+      "wins": 5,
+      "losses": 10,
+      "win_rate": 0.3333333333333333,
+      "mean_net": -0.010134448120256738,
+      "avg_win": 0.06469203421768568,
+      "avg_loss": -0.047547689289227944,
+      "profit_factor": 0.6802857844907074,
+      "worst_net": -0.1180716493400853,
+      "mean_per_candidate": null,
+      "open_at_asof": 1,
+      "unverified": 0,
+      "target_exits": 5,
+      "exit_reasons": {
+        "structural_stop": 3,
+        "deferred_or_gap_stop": 7,
+        "target_5pct": 3,
+        "gap_target": 2
+      },
+      "entry_day_breaks": 6,
+      "observed_touch_5": 8,
+      "touch_unknown": 1,
+      "first_touch_on_entry_day": 4,
+      "first_touch_after_exit": 2,
+      "win_rate_wilson95": [
+        0.1517632443971473,
+        0.5828645226148023
+      ],
+      "realized_payoff": 1.360571568981415,
+      "break_even_win_rate": 0.4236262154218435,
+      "mean_without_best": -0.01949867628142635,
+      "extra_30bp_mean": -0.01313444812025674,
+      "extra_30bp_pf": 0.6102359483209123,
+      "cluster": {
+        "independent_dates": 15,
+        "interval95": [
+          -0.03986610442147166,
+          0.021404709200761443
+        ],
+        "iterations": 5000,
+        "seed": 189
+      },
+      "median_planned_rr": 1.5659803487791968,
+      "entry_months": [
+        "202607",
+        "202608",
+        "202609"
+      ]
+    },
+    "202607": {
+      "candidates": 14,
+      "closed": 14,
+      "wins": 5,
+      "losses": 9,
+      "win_rate": 0.35714285714285715,
+      "mean_net": -0.027197187996101695,
+      "avg_win": 0.040923362439322285,
+      "avg_loss": -0.06504193823800392,
+      "profit_factor": 0.3495467996661714,
+      "worst_net": -0.12083975069601793,
+      "mean_per_candidate": -0.027197187996101695,
+      "open_at_asof": 0,
+      "unverified": 0,
+      "target_exits": 4,
+      "exit_reasons": {
+        "structural_stop": 1,
+        "deferred_or_gap_stop": 9,
+        "target_5pct": 3,
+        "gap_target": 1
+      },
+      "entry_day_breaks": 7,
+      "observed_touch_5": 7,
+      "touch_unknown": 0,
+      "first_touch_on_entry_day": 3,
+      "first_touch_after_exit": 1,
+      "win_rate_wilson95": [
+        0.1634473175355414,
+        0.612355768960926
+      ],
+      "realized_payoff": 0.6291842393991085,
+      "break_even_win_rate": 0.6138041209929883,
+      "mean_without_best": -0.0337148681330065,
+      "extra_30bp_mean": -0.030197187996101698,
+      "extra_30bp_pf": 0.3106295042823805,
+      "cluster": {
+        "independent_dates": 10,
+        "interval95": [
+          -0.060204695096333895,
+          0.009716277742322556
+        ],
+        "iterations": 5000,
+        "seed": 189
+      },
+      "median_planned_rr": 1.154005570241158,
+      "entry_months": [
+        "202607"
+      ]
+    },
+    "202608": {
+      "candidates": 15,
+      "closed": 15,
+      "wins": 8,
+      "losses": 7,
+      "win_rate": 0.5333333333333333,
+      "mean_net": 0.008686871736282027,
+      "avg_win": 0.049917291013292786,
+      "avg_loss": -0.038433607437444554,
+      "profit_factor": 1.4843345808606059,
+      "worst_net": -0.05722691904156796,
+      "mean_per_candidate": 0.008686871736282027,
+      "open_at_asof": 0,
+      "unverified": 0,
+      "target_exits": 5,
+      "exit_reasons": {
+        "gap_target": 2,
+        "structural_stop": 3,
+        "time_exit": 2,
+        "deferred_or_gap_stop": 5,
+        "target_5pct": 3
+      },
+      "entry_day_breaks": 4,
+      "observed_touch_5": 8,
+      "touch_unknown": 0,
+      "first_touch_on_entry_day": 4,
+      "first_touch_after_exit": 1,
+      "win_rate_wilson95": [
+        0.30116980025498397,
+        0.7519046463426261
+      ],
+      "realized_payoff": 1.29879275825303,
+      "break_even_win_rate": 0.4350109405947281,
+      "mean_without_best": 0.0006670235648651832,
+      "extra_30bp_mean": 0.005686871736282026,
+      "extra_30bp_pf": 1.2941127860759576,
+      "cluster": {
+        "independent_dates": 12,
+        "interval95": [
+          -0.015189163864977671,
+          0.035856244395184464
+        ],
+        "iterations": 5000,
+        "seed": 189
+      },
+      "median_planned_rr": 1.6840448073304095,
+      "entry_months": [
+        "202608",
+        "202609"
+      ]
+    },
+    "202609": {
+      "candidates": 14,
+      "closed": 12,
+      "wins": 4,
+      "losses": 8,
+      "win_rate": 0.3333333333333333,
+      "mean_net": -0.016991736008972986,
+      "avg_win": 0.028695752009640974,
+      "avg_loss": -0.03983548001827997,
+      "profit_factor": 0.36017831335875555,
+      "worst_net": -0.06633083905728876,
+      "mean_per_candidate": null,
+      "open_at_asof": 2,
+      "unverified": 0,
+      "target_exits": 2,
+      "exit_reasons": {
+        "structural_stop": 2,
+        "deferred_or_gap_stop": 8,
+        "gap_target": 1,
+        "target_5pct": 1
+      },
+      "entry_day_breaks": 8,
+      "observed_touch_5": 7,
+      "touch_unknown": 4,
+      "first_touch_on_entry_day": 3,
+      "first_touch_after_exit": 4,
+      "win_rate_wilson95": [
+        0.13812009109121315,
+        0.6093779111272004
+      ],
+      "realized_payoff": 0.7203566267175111,
+      "break_even_win_rate": 0.5812748266666244,
+      "mean_without_best": -0.023769085582160357,
+      "extra_30bp_mean": -0.01999173600897299,
+      "extra_30bp_pf": 0.30288780140070215,
+      "cluster": {
+        "independent_dates": 8,
+        "interval95": null,
+        "reason": "fewer_than_10_entry_dates"
+      },
+      "median_planned_rr": 1.5661343368955873,
+      "entry_months": [
+        "202609"
+      ]
+    },
+    "by_entry_month": {
+      "202607": {
+        "candidates": 14,
+        "closed": 14,
+        "wins": 5,
+        "losses": 9,
+        "win_rate": 0.35714285714285715,
+        "mean_net": -0.027197187996101695,
+        "avg_win": 0.040923362439322285,
+        "avg_loss": -0.06504193823800392,
+        "profit_factor": 0.3495467996661714,
+        "worst_net": -0.12083975069601793,
+        "mean_per_candidate": -0.027197187996101695,
+        "open_at_asof": 0,
+        "unverified": 0,
+        "target_exits": 4,
+        "exit_reasons": {
+          "structural_stop": 1,
+          "deferred_or_gap_stop": 9,
+          "target_5pct": 3,
+          "gap_target": 1
+        },
+        "entry_day_breaks": 7,
+        "observed_touch_5": 7,
+        "touch_unknown": 0,
+        "first_touch_on_entry_day": 3,
+        "first_touch_after_exit": 1,
+        "win_rate_wilson95": [
+          0.1634473175355414,
+          0.612355768960926
+        ],
+        "realized_payoff": 0.6291842393991085,
+        "break_even_win_rate": 0.6138041209929883,
+        "mean_without_best": -0.0337148681330065,
+        "extra_30bp_mean": -0.030197187996101698,
+        "extra_30bp_pf": 0.3106295042823805,
+        "cluster": {
+          "independent_dates": 10,
+          "interval95": [
+            -0.060204695096333895,
+            0.009716277742322556
+          ],
+          "iterations": 5000,
+          "seed": 189
+        },
+        "median_planned_rr": 1.154005570241158,
+        "entry_months": [
+          "202607"
+        ]
+      },
+      "202608": {
+        "candidates": 12,
+        "closed": 12,
+        "wins": 7,
+        "losses": 5,
+        "win_rate": 0.5833333333333334,
+        "mean_net": 0.011706332382870749,
+        "avg_win": 0.0501453434833513,
+        "avg_loss": -0.04210828315780202,
+        "profit_factor": 1.667213089966224,
+        "worst_net": -0.05722691904156796,
+        "mean_per_candidate": 0.011706332382870749,
+        "open_at_asof": 0,
+        "unverified": 0,
+        "target_exits": 4,
+        "exit_reasons": {
+          "gap_target": 2,
+          "structural_stop": 2,
+          "time_exit": 2,
+          "deferred_or_gap_stop": 4,
+          "target_5pct": 2
+        },
+        "entry_day_breaks": 3,
+        "observed_touch_5": 6,
+        "touch_unknown": 0,
+        "first_touch_on_entry_day": 4,
+        "first_touch_after_exit": 0,
+        "win_rate_wilson95": [
+          0.31951131254954973,
+          0.8067396863412435
+        ],
+        "realized_payoff": 1.1908664928330173,
+        "break_even_win_rate": 0.45644040988864476,
+        "mean_without_best": 0.0017737493143937396,
+        "extra_30bp_mean": 0.008706332382870746,
+        "extra_30bp_pf": 1.463223076918983,
+        "cluster": {
+          "independent_dates": 9,
+          "interval95": null,
+          "reason": "fewer_than_10_entry_dates"
+        },
+        "median_planned_rr": 1.5776171570246298,
+        "entry_months": [
+          "202608"
+        ]
+      },
+      "202609": {
+        "candidates": 17,
+        "closed": 15,
+        "wins": 5,
+        "losses": 10,
+        "win_rate": 0.3333333333333333,
+        "mean_net": -0.014271582977192962,
+        "avg_win": 0.03262078635228942,
+        "avg_loss": -0.03771776764193415,
+        "profit_factor": 0.43243262249728204,
+        "worst_net": -0.06633083905728876,
+        "mean_per_candidate": null,
+        "open_at_asof": 2,
+        "unverified": 0,
+        "target_exits": 3,
+        "exit_reasons": {
+          "target_5pct": 2,
+          "structural_stop": 3,
+          "deferred_or_gap_stop": 9,
+          "gap_target": 1
+        },
+        "entry_day_breaks": 9,
+        "observed_touch_5": 9,
+        "touch_unknown": 4,
+        "first_touch_on_entry_day": 3,
+        "first_touch_after_exit": 5,
+        "win_rate_wilson95": [
+          0.1517632443971473,
+          0.5828645226148023
+        ],
+        "realized_payoff": 0.8648652449945641,
+        "break_even_win_rate": 0.5362317747537382,
+        "mean_without_best": -0.01940234671099875,
+        "extra_30bp_mean": -0.017271582977192963,
+        "extra_30bp_pf": 0.3659927851600577,
+        "cluster": {
+          "independent_dates": 11,
+          "interval95": [
+            -0.03279977438675238,
+            0.007574319017393531
+          ],
+          "iterations": 5000,
+          "seed": 189
+        },
+        "median_planned_rr": 1.6602338933113554,
+        "entry_months": [
+          "202609"
+        ]
+      }
+    },
+    "no_same_stock_overlap": {
+      "rejected_ids": [],
+      "metrics": {
+        "candidates": 43,
+        "closed": 41,
+        "wins": 17,
+        "losses": 24,
+        "win_rate": 0.4146341463414634,
+        "mean_net": -0.011081911902655346,
+        "avg_win": 0.042278714608324566,
+        "avg_loss": -0.04887902234793279,
+        "profit_factor": 0.6126845711927335,
+        "worst_net": -0.12083975069601793,
+        "mean_per_candidate": null,
+        "open_at_asof": 2,
+        "unverified": 0,
+        "target_exits": 11,
+        "exit_reasons": {
+          "structural_stop": 6,
+          "deferred_or_gap_stop": 22,
+          "target_5pct": 7,
+          "gap_target": 4,
+          "time_exit": 2
+        },
+        "entry_day_breaks": 19,
+        "observed_touch_5": 22,
+        "touch_unknown": 4,
+        "first_touch_on_entry_day": 10,
+        "first_touch_after_exit": 6,
+        "win_rate_wilson95": [
+          0.27756549454252133,
+          0.5663289686596986
+        ],
+        "realized_payoff": 0.8649664534485648,
+        "break_even_win_rate": 0.5362026743971026,
+        "mean_without_best": -0.014383078353624675,
+        "extra_30bp_mean": -0.014081911902655349,
+        "extra_30bp_pf": 0.537160391405191,
+        "cluster": {
+          "independent_dates": 30,
+          "interval95": [
+            -0.027668804033216567,
+            0.00642701746465965
+          ],
+          "iterations": 5000,
+          "seed": 189
+        },
+        "median_planned_rr": 1.5375955463688318,
+        "entry_months": [
+          "202607",
+          "202608",
+          "202609"
+        ]
+      }
+    },
+    "selection_reasons": {
+      "d2_close": 409,
+      "universe_cap_open_times": 1373,
+      "corporate_action_history": 366,
+      "candidate": 43,
+      "broken_by_d3": 17,
+      "no_prior30_limit_up": 785,
+      "no_open_in_zone": 87,
+      "prior7_unclean": 220,
+      "shadow": 12,
+      "broken_before_entry": 33,
+      "amount": 20,
+      "d3_close": 210,
+      "history_missing": 38,
+      "corporate_action_wait": 4,
+      "entry_pending_at_asof": 11,
+      "formation_pending_at_asof": 61
+    },
+    "C": {
+      "metrics": {
+        "candidates": 3,
+        "closed": 3,
+        "wins": 1,
+        "losses": 2,
+        "win_rate": 0.3333333333333333,
+        "mean_net": 0.007820291408807764,
+        "avg_win": 0.12096474613611785,
+        "avg_loss": -0.04875193595484728,
+        "profit_factor": 1.2406147957709015,
+        "worst_net": -0.05731794080460584,
+        "mean_per_candidate": 0.007820291408807764,
+        "open_at_asof": 0,
+        "unverified": 0,
+        "target_exits": 1,
+        "exit_reasons": {
+          "deferred_or_gap_stop": 2,
+          "gap_target": 1
+        },
+        "entry_day_breaks": 1,
+        "observed_touch_5": 2,
+        "touch_unknown": 0,
+        "first_touch_on_entry_day": 1,
+        "first_touch_after_exit": 1,
+        "win_rate_wilson95": [
+          0.06149194472039621,
+          0.7923403991979522
+        ],
+        "realized_payoff": 2.481229591541803,
+        "break_even_win_rate": 0.2872548258321307,
+        "mean_without_best": -0.04875193595484728,
+        "extra_30bp_mean": 0.00482029140880776,
+        "extra_30bp_pf": 1.1397133649168232,
+        "cluster": {
+          "independent_dates": 3,
+          "interval95": null,
+          "reason": "fewer_than_10_entry_dates"
+        },
+        "median_planned_rr": 1.117687149803805,
+        "entry_months": [
+          "202607",
+          "202608",
+          "202609"
+        ]
+      },
+      "unknown_ids": [],
+      "excluded": 40,
+      "accepted_ids": [
+        "20260717_000722.SZ",
+        "20260820_002903.SZ",
+        "20260910_600744.SH"
+      ]
+    },
+    "R189": {
+      "metrics": {
+        "candidates": 0,
+        "closed": 0,
+        "wins": 0,
+        "losses": 0,
+        "win_rate": null,
+        "mean_net": null,
+        "avg_win": null,
+        "avg_loss": null,
+        "profit_factor": null,
+        "worst_net": null,
+        "mean_per_candidate": null,
+        "open_at_asof": 0,
+        "unverified": 0,
+        "target_exits": 0,
+        "exit_reasons": {},
+        "entry_day_breaks": 0,
+        "observed_touch_5": 0,
+        "touch_unknown": 0,
+        "first_touch_on_entry_day": 0,
+        "first_touch_after_exit": 0,
+        "win_rate_wilson95": null,
+        "realized_payoff": null,
+        "break_even_win_rate": null,
+        "mean_without_best": null,
+        "extra_30bp_mean": null,
+        "extra_30bp_pf": null,
+        "cluster": {
+          "independent_dates": 0,
+          "interval95": null,
+          "reason": "fewer_than_10_entry_dates"
+        },
+        "median_planned_rr": null,
+        "entry_months": []
+      },
+      "unknown_ids": [],
+      "excluded": 43,
+      "accepted_ids": []
+    }
+  },
+  "F12": {
+    "all": {
+      "candidates": 91,
+      "closed": 88,
+      "wins": 35,
+      "losses": 53,
+      "win_rate": 0.3977272727272727,
+      "mean_net": -0.006027482527550027,
+      "avg_win": 0.048490238683476024,
+      "avg_loss": -0.04202975125181251,
+      "profit_factor": 0.7618854449677485,
+      "worst_net": -0.12083975069601793,
+      "mean_per_candidate": null,
+      "open_at_asof": 3,
+      "unverified": 0,
+      "target_exits": 27,
+      "exit_reasons": {
+        "structural_stop": 19,
+        "target_5pct": 17,
+        "deferred_or_gap_stop": 39,
+        "gap_target": 10,
+        "time_exit": 3
+      },
+      "entry_day_breaks": 35,
+      "observed_touch_5": 46,
+      "touch_unknown": 6,
+      "first_touch_on_entry_day": 20,
+      "first_touch_after_exit": 11,
+      "win_rate_wilson95": [
+        0.3018173822464654,
+        0.5021926995713535
+      ],
+      "realized_payoff": 1.1537122452368762,
+      "break_even_win_rate": 0.4643145815842334,
+      "mean_without_best": -0.0078119107956206085,
+      "extra_30bp_mean": -0.00902748252755003,
+      "extra_30bp_pf": 0.6674552256829114,
+      "cluster": {
+        "independent_dates": 43,
+        "interval95": [
+          -0.01837891272935729,
+          0.006992692776367432
+        ],
+        "iterations": 5000,
+        "seed": 189
+      },
+      "median_planned_rr": 1.4092475812932244,
+      "entry_months": [
+        "202607",
+        "202608",
+        "202609"
+      ]
+    },
+    "added_vs_F0": {
+      "candidates": 64,
+      "closed": 62,
+      "wins": 23,
+      "losses": 39,
+      "win_rate": 0.3709677419354839,
+      "mean_net": -0.003678658003538456,
+      "avg_win": 0.056603494637763985,
+      "avg_loss": -0.03922967109969118,
+      "profit_factor": 0.8509260257338672,
+      "worst_net": -0.1180716493400853,
+      "mean_per_candidate": null,
+      "open_at_asof": 2,
+      "unverified": 0,
+      "target_exits": 21,
+      "exit_reasons": {
+        "structural_stop": 16,
+        "target_5pct": 13,
+        "deferred_or_gap_stop": 24,
+        "gap_target": 8,
+        "time_exit": 1
+      },
+      "entry_day_breaks": 22,
+      "observed_touch_5": 32,
+      "touch_unknown": 3,
+      "first_touch_on_entry_day": 14,
+      "first_touch_after_exit": 7,
+      "win_rate_wilson95": [
+        0.26157165984141106,
+        0.4954203587653947
+      ],
+      "realized_payoff": 1.4428745653748183,
+      "break_even_win_rate": 0.4093538056247136,
+      "mean_without_best": -0.006185156934655325,
+      "extra_30bp_mean": -0.006678658003538457,
+      "extra_30bp_pf": 0.7485807141582823,
+      "cluster": {
+        "independent_dates": 37,
+        "interval95": [
+          -0.019839689409118642,
+          0.011579093876790568
+        ],
+        "iterations": 5000,
+        "seed": 189
+      },
+      "median_planned_rr": 1.4006541369500218,
+      "entry_months": [
+        "202607",
+        "202608",
+        "202609"
+      ]
+    },
+    "202607": {
+      "candidates": 25,
+      "closed": 25,
+      "wins": 10,
+      "losses": 15,
+      "win_rate": 0.4,
+      "mean_net": -0.021241825418673387,
+      "avg_win": 0.03914925252790038,
+      "avg_loss": -0.061502544049722566,
+      "profit_factor": 0.4243645866773645,
+      "worst_net": -0.12083975069601793,
+      "mean_per_candidate": -0.021241825418673387,
+      "open_at_asof": 0,
+      "unverified": 0,
+      "target_exits": 7,
+      "exit_reasons": {
+        "structural_stop": 2,
+        "target_5pct": 6,
+        "deferred_or_gap_stop": 15,
+        "gap_target": 1,
+        "time_exit": 1
+      },
+      "entry_day_breaks": 13,
+      "observed_touch_5": 12,
+      "touch_unknown": 0,
+      "first_touch_on_entry_day": 4,
+      "first_touch_after_exit": 3,
+      "win_rate_wilson95": [
+        0.23403302377747973,
+        0.5926054264103301
+      ],
+      "realized_payoff": 0.6365468800160468,
+      "break_even_win_rate": 0.611042685187359,
+      "mean_without_best": -0.024524095385437306,
+      "extra_30bp_mean": -0.02424182541867339,
+      "extra_30bp_pf": 0.37418924160562106,
+      "cluster": {
+        "independent_dates": 14,
+        "interval95": [
+          -0.052291692742132134,
+          0.008151798641971582
+        ],
+        "iterations": 5000,
+        "seed": 189
+      },
+      "median_planned_rr": 1.1754923757832947,
+      "entry_months": [
+        "202607"
+      ]
+    },
+    "202608": {
+      "candidates": 36,
+      "closed": 36,
+      "wins": 15,
+      "losses": 21,
+      "win_rate": 0.4166666666666667,
+      "mean_net": 0.0007143805421987201,
+      "avg_win": 0.05083506044573625,
+      "avg_loss": -0.03508610510318523,
+      "profit_factor": 1.034904197956808,
+      "worst_net": -0.05722691904156796,
+      "mean_per_candidate": 0.0007143805421987201,
+      "open_at_asof": 0,
+      "unverified": 0,
+      "target_exits": 12,
+      "exit_reasons": {
+        "deferred_or_gap_stop": 10,
+        "structural_stop": 12,
+        "gap_target": 5,
+        "time_exit": 2,
+        "target_5pct": 7
+      },
+      "entry_day_breaks": 8,
+      "observed_touch_5": 16,
+      "touch_unknown": 0,
+      "first_touch_on_entry_day": 6,
+      "first_touch_after_exit": 2,
+      "win_rate_wilson95": [
+        0.2714056205144606,
+        0.5779974842512834
+      ],
+      "realized_payoff": 1.448865877139531,
+      "break_even_win_rate": 0.40835229456015737,
+      "mean_without_best": -0.002721344189056112,
+      "extra_30bp_mean": -0.0022856194578012817,
+      "extra_30bp_pf": 0.8971224604304705,
+      "cluster": {
+        "independent_dates": 18,
+        "interval95": [
+          -0.013827321280600557,
+          0.017911677252641055
+        ],
+        "iterations": 5000,
+        "seed": 189
+      },
+      "median_planned_rr": 1.3389294298509569,
+      "entry_months": [
+        "202608",
+        "202609"
+      ]
+    },
+    "202609": {
+      "candidates": 30,
+      "closed": 27,
+      "wins": 10,
+      "losses": 17,
+      "win_rate": 0.37037037037037035,
+      "mean_net": -0.0009292787583970966,
+      "avg_win": 0.05431399219566133,
+      "avg_loss": -0.03342532049607853,
+      "profit_factor": 0.9558444526408281,
+      "worst_net": -0.06633083905728876,
+      "mean_per_candidate": null,
+      "open_at_asof": 3,
+      "unverified": 0,
+      "target_exits": 8,
+      "exit_reasons": {
+        "gap_target": 4,
+        "structural_stop": 5,
+        "deferred_or_gap_stop": 14,
+        "target_5pct": 4
+      },
+      "entry_day_breaks": 14,
+      "observed_touch_5": 18,
+      "touch_unknown": 6,
+      "first_touch_on_entry_day": 10,
+      "first_touch_after_exit": 6,
+      "win_rate_wilson95": [
+        0.21532512960965597,
+        0.5577076558789761
+      ],
+      "realized_payoff": 1.6249355694894076,
+      "break_even_win_rate": 0.38096173164148034,
+      "mean_without_best": -0.006704165510435085,
+      "extra_30bp_mean": -0.003929278758397098,
+      "extra_30bp_pf": 0.8290742076875575,
+      "cluster": {
+        "independent_dates": 12,
+        "interval95": [
+          -0.02018374183225992,
+          0.021916223306174962
+        ],
+        "iterations": 5000,
+        "seed": 189
+      },
+      "median_planned_rr": 1.5757028802453985,
+      "entry_months": [
+        "202609"
+      ]
+    },
+    "by_entry_month": {
+      "202607": {
+        "candidates": 25,
+        "closed": 25,
+        "wins": 10,
+        "losses": 15,
+        "win_rate": 0.4,
+        "mean_net": -0.021241825418673387,
+        "avg_win": 0.03914925252790038,
+        "avg_loss": -0.061502544049722566,
+        "profit_factor": 0.4243645866773645,
+        "worst_net": -0.12083975069601793,
+        "mean_per_candidate": -0.021241825418673387,
+        "open_at_asof": 0,
+        "unverified": 0,
+        "target_exits": 7,
+        "exit_reasons": {
+          "structural_stop": 2,
+          "target_5pct": 6,
+          "deferred_or_gap_stop": 15,
+          "gap_target": 1,
+          "time_exit": 1
+        },
+        "entry_day_breaks": 13,
+        "observed_touch_5": 12,
+        "touch_unknown": 0,
+        "first_touch_on_entry_day": 4,
+        "first_touch_after_exit": 3,
+        "win_rate_wilson95": [
+          0.23403302377747973,
+          0.5926054264103301
+        ],
+        "realized_payoff": 0.6365468800160468,
+        "break_even_win_rate": 0.611042685187359,
+        "mean_without_best": -0.024524095385437306,
+        "extra_30bp_mean": -0.02424182541867339,
+        "extra_30bp_pf": 0.37418924160562106,
+        "cluster": {
+          "independent_dates": 14,
+          "interval95": [
+            -0.052291692742132134,
+            0.008151798641971582
+          ],
+          "iterations": 5000,
+          "seed": 189
+        },
+        "median_planned_rr": 1.1754923757832947,
+        "entry_months": [
+          "202607"
+        ]
+      },
+      "202608": {
+        "candidates": 22,
+        "closed": 22,
+        "wins": 10,
+        "losses": 12,
+        "win_rate": 0.45454545454545453,
+        "mean_net": 0.003912066632617925,
+        "avg_win": 0.05209212880716274,
+        "avg_loss": -0.03623798517950275,
+        "profit_factor": 1.197917244136859,
+        "worst_net": -0.05722691904156796,
+        "mean_per_candidate": 0.003912066632617925,
+        "open_at_asof": 0,
+        "unverified": 0,
+        "target_exits": 7,
+        "exit_reasons": {
+          "deferred_or_gap_stop": 7,
+          "structural_stop": 6,
+          "gap_target": 5,
+          "time_exit": 2,
+          "target_5pct": 2
+        },
+        "entry_day_breaks": 6,
+        "observed_touch_5": 10,
+        "touch_unknown": 0,
+        "first_touch_on_entry_day": 6,
+        "first_touch_after_exit": 1,
+        "win_rate_wilson95": [
+          0.2692029418081331,
+          0.6534020467926505
+        ],
+        "realized_payoff": 1.437500692964231,
+        "break_even_win_rate": 0.4102562936234105,
+        "mean_without_best": -0.0016618704865963576,
+        "extra_30bp_mean": 0.0009120666326179227,
+        "extra_30bp_pf": 1.0426148833114146,
+        "cluster": {
+          "independent_dates": 12,
+          "interval95": [
+            -0.018898617807655154,
+            0.029928208273510604
+          ],
+          "iterations": 5000,
+          "seed": 189
+        },
+        "median_planned_rr": 1.3208731711622952,
+        "entry_months": [
+          "202608"
+        ]
+      },
+      "202609": {
+        "candidates": 44,
+        "closed": 41,
+        "wins": 15,
+        "losses": 26,
+        "win_rate": 0.36585365853658536,
+        "mean_net": -0.00208386080183322,
+        "avg_win": 0.05231630270473531,
+        "avg_loss": -0.03346857051716122,
+        "profit_factor": 0.9018156994239933,
+        "worst_net": -0.06633083905728876,
+        "mean_per_candidate": null,
+        "open_at_asof": 3,
+        "unverified": 0,
+        "target_exits": 13,
+        "exit_reasons": {
+          "target_5pct": 9,
+          "structural_stop": 11,
+          "deferred_or_gap_stop": 17,
+          "gap_target": 4
+        },
+        "entry_day_breaks": 16,
+        "observed_touch_5": 24,
+        "touch_unknown": 6,
+        "first_touch_on_entry_day": 10,
+        "first_touch_after_exit": 7,
+        "win_rate_wilson95": [
+          0.23589831019689447,
+          0.5187929891208799
+        ],
+        "realized_payoff": 1.5631472123349217,
+        "break_even_win_rate": 0.3901453631643112,
+        "mean_without_best": -0.005866401741743815,
+        "extra_30bp_mean": -0.005083860801833222,
+        "extra_30bp_pf": 0.7805067480883963,
+        "cluster": {
+          "independent_dates": 17,
+          "interval95": [
+            -0.015782733083976548,
+            0.012719436700557052
+          ],
+          "iterations": 5000,
+          "seed": 189
+        },
+        "median_planned_rr": 1.493695673573633,
+        "entry_months": [
+          "202609"
+        ]
+      }
+    },
+    "no_same_stock_overlap": {
+      "rejected_ids": [],
+      "metrics": {
+        "candidates": 91,
+        "closed": 88,
+        "wins": 35,
+        "losses": 53,
+        "win_rate": 0.3977272727272727,
+        "mean_net": -0.006027482527550027,
+        "avg_win": 0.048490238683476024,
+        "avg_loss": -0.04202975125181251,
+        "profit_factor": 0.7618854449677485,
+        "worst_net": -0.12083975069601793,
+        "mean_per_candidate": null,
+        "open_at_asof": 3,
+        "unverified": 0,
+        "target_exits": 27,
+        "exit_reasons": {
+          "target_5pct": 17,
+          "deferred_or_gap_stop": 39,
+          "structural_stop": 19,
+          "time_exit": 3,
+          "gap_target": 10
+        },
+        "entry_day_breaks": 35,
+        "observed_touch_5": 46,
+        "touch_unknown": 6,
+        "first_touch_on_entry_day": 20,
+        "first_touch_after_exit": 11,
+        "win_rate_wilson95": [
+          0.3018173822464654,
+          0.5021926995713535
+        ],
+        "realized_payoff": 1.1537122452368762,
+        "break_even_win_rate": 0.4643145815842334,
+        "mean_without_best": -0.0078119107956206085,
+        "extra_30bp_mean": -0.00902748252755003,
+        "extra_30bp_pf": 0.6674552256829114,
+        "cluster": {
+          "independent_dates": 43,
+          "interval95": [
+            -0.018577520897754704,
+            0.0068818653296153515
+          ],
+          "iterations": 5000,
+          "seed": 189
+        },
+        "median_planned_rr": 1.4092475812932244,
+        "entry_months": [
+          "202607",
+          "202608",
+          "202609"
+        ]
+      }
+    },
+    "selection_reasons": {
+      "d3_close": 344,
+      "universe_cap_open_times": 1373,
+      "corporate_action_history": 366,
+      "candidate": 91,
+      "broken_by_d3": 55,
+      "no_prior30_limit_up": 785,
+      "no_open_in_zone": 115,
+      "shadow": 25,
+      "broken_before_entry": 56,
+      "prior7_unclean": 220,
+      "amount": 20,
+      "d2_close": 122,
+      "history_missing": 38,
+      "corporate_action_wait": 5,
+      "entry_pending_at_asof": 13,
+      "formation_pending_at_asof": 61
+    },
+    "C": {
+      "metrics": {
+        "candidates": 13,
+        "closed": 13,
+        "wins": 4,
+        "losses": 9,
+        "win_rate": 0.3076923076923077,
+        "mean_net": 0.00011118972240868715,
+        "avg_win": 0.06963511914467047,
+        "avg_loss": -0.030788334465263214,
+        "profit_factor": 1.0052165009768148,
+        "worst_net": -0.05731794080460584,
+        "mean_per_candidate": 0.00011118972240868715,
+        "open_at_asof": 0,
+        "unverified": 0,
+        "target_exits": 4,
+        "exit_reasons": {
+          "target_5pct": 2,
+          "deferred_or_gap_stop": 5,
+          "time_exit": 1,
+          "structural_stop": 3,
+          "gap_target": 2
+        },
+        "entry_day_breaks": 3,
+        "observed_touch_5": 6,
+        "touch_unknown": 0,
+        "first_touch_on_entry_day": 3,
+        "first_touch_after_exit": 1,
+        "win_rate_wilson95": [
+          0.12680703655710515,
+          0.5763065681945096
+        ],
+        "realized_payoff": 2.2617371271978333,
+        "break_even_win_rate": 0.3065850989834679,
+        "mean_without_best": -0.009959939978733743,
+        "extra_30bp_mean": -0.0028888102775913144,
+        "extra_30bp_pf": 0.8765039466265896,
+        "cluster": {
+          "independent_dates": 9,
+          "interval95": null,
+          "reason": "fewer_than_10_entry_dates"
+        },
+        "median_planned_rr": 1.1616065747588853,
+        "entry_months": [
+          "202607",
+          "202608",
+          "202609"
+        ]
+      },
+      "unknown_ids": [],
+      "excluded": 78,
+      "accepted_ids": [
+        "20260701_001269.SZ",
+        "20260717_000722.SZ",
+        "20260727_000862.SZ",
+        "20260804_002659.SZ",
+        "20260813_002921.SZ",
+        "20260820_002903.SZ",
+        "20260821_688328.SH",
+        "20260831_002921.SZ",
+        "20260831_603058.SH",
+        "20260903_002328.SZ",
+        "20260903_002969.SZ",
+        "20260910_600744.SH",
+        "20260914_002346.SZ"
+      ]
+    },
+    "R189": {
+      "metrics": {
+        "candidates": 2,
+        "closed": 2,
+        "wins": 1,
+        "losses": 1,
+        "win_rate": 0.5,
+        "mean_net": 0.012368462899267796,
+        "avg_win": 0.04832092372288321,
+        "avg_loss": -0.02358399792434762,
+        "profit_factor": 2.0488860233912125,
+        "worst_net": -0.02358399792434762,
+        "mean_per_candidate": 0.012368462899267796,
+        "open_at_asof": 0,
+        "unverified": 0,
+        "target_exits": 1,
+        "exit_reasons": {
+          "structural_stop": 1,
+          "target_5pct": 1
+        },
+        "entry_day_breaks": 0,
+        "observed_touch_5": 2,
+        "touch_unknown": 0,
+        "first_touch_on_entry_day": 1,
+        "first_touch_after_exit": 0,
+        "win_rate_wilson95": [
+          0.09453120573423074,
+          0.9054687942657693
+        ],
+        "realized_payoff": 2.0488860233912125,
+        "break_even_win_rate": 0.3279886464524905,
+        "mean_without_best": -0.02358399792434762,
+        "extra_30bp_mean": 0.009368462899267795,
+        "extra_30bp_pf": 1.7048197134177063,
+        "cluster": {
+          "independent_dates": 2,
+          "interval95": null,
+          "reason": "fewer_than_10_entry_dates"
+        },
+        "median_planned_rr": 2.1203878035385726,
+        "entry_months": [
+          "202609"
+        ]
+      },
+      "unknown_ids": [],
+      "excluded": 89,
+      "accepted_ids": [
+        "20260903_002969.SZ",
+        "20260914_002346.SZ"
+      ]
+    }
+  }
+}

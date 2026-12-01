@@ -1,0 +1,35 @@
+{
+  "asof": "2026-10-26 13:02:59–13:03:03",
+  "version": "frozenH1/H1-L30K-paper",
+  "scope": "217old_events+70Friday_screen reused; refreshed24stocks+2indices",
+  "main_attack": [],
+  "actionable_backup": [],
+  "approved_entry": null,
+  "forming_d2_provisional_pass": 8,
+  "forming_changes": {
+    "豪美新材": "provisional_fail",
+    "日盈电子": "provisional_pass",
+    "风语筑": "provisional_pass"
+  },
+  "changcheng": {
+    "d2_shadow": 0.05,
+    "d3_provisional_shadow": 0.19,
+    "shadow_provisional_pass": false,
+    "final_close_pending": true
+  },
+  "market_breadth": {
+    "total": 5573,
+    "covered": 5573,
+    "up": 2516,
+    "down": 2896,
+    "flat": 161,
+    "failed_batches": 0
+  },
+  "pool_counts": {
+    "zt": 43,
+    "dt": 14,
+    "zb": 18
+  },
+  "invalidated_event_retained": "603138.SH D1_20261021 breached09:33; later17.00notreset",
+  "performance_improvement_claimed": false
+}

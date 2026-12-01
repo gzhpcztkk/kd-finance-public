@@ -1,0 +1,550 @@
+{
+  "complete": true,
+  "firstboards": 1080,
+  "rejections": {
+    "d2_close": 122,
+    "no_prior30_limit_up": 277,
+    "universe_cap_open_times": 453,
+    "history_missing": 14,
+    "prior7_unclean": 40,
+    "d3_close": 62,
+    "shadow": 34,
+    "no_open_in_zone": 32,
+    "corporate_action_history": 26,
+    "broken_before_entry": 9,
+    "candidate": 11
+  },
+  "excluded_history": 14,
+  "unexplained": [],
+  "missing_pool_days": [],
+  "collection_errors": [],
+  "recovered_collection_errors": [
+    {
+      "key": [
+        "stk_limit",
+        "20250708"
+      ],
+      "error": "RuntimeError"
+    }
+  ],
+  "details": [
+    {
+      "id": "20250901_001267.SZ",
+      "reason": "history_missing",
+      "missing": [
+        {
+          "api": "daily",
+          "date": "20250722",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250723",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250724",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250725",
+          "reason": "suspended"
+        }
+      ],
+      "explained": true
+    },
+    {
+      "id": "20250901_300486.SZ",
+      "reason": "history_missing",
+      "missing": [
+        {
+          "api": "daily",
+          "date": "20250820",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250821",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250822",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250825",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250826",
+          "reason": "suspended"
+        }
+      ],
+      "explained": true
+    },
+    {
+      "id": "20250905_001267.SZ",
+      "reason": "history_missing",
+      "missing": [
+        {
+          "api": "daily",
+          "date": "20250725",
+          "reason": "suspended"
+        }
+      ],
+      "explained": true
+    },
+    {
+      "id": "20250908_002176.SZ",
+      "reason": "history_missing",
+      "missing": [
+        {
+          "api": "daily",
+          "date": "20250728",
+          "reason": "suspended"
+        }
+      ],
+      "explained": true
+    },
+    {
+      "id": "20250908_002516.SZ",
+      "reason": "history_missing",
+      "missing": [
+        {
+          "api": "daily",
+          "date": "20250901",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250902",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250903",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250904",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250905",
+          "reason": "suspended"
+        }
+      ],
+      "explained": true
+    },
+    {
+      "id": "20250909_605255.SH",
+      "reason": "history_missing",
+      "missing": [
+        {
+          "api": "daily",
+          "date": "20250815",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250818",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250819",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250820",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250821",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250904",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250905",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250908",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250911",
+          "reason": "suspended"
+        }
+      ],
+      "explained": true
+    },
+    {
+      "id": "20250910_002516.SZ",
+      "reason": "history_missing",
+      "missing": [
+        {
+          "api": "daily",
+          "date": "20250901",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250902",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250903",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250904",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250905",
+          "reason": "suspended"
+        }
+      ],
+      "explained": true
+    },
+    {
+      "id": "20250910_603359.SH",
+      "reason": "history_missing",
+      "missing": [
+        {
+          "api": "daily",
+          "date": "20250827",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250828",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250829",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250901",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250902",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250903",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250904",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250905",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250908",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250909",
+          "reason": "suspended"
+        }
+      ],
+      "explained": true
+    },
+    {
+      "id": "20250916_002172.SZ",
+      "reason": "history_missing",
+      "missing": [
+        {
+          "api": "daily",
+          "date": "20250909",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250910",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250911",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250912",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250915",
+          "reason": "suspended"
+        }
+      ],
+      "explained": true
+    },
+    {
+      "id": "20250918_605255.SH",
+      "reason": "history_missing",
+      "missing": [
+        {
+          "api": "daily",
+          "date": "20250815",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250818",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250819",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250820",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250821",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250904",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250905",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250908",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250911",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250912",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250915",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250916",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250917",
+          "reason": "suspended"
+        }
+      ],
+      "explained": true
+    },
+    {
+      "id": "20250922_300111.SZ",
+      "reason": "history_missing",
+      "missing": [
+        {
+          "api": "daily",
+          "date": "20250908",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250909",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250910",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250911",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250912",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250915",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250916",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250917",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250918",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250919",
+          "reason": "suspended"
+        }
+      ],
+      "explained": true
+    },
+    {
+      "id": "20250925_688109.SH",
+      "reason": "history_missing",
+      "missing": [
+        {
+          "api": "daily",
+          "date": "20250918",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250919",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250922",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250923",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250924",
+          "reason": "suspended"
+        }
+      ],
+      "explained": true
+    },
+    {
+      "id": "20250930_603496.SH",
+      "reason": "history_missing",
+      "missing": [
+        {
+          "api": "daily",
+          "date": "20250917",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250918",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250919",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250922",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250923",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250924",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250925",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250926",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20250929",
+          "reason": "suspended"
+        }
+      ],
+      "explained": true
+    },
+    {
+      "id": "20250930_605178.SH",
+      "reason": "history_missing",
+      "missing": [
+        {
+          "api": "daily",
+          "date": "20251009",
+          "reason": "suspended"
+        },
+        {
+          "api": "daily",
+          "date": "20251010",
+          "reason": "suspended"
+        }
+      ],
+      "explained": true
+    }
+  ]
+}

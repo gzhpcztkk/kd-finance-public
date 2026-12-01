@@ -1,0 +1,44 @@
+{
+  "asof": "2026-10-26 10:12:51–54",
+  "strategy": "frozen H1 / H1-L30K paper",
+  "scope": {
+    "old_event_rollforward": 217,
+    "new_friday_firstboards": 70,
+    "new_preconditions_pass": 13,
+    "new_d2_provisional_pass": 8
+  },
+  "main_attack": [],
+  "actionable_backup": [],
+  "approved_entry": null,
+  "new_screen_reasons": {
+    "no_prior30_limit": 20,
+    "universe_cap_open": 29,
+    "corporate_action_history": 6,
+    "pending_d2_today": 13,
+    "prior7_unclean": 2
+  },
+  "forming_audit": "forming_audit.json",
+  "old_status": {
+    "603138.SH": "invalid_structure_09:33_low14.54_below14.90_remains_despite16.90",
+    "603636.SH": "open8.45_outside_zone_and_fee_hypothesis_R_below2",
+    "603696.SH": "today_downlimit13.09_above_zone_high12.856",
+    "605258.SH": "suspended_official2026-021",
+    "000576.SZ": "today_downlimit8.61_above_zone_high8.29",
+    "600802.SH": "today_downlimit6.48_above_zone_high6.312"
+  },
+  "breadth": {
+    "total": 5573,
+    "covered": 5573,
+    "up": 1828,
+    "down": 3576,
+    "flat": 169,
+    "failed_batches": 0
+  },
+  "pools": {
+    "zt": 29,
+    "dt": 16,
+    "zb": 18
+  },
+  "fee_assumptions": "commission0.03% min5eachleg unverified; slip5bpeachleg; capital3000perstock; no stamp/transfer tax or near supply => optimistic R ceiling",
+  "performance_improved": false
+}

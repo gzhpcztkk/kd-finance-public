@@ -1,0 +1,304 @@
+{
+  "as_of": "2026-11-18 close Asia/Shanghai",
+  "built_at": "2026-11-18T15:49:44.535208+08:00",
+  "breadth": {
+    "up": 1318,
+    "down": 4133,
+    "flat": 122,
+    "valid": 5573
+  },
+  "universe": "nonST SHSZ mainboard10cm",
+  "vendor_pool": {
+    "U": 34,
+    "D": 40,
+    "Z": 20,
+    "failed_rate": 0.37037037037037035
+  },
+  "mechanical_pool": {
+    "U": 34,
+    "D": 40,
+    "Z": 22,
+    "failed_rate": 0.39285714285714285
+  },
+  "pool_disagreement": [
+    "600881.SH 亚泰集团",
+    "002688.SZ 金河生物"
+  ],
+  "firstboard_count": 27,
+  "prior_firstboard_promoted": {
+    "numerator": 6,
+    "denominator": 26
+  },
+  "plans": [
+    {
+      "id": "20261119-000158-v1",
+      "priority": 1,
+      "code": "000158.SZ",
+      "status": "observe_untriggered",
+      "D0": "2026-11-18",
+      "D1": "2026-11-19",
+      "earliest_sell": "2026-11-20",
+      "C0": 12.43,
+      "D0_local_invalidation_reference": 11.95,
+      "D0_low_not_approved_stop": 11.13,
+      "first_supply_qfq": [
+        12.46,
+        12.69
+      ],
+      "signal_period": "completed_5min",
+      "approved_entry": null,
+      "approved_overnight_stop": null,
+      "net_2R_passed": false,
+      "score": null,
+      "fill": null
+    },
+    {
+      "id": "20261119-000815-v1",
+      "priority": 2,
+      "code": "000815.SZ",
+      "status": "observe_untriggered",
+      "D0": "2026-11-18",
+      "D1": "2026-11-19",
+      "earliest_sell": "2026-11-20",
+      "C0": 14.31,
+      "D0_local_invalidation_reference": 14.08,
+      "D0_low_not_approved_stop": 12.86,
+      "first_supply_qfq": [
+        14.494,
+        14.804
+      ],
+      "signal_period": "completed_5min",
+      "approved_entry": null,
+      "approved_overnight_stop": null,
+      "net_2R_passed": false,
+      "score": null,
+      "fill": null
+    },
+    {
+      "id": "20261119-603887-v1",
+      "priority": 3,
+      "code": "603887.SH",
+      "status": "observe_untriggered",
+      "D0": "2026-11-18",
+      "D1": "2026-11-19",
+      "earliest_sell": "2026-11-20",
+      "C0": 8.18,
+      "D0_local_invalidation_reference": 7.93,
+      "D0_low_not_approved_stop": 7.34,
+      "first_supply_qfq": [
+        8.23,
+        8.36
+      ],
+      "signal_period": "completed_5min",
+      "approved_entry": null,
+      "approved_overnight_stop": null,
+      "net_2R_passed": false,
+      "score": null,
+      "fill": null
+    }
+  ],
+  "controls": [
+    "002194.SZ",
+    "002463.SZ",
+    "002148.SZ"
+  ],
+  "previous_plan_validation": [
+    {
+      "code": "002506.SZ",
+      "D1": {
+        "ts_code": "002506.SZ",
+        "trade_date": "20261106",
+        "open": 2.52,
+        "high": 2.68,
+        "low": 2.43,
+        "close": 2.58,
+        "pre_close": 2.54,
+        "change": 0.04,
+        "pct_chg": 1.5748,
+        "vol": 9364803.4,
+        "amount": 2428336.07116
+      },
+      "D2": {
+        "ts_code": "002506.SZ",
+        "trade_date": "20261109",
+        "open": 2.56,
+        "high": 2.63,
+        "low": 2.47,
+        "close": 2.49,
+        "pre_close": 2.58,
+        "change": -0.09,
+        "pct_chg": -3.4884,
+        "vol": 6001114.96,
+        "amount": 1520850.00209
+      },
+      "closed_second_board": false,
+      "touched_limit": false,
+      "fill": null,
+      "pnl": null
+    },
+    {
+      "code": "600986.SH",
+      "D1": {
+        "ts_code": "600986.SH",
+        "trade_date": "20261106",
+        "open": 7.56,
+        "high": 8.02,
+        "low": 7.4,
+        "close": 7.76,
+        "pre_close": 7.65,
+        "change": 0.11,
+        "pct_chg": 1.4379,
+        "vol": 2206438.8,
+        "amount": 1719449.91
+      },
+      "D2": {
+        "ts_code": "600986.SH",
+        "trade_date": "20261109",
+        "open": 7.71,
+        "high": 7.88,
+        "low": 7.51,
+        "close": 7.52,
+        "pre_close": 7.76,
+        "change": -0.24,
+        "pct_chg": -3.0928,
+        "vol": 1420945.47,
+        "amount": 1090774.41
+      },
+      "closed_second_board": false,
+      "touched_limit": false,
+      "fill": null,
+      "pnl": null
+    },
+    {
+      "code": "002865.SZ",
+      "D1": {
+        "ts_code": "002865.SZ",
+        "trade_date": "20261106",
+        "open": 42.2,
+        "high": 48.0,
+        "low": 42.16,
+        "close": 44.59,
+        "pre_close": 43.67,
+        "change": 0.92,
+        "pct_chg": 2.1067,
+        "vol": 584800.4,
+        "amount": 2652629.32261
+      },
+      "D2": {
+        "ts_code": "002865.SZ",
+        "trade_date": "20261109",
+        "open": 48.83,
+        "high": 49.05,
+        "low": 44.15,
+        "close": 44.45,
+        "pre_close": 44.59,
+        "change": -0.14,
+        "pct_chg": -0.314,
+        "vol": 574220.46,
+        "amount": 2720000.55584
+      },
+      "closed_second_board": false,
+      "touched_limit": false,
+      "fill": null,
+      "pnl": null
+    },
+    {
+      "code": "002131.SZ",
+      "D1": {
+        "ts_code": "002131.SZ",
+        "trade_date": "20261106",
+        "open": 4.39,
+        "high": 4.48,
+        "low": 4.24,
+        "close": 4.26,
+        "pre_close": 4.39,
+        "change": -0.13,
+        "pct_chg": -2.9613,
+        "vol": 7031209.1,
+        "amount": 3066710.13001
+      },
+      "D2": {
+        "ts_code": "002131.SZ",
+        "trade_date": "20261109",
+        "open": 4.26,
+        "high": 4.32,
+        "low": 4.18,
+        "close": 4.19,
+        "pre_close": 4.26,
+        "change": -0.07,
+        "pct_chg": -1.6432,
+        "vol": 3696853.58,
+        "amount": 1569153.75926
+      },
+      "closed_second_board": false,
+      "touched_limit": false,
+      "fill": null,
+      "pnl": null
+    },
+    {
+      "code": "002045.SZ",
+      "D1": {
+        "ts_code": "002045.SZ",
+        "trade_date": "20261106",
+        "open": 10.89,
+        "high": 10.89,
+        "low": 9.6,
+        "close": 9.86,
+        "pre_close": 9.9,
+        "change": -0.04,
+        "pct_chg": -0.404,
+        "vol": 1197485.31,
+        "amount": 1253866.07142
+      },
+      "D2": {
+        "ts_code": "002045.SZ",
+        "trade_date": "20261109",
+        "open": 9.88,
+        "high": 10.6,
+        "low": 9.68,
+        "close": 10.37,
+        "pre_close": 9.86,
+        "change": 0.51,
+        "pct_chg": 5.1724,
+        "vol": 1100272.29,
+        "amount": 1124734.47084
+      },
+      "closed_second_board": false,
+      "touched_limit": true,
+      "fill": null,
+      "pnl": null
+    }
+  ],
+  "minute_checks": {
+    "000158.SZ": {
+      "count": 48,
+      "date_ok": true,
+      "volume_matches_daily_hands": true,
+      "close_matches_daily": true
+    },
+    "000815.SZ": {
+      "count": 48,
+      "date_ok": true,
+      "volume_matches_daily_hands": true,
+      "close_matches_daily": true
+    },
+    "603887.SH": {
+      "count": 48,
+      "date_ok": true,
+      "volume_matches_daily_hands": true,
+      "close_matches_daily": true
+    },
+    "002463.SZ": {
+      "count": 48,
+      "date_ok": true,
+      "volume_matches_daily_hands": true,
+      "close_matches_daily": true
+    }
+  },
+  "notes": [
+    "No unified exchange-issued limit-up/down pool obtained; vendor pools and daily limit reconstruction used.",
+    "Quote as_of absent; not used as live.",
+    "Tushare daily/pools dates differ in availability; current pool and historical minutes fallback applied.",
+    "No trades or simulated fills created."
+  ]
+}

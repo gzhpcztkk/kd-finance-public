@@ -1,0 +1,127 @@
+{
+  "yuegui": {
+    "stop": 19.67,
+    "first_supply": 20.65,
+    "checked": [
+      {
+        "raw_price": 19.87,
+        "fixed_5pct_rr": 3.979527048152212,
+        "supply_rr": 3.053333178719775
+      },
+      {
+        "raw_price": 19.88,
+        "fixed_5pct_rr": 3.823073002125481,
+        "supply_rr": 2.892018723147402
+      },
+      {
+        "raw_price": 19.89,
+        "fixed_5pct_rr": 3.678595425520116,
+        "supply_rr": 2.743052798619455
+      },
+      {
+        "raw_price": 19.9,
+        "fixed_5pct_rr": 3.5447698249300217,
+        "supply_rr": 2.6050697649486674
+      },
+      {
+        "raw_price": 19.91,
+        "fixed_5pct_rr": 3.420460066579041,
+        "supply_rr": 2.4768981931677962
+      },
+      {
+        "raw_price": 19.92,
+        "fixed_5pct_rr": 3.3046860420199153,
+        "supply_rr": 2.3575275267295064
+      },
+      {
+        "raw_price": 19.93,
+        "fixed_5pct_rr": 3.1965977734525994,
+        "supply_rr": 2.246081382379113
+      },
+      {
+        "raw_price": 19.94,
+        "fixed_5pct_rr": 3.095454510482582,
+        "supply_rr": 2.1417959975317764
+      },
+      {
+        "raw_price": 19.95,
+        "fixed_5pct_rr": 3.000607730755392,
+        "supply_rr": 2.044002702803751
+      },
+      {
+        "raw_price": 19.96,
+        "fixed_5pct_rr": 2.911487219543786,
+        "supply_rr": 1.9521135691473612
+      },
+      {
+        "raw_price": 19.97,
+        "fixed_5pct_rr": 2.8275895967437132,
+        "supply_rr": 1.865609578426037
+      },
+      {
+        "raw_price": 19.98,
+        "fixed_5pct_rr": 2.748468803565176,
+        "supply_rr": 1.7840308145641652
+      },
+      {
+        "raw_price": 19.99,
+        "fixed_5pct_rr": 2.673728169204922,
+        "supply_rr": 1.70696828376264
+      },
+      {
+        "raw_price": 20.0,
+        "fixed_5pct_rr": 2.6030137596071796,
+        "supply_rr": 1.6340570566318793
+      },
+      {
+        "raw_price": 20.01,
+        "fixed_5pct_rr": 2.5360087729246334,
+        "supply_rr": 1.5649704895418597
+      },
+      {
+        "raw_price": 20.02,
+        "fixed_5pct_rr": 2.472428794419385,
+        "supply_rr": 1.4994153321116466
+      },
+      {
+        "raw_price": 20.03,
+        "fixed_5pct_rr": 2.41201776087772,
+        "supply_rr": 1.4371275662543648
+      },
+      {
+        "raw_price": 20.04,
+        "fixed_5pct_rr": 2.354544513776256,
+        "supply_rr": 1.3778688522638975
+      },
+      {
+        "raw_price": 20.05,
+        "fixed_5pct_rr": 2.299799843369005,
+        "supply_rr": 1.3214234810733911
+      }
+    ]
+  },
+  "changcheng": {
+    "stop": 7.18,
+    "checked": [
+      {
+        "raw_price": 7.33,
+        "fixed_5pct_rr": 2.1457861555240436
+      },
+      {
+        "raw_price": 7.34,
+        "fixed_5pct_rr": 2.025974919768637
+      },
+      {
+        "raw_price": 7.35,
+        "fixed_5pct_rr": 1.9191117601086336
+      }
+    ]
+  },
+  "zhangyue": {
+    "today_down_limit": 24.48,
+    "today_zone_upper": 22.39,
+    "tomorrow_min_down_limit": 22.03,
+    "max_raw_price_r2": 22.03,
+    "reason": "today minimum > zone; tomorrow theoretical minimum equals max2R price, but frozen fill requires above down-limit; expires tomorrow; no corporate-action assumption"
+  }
+}

@@ -1,0 +1,136 @@
+﻿id,name,date,entry_date,mode,net_rr_before_entry,M,E,S,T,C,status,cutoff_status,net_return,mark_to_market_net,exit_time,exit_reason,prior_return_runs
+20260702_603135.SH,中重科技,20260702,20260713,A,0.9651336064040742,True,False,True,True,False,closed,,-0.12083975069601793,,2026-07-14 09:35:00,deferred_or_gap_stop,n-course-ten-20261007;n-course-context-20261007
+20260702_603135.SH,中重科技,20260702,20260713,C,0.9651336064040742,True,False,True,True,False,no_trade,,,,,,n-course-ten-20261007;n-course-context-20261007
+20260702_603135.SH,中重科技,20260702,20260713,R189,0.9651336064040742,True,False,True,True,False,no_trade,,,,,,n-course-ten-20261007;n-course-context-20261007
+20260702_603135.SH,中重科技,20260702,20260713,R200,0.9651336064040742,True,False,True,True,False,no_trade,,,,,,n-course-ten-20261007;n-course-context-20261007
+20260702_603135.SH,中重科技,20260702,20260713,R189_200,0.9651336064040742,True,False,True,True,False,no_trade,,,,,,n-course-ten-20261007;n-course-context-20261007
+20260703_002283.SZ,天润工业,20260703,20260709,A,2.182467693315743,False,True,True,True,False,closed,,0.0021213872443008874,,2026-07-10 09:35:00,deferred_or_gap_stop,n-course-ten-20261007;n-course-context-20261007
+20260703_002283.SZ,天润工业,20260703,20260709,C,2.182467693315743,False,True,True,True,False,no_trade,,,,,,n-course-ten-20261007;n-course-context-20261007
+20260703_002283.SZ,天润工业,20260703,20260709,R189,2.182467693315743,False,True,True,True,False,no_trade,,,,,,n-course-ten-20261007;n-course-context-20261007
+20260703_002283.SZ,天润工业,20260703,20260709,R200,2.182467693315743,False,True,True,True,False,no_trade,,,,,,n-course-ten-20261007;n-course-context-20261007
+20260703_002283.SZ,天润工业,20260703,20260709,R189_200,2.182467693315743,False,True,True,True,False,no_trade,,,,,,n-course-ten-20261007;n-course-context-20261007
+20260703_600530.SH,交大昂立,20260703,20260713,A,1.4268065954780464,True,False,False,False,False,closed,,-0.0319977544873834,,2026-07-14 09:35:00,deferred_or_gap_stop,n-course-ten-20261007;n-course-context-20261007
+20260703_600530.SH,交大昂立,20260703,20260713,C,1.4268065954780464,True,False,False,False,False,no_trade,,,,,,n-course-ten-20261007;n-course-context-20261007
+20260703_600530.SH,交大昂立,20260703,20260713,R189,1.4268065954780464,True,False,False,False,False,no_trade,,,,,,n-course-ten-20261007;n-course-context-20261007
+20260703_600530.SH,交大昂立,20260703,20260713,R200,1.4268065954780464,True,False,False,False,False,no_trade,,,,,,n-course-ten-20261007;n-course-context-20261007
+20260703_600530.SH,交大昂立,20260703,20260713,R189_200,1.4268065954780464,True,False,False,False,False,no_trade,,,,,,n-course-ten-20261007;n-course-context-20261007
+20260706_000593.SZ,德龙汇能,20260706,20260709,A,0.9425019632341487,False,True,False,False,False,closed,,-0.05170780195914737,,2026-07-10 09:35:00,deferred_or_gap_stop,n-course-ten-20261007;n-course-context-20261007
+20260706_000593.SZ,德龙汇能,20260706,20260709,C,0.9425019632341487,False,True,False,False,False,no_trade,,,,,,n-course-ten-20261007;n-course-context-20261007
+20260706_000593.SZ,德龙汇能,20260706,20260709,R189,0.9425019632341487,False,True,False,False,False,no_trade,,,,,,n-course-ten-20261007;n-course-context-20261007
+20260706_000593.SZ,德龙汇能,20260706,20260709,R200,0.9425019632341487,False,True,False,False,False,no_trade,,,,,,n-course-ten-20261007;n-course-context-20261007
+20260706_000593.SZ,德龙汇能,20260706,20260709,R189_200,0.9425019632341487,False,True,False,False,False,no_trade,,,,,,n-course-ten-20261007;n-course-context-20261007
+20260713_603313.SH,梦百合,20260713,20260717,A,1.3807581064718917,False,False,False,False,False,closed,,-0.05966933634975036,,2026-07-20 09:35:00,deferred_or_gap_stop,n-course-ten-20261007;n-course-context-20261007
+20260713_603313.SH,梦百合,20260713,20260717,C,1.3807581064718917,False,False,False,False,False,no_trade,,,,,,n-course-ten-20261007;n-course-context-20261007
+20260713_603313.SH,梦百合,20260713,20260717,R189,1.3807581064718917,False,False,False,False,False,no_trade,,,,,,n-course-ten-20261007;n-course-context-20261007
+20260713_603313.SH,梦百合,20260713,20260717,R200,1.3807581064718917,False,False,False,False,False,no_trade,,,,,,n-course-ten-20261007;n-course-context-20261007
+20260713_603313.SH,梦百合,20260713,20260717,R189_200,1.3807581064718917,False,False,False,False,False,no_trade,,,,,,n-course-ten-20261007;n-course-context-20261007
+20260727_002365.SZ,永安药业,20260727,20260731,A,1.8113370618494928,False,False,True,False,False,closed,,0.04832092372288321,,2026-08-04 09:35:00,target_5pct,n-course-ten-20261007;n-course-context-20261007
+20260727_002365.SZ,永安药业,20260727,20260731,C,1.8113370618494928,False,False,True,False,False,no_trade,,,,,,n-course-ten-20261007;n-course-context-20261007
+20260727_002365.SZ,永安药业,20260727,20260731,R189,1.8113370618494928,False,False,True,False,False,no_trade,,,,,,n-course-ten-20261007;n-course-context-20261007
+20260727_002365.SZ,永安药业,20260727,20260731,R200,1.8113370618494928,False,False,True,False,False,no_trade,,,,,,n-course-ten-20261007;n-course-context-20261007
+20260727_002365.SZ,永安药业,20260727,20260731,R189_200,1.8113370618494928,False,False,True,False,False,no_trade,,,,,,n-course-ten-20261007;n-course-context-20261007
+20260807_000506.SZ,招金黄金,20260807,20260814,A,1.1423950139110253,False,False,False,True,False,closed,,0.054063470971521976,,2026-08-17 09:35:00,gap_target,n-course-v2-20261007
+20260807_000506.SZ,招金黄金,20260807,20260814,C,1.1423950139110253,False,False,False,True,False,no_trade,,,,,,n-course-v2-20261007
+20260807_000506.SZ,招金黄金,20260807,20260814,R189,1.1423950139110253,False,False,False,True,False,no_trade,,,,,,n-course-v2-20261007
+20260807_000506.SZ,招金黄金,20260807,20260814,R200,1.1423950139110253,False,False,False,True,False,no_trade,,,,,,n-course-v2-20261007
+20260807_000506.SZ,招金黄金,20260807,20260814,R189_200,1.1423950139110253,False,False,False,True,False,no_trade,,,,,,n-course-v2-20261007
+20260811_002235.SZ,安妮股份,20260811,20260820,A,1.7960048797765333,False,False,False,False,False,closed,,-0.026904672847489985,,2026-08-21 09:35:00,structural_stop,n-course-v2-20261007
+20260811_002235.SZ,安妮股份,20260811,20260820,C,1.7960048797765333,False,False,False,False,False,no_trade,,,,,,n-course-v2-20261007
+20260811_002235.SZ,安妮股份,20260811,20260820,R189,1.7960048797765333,False,False,False,False,False,no_trade,,,,,,n-course-v2-20261007
+20260811_002235.SZ,安妮股份,20260811,20260820,R200,1.7960048797765333,False,False,False,False,False,no_trade,,,,,,n-course-v2-20261007
+20260811_002235.SZ,安妮股份,20260811,20260820,R189_200,1.7960048797765333,False,False,False,False,False,no_trade,,,,,,n-course-v2-20261007
+20260812_603191.SH,望变电气,20260812,20260821,A,1.3278541732560019,True,False,True,False,False,closed,,0.0315082480224238,,2026-08-28 15:00:00,time_exit,n-course-v2-20261007
+20260812_603191.SH,望变电气,20260812,20260821,C,1.3278541732560019,True,False,True,False,False,no_trade,,,,,,n-course-v2-20261007
+20260812_603191.SH,望变电气,20260812,20260821,R189,1.3278541732560019,True,False,True,False,False,no_trade,,,,,,n-course-v2-20261007
+20260812_603191.SH,望变电气,20260812,20260821,R200,1.3278541732560019,True,False,True,False,False,no_trade,,,,,,n-course-v2-20261007
+20260812_603191.SH,望变电气,20260812,20260821,R189_200,1.3278541732560019,True,False,True,False,False,no_trade,,,,,,n-course-v2-20261007
+20260812_603696.SH,安记食品,20260812,20260818,A,1.3063329047688892,True,True,False,False,False,closed,,-0.05722691904156796,,2026-08-19 09:35:00,deferred_or_gap_stop,n-course-v2-20261007
+20260812_603696.SH,安记食品,20260812,20260818,C,1.3063329047688892,True,True,False,False,False,no_trade,,,,,,n-course-v2-20261007
+20260812_603696.SH,安记食品,20260812,20260818,R189,1.3063329047688892,True,True,False,False,False,no_trade,,,,,,n-course-v2-20261007
+20260812_603696.SH,安记食品,20260812,20260818,R200,1.3063329047688892,True,True,False,False,False,no_trade,,,,,,n-course-v2-20261007
+20260812_603696.SH,安记食品,20260812,20260818,R189_200,1.3063329047688892,True,True,False,False,False,no_trade,,,,,,n-course-v2-20261007
+20260813_601026.SH,道生天合,20260813,20260824,A,1.5608691628596978,False,False,False,False,False,closed,,0.006880480830050439,,2026-08-31 15:00:00,time_exit,n-course-v2-20261007
+20260813_601026.SH,道生天合,20260813,20260824,C,1.5608691628596978,False,False,False,False,False,no_trade,,,,,,n-course-v2-20261007
+20260813_601026.SH,道生天合,20260813,20260824,R189,1.5608691628596978,False,False,False,False,False,no_trade,,,,,,n-course-v2-20261007
+20260813_601026.SH,道生天合,20260813,20260824,R200,1.5608691628596978,False,False,False,False,False,no_trade,,,,,,n-course-v2-20261007
+20260813_601026.SH,道生天合,20260813,20260824,R189_200,1.5608691628596978,False,False,False,False,False,no_trade,,,,,,n-course-v2-20261007
+20260814_002951.SZ,金时科技,20260814,20260819,A,1.708639401335441,False,False,False,True,False,closed,,-0.047917062591109394,,2026-08-20 09:35:00,deferred_or_gap_stop,n-course-v2-20261007
+20260814_002951.SZ,金时科技,20260814,20260819,C,1.708639401335441,False,False,False,True,False,no_trade,,,,,,n-course-v2-20261007
+20260814_002951.SZ,金时科技,20260814,20260819,R189,1.708639401335441,False,False,False,True,False,no_trade,,,,,,n-course-v2-20261007
+20260814_002951.SZ,金时科技,20260814,20260819,R200,1.708639401335441,False,False,False,True,False,no_trade,,,,,,n-course-v2-20261007
+20260814_002951.SZ,金时科技,20260814,20260819,R189_200,1.708639401335441,False,False,False,True,False,no_trade,,,,,,n-course-v2-20261007
+20260814_002989.SZ,中天精装,20260814,20260820,A,2.0093082748769437,False,False,False,False,False,closed,,0.04095861097757858,,2026-08-21 09:35:00,deferred_or_gap_stop,n-course-v2-20261007
+20260814_002989.SZ,中天精装,20260814,20260820,C,2.0093082748769437,False,False,False,False,False,no_trade,,,,,,n-course-v2-20261007
+20260814_002989.SZ,中天精装,20260814,20260820,R189,2.0093082748769437,False,False,False,False,False,no_trade,,,,,,n-course-v2-20261007
+20260814_002989.SZ,中天精装,20260814,20260820,R200,2.0093082748769437,False,False,False,False,False,no_trade,,,,,,n-course-v2-20261007
+20260814_002989.SZ,中天精装,20260814,20260820,R189_200,2.0093082748769437,False,False,False,False,False,no_trade,,,,,,n-course-v2-20261007
+20260817_002258.SZ,利尔化学,20260817,20260825,A,1.3138921690685887,False,True,False,False,False,closed,,0.04832092372288321,,2026-09-01 09:35:00,target_5pct,n-course-v2-20261007
+20260817_002258.SZ,利尔化学,20260817,20260825,C,1.3138921690685887,False,True,False,False,False,no_trade,,,,,,n-course-v2-20261007
+20260817_002258.SZ,利尔化学,20260817,20260825,R189,1.3138921690685887,False,True,False,False,False,no_trade,,,,,,n-course-v2-20261007
+20260817_002258.SZ,利尔化学,20260817,20260825,R200,1.3138921690685887,False,True,False,False,False,no_trade,,,,,,n-course-v2-20261007
+20260817_002258.SZ,利尔化学,20260817,20260825,R189_200,1.3138921690685887,False,True,False,False,False,no_trade,,,,,,n-course-v2-20261007
+20260825_002880.SZ,卫光生物,20260825,20260903,A,2.4001519675858445,False,False,False,False,False,closed,,0.04832092372288321,,2026-09-07 11:00:00,target_5pct,n-course-v2-20261007
+20260825_002880.SZ,卫光生物,20260825,20260903,C,2.4001519675858445,False,False,False,False,False,no_trade,,,,,,n-course-v2-20261007
+20260825_002880.SZ,卫光生物,20260825,20260903,R189,2.4001519675858445,False,False,False,False,False,no_trade,,,,,,n-course-v2-20261007
+20260825_002880.SZ,卫光生物,20260825,20260903,R200,2.4001519675858445,False,False,False,False,False,no_trade,,,,,,n-course-v2-20261007
+20260825_002880.SZ,卫光生物,20260825,20260903,R189_200,2.4001519675858445,False,False,False,False,False,no_trade,,,,,,n-course-v2-20261007
+20260827_603938.SH,三孚股份,20260827,20260904,A,1.738084874972985,False,False,True,False,False,closed,,-0.04231877858876809,,2026-09-07 09:35:00,deferred_or_gap_stop,n-course-v2-20261007
+20260827_603938.SH,三孚股份,20260827,20260904,C,1.738084874972985,False,False,True,False,False,no_trade,,,,,,n-course-v2-20261007
+20260827_603938.SH,三孚股份,20260827,20260904,R189,1.738084874972985,False,False,True,False,False,no_trade,,,,,,n-course-v2-20261007
+20260827_603938.SH,三孚股份,20260827,20260904,R200,1.738084874972985,False,False,True,False,False,no_trade,,,,,,n-course-v2-20261007
+20260827_603938.SH,三孚股份,20260827,20260904,R189_200,1.738084874972985,False,False,True,False,False,no_trade,,,,,,n-course-v2-20261007
+20260902_603978.SH,深圳新星,20260902,20260910,A,1.156352839983292,False,False,True,False,False,closed,,-0.041787352486271745,,2026-09-11 09:35:00,structural_stop,
+20260902_603978.SH,深圳新星,20260902,20260910,C,1.156352839983292,False,False,True,False,False,no_trade,,,,,,
+20260902_603978.SH,深圳新星,20260902,20260910,R189,1.156352839983292,False,False,True,False,False,no_trade,,,,,,
+20260902_603978.SH,深圳新星,20260902,20260910,R200,1.156352839983292,False,False,True,False,False,no_trade,,,,,,
+20260902_603978.SH,深圳新星,20260902,20260910,R189_200,1.156352839983292,False,False,True,False,False,no_trade,,,,,,
+20260904_002124.SZ,天邦食品,20260904,20260915,A,1.4942679067725522,True,False,False,False,False,closed,,-0.04097736715447631,,2026-09-16 09:35:00,deferred_or_gap_stop,
+20260904_002124.SZ,天邦食品,20260904,20260915,C,1.4942679067725522,True,False,False,False,False,no_trade,,,,,,
+20260904_002124.SZ,天邦食品,20260904,20260915,R189,1.4942679067725522,True,False,False,False,False,no_trade,,,,,,
+20260904_002124.SZ,天邦食品,20260904,20260915,R200,1.4942679067725522,True,False,False,False,False,no_trade,,,,,,
+20260904_002124.SZ,天邦食品,20260904,20260915,R189_200,1.4942679067725522,True,False,False,False,False,no_trade,,,,,,
+20260907_002957.SZ,科瑞技术,20260907,20260914,A,2.346563532842786,False,False,False,False,False,closed,,0.0015486599131198098,,2026-09-15 09:35:00,deferred_or_gap_stop,n-course-validation-20261007
+20260907_002957.SZ,科瑞技术,20260907,20260914,C,2.346563532842786,False,False,False,False,False,no_trade,,,,,,n-course-validation-20261007
+20260907_002957.SZ,科瑞技术,20260907,20260914,R189,2.346563532842786,False,False,False,False,False,no_trade,,,,,,n-course-validation-20261007
+20260907_002957.SZ,科瑞技术,20260907,20260914,R200,2.346563532842786,False,False,False,False,False,no_trade,,,,,,n-course-validation-20261007
+20260907_002957.SZ,科瑞技术,20260907,20260914,R189_200,2.346563532842786,False,False,False,False,False,no_trade,,,,,,n-course-validation-20261007
+20260908_000020.SZ,深华发Ａ,20260908,20260915,A,1.5926170784702218,True,False,False,False,False,closed,,-0.027202522266588258,,2026-09-16 09:35:00,deferred_or_gap_stop,n-course-validation-20261007
+20260908_000020.SZ,深华发Ａ,20260908,20260915,C,1.5926170784702218,True,False,False,False,False,no_trade,,,,,,n-course-validation-20261007
+20260908_000020.SZ,深华发Ａ,20260908,20260915,R189,1.5926170784702218,True,False,False,False,False,no_trade,,,,,,n-course-validation-20261007
+20260908_000020.SZ,深华发Ａ,20260908,20260915,R200,1.5926170784702218,True,False,False,False,False,no_trade,,,,,,n-course-validation-20261007
+20260908_000020.SZ,深华发Ａ,20260908,20260915,R189_200,1.5926170784702218,True,False,False,False,False,no_trade,,,,,,n-course-validation-20261007
+20260909_002040.SZ,南 京 港,20260909,20260914,A,1.5396515953209526,False,False,False,False,False,closed,,0.057559109296088096,,2026-09-15 09:35:00,gap_target,n-course-validation-20261007
+20260909_002040.SZ,南 京 港,20260909,20260914,C,1.5396515953209526,False,False,False,False,False,no_trade,,,,,,n-course-validation-20261007
+20260909_002040.SZ,南 京 港,20260909,20260914,R189,1.5396515953209526,False,False,False,False,False,no_trade,,,,,,n-course-validation-20261007
+20260909_002040.SZ,南 京 港,20260909,20260914,R200,1.5396515953209526,False,False,False,False,False,no_trade,,,,,,n-course-validation-20261007
+20260909_002040.SZ,南 京 港,20260909,20260914,R189_200,1.5396515953209526,False,False,False,False,False,no_trade,,,,,,n-course-validation-20261007
+20260910_600744.SH,华银电力,20260910,20260917,A,1.117687149803805,True,True,True,False,True,closed,,-0.040185931105088724,,2026-09-18 09:35:00,deferred_or_gap_stop,n-course-validation-20261007
+20260910_600744.SH,华银电力,20260910,20260917,C,1.117687149803805,True,True,True,False,True,closed,,-0.040185931105088724,,2026-09-18 09:35:00,deferred_or_gap_stop,n-course-validation-20261007
+20260910_600744.SH,华银电力,20260910,20260917,R189,1.117687149803805,True,True,True,False,True,no_trade,,,,,,n-course-validation-20261007
+20260910_600744.SH,华银电力,20260910,20260917,R200,1.117687149803805,True,True,True,False,True,no_trade,,,,,,n-course-validation-20261007
+20260910_600744.SH,华银电力,20260910,20260917,R189_200,1.117687149803805,True,True,True,False,True,no_trade,,,,,,n-course-validation-20261007
+20260910_603105.SH,芯能科技,20260910,20260918,A,1.2431561554183392,False,True,True,False,False,closed,,0.048320923722883435,,2026-09-21 09:35:00,target_5pct,n-course-validation-20261007
+20260910_603105.SH,芯能科技,20260910,20260918,C,1.2431561554183392,False,True,True,False,False,no_trade,,,,,,n-course-validation-20261007
+20260910_603105.SH,芯能科技,20260910,20260918,R189,1.2431561554183392,False,True,True,False,False,no_trade,,,,,,n-course-validation-20261007
+20260910_603105.SH,芯能科技,20260910,20260918,R200,1.2431561554183392,False,True,True,False,False,no_trade,,,,,,n-course-validation-20261007
+20260910_603105.SH,芯能科技,20260910,20260918,R189_200,1.2431561554183392,False,True,True,False,False,no_trade,,,,,,n-course-validation-20261007
+20260918_002300.SZ,太阳电缆,20260918,20260923,A,1.1355320118178056,False,False,False,False,False,closed,,-0.04255355482715906,,2026-09-24 09:35:00,structural_stop,n-course-validation-20261007
+20260918_002300.SZ,太阳电缆,20260918,20260923,C,1.1355320118178056,False,False,False,False,False,no_trade,,,,,,n-course-validation-20261007
+20260918_002300.SZ,太阳电缆,20260918,20260923,R189,1.1355320118178056,False,False,False,False,False,no_trade,,,,,,n-course-validation-20261007
+20260918_002300.SZ,太阳电缆,20260918,20260923,R200,1.1355320118178056,False,False,False,False,False,no_trade,,,,,,n-course-validation-20261007
+20260918_002300.SZ,太阳电缆,20260918,20260923,R189_200,1.1355320118178056,False,False,False,False,False,no_trade,,,,,,n-course-validation-20261007
+20260918_603118.SH,共进股份,20260918,20260928,A,1.2832369375263848,False,True,True,False,False,closed,,-0.06633083905728876,,2026-09-29 09:35:00,deferred_or_gap_stop,n-course-validation-20261007
+20260918_603118.SH,共进股份,20260918,20260928,C,1.2832369375263848,False,True,True,False,False,no_trade,,,,,,n-course-validation-20261007
+20260918_603118.SH,共进股份,20260918,20260928,R189,1.2832369375263848,False,True,True,False,False,no_trade,,,,,,n-course-validation-20261007
+20260918_603118.SH,共进股份,20260918,20260928,R200,1.2832369375263848,False,True,True,False,False,no_trade,,,,,,n-course-validation-20261007
+20260918_603118.SH,共进股份,20260918,20260928,R189_200,1.2832369375263848,False,True,True,False,False,no_trade,,,,,,n-course-validation-20261007
+20260918_603138.SH,海量数据,20260918,20260928,A,1.6602338933113554,False,True,True,False,False,closed,,0.007354315106472553,,2026-09-29 09:35:00,deferred_or_gap_stop,n-course-validation-20261007
+20260918_603138.SH,海量数据,20260918,20260928,C,1.6602338933113554,False,True,True,False,False,no_trade,,,,,,n-course-validation-20261007
+20260918_603138.SH,海量数据,20260918,20260928,R189,1.6602338933113554,False,True,True,False,False,no_trade,,,,,,n-course-validation-20261007
+20260918_603138.SH,海量数据,20260918,20260928,R200,1.6602338933113554,False,True,True,False,False,no_trade,,,,,,n-course-validation-20261007
+20260918_603138.SH,海量数据,20260918,20260928,R189_200,1.6602338933113554,False,True,True,False,False,no_trade,,,,,,n-course-validation-20261007
+20260922_002313.SZ,日海智能,20260922,20260929,A,1.9115696462287783,False,False,False,True,False,censored,open_at_asof,,0.015286979795590572,,,
+20260922_002313.SZ,日海智能,20260922,20260929,C,1.9115696462287783,False,False,False,True,False,no_trade,,,,,,
+20260922_002313.SZ,日海智能,20260922,20260929,R189,1.9115696462287783,False,False,False,True,False,no_trade,,,,,,
+20260922_002313.SZ,日海智能,20260922,20260929,R200,1.9115696462287783,False,False,False,True,False,no_trade,,,,,,
+20260922_002313.SZ,日海智能,20260922,20260929,R189_200,1.9115696462287783,False,False,False,True,False,no_trade,,,,,,

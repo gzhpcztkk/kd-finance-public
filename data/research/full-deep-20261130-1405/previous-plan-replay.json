@@ -1,0 +1,50 @@
+[
+  {
+    "code": "603236.SH",
+    "as_of": "20261130140655",
+    "price": 94.22,
+    "ask": 0.0,
+    "previous_zone": [
+      90.92,
+      91.02
+    ],
+    "inside_zone": false,
+    "new_fill_assumed": false
+  },
+  {
+    "code": "688378.SH",
+    "as_of": "20261130140658",
+    "price": 39.69,
+    "ask": 39.7,
+    "previous_zone": [
+      35.69,
+      35.86
+    ],
+    "inside_zone": false,
+    "new_fill_assumed": false
+  },
+  {
+    "code": "000607.SZ",
+    "as_of": "20261130140700",
+    "price": 3.71,
+    "ask": 3.72,
+    "previous_zone": [
+      3.28,
+      3.38
+    ],
+    "inside_zone": false,
+    "new_fill_assumed": false
+  },
+  {
+    "code": "600980.SH",
+    "as_of": "20261130140656",
+    "price": 16.44,
+    "ask": 16.45,
+    "previous_zone": [
+      14.93,
+      15.15
+    ],
+    "inside_zone": false,
+    "new_fill_assumed": false
+  }
+]

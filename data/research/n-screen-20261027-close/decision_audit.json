@@ -1,0 +1,98 @@
+{
+  "id": "20261027-close-v40",
+  "data_mode": "latest_close",
+  "coverage": 5571,
+  "up": 606,
+  "down": 4922,
+  "forming_pass": [
+    {
+      "code": "300369.SZ",
+      "name": "绿盟科技",
+      "close": 11.1,
+      "D2close": 11.85,
+      "D2shadow": 0.36,
+      "D3shadow": 0.04,
+      "amount_ratio": 0.7526508568890058,
+      "zone": [
+        10.014,
+        10.438
+      ],
+      "stop": 9.59,
+      "fee": {
+        "quote": 10.01,
+        "entry_slipped": 10.015004999999999,
+        "quantity": 200,
+        "R_upper": 0.9284959824406065
+      },
+      "pass": true
+    },
+    {
+      "code": "601519.SH",
+      "name": "大智慧",
+      "close": 8.76,
+      "D2close": 9.3,
+      "D2shadow": 0.01,
+      "D3shadow": 0.0,
+      "amount_ratio": 0.6402795111652443,
+      "zone": [
+        8.418000000000001,
+        8.626000000000001
+      ],
+      "stop": 8.21,
+      "fee": {
+        "quote": 8.42,
+        "entry_slipped": 8.424209999999999,
+        "quantity": 300,
+        "R_upper": 1.5237710949142225
+      },
+      "pass": true
+    },
+    {
+      "code": "603466.SH",
+      "name": "风语筑",
+      "close": 13.82,
+      "D2close": 14.73,
+      "D2shadow": 0.27,
+      "D3shadow": 0.01,
+      "amount_ratio": 0.6209809580778989,
+      "zone": [
+        13.01,
+        13.43
+      ],
+      "stop": 12.59,
+      "fee": {
+        "quote": 13.01,
+        "entry_slipped": 13.016504999999999,
+        "quantity": 200,
+        "R_upper": 1.2303056853251944
+      },
+      "pass": true
+    },
+    {
+      "code": "603859.SH",
+      "name": "能科科技",
+      "close": 41.94,
+      "D2close": 45.06,
+      "D2shadow": 0.54,
+      "D3shadow": 0.03,
+      "amount_ratio": 0.6951368490821451,
+      "zone": [
+        39.928000000000004,
+        40.836000000000006
+      ],
+      "stop": 39.02,
+      "fee": null,
+      "pass": true
+    }
+  ],
+  "main_attack": [],
+  "actionable_backup": [],
+  "fills": [],
+  "expired": [
+    "20261016_600802.SH"
+  ],
+  "broken_and_expired": [
+    "20261016_000576.SZ"
+  ],
+  "moneyflow_today": "empty after dated fallback"
+}

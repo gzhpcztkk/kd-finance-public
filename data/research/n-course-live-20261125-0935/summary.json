@@ -1,0 +1,68 @@
+{
+  "received": "2026-11-25T09:35:18.720824+08:00",
+  "universe": 5581,
+  "returned": 5581,
+  "valid": 5572,
+  "missing": [],
+  "up": 2640,
+  "down": 2664,
+  "cy": {
+    "valid": 1408,
+    "up": 692,
+    "down": 671
+  },
+  "indices": [
+    {
+      "code": "000001.SH",
+      "name": "上证指数",
+      "price": 3518.68,
+      "prev": 3548.37,
+      "open": 3522.59,
+      "high": 3522.59,
+      "low": 3508.39,
+      "pct": -0.84,
+      "amount": 7114331.0,
+      "time": "20261125093515"
+    },
+    {
+      "code": "399001.SZ",
+      "name": "深证成指",
+      "price": 10305.41,
+      "prev": 10423.6,
+      "open": 10272.19,
+      "high": 10305.41,
+      "low": 10268.61,
+      "pct": -1.13,
+      "amount": 8476771.0,
+      "time": "20261125093512"
+    },
+    {
+      "code": "399006.SZ",
+      "name": "创业板指",
+      "price": 2240.56,
+      "prev": 2278.99,
+      "open": 2233.18,
+      "high": 2241.0,
+      "low": 2230.7,
+      "pct": -1.69,
+      "amount": 4118729.0,
+      "time": "20261125093512"
+    }
+  ],
+  "events": 828,
+  "geometry": 58,
+  "reject_counts": {
+    "cap_research": 92,
+    "d3_above": 193,
+    "flat_pending": 12,
+    "broken": 152,
+    "shadow": 136,
+    "d2_no_surge": 42,
+    "board_proxy": 137,
+    "missing": 2,
+    "amount": 4
+  },
+  "history_pass": 29,
+  "strict_history_pass": 25,
+  "approved": []
+}

@@ -1,0 +1,53 @@
+[
+  {
+    "id": "20261126-noon-600980.SH",
+    "frozen_at": "2026-11-26T11:57:52.429538+08:00",
+    "code": "600980.SH",
+    "name": "北矿科技",
+    "status": "observe_only_not_approved",
+    "entry_zone_reference": [
+      14.922,
+      15.324
+    ],
+    "S_reference": 14.52,
+    "T": null,
+    "max_buy_price": null,
+    "reason": "intraday demand and sector front-row not verified; zone is historical research not executable order",
+    "previous_experiment_plan": "expired/failed remains unchanged; no retroactive fill",
+    "mode": "N-repair research, not first-retest execution"
+  },
+  {
+    "id": "20261126-noon-001360.SZ",
+    "frozen_at": "2026-11-26T11:57:52.429538+08:00",
+    "code": "001360.SZ",
+    "name": "南矿集团",
+    "status": "observe_only_not_approved",
+    "entry_zone_reference": [
+      15.986,
+      16.362
+    ],
+    "S_reference": 15.61,
+    "T": null,
+    "max_buy_price": null,
+    "reason": "intraday demand and sector front-row not verified; zone is historical research not executable order",
+    "previous_experiment_plan": "expired/failed remains unchanged; no retroactive fill",
+    "mode": "N-repair research, not first-retest execution"
+  },
+  {
+    "id": "20261126-noon-301513.SZ",
+    "frozen_at": "2026-11-26T11:57:52.429538+08:00",
+    "code": "301513.SZ",
+    "name": "尚水智能",
+    "status": "observe_only_not_approved",
+    "entry_zone_reference": [
+      46.476,
+      48.552
+    ],
+    "S_reference": 44.4,
+    "T": null,
+    "max_buy_price": null,
+    "reason": "intraday demand and sector front-row not verified; zone is historical research not executable order",
+    "previous_experiment_plan": "expired/failed remains unchanged; no retroactive fill",
+    "mode": "N-repair research, not first-retest execution"
+  }
+]

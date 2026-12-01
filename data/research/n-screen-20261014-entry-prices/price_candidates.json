@@ -1,0 +1,831 @@
+[
+  {
+    "code": "600488.SH",
+    "name": "津药药业",
+    "date": "20260928",
+    "stage": "await_today_open",
+    "zone": [
+      5.742,
+      5.874
+    ],
+    "stop": 5.61,
+    "C": true,
+    "quote": {
+      "code": "600488.SH",
+      "name": "津药药业",
+      "close": 6.08,
+      "pre_close": 6.16,
+      "open": 6.08,
+      "high": 6.08,
+      "low": 6.08,
+      "asof": "20261014092931",
+      "pct": -1.3
+    },
+    "down_limit": 5.54,
+    "up_limit": 6.78,
+    "r2_raw_prices": [],
+    "r189_raw_prices": []
+  },
+  {
+    "code": "603533.SH",
+    "name": "掌阅科技",
+    "date": "20260929",
+    "stage": "await_today_open",
+    "zone": [
+      21.97,
+      22.39
+    ],
+    "stop": 21.55,
+    "C": true,
+    "quote": {
+      "code": "603533.SH",
+      "name": "掌阅科技",
+      "close": 26.98,
+      "pre_close": 27.2,
+      "open": 26.98,
+      "high": 26.98,
+      "low": 26.98,
+      "asof": "20261014092937",
+      "pct": -0.81
+    },
+    "down_limit": 24.48,
+    "up_limit": 29.92,
+    "r2_raw_prices": [
+      21.97,
+      21.98,
+      21.99,
+      22.0,
+      22.01,
+      22.02,
+      22.03
+    ],
+    "r189_raw_prices": [
+      21.97,
+      21.98,
+      21.99,
+      22.0,
+      22.01,
+      22.02,
+      22.03,
+      22.04,
+      22.05,
+      22.06
+    ]
+  },
+  {
+    "code": "603980.SH",
+    "name": "吉华集团",
+    "date": "20260929",
+    "stage": "await_today_open",
+    "zone": [
+      8.136,
+      8.312
+    ],
+    "stop": 7.96,
+    "C": true,
+    "quote": {
+      "code": "603980.SH",
+      "name": "吉华集团",
+      "close": 10.67,
+      "pre_close": 10.67,
+      "open": 10.67,
+      "high": 10.67,
+      "low": 10.67,
+      "asof": "20261014092940",
+      "pct": 0.0
+    },
+    "down_limit": 9.6,
+    "up_limit": 11.74,
+    "r2_raw_prices": [],
+    "r189_raw_prices": [
+      8.14,
+      8.15
+    ]
+  },
+  {
+    "code": "002702.SZ",
+    "name": "海欣食品",
+    "date": "20261008",
+    "stage": "await_today_open",
+    "zone": [
+      5.472,
+      5.5840000000000005
+    ],
+    "stop": 5.36,
+    "C": false,
+    "quote": {
+      "code": "002702.SZ",
+      "name": "海欣食品",
+      "close": 6.01,
+      "pre_close": 6.05,
+      "open": 6.01,
+      "high": 6.01,
+      "low": 6.01,
+      "asof": "20261014092842",
+      "pct": -0.66
+    },
+    "down_limit": 5.45,
+    "up_limit": 6.66,
+    "r2_raw_prices": [
+      5.48
+    ],
+    "r189_raw_prices": [
+      5.48
+    ]
+  },
+  {
+    "code": "000710.SZ",
+    "name": "贝瑞基因",
+    "date": "20261009",
+    "stage": "await_today_open",
+    "zone": [
+      10.028,
+      10.346
+    ],
+    "stop": 9.71,
+    "C": false,
+    "quote": {
+      "code": "000710.SZ",
+      "name": "贝瑞基因",
+      "close": 10.94,
+      "pre_close": 11.1,
+      "open": 10.94,
+      "high": 10.94,
+      "low": 10.94,
+      "asof": "20261014092848",
+      "pct": -1.44
+    },
+    "down_limit": 9.99,
+    "up_limit": 12.21,
+    "r2_raw_prices": [],
+    "r189_raw_prices": []
+  },
+  {
+    "code": "002212.SZ",
+    "name": "天融信",
+    "date": "20261009",
+    "stage": "await_today_open",
+    "zone": [
+      6.848,
+      7.026
+    ],
+    "stop": 6.67,
+    "C": true,
+    "quote": {
+      "code": "002212.SZ",
+      "name": "天融信",
+      "close": 7.54,
+      "pre_close": 7.58,
+      "open": 7.54,
+      "high": 7.54,
+      "low": 7.54,
+      "asof": "20261014092939",
+      "pct": -0.53
+    },
+    "down_limit": 6.82,
+    "up_limit": 8.34,
+    "r2_raw_prices": [],
+    "r189_raw_prices": []
+  },
+  {
+    "code": "603155.SH",
+    "name": "新亚强",
+    "date": "20261009",
+    "stage": "await_today_open",
+    "zone": [
+      13.942,
+      14.314
+    ],
+    "stop": 13.57,
+    "C": true,
+    "quote": {
+      "code": "603155.SH",
+      "name": "新亚强",
+      "close": 16.25,
+      "pre_close": 16.18,
+      "open": 16.25,
+      "high": 16.25,
+      "low": 16.25,
+      "asof": "20261014092914",
+      "pct": 0.43
+    },
+    "down_limit": 14.56,
+    "up_limit": 17.8,
+    "r2_raw_prices": [],
+    "r189_raw_prices": []
+  },
+  {
+    "code": "603533.SH",
+    "name": "掌阅科技",
+    "date": "20261009",
+    "stage": "await_today_open",
+    "zone": [
+      22.944,
+      23.568
+    ],
+    "stop": 22.32,
+    "C": true,
+    "quote": {
+      "code": "603533.SH",
+      "name": "掌阅科技",
+      "close": 26.98,
+      "pre_close": 27.2,
+      "open": 26.98,
+      "high": 26.98,
+      "low": 26.98,
+      "asof": "20261014092937",
+      "pct": -0.81
+    },
+    "down_limit": 24.48,
+    "up_limit": 29.92,
+    "r2_raw_prices": [],
+    "r189_raw_prices": []
+  },
+  {
+    "code": "300829.SZ",
+    "name": "金丹科技",
+    "date": "20261012",
+    "stage": "d3_today",
+    "zone": [
+      25.084,
+      25.818
+    ],
+    "stop": 24.35,
+    "C": null,
+    "quote": {
+      "code": "300829.SZ",
+      "name": "金丹科技",
+      "close": 27.41,
+      "pre_close": 28.85,
+      "open": 27.41,
+      "high": 27.41,
+      "low": 27.41,
+      "asof": "20261014092927",
+      "pct": -4.99
+    },
+    "down_limit": 23.08,
+    "up_limit": 34.62,
+    "r2_raw_prices": [],
+    "r189_raw_prices": []
+  },
+  {
+    "code": "600192.SH",
+    "name": "长城电工",
+    "date": "20261012",
+    "stage": "d3_today",
+    "zone": [
+      7.33,
+      7.4799999999999995
+    ],
+    "stop": 7.18,
+    "C": null,
+    "quote": {
+      "code": "600192.SH",
+      "name": "长城电工",
+      "close": 7.7,
+      "pre_close": 8.07,
+      "open": 7.7,
+      "high": 7.7,
+      "low": 7.7,
+      "asof": "20261014092939",
+      "pct": -4.58
+    },
+    "down_limit": 7.26,
+    "up_limit": 8.88,
+    "r2_raw_prices": [
+      7.33,
+      7.34
+    ],
+    "r189_raw_prices": [
+      7.33,
+      7.34,
+      7.35
+    ]
+  },
+  {
+    "code": "000833.SZ",
+    "name": "粤桂股份",
+    "date": "20261013",
+    "stage": "d2_today",
+    "zone": [
+      19.866,
+      20.062
+    ],
+    "stop": 19.67,
+    "C": null,
+    "quote": {
+      "code": "000833.SZ",
+      "name": "粤桂股份",
+      "close": 21.45,
+      "pre_close": 20.65,
+      "open": 21.45,
+      "high": 21.45,
+      "low": 21.45,
+      "asof": "20261014092939",
+      "pct": 3.87
+    },
+    "down_limit": 18.59,
+    "up_limit": 22.72,
+    "r2_raw_prices": [
+      19.87,
+      19.88,
+      19.89,
+      19.9,
+      19.91,
+      19.92,
+      19.93,
+      19.94,
+      19.95,
+      19.96,
+      19.97,
+      19.98,
+      19.99,
+      20.0,
+      20.01,
+      20.02,
+      20.03,
+      20.04,
+      20.05
+    ],
+    "r189_raw_prices": [
+      19.87,
+      19.88,
+      19.89,
+      19.9,
+      19.91,
+      19.92,
+      19.93,
+      19.94,
+      19.95,
+      19.96,
+      19.97,
+      19.98,
+      19.99,
+      20.0,
+      20.01,
+      20.02,
+      20.03,
+      20.04,
+      20.05
+    ]
+  },
+  {
+    "code": "001229.SZ",
+    "name": "魅视科技",
+    "date": "20261013",
+    "stage": "d2_today",
+    "zone": [
+      37.632,
+      38.664
+    ],
+    "stop": 36.6,
+    "C": null,
+    "quote": {
+      "code": "001229.SZ",
+      "name": "魅视科技",
+      "close": 41.26,
+      "pre_close": 41.76,
+      "open": 41.26,
+      "high": 41.26,
+      "low": 41.26,
+      "asof": "20261014092845",
+      "pct": -1.2
+    },
+    "down_limit": 37.58,
+    "up_limit": 45.94,
+    "r2_raw_prices": [],
+    "r189_raw_prices": []
+  },
+  {
+    "code": "001318.SZ",
+    "name": "阳光乳业",
+    "date": "20261013",
+    "stage": "d2_today",
+    "zone": [
+      12.734,
+      13.058
+    ],
+    "stop": 12.41,
+    "C": null,
+    "quote": {
+      "code": "001318.SZ",
+      "name": "阳光乳业",
+      "close": 15.43,
+      "pre_close": 14.03,
+      "open": 15.43,
+      "high": 15.43,
+      "low": 15.43,
+      "asof": "20261014092903",
+      "pct": 9.98
+    },
+    "down_limit": 12.63,
+    "up_limit": 15.43,
+    "r2_raw_prices": [],
+    "r189_raw_prices": []
+  },
+  {
+    "code": "002172.SZ",
+    "name": "澳洋健康",
+    "date": "20261013",
+    "stage": "d2_today",
+    "zone": [
+      5.4239999999999995,
+      5.548
+    ],
+    "stop": 5.3,
+    "C": null,
+    "quote": {
+      "code": "002172.SZ",
+      "name": "澳洋健康",
+      "close": 5.81,
+      "pre_close": 5.92,
+      "open": 5.81,
+      "high": 5.81,
+      "low": 5.81,
+      "asof": "20261014092933",
+      "pct": -1.86
+    },
+    "down_limit": 5.33,
+    "up_limit": 6.51,
+    "r2_raw_prices": [],
+    "r189_raw_prices": []
+  },
+  {
+    "code": "002623.SZ",
+    "name": "亚玛顿",
+    "date": "20261013",
+    "stage": "d2_today",
+    "zone": [
+      17.294,
+      17.778
+    ],
+    "stop": 16.81,
+    "C": null,
+    "quote": {
+      "code": "002623.SZ",
+      "name": "亚玛顿",
+      "close": 19.04,
+      "pre_close": 19.23,
+      "open": 19.04,
+      "high": 19.04,
+      "low": 19.04,
+      "asof": "20261014092845",
+      "pct": -0.99
+    },
+    "down_limit": 17.31,
+    "up_limit": 21.15,
+    "r2_raw_prices": [],
+    "r189_raw_prices": []
+  },
+  {
+    "code": "002639.SZ",
+    "name": "雪人集团",
+    "date": "20261013",
+    "stage": "d2_today",
+    "zone": [
+      13.27,
+      13.6
+    ],
+    "stop": 12.94,
+    "C": null,
+    "quote": {
+      "code": "002639.SZ",
+      "name": "雪人集团",
+      "close": 15.99,
+      "pre_close": 14.59,
+      "open": 15.99,
+      "high": 15.99,
+      "low": 15.99,
+      "asof": "20261014092903",
+      "pct": 9.6
+    },
+    "down_limit": 13.13,
+    "up_limit": 16.05,
+    "r2_raw_prices": [],
+    "r189_raw_prices": []
+  },
+  {
+    "code": "002640.SZ",
+    "name": "跨境通",
+    "date": "20261013",
+    "stage": "d2_today",
+    "zone": [
+      3.5540000000000003,
+      3.6380000000000003
+    ],
+    "stop": 3.47,
+    "C": null,
+    "quote": {
+      "code": "002640.SZ",
+      "name": "跨境通",
+      "close": 3.84,
+      "pre_close": 3.89,
+      "open": 3.84,
+      "high": 3.84,
+      "low": 3.84,
+      "asof": "20261014092900",
+      "pct": -1.29
+    },
+    "down_limit": 3.5,
+    "up_limit": 4.28,
+    "r2_raw_prices": [],
+    "r189_raw_prices": []
+  },
+  {
+    "code": "600228.SH",
+    "name": "返利科技",
+    "date": "20261013",
+    "stage": "d2_today",
+    "zone": [
+      9.092,
+      9.354000000000001
+    ],
+    "stop": 8.83,
+    "C": null,
+    "quote": {
+      "code": "600228.SH",
+      "name": "返利科技",
+      "close": 10.27,
+      "pre_close": 10.14,
+      "open": 10.27,
+      "high": 10.27,
+      "low": 10.27,
+      "asof": "20261014092920",
+      "pct": 1.28
+    },
+    "down_limit": 9.13,
+    "up_limit": 11.15,
+    "r2_raw_prices": [],
+    "r189_raw_prices": []
+  },
+  {
+    "code": "600237.SH",
+    "name": "铜峰电子",
+    "date": "20261013",
+    "stage": "d2_today",
+    "zone": [
+      8.198,
+      8.406
+    ],
+    "stop": 7.99,
+    "C": null,
+    "quote": {
+      "code": "600237.SH",
+      "name": "铜峰电子",
+      "close": 9.03,
+      "pre_close": 9.03,
+      "open": 9.03,
+      "high": 9.03,
+      "low": 9.03,
+      "asof": "20261014092921",
+      "pct": 0.0
+    },
+    "down_limit": 8.13,
+    "up_limit": 9.93,
+    "r2_raw_prices": [],
+    "r189_raw_prices": []
+  },
+  {
+    "code": "600593.SH",
+    "name": "大连圣亚",
+    "date": "20261013",
+    "stage": "d2_today",
+    "zone": [
+      45.526,
+      46.602000000000004
+    ],
+    "stop": 44.45,
+    "C": null,
+    "quote": {
+      "code": "600593.SH",
+      "name": "大连圣亚",
+      "close": 53.8,
+      "pre_close": 49.83,
+      "open": 53.8,
+      "high": 53.8,
+      "low": 53.8,
+      "asof": "20261014092934",
+      "pct": 7.97
+    },
+    "down_limit": 44.85,
+    "up_limit": 54.81,
+    "r2_raw_prices": [],
+    "r189_raw_prices": []
+  },
+  {
+    "code": "600712.SH",
+    "name": "南宁百货",
+    "date": "20261013",
+    "stage": "d2_today",
+    "zone": [
+      5.35,
+      5.49
+    ],
+    "stop": 5.21,
+    "C": null,
+    "quote": {
+      "code": "600712.SH",
+      "name": "南宁百货",
+      "close": 5.86,
+      "pre_close": 5.91,
+      "open": 5.86,
+      "high": 5.86,
+      "low": 5.86,
+      "asof": "20261014092934",
+      "pct": -0.85
+    },
+    "down_limit": 5.32,
+    "up_limit": 6.5,
+    "r2_raw_prices": [],
+    "r189_raw_prices": []
+  },
+  {
+    "code": "603001.SH",
+    "name": "奥康国际",
+    "date": "20261013",
+    "stage": "d2_today",
+    "zone": [
+      10.782,
+      11.064
+    ],
+    "stop": 10.5,
+    "C": null,
+    "quote": {
+      "code": "603001.SH",
+      "name": "奥康国际",
+      "close": 12.01,
+      "pre_close": 11.91,
+      "open": 12.01,
+      "high": 12.01,
+      "low": 12.01,
+      "asof": "20261014092924",
+      "pct": 0.84
+    },
+    "down_limit": 10.72,
+    "up_limit": 13.1,
+    "r2_raw_prices": [],
+    "r189_raw_prices": []
+  },
+  {
+    "code": "603328.SH",
+    "name": "依顿电子",
+    "date": "20261013",
+    "stage": "d2_today",
+    "zone": [
+      11.924,
+      12.278
+    ],
+    "stop": 11.57,
+    "C": null,
+    "quote": {
+      "code": "603328.SH",
+      "name": "依顿电子",
+      "close": 13.4,
+      "pre_close": 13.34,
+      "open": 13.4,
+      "high": 13.4,
+      "low": 13.4,
+      "asof": "20261014092927",
+      "pct": 0.45
+    },
+    "down_limit": 12.01,
+    "up_limit": 14.67,
+    "r2_raw_prices": [],
+    "r189_raw_prices": []
+  },
+  {
+    "code": "603353.SH",
+    "name": "和顺石油",
+    "date": "20261013",
+    "stage": "d2_today",
+    "zone": [
+      33.86,
+      34.87
+    ],
+    "stop": 32.85,
+    "C": null,
+    "quote": {
+      "code": "603353.SH",
+      "name": "和顺石油",
+      "close": 37.83,
+      "pre_close": 37.9,
+      "open": 37.83,
+      "high": 37.83,
+      "low": 37.83,
+      "asof": "20261014092912",
+      "pct": -0.18
+    },
+    "down_limit": 34.11,
+    "up_limit": 41.69,
+    "r2_raw_prices": [],
+    "r189_raw_prices": []
+  },
+  {
+    "code": "603386.SH",
+    "name": "骏亚科技",
+    "date": "20261013",
+    "stage": "d2_today",
+    "zone": [
+      15.43,
+      15.94
+    ],
+    "stop": 14.92,
+    "C": null,
+    "quote": {
+      "code": "603386.SH",
+      "name": "骏亚科技",
+      "close": 17.9,
+      "pre_close": 17.47,
+      "open": 17.9,
+      "high": 17.9,
+      "low": 17.9,
+      "asof": "20261014092920",
+      "pct": 2.46
+    },
+    "down_limit": 15.72,
+    "up_limit": 19.22,
+    "r2_raw_prices": [],
+    "r189_raw_prices": []
+  },
+  {
+    "code": "603466.SH",
+    "name": "风语筑",
+    "date": "20261013",
+    "stage": "d2_today",
+    "zone": [
+      12.266,
+      12.592
+    ],
+    "stop": 11.94,
+    "C": null,
+    "quote": {
+      "code": "603466.SH",
+      "name": "风语筑",
+      "close": 13.57,
+      "pre_close": 13.57,
+      "open": 13.57,
+      "high": 13.57,
+      "low": 13.57,
+      "asof": "20261014092925",
+      "pct": 0.0
+    },
+    "down_limit": 12.21,
+    "up_limit": 14.93,
+    "r2_raw_prices": [],
+    "r189_raw_prices": []
+  },
+  {
+    "code": "603767.SH",
+    "name": "中马传动",
+    "date": "20261013",
+    "stage": "d2_today",
+    "zone": [
+      14.392,
+      14.724
+    ],
+    "stop": 14.06,
+    "C": null,
+    "quote": {
+      "code": "603767.SH",
+      "name": "中马传动",
+      "close": 15.8,
+      "pre_close": 15.72,
+      "open": 15.8,
+      "high": 15.8,
+      "low": 15.8,
+      "asof": "20261014092927",
+      "pct": 0.51
+    },
+    "down_limit": 14.15,
+    "up_limit": 17.29,
+    "r2_raw_prices": [],
+    "r189_raw_prices": []
+  },
+  {
+    "code": "603980.SH",
+    "name": "吉华集团",
+    "date": "20261013",
+    "stage": "d2_today",
+    "zone": [
+      9.534,
+      9.818
+    ],
+    "stop": 9.25,
+    "C": null,
+    "quote": {
+      "code": "603980.SH",
+      "name": "吉华集团",
+      "close": 10.67,
+      "pre_close": 10.67,
+      "open": 10.67,
+      "high": 10.67,
+      "low": 10.67,
+      "asof": "20261014092940",
+      "pct": 0.0
+    },
+    "down_limit": 9.6,
+    "up_limit": 11.74,
+    "r2_raw_prices": [],
+    "r189_raw_prices": []
+  }
+]

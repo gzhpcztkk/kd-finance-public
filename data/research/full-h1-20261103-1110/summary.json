@@ -1,0 +1,21 @@
+{
+  "universe": 5578,
+  "quote_returned": 5578,
+  "quote_usable": 5570,
+  "excluded_BJ": 354,
+  "excluded_ST": 195,
+  "new_listing_after_window": 1,
+  "no_window_limit_up": 4794,
+  "missing_dates_verified_suspended": 4,
+  "event_stocks_in_scope": 230,
+  "limit_up_events": 300,
+  "pool_events": 289,
+  "pool_omissions": 11,
+  "outer_and_geometry_pass": 32,
+  "history_complete": 25,
+  "history_fail": 18,
+  "history_pass": 7,
+  "history_pending": 7,
+  "active_open_pass": 1,
+  "actionable": 0
+}

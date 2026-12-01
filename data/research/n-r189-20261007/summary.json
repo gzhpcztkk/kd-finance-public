@@ -1,0 +1,627 @@
+{
+  "202506": {
+    "A": {
+      "candidates": 9,
+      "n": 9,
+      "wins": 3,
+      "win_rate": 0.3333333333333333,
+      "mean_net": -0.005786921534327878,
+      "mean_per_candidate": -0.005786921534327878,
+      "worst_net": -0.06706998311828327,
+      "profit_factor": 0.7437811582443581,
+      "no_trade": 0,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 0,
+      "blocked_losers": 0,
+      "entry_day_breaks": 3,
+      "largest_profit_share": 0.709670474863786,
+      "mean_without_best": -0.01992220697206712,
+      "total_without_best": -0.15937765577653695,
+      "stress_mean": -0.00878692153432788,
+      "stress_pf": 0.6426025599957014,
+      "cluster": {
+        "independent_dates": 7,
+        "interval95": null,
+        "reason": "fewer_than_10_entry_dates"
+      },
+      "entry_months": [
+        "202506",
+        "202507"
+      ],
+      "known_candidate_contribution": -0.005786921534327878
+    },
+    "C": {
+      "candidates": 9,
+      "n": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "mean_net": -0.06706998311828327,
+      "mean_per_candidate": -0.007452220346475919,
+      "worst_net": -0.06706998311828327,
+      "profit_factor": 0.0,
+      "no_trade": 8,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 3,
+      "blocked_losers": 5,
+      "entry_day_breaks": 1,
+      "largest_profit_share": null,
+      "mean_without_best": null,
+      "total_without_best": 0.0,
+      "stress_mean": -0.07006998311828327,
+      "stress_pf": 0.0,
+      "cluster": {
+        "independent_dates": 1,
+        "interval95": null,
+        "reason": "fewer_than_10_entry_dates"
+      },
+      "entry_months": [
+        "202506"
+      ],
+      "known_candidate_contribution": -0.007452220346475919
+    },
+    "R189": {
+      "candidates": 9,
+      "n": 0,
+      "wins": 0,
+      "win_rate": null,
+      "mean_net": null,
+      "mean_per_candidate": 0.0,
+      "worst_net": null,
+      "profit_factor": null,
+      "no_trade": 9,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 3,
+      "blocked_losers": 6,
+      "entry_day_breaks": 0,
+      "largest_profit_share": null,
+      "mean_without_best": null,
+      "total_without_best": null,
+      "stress_mean": null,
+      "stress_pf": null,
+      "cluster": {
+        "independent_dates": 0,
+        "interval95": null,
+        "reason": "fewer_than_10_entry_dates"
+      },
+      "entry_months": [],
+      "known_candidate_contribution": 0.0
+    },
+    "R200": {
+      "candidates": 9,
+      "n": 0,
+      "wins": 0,
+      "win_rate": null,
+      "mean_net": null,
+      "mean_per_candidate": 0.0,
+      "worst_net": null,
+      "profit_factor": null,
+      "no_trade": 9,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 3,
+      "blocked_losers": 6,
+      "entry_day_breaks": 0,
+      "largest_profit_share": null,
+      "mean_without_best": null,
+      "total_without_best": null,
+      "stress_mean": null,
+      "stress_pf": null,
+      "cluster": {
+        "independent_dates": 0,
+        "interval95": null,
+        "reason": "fewer_than_10_entry_dates"
+      },
+      "entry_months": [],
+      "known_candidate_contribution": 0.0
+    },
+    "R189_200": {
+      "candidates": 9,
+      "n": 0,
+      "wins": 0,
+      "win_rate": null,
+      "mean_net": null,
+      "mean_per_candidate": 0.0,
+      "worst_net": null,
+      "profit_factor": null,
+      "no_trade": 9,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 3,
+      "blocked_losers": 6,
+      "entry_day_breaks": 0,
+      "largest_profit_share": null,
+      "mean_without_best": null,
+      "total_without_best": null,
+      "stress_mean": null,
+      "stress_pf": null,
+      "cluster": {
+        "independent_dates": 0,
+        "interval95": null,
+        "reason": "fewer_than_10_entry_dates"
+      },
+      "entry_months": [],
+      "known_candidate_contribution": 0.0
+    }
+  },
+  "202507": {
+    "A": {
+      "candidates": 6,
+      "n": 6,
+      "wins": 3,
+      "win_rate": 0.5,
+      "mean_net": 0.011691378104933148,
+      "mean_per_candidate": 0.011691378104933148,
+      "worst_net": -0.017391587378064344,
+      "profit_factor": 2.907312549182431,
+      "no_trade": 0,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 0,
+      "blocked_losers": 0,
+      "entry_day_breaks": 1,
+      "largest_profit_share": 0.4519063196838593,
+      "mean_without_best": 0.004365468981343134,
+      "total_without_best": 0.021827344906715673,
+      "stress_mean": 0.008691378104933147,
+      "stress_pf": 2.139140965401761,
+      "cluster": {
+        "independent_dates": 5,
+        "interval95": null,
+        "reason": "fewer_than_10_entry_dates"
+      },
+      "entry_months": [
+        "202507",
+        "202508"
+      ],
+      "known_candidate_contribution": 0.011691378104933148
+    },
+    "C": {
+      "candidates": 6,
+      "n": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "mean_net": -0.004888104579951702,
+      "mean_per_candidate": -0.000814684096658617,
+      "worst_net": -0.004888104579951702,
+      "profit_factor": 0.0,
+      "no_trade": 5,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 3,
+      "blocked_losers": 2,
+      "entry_day_breaks": 1,
+      "largest_profit_share": null,
+      "mean_without_best": null,
+      "total_without_best": 0.0,
+      "stress_mean": -0.007888104579951701,
+      "stress_pf": 0.0,
+      "cluster": {
+        "independent_dates": 1,
+        "interval95": null,
+        "reason": "fewer_than_10_entry_dates"
+      },
+      "entry_months": [
+        "202507"
+      ],
+      "known_candidate_contribution": -0.000814684096658617
+    },
+    "R189": {
+      "candidates": 6,
+      "n": 0,
+      "wins": 0,
+      "win_rate": null,
+      "mean_net": null,
+      "mean_per_candidate": 0.0,
+      "worst_net": null,
+      "profit_factor": null,
+      "no_trade": 6,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 3,
+      "blocked_losers": 3,
+      "entry_day_breaks": 0,
+      "largest_profit_share": null,
+      "mean_without_best": null,
+      "total_without_best": null,
+      "stress_mean": null,
+      "stress_pf": null,
+      "cluster": {
+        "independent_dates": 0,
+        "interval95": null,
+        "reason": "fewer_than_10_entry_dates"
+      },
+      "entry_months": [],
+      "known_candidate_contribution": 0.0
+    },
+    "R200": {
+      "candidates": 6,
+      "n": 0,
+      "wins": 0,
+      "win_rate": null,
+      "mean_net": null,
+      "mean_per_candidate": 0.0,
+      "worst_net": null,
+      "profit_factor": null,
+      "no_trade": 6,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 3,
+      "blocked_losers": 3,
+      "entry_day_breaks": 0,
+      "largest_profit_share": null,
+      "mean_without_best": null,
+      "total_without_best": null,
+      "stress_mean": null,
+      "stress_pf": null,
+      "cluster": {
+        "independent_dates": 0,
+        "interval95": null,
+        "reason": "fewer_than_10_entry_dates"
+      },
+      "entry_months": [],
+      "known_candidate_contribution": 0.0
+    },
+    "R189_200": {
+      "candidates": 6,
+      "n": 0,
+      "wins": 0,
+      "win_rate": null,
+      "mean_net": null,
+      "mean_per_candidate": 0.0,
+      "worst_net": null,
+      "profit_factor": null,
+      "no_trade": 6,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 3,
+      "blocked_losers": 3,
+      "entry_day_breaks": 0,
+      "largest_profit_share": null,
+      "mean_without_best": null,
+      "total_without_best": null,
+      "stress_mean": null,
+      "stress_pf": null,
+      "cluster": {
+        "independent_dates": 0,
+        "interval95": null,
+        "reason": "fewer_than_10_entry_dates"
+      },
+      "entry_months": [],
+      "known_candidate_contribution": 0.0
+    }
+  },
+  "202508": {
+    "A": {
+      "candidates": 10,
+      "n": 10,
+      "wins": 3,
+      "win_rate": 0.3,
+      "mean_net": -0.0002562446850703171,
+      "mean_per_candidate": -0.0002562446850703171,
+      "worst_net": -0.03919578936130086,
+      "profit_factor": 0.9862247972482194,
+      "no_trade": 0,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 0,
+      "blocked_losers": 0,
+      "entry_day_breaks": 2,
+      "largest_profit_share": 0.47321616572757647,
+      "mean_without_best": -0.00993077383740574,
+      "total_without_best": -0.08937696453665167,
+      "stress_mean": -0.0032562446850703183,
+      "stress_pf": 0.842707788056147,
+      "cluster": {
+        "independent_dates": 8,
+        "interval95": null,
+        "reason": "fewer_than_10_entry_dates"
+      },
+      "entry_months": [
+        "202508",
+        "202509"
+      ],
+      "known_candidate_contribution": -0.0002562446850703171
+    },
+    "C": {
+      "candidates": 10,
+      "n": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "mean_net": -0.024727623164034707,
+      "mean_per_candidate": -0.004945524632806941,
+      "worst_net": -0.030998127087112026,
+      "profit_factor": 0.0,
+      "no_trade": 8,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 3,
+      "blocked_losers": 5,
+      "entry_day_breaks": 1,
+      "largest_profit_share": null,
+      "mean_without_best": -0.030998127087112026,
+      "total_without_best": -0.030998127087112026,
+      "stress_mean": -0.02772762316403471,
+      "stress_pf": 0.0,
+      "cluster": {
+        "independent_dates": 2,
+        "interval95": null,
+        "reason": "fewer_than_10_entry_dates"
+      },
+      "entry_months": [
+        "202508"
+      ],
+      "known_candidate_contribution": -0.004945524632806941
+    },
+    "R189": {
+      "candidates": 10,
+      "n": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "mean_net": -0.024727623164034707,
+      "mean_per_candidate": -0.004945524632806941,
+      "worst_net": -0.030998127087112026,
+      "profit_factor": 0.0,
+      "no_trade": 8,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 3,
+      "blocked_losers": 5,
+      "entry_day_breaks": 1,
+      "largest_profit_share": null,
+      "mean_without_best": -0.030998127087112026,
+      "total_without_best": -0.030998127087112026,
+      "stress_mean": -0.02772762316403471,
+      "stress_pf": 0.0,
+      "cluster": {
+        "independent_dates": 2,
+        "interval95": null,
+        "reason": "fewer_than_10_entry_dates"
+      },
+      "entry_months": [
+        "202508"
+      ],
+      "known_candidate_contribution": -0.004945524632806941
+    },
+    "R200": {
+      "candidates": 10,
+      "n": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "mean_net": -0.030998127087112026,
+      "mean_per_candidate": -0.0030998127087112025,
+      "worst_net": -0.030998127087112026,
+      "profit_factor": 0.0,
+      "no_trade": 9,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 3,
+      "blocked_losers": 6,
+      "entry_day_breaks": 0,
+      "largest_profit_share": null,
+      "mean_without_best": null,
+      "total_without_best": 0.0,
+      "stress_mean": -0.03399812708711203,
+      "stress_pf": 0.0,
+      "cluster": {
+        "independent_dates": 1,
+        "interval95": null,
+        "reason": "fewer_than_10_entry_dates"
+      },
+      "entry_months": [
+        "202508"
+      ],
+      "known_candidate_contribution": -0.0030998127087112025
+    },
+    "R189_200": {
+      "candidates": 10,
+      "n": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "mean_net": -0.018457119240957387,
+      "mean_per_candidate": -0.0018457119240957386,
+      "worst_net": -0.018457119240957387,
+      "profit_factor": 0.0,
+      "no_trade": 9,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 3,
+      "blocked_losers": 6,
+      "entry_day_breaks": 1,
+      "largest_profit_share": null,
+      "mean_without_best": null,
+      "total_without_best": 0.0,
+      "stress_mean": -0.021457119240957386,
+      "stress_pf": 0.0,
+      "cluster": {
+        "independent_dates": 1,
+        "interval95": null,
+        "reason": "fewer_than_10_entry_dates"
+      },
+      "entry_months": [
+        "202508"
+      ],
+      "known_candidate_contribution": -0.0018457119240957386
+    }
+  },
+  "all": {
+    "A": {
+      "candidates": 25,
+      "n": 25,
+      "wins": 9,
+      "win_rate": 0.36,
+      "mean_net": 0.0006201411187977923,
+      "mean_per_candidate": 0.0006201411187977923,
+      "worst_net": -0.06706998311828327,
+      "profit_factor": 1.0363872708474138,
+      "no_trade": 0,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 0,
+      "blocked_losers": 0,
+      "entry_day_breaks": 6,
+      "largest_profit_share": 0.24298408290567108,
+      "mean_without_best": -0.003824659749901718,
+      "total_without_best": -0.09179183399764124,
+      "stress_mean": -0.0023798588812022087,
+      "stress_pf": 0.8744985761018114,
+      "cluster": {
+        "independent_dates": 20,
+        "interval95": [
+          -0.01749371074223473,
+          0.017431690799288285
+        ],
+        "iterations": 5000,
+        "seed": 189
+      },
+      "entry_months": [
+        "202506",
+        "202507",
+        "202508",
+        "202509"
+      ],
+      "known_candidate_contribution": 0.0006201411187977923
+    },
+    "C": {
+      "candidates": 25,
+      "n": 4,
+      "wins": 0,
+      "win_rate": 0.0,
+      "mean_net": -0.030353333506576097,
+      "mean_per_candidate": -0.004856533361052176,
+      "worst_net": -0.06706998311828327,
+      "profit_factor": 0.0,
+      "no_trade": 21,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 9,
+      "blocked_losers": 12,
+      "entry_day_breaks": 3,
+      "largest_profit_share": null,
+      "mean_without_best": -0.038841743148784226,
+      "total_without_best": -0.11652522944635268,
+      "stress_mean": -0.0333533335065761,
+      "stress_pf": 0.0,
+      "cluster": {
+        "independent_dates": 4,
+        "interval95": null,
+        "reason": "fewer_than_10_entry_dates"
+      },
+      "entry_months": [
+        "202506",
+        "202507",
+        "202508"
+      ],
+      "known_candidate_contribution": -0.004856533361052176
+    },
+    "R189": {
+      "candidates": 25,
+      "n": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "mean_net": -0.024727623164034707,
+      "mean_per_candidate": -0.0019782098531227767,
+      "worst_net": -0.030998127087112026,
+      "profit_factor": 0.0,
+      "no_trade": 23,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 9,
+      "blocked_losers": 14,
+      "entry_day_breaks": 1,
+      "largest_profit_share": null,
+      "mean_without_best": -0.030998127087112026,
+      "total_without_best": -0.030998127087112026,
+      "stress_mean": -0.02772762316403471,
+      "stress_pf": 0.0,
+      "cluster": {
+        "independent_dates": 2,
+        "interval95": null,
+        "reason": "fewer_than_10_entry_dates"
+      },
+      "entry_months": [
+        "202508"
+      ],
+      "known_candidate_contribution": -0.0019782098531227767
+    },
+    "R200": {
+      "candidates": 25,
+      "n": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "mean_net": -0.030998127087112026,
+      "mean_per_candidate": -0.001239925083484481,
+      "worst_net": -0.030998127087112026,
+      "profit_factor": 0.0,
+      "no_trade": 24,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 9,
+      "blocked_losers": 15,
+      "entry_day_breaks": 0,
+      "largest_profit_share": null,
+      "mean_without_best": null,
+      "total_without_best": 0.0,
+      "stress_mean": -0.03399812708711203,
+      "stress_pf": 0.0,
+      "cluster": {
+        "independent_dates": 1,
+        "interval95": null,
+        "reason": "fewer_than_10_entry_dates"
+      },
+      "entry_months": [
+        "202508"
+      ],
+      "known_candidate_contribution": -0.001239925083484481
+    },
+    "R189_200": {
+      "candidates": 25,
+      "n": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "mean_net": -0.018457119240957387,
+      "mean_per_candidate": -0.0007382847696382954,
+      "worst_net": -0.018457119240957387,
+      "profit_factor": 0.0,
+      "no_trade": 24,
+      "unresolved": 0,
+      "net2r_rejected": 0,
+      "blocked_winners": 9,
+      "blocked_losers": 15,
+      "entry_day_breaks": 1,
+      "largest_profit_share": null,
+      "mean_without_best": null,
+      "total_without_best": 0.0,
+      "stress_mean": -0.021457119240957386,
+      "stress_pf": 0.0,
+      "cluster": {
+        "independent_dates": 1,
+        "interval95": null,
+        "reason": "fewer_than_10_entry_dates"
+      },
+      "entry_months": [
+        "202508"
+      ],
+      "known_candidate_contribution": -0.0007382847696382954
+    }
+  },
+  "readiness": {
+    "checks": {
+      "coverage_complete": true,
+      "at_least_30_closed": false,
+      "at_least_three_entry_months": false,
+      "positive_mean": false,
+      "base_pf_ge_1_2": false,
+      "bootstrap_lower_positive": false,
+      "stress_positive": false,
+      "concentration_review_completed": false,
+      "auction_orderflow_capacity_verified": false,
+      "portfolio_constraints_verified": false,
+      "forward_paper_20days_completed": false
+    },
+    "live_ready": false,
+    "reason": "live decision requires all evidence; no real trades authorized"
+  }
+}

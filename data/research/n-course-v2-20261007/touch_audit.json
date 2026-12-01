@@ -1,0 +1,62 @@
+[
+  {
+    "id": "20260807_000506.SZ",
+    "touch5_anytime_in_fixed_window": true,
+    "actual_exit": "gap_target",
+    "touch5_from_t1_in_fixed_window": true
+  },
+  {
+    "id": "20260811_002235.SZ",
+    "touch5_anytime_in_fixed_window": false,
+    "actual_exit": "structural_stop",
+    "touch5_from_t1_in_fixed_window": false
+  },
+  {
+    "id": "20260812_603191.SH",
+    "touch5_anytime_in_fixed_window": false,
+    "actual_exit": "time_exit",
+    "touch5_from_t1_in_fixed_window": false
+  },
+  {
+    "id": "20260812_603696.SH",
+    "touch5_anytime_in_fixed_window": true,
+    "actual_exit": "deferred_or_gap_stop",
+    "touch5_from_t1_in_fixed_window": false
+  },
+  {
+    "id": "20260813_601026.SH",
+    "touch5_anytime_in_fixed_window": false,
+    "actual_exit": "time_exit",
+    "touch5_from_t1_in_fixed_window": false
+  },
+  {
+    "id": "20260814_002951.SZ",
+    "touch5_anytime_in_fixed_window": false,
+    "actual_exit": "deferred_or_gap_stop",
+    "touch5_from_t1_in_fixed_window": false
+  },
+  {
+    "id": "20260814_002989.SZ",
+    "touch5_anytime_in_fixed_window": true,
+    "actual_exit": "deferred_or_gap_stop",
+    "touch5_from_t1_in_fixed_window": true
+  },
+  {
+    "id": "20260817_002258.SZ",
+    "touch5_anytime_in_fixed_window": true,
+    "actual_exit": "target_5pct",
+    "touch5_from_t1_in_fixed_window": true
+  },
+  {
+    "id": "20260825_002880.SZ",
+    "touch5_anytime_in_fixed_window": true,
+    "actual_exit": "target_5pct",
+    "touch5_from_t1_in_fixed_window": true
+  },
+  {
+    "id": "20260827_603938.SH",
+    "touch5_anytime_in_fixed_window": true,
+    "actual_exit": "deferred_or_gap_stop",
+    "touch5_from_t1_in_fixed_window": true
+  }
+]

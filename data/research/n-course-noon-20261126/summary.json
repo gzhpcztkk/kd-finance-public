@@ -1,0 +1,18 @@
+{
+  "as_of": "2026-11-26 morning close snapshot",
+  "received": "2026-11-26T11:54:36.281465+08:00",
+  "universe": 5581,
+  "returned": 5581,
+  "valid": 5578,
+  "up": 2379,
+  "down": 2939,
+  "flat": 260,
+  "event_start": "20261028",
+  "event_end": "20261124",
+  "event_days": 20,
+  "first_board_events": 982,
+  "geometry": 360,
+  "unbroken_geometry": 102,
+  "shortlist": 31,
+  "failed_jobs": []
+}

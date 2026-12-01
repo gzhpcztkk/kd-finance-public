@@ -1,0 +1,3372 @@
+[
+  {
+    "code": "000707.SZ",
+    "d1": "20261117",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "002242.SZ",
+    "d1": "20261117",
+    "reason": "d3_above"
+  },
+  {
+    "code": "002451.SZ",
+    "d1": "20261117",
+    "reason": "flat_range_pending"
+  },
+  {
+    "code": "002535.SZ",
+    "d1": "20261117",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "002584.SZ",
+    "d1": "20261117",
+    "reason": "d3_above"
+  },
+  {
+    "code": "002652.SZ",
+    "d1": "20261117",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "002771.SZ",
+    "d1": "20261117",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "002843.SZ",
+    "d1": "20261117",
+    "reason": "broken"
+  },
+  {
+    "code": "002855.SZ",
+    "d1": "20261117",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "002889.SZ",
+    "d1": "20261117",
+    "reason": "shadow"
+  },
+  {
+    "code": "002912.SZ",
+    "d1": "20261117",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "002983.SZ",
+    "d1": "20261117",
+    "reason": "d3_above"
+  },
+  {
+    "code": "300786.SZ",
+    "d1": "20261117",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "301209.SZ",
+    "d1": "20261117",
+    "reason": "shadow"
+  },
+  {
+    "code": "301288.SZ",
+    "d1": "20261117",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "301391.SZ",
+    "d1": "20261117",
+    "reason": "d3_above"
+  },
+  {
+    "code": "600202.SH",
+    "d1": "20261117",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "600206.SH",
+    "d1": "20261117",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "600261.SH",
+    "d1": "20261117",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "600410.SH",
+    "d1": "20261117",
+    "reason": "shadow"
+  },
+  {
+    "code": "600467.SH",
+    "d1": "20261117",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "600619.SH",
+    "d1": "20261117",
+    "reason": "d3_above"
+  },
+  {
+    "code": "600881.SH",
+    "d1": "20261117",
+    "reason": "flat_range_pending"
+  },
+  {
+    "code": "603030.SH",
+    "d1": "20261117",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "603078.SH",
+    "d1": "20261117",
+    "reason": "d3_above"
+  },
+  {
+    "code": "603206.SH",
+    "d1": "20261117",
+    "reason": "broken"
+  },
+  {
+    "code": "603297.SH",
+    "d1": "20261117",
+    "reason": "broken"
+  },
+  {
+    "code": "603324.SH",
+    "d1": "20261117",
+    "reason": "d3_above"
+  },
+  {
+    "code": "603931.SH",
+    "d1": "20261117",
+    "reason": "d3_above"
+  },
+  {
+    "code": "000156.SZ",
+    "d1": "20261116",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "000521.SZ",
+    "d1": "20261116",
+    "reason": "shadow"
+  },
+  {
+    "code": "000533.SZ",
+    "d1": "20261116",
+    "reason": "broken"
+  },
+  {
+    "code": "000628.SZ",
+    "d1": "20261116",
+    "reason": "broken"
+  },
+  {
+    "code": "001318.SZ",
+    "d1": "20261116",
+    "reason": "broken"
+  },
+  {
+    "code": "002035.SZ",
+    "d1": "20261116",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "002058.SZ",
+    "d1": "20261116",
+    "reason": "broken"
+  },
+  {
+    "code": "002356.SZ",
+    "d1": "20261116",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "002419.SZ",
+    "d1": "20261116",
+    "reason": "broken"
+  },
+  {
+    "code": "002861.SZ",
+    "d1": "20261116",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "002959.SZ",
+    "d1": "20261116",
+    "reason": "d3_above"
+  },
+  {
+    "code": "300530.SZ",
+    "d1": "20261116",
+    "reason": "shadow"
+  },
+  {
+    "code": "300824.SZ",
+    "d1": "20261116",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "600386.SH",
+    "d1": "20261116",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "600822.SH",
+    "d1": "20261116",
+    "reason": "shadow"
+  },
+  {
+    "code": "600936.SH",
+    "d1": "20261116",
+    "reason": "shadow"
+  },
+  {
+    "code": "601188.SH",
+    "d1": "20261116",
+    "reason": "d3_above"
+  },
+  {
+    "code": "601929.SH",
+    "d1": "20261116",
+    "reason": "broken"
+  },
+  {
+    "code": "603118.SH",
+    "d1": "20261116",
+    "reason": "d3_above"
+  },
+  {
+    "code": "603983.SH",
+    "d1": "20261116",
+    "reason": "shadow"
+  },
+  {
+    "code": "000026.SZ",
+    "d1": "20261111",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "000407.SZ",
+    "d1": "20261111",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "000545.SZ",
+    "d1": "20261111",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "000631.SZ",
+    "d1": "20261111",
+    "reason": "shadow"
+  },
+  {
+    "code": "000635.SZ",
+    "d1": "20261111",
+    "reason": "missing"
+  },
+  {
+    "code": "001282.SZ",
+    "d1": "20261111",
+    "reason": "d3_above"
+  },
+  {
+    "code": "001331.SZ",
+    "d1": "20261111",
+    "reason": "broken"
+  },
+  {
+    "code": "002076.SZ",
+    "d1": "20261111",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "002110.SZ",
+    "d1": "20261111",
+    "reason": "broken"
+  },
+  {
+    "code": "002148.SZ",
+    "d1": "20261111",
+    "reason": "d3_above"
+  },
+  {
+    "code": "002154.SZ",
+    "d1": "20261111",
+    "reason": "broken"
+  },
+  {
+    "code": "002164.SZ",
+    "d1": "20261111",
+    "reason": "d3_above"
+  },
+  {
+    "code": "002278.SZ",
+    "d1": "20261111",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "002281.SZ",
+    "d1": "20261111",
+    "reason": "shadow"
+  },
+  {
+    "code": "002362.SZ",
+    "d1": "20261111",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "002384.SZ",
+    "d1": "20261111",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "002463.SZ",
+    "d1": "20261111",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "002520.SZ",
+    "d1": "20261111",
+    "reason": "d3_above"
+  },
+  {
+    "code": "002529.SZ",
+    "d1": "20261111",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "002593.SZ",
+    "d1": "20261111",
+    "reason": "broken"
+  },
+  {
+    "code": "002633.SZ",
+    "d1": "20261111",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "002703.SZ",
+    "d1": "20261111",
+    "reason": "shadow"
+  },
+  {
+    "code": "002713.SZ",
+    "d1": "20261111",
+    "reason": "shadow"
+  },
+  {
+    "code": "002765.SZ",
+    "d1": "20261111",
+    "reason": "shadow"
+  },
+  {
+    "code": "002779.SZ",
+    "d1": "20261111",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "002795.SZ",
+    "d1": "20261111",
+    "reason": "shadow"
+  },
+  {
+    "code": "002837.SZ",
+    "d1": "20261111",
+    "reason": "shadow"
+  },
+  {
+    "code": "002886.SZ",
+    "d1": "20261111",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "002913.SZ",
+    "d1": "20261111",
+    "reason": "broken"
+  },
+  {
+    "code": "002916.SZ",
+    "d1": "20261111",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "002919.SZ",
+    "d1": "20261111",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "002957.SZ",
+    "d1": "20261111",
+    "reason": "shadow"
+  },
+  {
+    "code": "002975.SZ",
+    "d1": "20261111",
+    "reason": "shadow"
+  },
+  {
+    "code": "002980.SZ",
+    "d1": "20261111",
+    "reason": "shadow"
+  },
+  {
+    "code": "003032.SZ",
+    "d1": "20261111",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "300473.SZ",
+    "d1": "20261111",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "300990.SZ",
+    "d1": "20261111",
+    "reason": "broken"
+  },
+  {
+    "code": "301052.SZ",
+    "d1": "20261111",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "301486.SZ",
+    "d1": "20261111",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "301596.SZ",
+    "d1": "20261111",
+    "reason": "broken"
+  },
+  {
+    "code": "301636.SZ",
+    "d1": "20261111",
+    "reason": "shadow"
+  },
+  {
+    "code": "600076.SH",
+    "d1": "20261111",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "600103.SH",
+    "d1": "20261111",
+    "reason": "shadow"
+  },
+  {
+    "code": "600162.SH",
+    "d1": "20261111",
+    "reason": "shadow"
+  },
+  {
+    "code": "600228.SH",
+    "d1": "20261111",
+    "reason": "d3_above"
+  },
+  {
+    "code": "600293.SH",
+    "d1": "20261111",
+    "reason": "shadow"
+  },
+  {
+    "code": "600629.SH",
+    "d1": "20261111",
+    "reason": "d3_above"
+  },
+  {
+    "code": "600776.SH",
+    "d1": "20261111",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "600876.SH",
+    "d1": "20261111",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "601869.SH",
+    "d1": "20261111",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "603028.SH",
+    "d1": "20261111",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "603040.SH",
+    "d1": "20261111",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "603042.SH",
+    "d1": "20261111",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "603083.SH",
+    "d1": "20261111",
+    "reason": "shadow"
+  },
+  {
+    "code": "603135.SH",
+    "d1": "20261111",
+    "reason": "broken"
+  },
+  {
+    "code": "603228.SH",
+    "d1": "20261111",
+    "reason": "shadow"
+  },
+  {
+    "code": "603258.SH",
+    "d1": "20261111",
+    "reason": "broken"
+  },
+  {
+    "code": "603289.SH",
+    "d1": "20261111",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "603330.SH",
+    "d1": "20261111",
+    "reason": "broken"
+  },
+  {
+    "code": "603396.SH",
+    "d1": "20261111",
+    "reason": "flat_range_pending"
+  },
+  {
+    "code": "603586.SH",
+    "d1": "20261111",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "603725.SH",
+    "d1": "20261111",
+    "reason": "amount"
+  },
+  {
+    "code": "603730.SH",
+    "d1": "20261111",
+    "reason": "broken"
+  },
+  {
+    "code": "688135.SH",
+    "d1": "20261111",
+    "reason": "d3_above"
+  },
+  {
+    "code": "688498.SH",
+    "d1": "20261111",
+    "reason": "shadow"
+  },
+  {
+    "code": "000525.SZ",
+    "d1": "20261106",
+    "reason": "broken"
+  },
+  {
+    "code": "000595.SZ",
+    "d1": "20261106",
+    "reason": "shadow"
+  },
+  {
+    "code": "001258.SZ",
+    "d1": "20261106",
+    "reason": "shadow"
+  },
+  {
+    "code": "001308.SZ",
+    "d1": "20261106",
+    "reason": "d3_above"
+  },
+  {
+    "code": "001316.SZ",
+    "d1": "20261106",
+    "reason": "shadow"
+  },
+  {
+    "code": "002310.SZ",
+    "d1": "20261106",
+    "reason": "d3_above"
+  },
+  {
+    "code": "002712.SZ",
+    "d1": "20261106",
+    "reason": "d3_above"
+  },
+  {
+    "code": "002889.SZ",
+    "d1": "20261106",
+    "reason": "d3_above"
+  },
+  {
+    "code": "002973.SZ",
+    "d1": "20261106",
+    "reason": "d3_above"
+  },
+  {
+    "code": "300237.SZ",
+    "d1": "20261106",
+    "reason": "broken"
+  },
+  {
+    "code": "300686.SZ",
+    "d1": "20261106",
+    "reason": "d3_above"
+  },
+  {
+    "code": "600156.SH",
+    "d1": "20261106",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "600207.SH",
+    "d1": "20261106",
+    "reason": "broken"
+  },
+  {
+    "code": "600229.SH",
+    "d1": "20261106",
+    "reason": "d3_above"
+  },
+  {
+    "code": "600278.SH",
+    "d1": "20261106",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "600327.SH",
+    "d1": "20261106",
+    "reason": "d3_above"
+  },
+  {
+    "code": "600371.SH",
+    "d1": "20261106",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "600540.SH",
+    "d1": "20261106",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "601188.SH",
+    "d1": "20261106",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "601595.SH",
+    "d1": "20261106",
+    "reason": "d3_above"
+  },
+  {
+    "code": "603366.SH",
+    "d1": "20261106",
+    "reason": "d3_above"
+  },
+  {
+    "code": "000593.SZ",
+    "d1": "20261110",
+    "reason": "broken"
+  },
+  {
+    "code": "000678.SZ",
+    "d1": "20261110",
+    "reason": "d3_above"
+  },
+  {
+    "code": "000782.SZ",
+    "d1": "20261110",
+    "reason": "shadow"
+  },
+  {
+    "code": "000810.SZ",
+    "d1": "20261110",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "001232.SZ",
+    "d1": "20261110",
+    "reason": "broken"
+  },
+  {
+    "code": "001308.SZ",
+    "d1": "20261110",
+    "reason": "broken"
+  },
+  {
+    "code": "001314.SZ",
+    "d1": "20261110",
+    "reason": "broken"
+  },
+  {
+    "code": "001318.SZ",
+    "d1": "20261110",
+    "reason": "d3_above"
+  },
+  {
+    "code": "001339.SZ",
+    "d1": "20261110",
+    "reason": "broken"
+  },
+  {
+    "code": "002009.SZ",
+    "d1": "20261110",
+    "reason": "broken"
+  },
+  {
+    "code": "002021.SZ",
+    "d1": "20261110",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "002036.SZ",
+    "d1": "20261110",
+    "reason": "broken"
+  },
+  {
+    "code": "002045.SZ",
+    "d1": "20261110",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "002048.SZ",
+    "d1": "20261110",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "002160.SZ",
+    "d1": "20261110",
+    "reason": "broken"
+  },
+  {
+    "code": "002209.SZ",
+    "d1": "20261110",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "002238.SZ",
+    "d1": "20261110",
+    "reason": "broken"
+  },
+  {
+    "code": "002303.SZ",
+    "d1": "20261110",
+    "reason": "shadow"
+  },
+  {
+    "code": "002313.SZ",
+    "d1": "20261110",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "002324.SZ",
+    "d1": "20261110",
+    "reason": "d3_above"
+  },
+  {
+    "code": "002343.SZ",
+    "d1": "20261110",
+    "reason": "d3_above"
+  },
+  {
+    "code": "002376.SZ",
+    "d1": "20261110",
+    "reason": "shadow"
+  },
+  {
+    "code": "002425.SZ",
+    "d1": "20261110",
+    "reason": "broken"
+  },
+  {
+    "code": "002432.SZ",
+    "d1": "20261110",
+    "reason": "broken"
+  },
+  {
+    "code": "002535.SZ",
+    "d1": "20261110",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "002614.SZ",
+    "d1": "20261110",
+    "reason": "broken"
+  },
+  {
+    "code": "002631.SZ",
+    "d1": "20261110",
+    "reason": "broken"
+  },
+  {
+    "code": "002664.SZ",
+    "d1": "20261110",
+    "reason": "broken"
+  },
+  {
+    "code": "002861.SZ",
+    "d1": "20261110",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "002865.SZ",
+    "d1": "20261110",
+    "reason": "shadow"
+  },
+  {
+    "code": "002870.SZ",
+    "d1": "20261110",
+    "reason": "broken"
+  },
+  {
+    "code": "002876.SZ",
+    "d1": "20261110",
+    "reason": "broken"
+  },
+  {
+    "code": "002905.SZ",
+    "d1": "20261110",
+    "reason": "broken"
+  },
+  {
+    "code": "002981.SZ",
+    "d1": "20261110",
+    "reason": "broken"
+  },
+  {
+    "code": "002995.SZ",
+    "d1": "20261110",
+    "reason": "broken"
+  },
+  {
+    "code": "300052.SZ",
+    "d1": "20261110",
+    "reason": "shadow"
+  },
+  {
+    "code": "300264.SZ",
+    "d1": "20261110",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "300426.SZ",
+    "d1": "20261110",
+    "reason": "broken"
+  },
+  {
+    "code": "300556.SZ",
+    "d1": "20261110",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "300613.SZ",
+    "d1": "20261110",
+    "reason": "shadow"
+  },
+  {
+    "code": "301255.SZ",
+    "d1": "20261110",
+    "reason": "broken"
+  },
+  {
+    "code": "301314.SZ",
+    "d1": "20261110",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "600261.SH",
+    "d1": "20261110",
+    "reason": "d3_above"
+  },
+  {
+    "code": "600281.SH",
+    "d1": "20261110",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "600510.SH",
+    "d1": "20261110",
+    "reason": "broken"
+  },
+  {
+    "code": "600778.SH",
+    "d1": "20261110",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "600793.SH",
+    "d1": "20261110",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "600829.SH",
+    "d1": "20261110",
+    "reason": "shadow"
+  },
+  {
+    "code": "601595.SH",
+    "d1": "20261110",
+    "reason": "broken"
+  },
+  {
+    "code": "603037.SH",
+    "d1": "20261110",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "603058.SH",
+    "d1": "20261110",
+    "reason": "broken"
+  },
+  {
+    "code": "603215.SH",
+    "d1": "20261110",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "603278.SH",
+    "d1": "20261110",
+    "reason": "shadow"
+  },
+  {
+    "code": "603283.SH",
+    "d1": "20261110",
+    "reason": "d3_above"
+  },
+  {
+    "code": "603381.SH",
+    "d1": "20261110",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "603466.SH",
+    "d1": "20261110",
+    "reason": "broken"
+  },
+  {
+    "code": "603533.SH",
+    "d1": "20261110",
+    "reason": "broken"
+  },
+  {
+    "code": "603536.SH",
+    "d1": "20261110",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "603598.SH",
+    "d1": "20261110",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "603602.SH",
+    "d1": "20261110",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "603666.SH",
+    "d1": "20261110",
+    "reason": "broken"
+  },
+  {
+    "code": "603679.SH",
+    "d1": "20261110",
+    "reason": "d3_above"
+  },
+  {
+    "code": "603809.SH",
+    "d1": "20261110",
+    "reason": "broken"
+  },
+  {
+    "code": "603893.SH",
+    "d1": "20261110",
+    "reason": "broken"
+  },
+  {
+    "code": "603955.SH",
+    "d1": "20261110",
+    "reason": "shadow"
+  },
+  {
+    "code": "605255.SH",
+    "d1": "20261110",
+    "reason": "d3_above"
+  },
+  {
+    "code": "605258.SH",
+    "d1": "20261110",
+    "reason": "broken"
+  },
+  {
+    "code": "605398.SH",
+    "d1": "20261110",
+    "reason": "broken"
+  },
+  {
+    "code": "605488.SH",
+    "d1": "20261110",
+    "reason": "broken"
+  },
+  {
+    "code": "605577.SH",
+    "d1": "20261110",
+    "reason": "broken"
+  },
+  {
+    "code": "605598.SH",
+    "d1": "20261110",
+    "reason": "shadow"
+  },
+  {
+    "code": "688611.SH",
+    "d1": "20261110",
+    "reason": "broken"
+  },
+  {
+    "code": "688781.SH",
+    "d1": "20261110",
+    "reason": "broken"
+  },
+  {
+    "code": "000026.SZ",
+    "d1": "20261109",
+    "reason": "d3_above"
+  },
+  {
+    "code": "000530.SZ",
+    "d1": "20261109",
+    "reason": "d3_above"
+  },
+  {
+    "code": "000823.SZ",
+    "d1": "20261109",
+    "reason": "d3_above"
+  },
+  {
+    "code": "001226.SZ",
+    "d1": "20261109",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "001331.SZ",
+    "d1": "20261109",
+    "reason": "d3_above"
+  },
+  {
+    "code": "001379.SZ",
+    "d1": "20261109",
+    "reason": "broken"
+  },
+  {
+    "code": "001388.SZ",
+    "d1": "20261109",
+    "reason": "d3_above"
+  },
+  {
+    "code": "001390.SZ",
+    "d1": "20261109",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "002037.SZ",
+    "d1": "20261109",
+    "reason": "flat_range_pending"
+  },
+  {
+    "code": "002124.SZ",
+    "d1": "20261109",
+    "reason": "broken"
+  },
+  {
+    "code": "002149.SZ",
+    "d1": "20261109",
+    "reason": "d3_above"
+  },
+  {
+    "code": "002172.SZ",
+    "d1": "20261109",
+    "reason": "shadow"
+  },
+  {
+    "code": "002347.SZ",
+    "d1": "20261109",
+    "reason": "amount"
+  },
+  {
+    "code": "002488.SZ",
+    "d1": "20261109",
+    "reason": "broken"
+  },
+  {
+    "code": "002565.SZ",
+    "d1": "20261109",
+    "reason": "broken"
+  },
+  {
+    "code": "002596.SZ",
+    "d1": "20261109",
+    "reason": "d3_above"
+  },
+  {
+    "code": "002638.SZ",
+    "d1": "20261109",
+    "reason": "d3_above"
+  },
+  {
+    "code": "002639.SZ",
+    "d1": "20261109",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "002708.SZ",
+    "d1": "20261109",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "002811.SZ",
+    "d1": "20261109",
+    "reason": "broken"
+  },
+  {
+    "code": "002864.SZ",
+    "d1": "20261109",
+    "reason": "broken"
+  },
+  {
+    "code": "002913.SZ",
+    "d1": "20261109",
+    "reason": "d3_above"
+  },
+  {
+    "code": "002931.SZ",
+    "d1": "20261109",
+    "reason": "d3_above"
+  },
+  {
+    "code": "003004.SZ",
+    "d1": "20261109",
+    "reason": "d3_above"
+  },
+  {
+    "code": "301010.SZ",
+    "d1": "20261109",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "301226.SZ",
+    "d1": "20261109",
+    "reason": "broken"
+  },
+  {
+    "code": "301718.SZ",
+    "d1": "20261109",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "600121.SH",
+    "d1": "20261109",
+    "reason": "broken"
+  },
+  {
+    "code": "600609.SH",
+    "d1": "20261109",
+    "reason": "d3_above"
+  },
+  {
+    "code": "600715.SH",
+    "d1": "20261109",
+    "reason": "d3_above"
+  },
+  {
+    "code": "600776.SH",
+    "d1": "20261109",
+    "reason": "d3_above"
+  },
+  {
+    "code": "600792.SH",
+    "d1": "20261109",
+    "reason": "broken"
+  },
+  {
+    "code": "600838.SH",
+    "d1": "20261109",
+    "reason": "d3_above"
+  },
+  {
+    "code": "600853.SH",
+    "d1": "20261109",
+    "reason": "shadow"
+  },
+  {
+    "code": "600892.SH",
+    "d1": "20261109",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "603121.SH",
+    "d1": "20261109",
+    "reason": "d3_above"
+  },
+  {
+    "code": "603286.SH",
+    "d1": "20261109",
+    "reason": "d3_above"
+  },
+  {
+    "code": "603389.SH",
+    "d1": "20261109",
+    "reason": "d3_above"
+  },
+  {
+    "code": "603660.SH",
+    "d1": "20261109",
+    "reason": "d3_above"
+  },
+  {
+    "code": "603683.SH",
+    "d1": "20261109",
+    "reason": "d3_above"
+  },
+  {
+    "code": "603703.SH",
+    "d1": "20261109",
+    "reason": "broken"
+  },
+  {
+    "code": "603706.SH",
+    "d1": "20261109",
+    "reason": "d3_above"
+  },
+  {
+    "code": "603920.SH",
+    "d1": "20261109",
+    "reason": "d3_above"
+  },
+  {
+    "code": "688585.SH",
+    "d1": "20261109",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "000029.SZ",
+    "d1": "20261105",
+    "reason": "broken"
+  },
+  {
+    "code": "000428.SZ",
+    "d1": "20261105",
+    "reason": "broken"
+  },
+  {
+    "code": "000533.SZ",
+    "d1": "20261105",
+    "reason": "d3_above"
+  },
+  {
+    "code": "000700.SZ",
+    "d1": "20261105",
+    "reason": "d3_above"
+  },
+  {
+    "code": "000710.SZ",
+    "d1": "20261105",
+    "reason": "d3_above"
+  },
+  {
+    "code": "000995.SZ",
+    "d1": "20261105",
+    "reason": "d3_above"
+  },
+  {
+    "code": "001269.SZ",
+    "d1": "20261105",
+    "reason": "broken"
+  },
+  {
+    "code": "001330.SZ",
+    "d1": "20261105",
+    "reason": "d3_above"
+  },
+  {
+    "code": "001393.SZ",
+    "d1": "20261105",
+    "reason": "broken"
+  },
+  {
+    "code": "002045.SZ",
+    "d1": "20261105",
+    "reason": "d3_above"
+  },
+  {
+    "code": "002086.SZ",
+    "d1": "20261105",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "002131.SZ",
+    "d1": "20261105",
+    "reason": "broken"
+  },
+  {
+    "code": "002135.SZ",
+    "d1": "20261105",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "002307.SZ",
+    "d1": "20261105",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "002313.SZ",
+    "d1": "20261105",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "002318.SZ",
+    "d1": "20261105",
+    "reason": "broken"
+  },
+  {
+    "code": "002343.SZ",
+    "d1": "20261105",
+    "reason": "shadow"
+  },
+  {
+    "code": "002421.SZ",
+    "d1": "20261105",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "002506.SZ",
+    "d1": "20261105",
+    "reason": "broken"
+  },
+  {
+    "code": "002596.SZ",
+    "d1": "20261105",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "002773.SZ",
+    "d1": "20261105",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "002865.SZ",
+    "d1": "20261105",
+    "reason": "shadow"
+  },
+  {
+    "code": "002929.SZ",
+    "d1": "20261105",
+    "reason": "shadow"
+  },
+  {
+    "code": "300049.SZ",
+    "d1": "20261105",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "300071.SZ",
+    "d1": "20261105",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "300093.SZ",
+    "d1": "20261105",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "300493.SZ",
+    "d1": "20261105",
+    "reason": "broken"
+  },
+  {
+    "code": "300709.SZ",
+    "d1": "20261105",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "301000.SZ",
+    "d1": "20261105",
+    "reason": "d3_above"
+  },
+  {
+    "code": "301209.SZ",
+    "d1": "20261105",
+    "reason": "d3_above"
+  },
+  {
+    "code": "600261.SH",
+    "d1": "20261105",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "600396.SH",
+    "d1": "20261105",
+    "reason": "broken"
+  },
+  {
+    "code": "600481.SH",
+    "d1": "20261105",
+    "reason": "broken"
+  },
+  {
+    "code": "600539.SH",
+    "d1": "20261105",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "600569.SH",
+    "d1": "20261105",
+    "reason": "broken"
+  },
+  {
+    "code": "600683.SH",
+    "d1": "20261105",
+    "reason": "shadow"
+  },
+  {
+    "code": "600865.SH",
+    "d1": "20261105",
+    "reason": "d3_above"
+  },
+  {
+    "code": "600986.SH",
+    "d1": "20261105",
+    "reason": "broken"
+  },
+  {
+    "code": "601929.SH",
+    "d1": "20261105",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "603068.SH",
+    "d1": "20261105",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "603098.SH",
+    "d1": "20261105",
+    "reason": "shadow"
+  },
+  {
+    "code": "603151.SH",
+    "d1": "20261105",
+    "reason": "d3_above"
+  },
+  {
+    "code": "603185.SH",
+    "d1": "20261105",
+    "reason": "shadow"
+  },
+  {
+    "code": "603212.SH",
+    "d1": "20261105",
+    "reason": "broken"
+  },
+  {
+    "code": "603297.SH",
+    "d1": "20261105",
+    "reason": "d3_above"
+  },
+  {
+    "code": "603313.SH",
+    "d1": "20261105",
+    "reason": "broken"
+  },
+  {
+    "code": "603500.SH",
+    "d1": "20261105",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "603682.SH",
+    "d1": "20261105",
+    "reason": "d3_above"
+  },
+  {
+    "code": "603699.SH",
+    "d1": "20261105",
+    "reason": "broken"
+  },
+  {
+    "code": "603737.SH",
+    "d1": "20261105",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "603876.SH",
+    "d1": "20261105",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "603956.SH",
+    "d1": "20261105",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "603990.SH",
+    "d1": "20261105",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "605069.SH",
+    "d1": "20261105",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "605188.SH",
+    "d1": "20261105",
+    "reason": "d3_above"
+  },
+  {
+    "code": "605339.SH",
+    "d1": "20261105",
+    "reason": "shadow"
+  },
+  {
+    "code": "688109.SH",
+    "d1": "20261105",
+    "reason": "d3_above"
+  },
+  {
+    "code": "688316.SH",
+    "d1": "20261105",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "688429.SH",
+    "d1": "20261105",
+    "reason": "shadow"
+  },
+  {
+    "code": "688648.SH",
+    "d1": "20261105",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "000595.SZ",
+    "d1": "20261113",
+    "reason": "broken"
+  },
+  {
+    "code": "000665.SZ",
+    "d1": "20261113",
+    "reason": "broken"
+  },
+  {
+    "code": "000766.SZ",
+    "d1": "20261113",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "000819.SZ",
+    "d1": "20261113",
+    "reason": "broken"
+  },
+  {
+    "code": "001393.SZ",
+    "d1": "20261113",
+    "reason": "d3_above"
+  },
+  {
+    "code": "002042.SZ",
+    "d1": "20261113",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "002124.SZ",
+    "d1": "20261113",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "002425.SZ",
+    "d1": "20261113",
+    "reason": "d3_above"
+  },
+  {
+    "code": "002520.SZ",
+    "d1": "20261113",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "002548.SZ",
+    "d1": "20261113",
+    "reason": "shadow"
+  },
+  {
+    "code": "002685.SZ",
+    "d1": "20261113",
+    "reason": "d3_above"
+  },
+  {
+    "code": "002748.SZ",
+    "d1": "20261113",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "002819.SZ",
+    "d1": "20261113",
+    "reason": "shadow"
+  },
+  {
+    "code": "002853.SZ",
+    "d1": "20261113",
+    "reason": "broken"
+  },
+  {
+    "code": "002905.SZ",
+    "d1": "20261113",
+    "reason": "shadow"
+  },
+  {
+    "code": "300237.SZ",
+    "d1": "20261113",
+    "reason": "broken"
+  },
+  {
+    "code": "300528.SZ",
+    "d1": "20261113",
+    "reason": "broken"
+  },
+  {
+    "code": "600410.SH",
+    "d1": "20261113",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "600651.SH",
+    "d1": "20261113",
+    "reason": "shadow"
+  },
+  {
+    "code": "600715.SH",
+    "d1": "20261113",
+    "reason": "broken"
+  },
+  {
+    "code": "600977.SH",
+    "d1": "20261113",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "603103.SH",
+    "d1": "20261113",
+    "reason": "broken"
+  },
+  {
+    "code": "603166.SH",
+    "d1": "20261113",
+    "reason": "broken"
+  },
+  {
+    "code": "603286.SH",
+    "d1": "20261113",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "603636.SH",
+    "d1": "20261113",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "603686.SH",
+    "d1": "20261113",
+    "reason": "broken"
+  },
+  {
+    "code": "603767.SH",
+    "d1": "20261113",
+    "reason": "broken"
+  },
+  {
+    "code": "605318.SH",
+    "d1": "20261113",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "000573.SZ",
+    "d1": "20261112",
+    "reason": "flat_range_pending"
+  },
+  {
+    "code": "000995.SZ",
+    "d1": "20261112",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "001358.SZ",
+    "d1": "20261112",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "002021.SZ",
+    "d1": "20261112",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "002086.SZ",
+    "d1": "20261112",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "002172.SZ",
+    "d1": "20261112",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "002187.SZ",
+    "d1": "20261112",
+    "reason": "d3_above"
+  },
+  {
+    "code": "002205.SZ",
+    "d1": "20261112",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "002628.SZ",
+    "d1": "20261112",
+    "reason": "shadow"
+  },
+  {
+    "code": "002693.SZ",
+    "d1": "20261112",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "002696.SZ",
+    "d1": "20261112",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "600558.SH",
+    "d1": "20261112",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "600569.SH",
+    "d1": "20261112",
+    "reason": "shadow"
+  },
+  {
+    "code": "600802.SH",
+    "d1": "20261112",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "600853.SH",
+    "d1": "20261112",
+    "reason": "d3_above"
+  },
+  {
+    "code": "600857.SH",
+    "d1": "20261112",
+    "reason": "broken"
+  },
+  {
+    "code": "601091.SH",
+    "d1": "20261112",
+    "reason": "broken"
+  },
+  {
+    "code": "601188.SH",
+    "d1": "20261112",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "601566.SH",
+    "d1": "20261112",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "601606.SH",
+    "d1": "20261112",
+    "reason": "d3_above"
+  },
+  {
+    "code": "601929.SH",
+    "d1": "20261112",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "603175.SH",
+    "d1": "20261112",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "603958.SH",
+    "d1": "20261112",
+    "reason": "broken"
+  },
+  {
+    "code": "605169.SH",
+    "d1": "20261112",
+    "reason": "broken"
+  },
+  {
+    "code": "605222.SH",
+    "d1": "20261112",
+    "reason": "shadow"
+  },
+  {
+    "code": "000017.SZ",
+    "d1": "20261104",
+    "reason": "shadow"
+  },
+  {
+    "code": "000096.SZ",
+    "d1": "20261104",
+    "reason": "flat_range_pending"
+  },
+  {
+    "code": "000426.SZ",
+    "d1": "20261104",
+    "reason": "broken"
+  },
+  {
+    "code": "000506.SZ",
+    "d1": "20261104",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "000530.SZ",
+    "d1": "20261104",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "000603.SZ",
+    "d1": "20261104",
+    "reason": "d3_above"
+  },
+  {
+    "code": "000657.SZ",
+    "d1": "20261104",
+    "reason": "shadow"
+  },
+  {
+    "code": "000919.SZ",
+    "d1": "20261104",
+    "reason": "shadow"
+  },
+  {
+    "code": "000962.SZ",
+    "d1": "20261104",
+    "reason": "shadow"
+  },
+  {
+    "code": "000975.SZ",
+    "d1": "20261104",
+    "reason": "d3_above"
+  },
+  {
+    "code": "001233.SZ",
+    "d1": "20261104",
+    "reason": "shadow"
+  },
+  {
+    "code": "001282.SZ",
+    "d1": "20261104",
+    "reason": "broken"
+  },
+  {
+    "code": "001337.SZ",
+    "d1": "20261104",
+    "reason": "broken"
+  },
+  {
+    "code": "001339.SZ",
+    "d1": "20261104",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "001359.SZ",
+    "d1": "20261104",
+    "reason": "broken"
+  },
+  {
+    "code": "001360.SZ",
+    "d1": "20261104",
+    "reason": "shadow"
+  },
+  {
+    "code": "001389.SZ",
+    "d1": "20261104",
+    "reason": "broken"
+  },
+  {
+    "code": "002008.SZ",
+    "d1": "20261104",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "002081.SZ",
+    "d1": "20261104",
+    "reason": "shadow"
+  },
+  {
+    "code": "002155.SZ",
+    "d1": "20261104",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "002156.SZ",
+    "d1": "20261104",
+    "reason": "broken"
+  },
+  {
+    "code": "002222.SZ",
+    "d1": "20261104",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "002275.SZ",
+    "d1": "20261104",
+    "reason": "d3_above"
+  },
+  {
+    "code": "002309.SZ",
+    "d1": "20261104",
+    "reason": "amount"
+  },
+  {
+    "code": "002317.SZ",
+    "d1": "20261104",
+    "reason": "shadow"
+  },
+  {
+    "code": "002353.SZ",
+    "d1": "20261104",
+    "reason": "broken"
+  },
+  {
+    "code": "002364.SZ",
+    "d1": "20261104",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "002371.SZ",
+    "d1": "20261104",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "002388.SZ",
+    "d1": "20261104",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "002409.SZ",
+    "d1": "20261104",
+    "reason": "shadow"
+  },
+  {
+    "code": "002428.SZ",
+    "d1": "20261104",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "002436.SZ",
+    "d1": "20261104",
+    "reason": "broken"
+  },
+  {
+    "code": "002463.SZ",
+    "d1": "20261104",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "002529.SZ",
+    "d1": "20261104",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "002536.SZ",
+    "d1": "20261104",
+    "reason": "shadow"
+  },
+  {
+    "code": "002565.SZ",
+    "d1": "20261104",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "002636.SZ",
+    "d1": "20261104",
+    "reason": "d3_above"
+  },
+  {
+    "code": "002674.SZ",
+    "d1": "20261104",
+    "reason": "broken"
+  },
+  {
+    "code": "002716.SZ",
+    "d1": "20261104",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "002741.SZ",
+    "d1": "20261104",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "002811.SZ",
+    "d1": "20261104",
+    "reason": "broken"
+  },
+  {
+    "code": "002821.SZ",
+    "d1": "20261104",
+    "reason": "broken"
+  },
+  {
+    "code": "002876.SZ",
+    "d1": "20261104",
+    "reason": "broken"
+  },
+  {
+    "code": "002916.SZ",
+    "d1": "20261104",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "002971.SZ",
+    "d1": "20261104",
+    "reason": "shadow"
+  },
+  {
+    "code": "002975.SZ",
+    "d1": "20261104",
+    "reason": "shadow"
+  },
+  {
+    "code": "002980.SZ",
+    "d1": "20261104",
+    "reason": "broken"
+  },
+  {
+    "code": "003021.SZ",
+    "d1": "20261104",
+    "reason": "d3_above"
+  },
+  {
+    "code": "003033.SZ",
+    "d1": "20261104",
+    "reason": "broken"
+  },
+  {
+    "code": "300139.SZ",
+    "d1": "20261104",
+    "reason": "broken"
+  },
+  {
+    "code": "300489.SZ",
+    "d1": "20261104",
+    "reason": "shadow"
+  },
+  {
+    "code": "300666.SZ",
+    "d1": "20261104",
+    "reason": "d3_above"
+  },
+  {
+    "code": "300788.SZ",
+    "d1": "20261104",
+    "reason": "broken"
+  },
+  {
+    "code": "300943.SZ",
+    "d1": "20261104",
+    "reason": "broken"
+  },
+  {
+    "code": "301070.SZ",
+    "d1": "20261104",
+    "reason": "d3_above"
+  },
+  {
+    "code": "301697.SZ",
+    "d1": "20261104",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "600206.SH",
+    "d1": "20261104",
+    "reason": "shadow"
+  },
+  {
+    "code": "600371.SH",
+    "d1": "20261104",
+    "reason": "d3_above"
+  },
+  {
+    "code": "600391.SH",
+    "d1": "20261104",
+    "reason": "d3_above"
+  },
+  {
+    "code": "600547.SH",
+    "d1": "20261104",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "600584.SH",
+    "d1": "20261104",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "600641.SH",
+    "d1": "20261104",
+    "reason": "d3_above"
+  },
+  {
+    "code": "600699.SH",
+    "d1": "20261104",
+    "reason": "broken"
+  },
+  {
+    "code": "600988.SH",
+    "d1": "20261104",
+    "reason": "broken"
+  },
+  {
+    "code": "601069.SH",
+    "d1": "20261104",
+    "reason": "broken"
+  },
+  {
+    "code": "601208.SH",
+    "d1": "20261104",
+    "reason": "shadow"
+  },
+  {
+    "code": "601212.SH",
+    "d1": "20261104",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "603048.SH",
+    "d1": "20261104",
+    "reason": "shadow"
+  },
+  {
+    "code": "603061.SH",
+    "d1": "20261104",
+    "reason": "broken"
+  },
+  {
+    "code": "603115.SH",
+    "d1": "20261104",
+    "reason": "shadow"
+  },
+  {
+    "code": "603127.SH",
+    "d1": "20261104",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "603186.SH",
+    "d1": "20261104",
+    "reason": "broken"
+  },
+  {
+    "code": "603203.SH",
+    "d1": "20261104",
+    "reason": "broken"
+  },
+  {
+    "code": "603248.SH",
+    "d1": "20261104",
+    "reason": "broken"
+  },
+  {
+    "code": "603256.SH",
+    "d1": "20261104",
+    "reason": "broken"
+  },
+  {
+    "code": "603259.SH",
+    "d1": "20261104",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "603283.SH",
+    "d1": "20261104",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "603598.SH",
+    "d1": "20261104",
+    "reason": "shadow"
+  },
+  {
+    "code": "603657.SH",
+    "d1": "20261104",
+    "reason": "d3_above"
+  },
+  {
+    "code": "603662.SH",
+    "d1": "20261104",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "603767.SH",
+    "d1": "20261104",
+    "reason": "broken"
+  },
+  {
+    "code": "603773.SH",
+    "d1": "20261104",
+    "reason": "shadow"
+  },
+  {
+    "code": "603777.SH",
+    "d1": "20261104",
+    "reason": "broken"
+  },
+  {
+    "code": "603950.SH",
+    "d1": "20261104",
+    "reason": "broken"
+  },
+  {
+    "code": "603955.SH",
+    "d1": "20261104",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "605111.SH",
+    "d1": "20261104",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "605287.SH",
+    "d1": "20261104",
+    "reason": "broken"
+  },
+  {
+    "code": "605288.SH",
+    "d1": "20261104",
+    "reason": "broken"
+  },
+  {
+    "code": "605376.SH",
+    "d1": "20261104",
+    "reason": "shadow"
+  },
+  {
+    "code": "688037.SH",
+    "d1": "20261104",
+    "reason": "shadow"
+  },
+  {
+    "code": "688072.SH",
+    "d1": "20261104",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "688200.SH",
+    "d1": "20261104",
+    "reason": "shadow"
+  },
+  {
+    "code": "688361.SH",
+    "d1": "20261104",
+    "reason": "shadow"
+  },
+  {
+    "code": "688409.SH",
+    "d1": "20261104",
+    "reason": "shadow"
+  },
+  {
+    "code": "688507.SH",
+    "d1": "20261104",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "688517.SH",
+    "d1": "20261104",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "688536.SH",
+    "d1": "20261104",
+    "reason": "broken"
+  },
+  {
+    "code": "688596.SH",
+    "d1": "20261104",
+    "reason": "shadow"
+  },
+  {
+    "code": "688652.SH",
+    "d1": "20261104",
+    "reason": "d3_above"
+  },
+  {
+    "code": "688809.SH",
+    "d1": "20261104",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "688835.SH",
+    "d1": "20261104",
+    "reason": "broken"
+  },
+  {
+    "code": "000151.SZ",
+    "d1": "20261103",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "000591.SZ",
+    "d1": "20261103",
+    "reason": "d3_above"
+  },
+  {
+    "code": "000608.SZ",
+    "d1": "20261103",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "000679.SZ",
+    "d1": "20261103",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "001318.SZ",
+    "d1": "20261103",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "002088.SZ",
+    "d1": "20261103",
+    "reason": "d3_above"
+  },
+  {
+    "code": "002105.SZ",
+    "d1": "20261103",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "002300.SZ",
+    "d1": "20261103",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "002522.SZ",
+    "d1": "20261103",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "002580.SZ",
+    "d1": "20261103",
+    "reason": "d3_above"
+  },
+  {
+    "code": "002652.SZ",
+    "d1": "20261103",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "002692.SZ",
+    "d1": "20261103",
+    "reason": "d3_above"
+  },
+  {
+    "code": "002696.SZ",
+    "d1": "20261103",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "002805.SZ",
+    "d1": "20261103",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "002992.SZ",
+    "d1": "20261103",
+    "reason": "broken"
+  },
+  {
+    "code": "600241.SH",
+    "d1": "20261103",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "600327.SH",
+    "d1": "20261103",
+    "reason": "d3_above"
+  },
+  {
+    "code": "600358.SH",
+    "d1": "20261103",
+    "reason": "broken"
+  },
+  {
+    "code": "600558.SH",
+    "d1": "20261103",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "600630.SH",
+    "d1": "20261103",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "600778.SH",
+    "d1": "20261103",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "600802.SH",
+    "d1": "20261103",
+    "reason": "d3_above"
+  },
+  {
+    "code": "601123.SH",
+    "d1": "20261103",
+    "reason": "broken"
+  },
+  {
+    "code": "601188.SH",
+    "d1": "20261103",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "601366.SH",
+    "d1": "20261103",
+    "reason": "broken"
+  },
+  {
+    "code": "601566.SH",
+    "d1": "20261103",
+    "reason": "d3_above"
+  },
+  {
+    "code": "603289.SH",
+    "d1": "20261103",
+    "reason": "flat_range_pending"
+  },
+  {
+    "code": "603381.SH",
+    "d1": "20261103",
+    "reason": "d3_above"
+  },
+  {
+    "code": "603402.SH",
+    "d1": "20261103",
+    "reason": "shadow"
+  },
+  {
+    "code": "603906.SH",
+    "d1": "20261103",
+    "reason": "d3_above"
+  },
+  {
+    "code": "605378.SH",
+    "d1": "20261103",
+    "reason": "d3_above"
+  },
+  {
+    "code": "605388.SH",
+    "d1": "20261103",
+    "reason": "flat_range_pending"
+  },
+  {
+    "code": "000656.SZ",
+    "d1": "20261119",
+    "reason": "shadow"
+  },
+  {
+    "code": "000678.SZ",
+    "d1": "20261119",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "001358.SZ",
+    "d1": "20261119",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "002077.SZ",
+    "d1": "20261119",
+    "reason": "d3_above"
+  },
+  {
+    "code": "002165.SZ",
+    "d1": "20261119",
+    "reason": "d3_above"
+  },
+  {
+    "code": "002242.SZ",
+    "d1": "20261119",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "002418.SZ",
+    "d1": "20261119",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "002420.SZ",
+    "d1": "20261119",
+    "reason": "flat_range_pending"
+  },
+  {
+    "code": "002579.SZ",
+    "d1": "20261119",
+    "reason": "d3_above"
+  },
+  {
+    "code": "301348.SZ",
+    "d1": "20261119",
+    "reason": "d3_above"
+  },
+  {
+    "code": "600520.SH",
+    "d1": "20261119",
+    "reason": "broken"
+  },
+  {
+    "code": "600619.SH",
+    "d1": "20261119",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "601616.SH",
+    "d1": "20261119",
+    "reason": "broken"
+  },
+  {
+    "code": "603078.SH",
+    "d1": "20261119",
+    "reason": "d3_above"
+  },
+  {
+    "code": "603813.SH",
+    "d1": "20261119",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "603928.SH",
+    "d1": "20261119",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "603931.SH",
+    "d1": "20261119",
+    "reason": "d3_above"
+  },
+  {
+    "code": "605178.SH",
+    "d1": "20261119",
+    "reason": "shadow"
+  },
+  {
+    "code": "000158.SZ",
+    "d1": "20261118",
+    "reason": "d3_above"
+  },
+  {
+    "code": "000410.SZ",
+    "d1": "20261118",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "000711.SZ",
+    "d1": "20261118",
+    "reason": "d3_above"
+  },
+  {
+    "code": "000815.SZ",
+    "d1": "20261118",
+    "reason": "broken"
+  },
+  {
+    "code": "000980.SZ",
+    "d1": "20261118",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "002042.SZ",
+    "d1": "20261118",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "002148.SZ",
+    "d1": "20261118",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "002194.SZ",
+    "d1": "20261118",
+    "reason": "broken"
+  },
+  {
+    "code": "002197.SZ",
+    "d1": "20261118",
+    "reason": "broken"
+  },
+  {
+    "code": "002272.SZ",
+    "d1": "20261118",
+    "reason": "broken"
+  },
+  {
+    "code": "002403.SZ",
+    "d1": "20261118",
+    "reason": "shadow"
+  },
+  {
+    "code": "002463.SZ",
+    "d1": "20261118",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "002916.SZ",
+    "d1": "20261118",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "002929.SZ",
+    "d1": "20261118",
+    "reason": "shadow"
+  },
+  {
+    "code": "002955.SZ",
+    "d1": "20261118",
+    "reason": "broken"
+  },
+  {
+    "code": "600162.SH",
+    "d1": "20261118",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "600186.SH",
+    "d1": "20261118",
+    "reason": "d3_above"
+  },
+  {
+    "code": "600336.SH",
+    "d1": "20261118",
+    "reason": "broken"
+  },
+  {
+    "code": "600405.SH",
+    "d1": "20261118",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "600839.SH",
+    "d1": "20261118",
+    "reason": "broken"
+  },
+  {
+    "code": "603220.SH",
+    "d1": "20261118",
+    "reason": "broken"
+  },
+  {
+    "code": "603629.SH",
+    "d1": "20261118",
+    "reason": "shadow"
+  },
+  {
+    "code": "603657.SH",
+    "d1": "20261118",
+    "reason": "broken"
+  },
+  {
+    "code": "603887.SH",
+    "d1": "20261118",
+    "reason": "broken"
+  },
+  {
+    "code": "688316.SH",
+    "d1": "20261118",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "000037.SZ",
+    "d1": "20261102",
+    "reason": "shadow"
+  },
+  {
+    "code": "000156.SZ",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "000530.SZ",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "000599.SZ",
+    "d1": "20261102",
+    "reason": "broken"
+  },
+  {
+    "code": "000607.SZ",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "000678.SZ",
+    "d1": "20261102",
+    "reason": "shadow"
+  },
+  {
+    "code": "000681.SZ",
+    "d1": "20261102",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "000819.SZ",
+    "d1": "20261102",
+    "reason": "shadow"
+  },
+  {
+    "code": "000892.SZ",
+    "d1": "20261102",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "001216.SZ",
+    "d1": "20261102",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "001225.SZ",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "001230.SZ",
+    "d1": "20261102",
+    "reason": "flat_range_pending"
+  },
+  {
+    "code": "001266.SZ",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "001330.SZ",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "002029.SZ",
+    "d1": "20261102",
+    "reason": "amount"
+  },
+  {
+    "code": "002045.SZ",
+    "d1": "20261102",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "002058.SZ",
+    "d1": "20261102",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "002094.SZ",
+    "d1": "20261102",
+    "reason": "shadow"
+  },
+  {
+    "code": "002095.SZ",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "002174.SZ",
+    "d1": "20261102",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "002181.SZ",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "002187.SZ",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "002238.SZ",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "002291.SZ",
+    "d1": "20261102",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "002292.SZ",
+    "d1": "20261102",
+    "reason": "shadow"
+  },
+  {
+    "code": "002362.SZ",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "002368.SZ",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "002425.SZ",
+    "d1": "20261102",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "002558.SZ",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "002578.SZ",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "002623.SZ",
+    "d1": "20261102",
+    "reason": "missing"
+  },
+  {
+    "code": "002712.SZ",
+    "d1": "20261102",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "002811.SZ",
+    "d1": "20261102",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "002827.SZ",
+    "d1": "20261102",
+    "reason": "flat_range_pending"
+  },
+  {
+    "code": "002929.SZ",
+    "d1": "20261102",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "002940.SZ",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "002949.SZ",
+    "d1": "20261102",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "002983.SZ",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "002995.SZ",
+    "d1": "20261102",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "003019.SZ",
+    "d1": "20261102",
+    "reason": "shadow"
+  },
+  {
+    "code": "300085.SZ",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "300182.SZ",
+    "d1": "20261102",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "300377.SZ",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "300413.SZ",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "300426.SZ",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "300508.SZ",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "300556.SZ",
+    "d1": "20261102",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "300781.SZ",
+    "d1": "20261102",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "300788.SZ",
+    "d1": "20261102",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "301052.SZ",
+    "d1": "20261102",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "301218.SZ",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "301262.SZ",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "301326.SZ",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "600020.SH",
+    "d1": "20261102",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "600088.SH",
+    "d1": "20261102",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "600109.SH",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "600199.SH",
+    "d1": "20261102",
+    "reason": "broken"
+  },
+  {
+    "code": "600229.SH",
+    "d1": "20261102",
+    "reason": "shadow"
+  },
+  {
+    "code": "600259.SH",
+    "d1": "20261102",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "600293.SH",
+    "d1": "20261102",
+    "reason": "shadow"
+  },
+  {
+    "code": "600299.SH",
+    "d1": "20261102",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "600345.SH",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "600506.SH",
+    "d1": "20261102",
+    "reason": "shadow"
+  },
+  {
+    "code": "600556.SH",
+    "d1": "20261102",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "600570.SH",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "600576.SH",
+    "d1": "20261102",
+    "reason": "shadow"
+  },
+  {
+    "code": "600633.SH",
+    "d1": "20261102",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "600640.SH",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "600715.SH",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "600754.SH",
+    "d1": "20261102",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "600779.SH",
+    "d1": "20261102",
+    "reason": "broken"
+  },
+  {
+    "code": "600801.SH",
+    "d1": "20261102",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "600865.SH",
+    "d1": "20261102",
+    "reason": "shadow"
+  },
+  {
+    "code": "600892.SH",
+    "d1": "20261102",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "600960.SH",
+    "d1": "20261102",
+    "reason": "broken"
+  },
+  {
+    "code": "601019.SH",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "601086.SH",
+    "d1": "20261102",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "601099.SH",
+    "d1": "20261102",
+    "reason": "shadow"
+  },
+  {
+    "code": "601339.SH",
+    "d1": "20261102",
+    "reason": "broken"
+  },
+  {
+    "code": "601595.SH",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "601599.SH",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "601999.SH",
+    "d1": "20261102",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "603016.SH",
+    "d1": "20261102",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "603096.SH",
+    "d1": "20261102",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "603108.SH",
+    "d1": "20261102",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "603110.SH",
+    "d1": "20261102",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "603138.SH",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "603171.SH",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "603258.SH",
+    "d1": "20261102",
+    "reason": "broken"
+  },
+  {
+    "code": "603383.SH",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "603466.SH",
+    "d1": "20261102",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "603533.SH",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "603598.SH",
+    "d1": "20261102",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "603628.SH",
+    "d1": "20261102",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "603633.SH",
+    "d1": "20261102",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "603636.SH",
+    "d1": "20261102",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "603713.SH",
+    "d1": "20261102",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "603721.SH",
+    "d1": "20261102",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "603755.SH",
+    "d1": "20261102",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "603863.SH",
+    "d1": "20261102",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "603880.SH",
+    "d1": "20261102",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "603887.SH",
+    "d1": "20261102",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "603955.SH",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "603989.SH",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "605189.SH",
+    "d1": "20261102",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "605287.SH",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "605288.SH",
+    "d1": "20261102",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "605303.SH",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "605333.SH",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "605577.SH",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "688175.SH",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "688376.SH",
+    "d1": "20261102",
+    "reason": "d2_no_surge"
+  },
+  {
+    "code": "688518.SH",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "688596.SH",
+    "d1": "20261102",
+    "reason": "d3_above"
+  },
+  {
+    "code": "000530.SZ",
+    "d1": "20261120",
+    "reason": "d3_above"
+  },
+  {
+    "code": "000593.SZ",
+    "d1": "20261120",
+    "reason": "d3_above"
+  },
+  {
+    "code": "002086.SZ",
+    "d1": "20261120",
+    "reason": "d3_above"
+  },
+  {
+    "code": "002199.SZ",
+    "d1": "20261120",
+    "reason": "cap_research_filter"
+  },
+  {
+    "code": "002548.SZ",
+    "d1": "20261120",
+    "reason": "d3_above"
+  },
+  {
+    "code": "002642.SZ",
+    "d1": "20261120",
+    "reason": "shadow"
+  },
+  {
+    "code": "002749.SZ",
+    "d1": "20261120",
+    "reason": "d3_above"
+  },
+  {
+    "code": "300812.SZ",
+    "d1": "20261120",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "301313.SZ",
+    "d1": "20261120",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "600327.SH",
+    "d1": "20261120",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "600360.SH",
+    "d1": "20261120",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "600371.SH",
+    "d1": "20261120",
+    "reason": "d3_above"
+  },
+  {
+    "code": "600467.SH",
+    "d1": "20261120",
+    "reason": "d3_above"
+  },
+  {
+    "code": "603004.SH",
+    "d1": "20261120",
+    "reason": "d3_above"
+  },
+  {
+    "code": "603466.SH",
+    "d1": "20261120",
+    "reason": "shadow"
+  },
+  {
+    "code": "603948.SH",
+    "d1": "20261120",
+    "reason": "open_times_proxy"
+  },
+  {
+    "code": "603960.SH",
+    "d1": "20261120",
+    "reason": "d3_above"
+  },
+  {
+    "code": "605018.SH",
+    "d1": "20261120",
+    "reason": "d3_above"
+  },
+  {
+    "code": "605577.SH",
+    "d1": "20261120",
+    "reason": "d3_above"
+  }
+]

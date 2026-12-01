@@ -1,0 +1,257 @@
+{
+  "asof": "2026-10-23 13:55:54–13:55:58 Asia/Shanghai",
+  "strategy": "frozen H1; H1-L30K paper stage",
+  "historical_scan_reused": "20261023-1010: 180 mature-window events and 58 new events",
+  "breadth": {
+    "total": 5577,
+    "covered": 5577,
+    "up": 2117,
+    "down": 3297,
+    "flat": 163,
+    "failed_batches": 0
+  },
+  "pools": {
+    "zt": 49,
+    "dt": 13,
+    "zb": 12
+  },
+  "mature": [
+    {
+      "id": "20261014_001299.SZ",
+      "code": "001299.SZ",
+      "name": "美能能源",
+      "d1": "20261014",
+      "stage": 8,
+      "d8": "20261023",
+      "zone": [
+        10.040000000000001,
+        10.26
+      ],
+      "stop": 9.82,
+      "down_limit": 8.88,
+      "current": 9.09,
+      "open": 9.7,
+      "low": 8.88,
+      "asof": "20261023135557",
+      "opening_day_eligible": false,
+      "structure_broken": true,
+      "current_in_zone": false,
+      "approved_entry": null
+    },
+    {
+      "id": "20261016_000576.SZ",
+      "code": "000576.SZ",
+      "name": "甘化科工",
+      "d1": "20261016",
+      "stage": 6,
+      "d8": "20261027",
+      "zone": [
+        8.129999999999999,
+        8.29
+      ],
+      "stop": 7.97,
+      "down_limit": 9.25,
+      "current": 9.39,
+      "open": 9.78,
+      "low": 9.25,
+      "asof": "20261023135557",
+      "opening_day_eligible": false,
+      "structure_broken": false,
+      "current_in_zone": false,
+      "approved_entry": null
+    },
+    {
+      "id": "20261016_600802.SH",
+      "code": "600802.SH",
+      "name": "福建水泥",
+      "d1": "20261016",
+      "stage": 6,
+      "d8": "20261027",
+      "zone": [
+        6.156,
+        6.312
+      ],
+      "stop": 6.0,
+      "down_limit": 6.32,
+      "current": 6.78,
+      "open": 6.88,
+      "low": 6.62,
+      "asof": "20261023135557",
+      "opening_day_eligible": false,
+      "structure_broken": false,
+      "current_in_zone": false,
+      "approved_entry": null
+    },
+    {
+      "id": "20261019_605258.SH",
+      "code": "605258.SH",
+      "name": "协和电子",
+      "d1": "20261019",
+      "stage": 5,
+      "d8": "20261028",
+      "zone": [
+        38.572,
+        39.654
+      ],
+      "stop": 37.49,
+      "down_limit": 38.57,
+      "current": 40.19,
+      "open": 41.91,
+      "low": 38.57,
+      "asof": "20261023135557",
+      "opening_day_eligible": false,
+      "structure_broken": false,
+      "current_in_zone": false,
+      "approved_entry": null
+    },
+    {
+      "id": "20261020_603636.SH",
+      "code": "603636.SH",
+      "name": "南威软件",
+      "d1": "20261020",
+      "stage": 4,
+      "d8": "20261029",
+      "zone": [
+        8.114,
+        8.308
+      ],
+      "stop": 7.92,
+      "down_limit": 7.92,
+      "current": 8.31,
+      "open": 8.05,
+      "low": 7.96,
+      "asof": "20261023135558",
+      "opening_day_eligible": false,
+      "structure_broken": false,
+      "current_in_zone": false,
+      "approved_entry": null
+    },
+    {
+      "id": "20261020_603696.SH",
+      "code": "603696.SH",
+      "name": "安记食品",
+      "d1": "20261020",
+      "stage": 4,
+      "d8": "20261029",
+      "zone": [
+        12.607999999999999,
+        12.856
+      ],
+      "stop": 12.36,
+      "down_limit": 12.55,
+      "current": 14.43,
+      "open": 13.72,
+      "low": 13.6,
+      "asof": "20261023135558",
+      "opening_day_eligible": false,
+      "structure_broken": false,
+      "current_in_zone": false,
+      "approved_entry": null
+    }
+  ],
+  "forming": [
+    {
+      "id": "20261021_001216.SZ",
+      "code": "001216.SZ",
+      "name": "华瓷股份",
+      "d4": "20261026",
+      "d8": "20261030",
+      "zone": [
+        22.808,
+        23.406
+      ],
+      "stop": 22.21,
+      "quote": {
+        "code": "001216",
+        "name": "华瓷股份",
+        "price": 28.12,
+        "prev": 25.56,
+        "open": 24.7,
+        "low": 23.37,
+        "high": 28.12,
+        "asof": "20261023135557",
+        "pct": 10.02
+      },
+      "d3_price_provisional": false,
+      "d3_shadow_provisional": false,
+      "d3_lower_shadow": 1.3299999999999983,
+      "d2_lower_shadow": 0.5599999999999987,
+      "daily_close_and_amount_pending": true,
+      "approved_entry": null
+    },
+    {
+      "id": "20261021_002368.SZ",
+      "code": "002368.SZ",
+      "name": "太极股份",
+      "d4": "20261026",
+      "d8": "20261030",
+      "zone": [
+        13.686,
+        13.932
+      ],
+      "stop": 13.44,
+      "quote": {
+        "code": "002368",
+        "name": "太极股份",
+        "price": 14.17,
+        "prev": 15.33,
+        "open": 14.08,
+        "low": 13.8,
+        "high": 15.06,
+        "asof": "20261023135557",
+        "pct": -7.57
+      },
+      "d3_price_provisional": true,
+      "d3_shadow_provisional": false,
+      "d3_lower_shadow": 0.27999999999999936,
+      "d2_lower_shadow": 0.009999999999999787,
+      "daily_close_and_amount_pending": true,
+      "approved_entry": null
+    },
+    {
+      "id": "20261021_603138.SH",
+      "code": "603138.SH",
+      "name": "海量数据",
+      "d4": "20261026",
+      "d8": "20261030",
+      "zone": [
+        14.996,
+        15.092
+      ],
+      "stop": 14.9,
+      "quote": {
+        "code": "603138",
+        "name": "海量数据",
+        "price": 15.74,
+        "prev": 16.92,
+        "open": 15.25,
+        "low": 15.23,
+        "high": 16.23,
+        "asof": "20261023135557",
+        "pct": -6.97
+      },
+      "d3_price_provisional": true,
+      "d3_shadow_provisional": true,
+      "d3_lower_shadow": 0.019999999999999574,
+      "d2_lower_shadow": 0.9700000000000024,
+      "daily_close_and_amount_pending": true,
+      "approved_entry": null
+    }
+  ],
+  "main_attack": [],
+  "actionable_backup": [],
+  "approved_entry": null,
+  "limitations": [
+    "rt_k has no independent as_of",
+    "individual fund_flow historical 2026-10-22 stale",
+    "industry snapshot has fetch time only",
+    "no live order-flow or complete 18D clearance",
+    "minimum commission unverified"
+  ],
+  "improvements": [
+    "full disclosure page read by announcement IDs; Anji 2026-034 planned Q3 date Oct28",
+    "exact price boundaries retained",
+    "Hailiang no longer described as currently limit-down"
+  ],
+  "performance_improvement_claimed": false
+}

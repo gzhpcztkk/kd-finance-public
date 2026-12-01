@@ -1,0 +1,3979 @@
+[
+  {
+    "id": "20260702_603135.SH",
+    "code": "603135.SH",
+    "name": "中重科技",
+    "date": "20260702",
+    "entry_date": "20260713",
+    "exit_deadline": "20260720",
+    "stop": 12.08,
+    "zone": [
+      12.41,
+      12.74
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 12.696344999999999,
+      "entry_bar_end": "2026-07-13 09:35:00",
+      "signal_time": null,
+      "net_return": -0.12083975069601793,
+      "net_rr": 0.9651336064040742,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-07-14 09:35:00",
+          "weight": 1.0,
+          "price": 11.17441,
+          "reason": "deferred_or_gap_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.1194316159493145,
+      "entry_day_structure_break": true
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": true,
+      "status": "not_touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 0.9651336064040742
+  },
+  {
+    "id": "20260703_002283.SZ",
+    "code": "002283.SZ",
+    "name": "天润工业",
+    "date": "20260703",
+    "entry_date": "20260709",
+    "exit_deadline": "20260716",
+    "stop": 9.27,
+    "zone": [
+      9.464,
+      9.658
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 9.464730000000001,
+      "entry_bar_end": "2026-07-09 09:35:00",
+      "signal_time": null,
+      "net_return": 0.0021213872443008874,
+      "net_rr": 2.182467693315743,
+      "kd2r": true,
+      "legs": [
+        {
+          "time": "2026-07-10 09:35:00",
+          "weight": 1.0,
+          "price": 9.49525,
+          "reason": "deferred_or_gap_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.03325292956058978,
+      "entry_day_structure_break": true
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": true,
+      "status": "not_touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 2.182467693315743
+  },
+  {
+    "id": "20260703_600530.SH",
+    "code": "600530.SH",
+    "name": "交大昂立",
+    "date": "20260703",
+    "entry_date": "20260713",
+    "exit_deadline": "20260720",
+    "stop": 5.17,
+    "zone": [
+      5.276,
+      5.382
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 5.342669999999999,
+      "entry_bar_end": "2026-07-13 09:35:00",
+      "signal_time": null,
+      "net_return": -0.0319977544873834,
+      "net_rr": 1.4268065954780464,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-07-14 09:35:00",
+          "weight": 1.0,
+          "price": 5.17741,
+          "reason": "deferred_or_gap_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.039805939726765716,
+      "entry_day_structure_break": true
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": true,
+      "status": "not_touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.4268065954780464
+  },
+  {
+    "id": "20260706_000593.SZ",
+    "code": "000593.SZ",
+    "name": "德龙汇能",
+    "date": "20260706",
+    "entry_date": "20260709",
+    "exit_deadline": "20260716",
+    "stop": 21.61,
+    "zone": [
+      22.22,
+      22.83
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 22.741365,
+      "entry_bar_end": "2026-07-09 09:35:00",
+      "signal_time": null,
+      "net_return": -0.05170780195914737,
+      "net_rr": 0.9425019632341487,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-07-10 09:35:00",
+          "weight": 1.0,
+          "price": 21.5892,
+          "reason": "deferred_or_gap_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.05018893984595896,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-07-09 11:20:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": true,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 0.9425019632341487
+  },
+  {
+    "id": "20260713_603313.SH",
+    "code": "603313.SH",
+    "name": "梦百合",
+    "date": "20260713",
+    "entry_date": "20260717",
+    "exit_deadline": "20260724",
+    "stop": 7.04,
+    "zone": [
+      7.23,
+      7.42
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 7.28364,
+      "entry_bar_end": "2026-07-17 09:35:00",
+      "signal_time": null,
+      "net_return": -0.05966933634975036,
+      "net_rr": 1.3807581064718917,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-07-20 09:35:00",
+          "weight": 1.0,
+          "price": 6.8565700000000005,
+          "reason": "deferred_or_gap_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.0664008655013153,
+      "entry_day_structure_break": true
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": true,
+      "status": "not_touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.3807581064718917
+  },
+  {
+    "id": "20260727_002365.SZ",
+    "code": "002365.SZ",
+    "name": "永安药业",
+    "date": "20260727",
+    "entry_date": "20260731",
+    "exit_deadline": "20260807",
+    "stop": 11.88,
+    "zone": [
+      12.062000000000001,
+      12.244
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 12.186089999999998,
+      "entry_bar_end": "2026-07-31 09:35:00",
+      "signal_time": null,
+      "net_return": 0.04832092372288321,
+      "net_rr": 1.8113370618494928,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-08-04 09:35:00",
+          "weight": 1.0,
+          "price": 12.788996802749999,
+          "reason": "target_5pct"
+        }
+      ],
+      "mae_5min_proxy": -0.006244004434564188,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-08-04 09:35:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": true,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.8113370618494928
+  },
+  {
+    "id": "20260807_000506.SZ",
+    "code": "000506.SZ",
+    "name": "招金黄金",
+    "date": "20260807",
+    "entry_date": "20260814",
+    "exit_deadline": "20260821",
+    "stop": 16.2,
+    "zone": [
+      16.586,
+      16.971999999999998
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 16.88844,
+      "entry_bar_end": "2026-08-14 09:35:00",
+      "signal_time": null,
+      "net_return": 0.054063470971521976,
+      "net_rr": 1.1423950139110253,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-08-17 09:35:00",
+          "weight": 1.0,
+          "price": 17.821085,
+          "reason": "gap_target"
+        }
+      ],
+      "mae_5min_proxy": -0.023592469168259522,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-08-17 09:35:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": true,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.1423950139110253
+  },
+  {
+    "id": "20260811_002235.SZ",
+    "code": "002235.SZ",
+    "name": "安妮股份",
+    "date": "20260811",
+    "entry_date": "20260820",
+    "exit_deadline": "20260827",
+    "stop": 8.63,
+    "zone": [
+      8.814,
+      8.998000000000001
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 8.854424999999999,
+      "entry_bar_end": "2026-08-20 09:35:00",
+      "signal_time": null,
+      "net_return": -0.026904672847489985,
+      "net_rr": 1.7960048797765333,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-08-21 09:35:00",
+          "weight": 1.0,
+          "price": 8.625685,
+          "reason": "structural_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.03212235690064558,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": true,
+      "status": "not_touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.7960048797765333
+  },
+  {
+    "id": "20260812_603191.SH",
+    "code": "603191.SH",
+    "name": "望变电气",
+    "date": "20260812",
+    "entry_date": "20260821",
+    "exit_deadline": "20260828",
+    "stop": 14.05,
+    "zone": [
+      14.32,
+      14.59
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 14.557275,
+      "entry_bar_end": "2026-08-21 09:35:00",
+      "signal_time": null,
+      "net_return": 0.0315082480224238,
+      "net_rr": 1.3278541732560019,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-08-28 15:00:00",
+          "weight": 1.0,
+          "price": 15.03248,
+          "reason": "time_exit"
+        }
+      ],
+      "mae_5min_proxy": -0.028664361977087105,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": true,
+      "status": "not_touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.3278541732560019
+  },
+  {
+    "id": "20260812_603696.SH",
+    "code": "603696.SH",
+    "name": "安记食品",
+    "date": "20260812",
+    "entry_date": "20260818",
+    "exit_deadline": "20260825",
+    "stop": 13.8,
+    "zone": [
+      14.122,
+      14.444
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 14.30715,
+      "entry_bar_end": "2026-08-18 09:35:00",
+      "signal_time": null,
+      "net_return": -0.05722691904156796,
+      "net_rr": 1.3063329047688892,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-08-19 09:35:00",
+          "weight": 1.0,
+          "price": 13.503245,
+          "reason": "deferred_or_gap_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.05571689679635705,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-08-18 09:50:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": true,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.3063329047688892
+  },
+  {
+    "id": "20260813_601026.SH",
+    "code": "601026.SH",
+    "name": "道生天合",
+    "date": "20260813",
+    "entry_date": "20260824",
+    "exit_deadline": "20260831",
+    "stop": 15.11,
+    "zone": [
+      15.414,
+      15.718
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 15.567779999999999,
+      "entry_bar_end": "2026-08-24 09:35:00",
+      "signal_time": null,
+      "net_return": 0.006880480830050439,
+      "net_rr": 1.5608691628596978,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-08-31 15:00:00",
+          "weight": 1.0,
+          "price": 15.69215,
+          "reason": "time_exit"
+        }
+      ],
+      "mae_5min_proxy": -0.025551491606381815,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": true,
+      "status": "not_touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.5608691628596978
+  },
+  {
+    "id": "20260814_002951.SZ",
+    "code": "002951.SZ",
+    "name": "金时科技",
+    "date": "20260814",
+    "entry_date": "20260819",
+    "exit_deadline": "20260826",
+    "stop": 16.33,
+    "zone": [
+      16.692,
+      17.054
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 16.778385,
+      "entry_bar_end": "2026-08-19 09:35:00",
+      "signal_time": null,
+      "net_return": -0.047917062591109394,
+      "net_rr": 1.708639401335441,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-08-20 09:35:00",
+          "weight": 1.0,
+          "price": 15.992,
+          "reason": "deferred_or_gap_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.05950423714797348,
+      "entry_day_structure_break": true
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": true,
+      "status": "not_touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.708639401335441
+  },
+  {
+    "id": "20260814_002989.SZ",
+    "code": "002989.SZ",
+    "name": "中天精装",
+    "date": "20260814",
+    "entry_date": "20260820",
+    "exit_deadline": "20260827",
+    "stop": 23.12,
+    "zone": [
+      23.568,
+      24.016000000000002
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 23.65182,
+      "entry_bar_end": "2026-08-20 09:35:00",
+      "signal_time": null,
+      "net_return": 0.04095861097757858,
+      "net_rr": 2.0093082748769437,
+      "kd2r": true,
+      "legs": [
+        {
+          "time": "2026-08-21 09:35:00",
+          "weight": 1.0,
+          "price": 24.64767,
+          "reason": "deferred_or_gap_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.023753774550964835,
+      "entry_day_structure_break": true
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-08-20 11:05:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": true,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 2.0093082748769437
+  },
+  {
+    "id": "20260817_002258.SZ",
+    "code": "002258.SZ",
+    "name": "利尔化学",
+    "date": "20260817",
+    "entry_date": "20260825",
+    "exit_deadline": "20260901",
+    "stop": 13.61,
+    "zone": [
+      13.876,
+      14.142
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 14.10705,
+      "entry_bar_end": "2026-08-25 09:35:00",
+      "signal_time": null,
+      "net_return": 0.04832092372288321,
+      "net_rr": 1.3138921690685887,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-09-01 09:35:00",
+          "weight": 1.0,
+          "price": 14.80499629875,
+          "reason": "target_5pct"
+        }
+      ],
+      "mae_5min_proxy": -0.012550462357473702,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-09-01 09:35:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": true,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.3138921690685887
+  },
+  {
+    "id": "20260825_002880.SZ",
+    "code": "002880.SZ",
+    "name": "卫光生物",
+    "date": "20260825",
+    "entry_date": "20260903",
+    "exit_deadline": "20260910",
+    "stop": 21.19,
+    "zone": [
+      21.462,
+      21.734
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 21.59079,
+      "entry_bar_end": "2026-09-03 09:35:00",
+      "signal_time": null,
+      "net_return": 0.04832092372288321,
+      "net_rr": 2.4001519675858445,
+      "kd2r": true,
+      "legs": [
+        {
+          "time": "2026-09-07 11:00:00",
+          "weight": 1.0,
+          "price": 22.65899433525,
+          "reason": "target_5pct"
+        }
+      ],
+      "mae_5min_proxy": -0.004205033720396489,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-09-07 11:00:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": true,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 2.4001519675858445
+  },
+  {
+    "id": "20260827_603938.SH",
+    "code": "603938.SH",
+    "name": "三孚股份",
+    "date": "20260827",
+    "entry_date": "20260904",
+    "exit_deadline": "20260911",
+    "stop": 40.85,
+    "zone": [
+      41.672000000000004,
+      42.494
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 41.950965,
+      "entry_bar_end": "2026-09-04 09:35:00",
+      "signal_time": null,
+      "net_return": -0.04231877858876809,
+      "net_rr": 1.738084874972985,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-09-07 09:35:00",
+          "weight": 1.0,
+          "price": 40.21988,
+          "reason": "deferred_or_gap_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.0674827146407716,
+      "entry_day_structure_break": true
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-09-08 09:35:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": true,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.738084874972985
+  },
+  {
+    "id": "20260902_603978.SH",
+    "code": "603978.SH",
+    "name": "深圳新星",
+    "date": "20260902",
+    "entry_date": "20260910",
+    "exit_deadline": "20260917",
+    "stop": 20.28,
+    "zone": [
+      20.746000000000002,
+      21.212
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 21.13056,
+      "entry_bar_end": "2026-09-10 09:35:00",
+      "signal_time": null,
+      "net_return": -0.041787352486271745,
+      "net_rr": 1.156352839983292,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-09-11 09:35:00",
+          "weight": 1.0,
+          "price": 20.26986,
+          "reason": "structural_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.041672345645359044,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-09-17 14:40:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": true,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.156352839983292
+  },
+  {
+    "id": "20260904_002124.SZ",
+    "code": "002124.SZ",
+    "name": "天邦食品",
+    "date": "20260904",
+    "entry_date": "20260915",
+    "exit_deadline": "20260922",
+    "stop": 2.24,
+    "zone": [
+      2.2760000000000002,
+      2.3120000000000003
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 2.311155,
+      "entry_bar_end": "2026-09-15 09:35:00",
+      "signal_time": null,
+      "net_return": -0.04097736715447631,
+      "net_rr": 1.4942679067725522,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-09-16 09:35:00",
+          "weight": 1.0,
+          "price": 2.2188900000000005,
+          "reason": "deferred_or_gap_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.03944131830188791,
+      "entry_day_structure_break": true
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": true,
+      "status": "not_touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.4942679067725522
+  },
+  {
+    "id": "20260907_002957.SZ",
+    "code": "002957.SZ",
+    "name": "科瑞技术",
+    "date": "20260907",
+    "entry_date": "20260914",
+    "exit_deadline": "20260921",
+    "stop": 37.6,
+    "zone": [
+      38.264,
+      38.928000000000004
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 38.329155,
+      "entry_bar_end": "2026-09-14 09:35:00",
+      "signal_time": null,
+      "net_return": 0.0015486599131198098,
+      "net_rr": 2.346563532842786,
+      "kd2r": true,
+      "legs": [
+        {
+          "time": "2026-09-15 09:35:00",
+          "weight": 1.0,
+          "price": 38.430775000000004,
+          "reason": "deferred_or_gap_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.0320684085000047,
+      "entry_day_structure_break": true
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-09-15 09:40:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": true,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 2.346563532842786
+  },
+  {
+    "id": "20260908_000020.SZ",
+    "code": "000020.SZ",
+    "name": "深华发Ａ",
+    "date": "20260908",
+    "entry_date": "20260915",
+    "exit_deadline": "20260922",
+    "stop": 12.36,
+    "zone": [
+      12.628,
+      12.895999999999999
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 12.72636,
+      "entry_bar_end": "2026-09-15 09:35:00",
+      "signal_time": null,
+      "net_return": -0.027202522266588258,
+      "net_rr": 1.5926170784702218,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-09-16 09:35:00",
+          "weight": 1.0,
+          "price": 12.3938,
+          "reason": "deferred_or_gap_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.02957326368262414,
+      "entry_day_structure_break": true
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-09-18 10:55:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": true,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.5926170784702218
+  },
+  {
+    "id": "20260909_002040.SZ",
+    "code": "002040.SZ",
+    "name": "南 京 港",
+    "date": "20260909",
+    "entry_date": "20260914",
+    "exit_deadline": "20260921",
+    "stop": 8.93,
+    "zone": [
+      9.14,
+      9.35
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 9.2046,
+      "entry_bar_end": "2026-09-14 09:35:00",
+      "signal_time": null,
+      "net_return": 0.057559109296088096,
+      "net_rr": 1.5396515953209526,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-09-15 09:35:00",
+          "weight": 1.0,
+          "price": 9.745125,
+          "reason": "gap_target"
+        }
+      ],
+      "mae_5min_proxy": -0.0059318167003453715,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-09-14 09:35:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": true,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.5396515953209526
+  },
+  {
+    "id": "20260910_600744.SH",
+    "code": "600744.SH",
+    "name": "华银电力",
+    "date": "20260910",
+    "entry_date": "20260917",
+    "exit_deadline": "20260924",
+    "stop": 6.28,
+    "zone": [
+      6.424,
+      6.5680000000000005
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 6.553274999999999,
+      "entry_bar_end": "2026-09-17 09:35:00",
+      "signal_time": null,
+      "net_return": -0.040185931105088724,
+      "net_rr": 1.117687149803805,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-09-18 09:35:00",
+          "weight": 1.0,
+          "price": 6.29685,
+          "reason": "deferred_or_gap_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.06916770622322421,
+      "entry_day_structure_break": true
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": true,
+      "status": "not_touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.117687149803805
+  },
+  {
+    "id": "20260910_603105.SH",
+    "code": "603105.SH",
+    "name": "芯能科技",
+    "date": "20260910",
+    "entry_date": "20260918",
+    "exit_deadline": "20260928",
+    "stop": 7.58,
+    "zone": [
+      7.74,
+      7.9
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 7.8739349999999995,
+      "entry_bar_end": "2026-09-18 09:35:00",
+      "signal_time": null,
+      "net_return": 0.048320923722883435,
+      "net_rr": 1.2431561554183392,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-09-21 09:35:00",
+          "weight": 1.0,
+          "price": 8.263497934125,
+          "reason": "target_5pct"
+        }
+      ],
+      "mae_5min_proxy": -0.0004997501249374148,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-09-18 09:50:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": true,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.2431561554183392
+  },
+  {
+    "id": "20260918_002300.SZ",
+    "code": "002300.SZ",
+    "name": "太阳电缆",
+    "date": "20260918",
+    "entry_date": "20260923",
+    "exit_deadline": "20261008",
+    "stop": 7.81,
+    "zone": [
+      7.981999999999999,
+      8.154
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 8.14407,
+      "entry_bar_end": "2026-09-23 09:35:00",
+      "signal_time": null,
+      "net_return": -0.04255355482715906,
+      "net_rr": 1.1355320118178056,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-09-24 09:35:00",
+          "weight": 1.0,
+          "price": 7.806095,
+          "reason": "structural_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.052071016089006994,
+      "entry_day_structure_break": false
+    },
+    "path_issue": "data_cutoff:20260930",
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": false,
+      "status": "unknown",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": "minute_grid_missing:20261008"
+    },
+    "net_rr_before_entry": 1.1355320118178056
+  },
+  {
+    "id": "20260918_603118.SH",
+    "code": "603118.SH",
+    "name": "共进股份",
+    "date": "20260918",
+    "entry_date": "20260928",
+    "exit_deadline": "20261012",
+    "stop": 16.78,
+    "zone": [
+      17.11,
+      17.44
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 17.408699999999996,
+      "entry_bar_end": "2026-09-28 09:35:00",
+      "signal_time": null,
+      "net_return": -0.06633083905728876,
+      "net_rr": 1.2832369375263848,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-09-29 09:35:00",
+          "weight": 1.0,
+          "price": 16.271860000000004,
+          "reason": "deferred_or_gap_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.06655867468564547,
+      "entry_day_structure_break": true
+    },
+    "path_issue": "data_cutoff:20260930",
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": false,
+      "status": "unknown",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": "minute_grid_missing:20261008"
+    },
+    "net_rr_before_entry": 1.2832369375263848
+  },
+  {
+    "id": "20260918_603138.SH",
+    "code": "603138.SH",
+    "name": "海量数据",
+    "date": "20260918",
+    "entry_date": "20260928",
+    "exit_deadline": "20261012",
+    "stop": 14.38,
+    "zone": [
+      14.618,
+      14.856
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 14.787389999999998,
+      "entry_bar_end": "2026-09-28 09:35:00",
+      "signal_time": null,
+      "net_return": 0.007354315106472553,
+      "net_rr": 1.6602338933113554,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-09-29 09:35:00",
+          "weight": 1.0,
+          "price": 14.91254,
+          "reason": "deferred_or_gap_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.04107486175721331,
+      "entry_day_structure_break": true
+    },
+    "path_issue": "data_cutoff:20260930",
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": false,
+      "status": "unknown",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": "minute_grid_missing:20261008"
+    },
+    "net_rr_before_entry": 1.6602338933113554
+  },
+  {
+    "id": "20260922_002313.SZ",
+    "code": "002313.SZ",
+    "name": "日海智能",
+    "date": "20260922",
+    "entry_date": "20260929",
+    "exit_deadline": "20261013",
+    "stop": 8.41,
+    "zone": [
+      8.588000000000001,
+      8.766
+    ],
+    "trade": {
+      "status": "censored",
+      "entry": 8.614304999999998,
+      "remaining": 1.0,
+      "legs": [],
+      "kd2r": false,
+      "cutoff_status": "open_at_asof",
+      "asof": "20260930",
+      "mark_to_market_net": 0.015286979795590572
+    },
+    "path_issue": "data_cutoff:20260930",
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-09-29 10:25:00",
+      "full_window": false,
+      "status": "touched",
+      "entry_day_touch": true,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": "minute_grid_missing:20261008"
+    },
+    "net_rr_before_entry": 1.9115696462287783
+  },
+  {
+    "id": "20260701_001269.SZ",
+    "code": "001269.SZ",
+    "name": "欧晶科技",
+    "date": "20260701",
+    "entry_date": "20260706",
+    "exit_deadline": "20260713",
+    "stop": 19.98,
+    "zone": [
+      20.556,
+      21.132
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 21.020505,
+      "entry_bar_end": "2026-07-06 09:35:00",
+      "signal_time": null,
+      "net_return": 0.048320923722883435,
+      "net_rr": 0.9471071683336908,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-07-07 10:10:00",
+          "weight": 1.0,
+          "price": 22.060494484875004,
+          "reason": "target_5pct"
+        }
+      ],
+      "mae_5min_proxy": -0.017625884820559823,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-07-07 10:10:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": true,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 0.9471071683336908
+  },
+  {
+    "id": "20260709_603813.SH",
+    "code": "603813.SH",
+    "name": "原尚股份",
+    "date": "20260709",
+    "entry_date": "20260714",
+    "exit_deadline": "20260721",
+    "stop": 32.75,
+    "zone": [
+      33.484,
+      34.218
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 34.197089999999996,
+      "entry_bar_end": "2026-07-14 09:35:00",
+      "signal_time": null,
+      "net_return": 0.027097421128969623,
+      "net_rr": 1.1020191719197312,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-07-15 09:35:00",
+          "weight": 1.0,
+          "price": 35.16241,
+          "reason": "deferred_or_gap_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.06424786436506724,
+      "entry_day_structure_break": true
+    },
+    "path_issue": "minute_daily_price_mismatch:20260717",
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-07-15 09:40:00",
+      "full_window": false,
+      "status": "touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": true,
+      "first_touch_same_exit_bar": false,
+      "path_issue": "minute_daily_price_mismatch:20260717"
+    },
+    "net_rr_before_entry": 1.1020191719197312
+  },
+  {
+    "id": "20260714_300912.SZ",
+    "code": "300912.SZ",
+    "name": "凯龙高科",
+    "date": "20260714",
+    "entry_date": "20260720",
+    "exit_deadline": "20260727",
+    "stop": 22.22,
+    "zone": [
+      23.311999999999998,
+      24.404
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 24.372179999999997,
+      "entry_bar_end": "2026-07-20 09:35:00",
+      "signal_time": null,
+      "net_return": -0.0782925534744211,
+      "net_rr": 0.5383185754240489,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-07-21 09:35:00",
+          "weight": 1.0,
+          "price": 22.48875,
+          "reason": "deferred_or_gap_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.11374362080043698,
+      "entry_day_structure_break": true
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": true,
+      "status": "not_touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 0.5383185754240489
+  },
+  {
+    "id": "20260720_002992.SZ",
+    "code": "002992.SZ",
+    "name": "宝明科技",
+    "date": "20260720",
+    "entry_date": "20260727",
+    "exit_deadline": "20260803",
+    "stop": 32.83,
+    "zone": [
+      33.436,
+      34.042
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 34.016999999999996,
+      "entry_bar_end": "2026-07-27 09:35:00",
+      "signal_time": null,
+      "net_return": -0.036437637600744144,
+      "net_rr": 1.3261266894508108,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-07-28 13:35:00",
+          "weight": 1.0,
+          "price": 32.813585,
+          "reason": "structural_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.03665814151747637,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": true,
+      "status": "not_touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.3261266894508108
+  },
+  {
+    "id": "20260724_002374.SZ",
+    "code": "002374.SZ",
+    "name": "中锐股份",
+    "date": "20260724",
+    "entry_date": "20260731",
+    "exit_deadline": "20260807",
+    "stop": 2.88,
+    "zone": [
+      2.9219999999999997,
+      2.964
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 2.96148,
+      "entry_bar_end": "2026-07-31 09:35:00",
+      "signal_time": null,
+      "net_return": 0.04832092372288321,
+      "net_rr": 1.662318335922774,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-08-04 09:35:00",
+          "weight": 1.0,
+          "price": 3.107999223,
+          "reason": "target_5pct"
+        }
+      ],
+      "mae_5min_proxy": -0.007253130191660961,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-08-04 09:35:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": true,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.662318335922774
+  },
+  {
+    "id": "20260806_002052.SZ",
+    "code": "002052.SZ",
+    "name": "同洲电子",
+    "date": "20260806",
+    "entry_date": "20260814",
+    "exit_deadline": "20260821",
+    "stop": 8.78,
+    "zone": [
+      8.974,
+      9.168
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 9.044519999999999,
+      "entry_bar_end": "2026-08-14 09:35:00",
+      "signal_time": null,
+      "net_return": -0.030798790418642752,
+      "net_rr": 1.5689227747604717,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-08-18 10:05:00",
+          "weight": 1.0,
+          "price": 8.77561,
+          "reason": "structural_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.029246438727538848,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": true,
+      "status": "not_touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.5689227747604717
+  },
+  {
+    "id": "20260813_300937.SZ",
+    "code": "300937.SZ",
+    "name": "药易购",
+    "date": "20260813",
+    "entry_date": "20260821",
+    "exit_deadline": "20260828",
+    "stop": 25.71,
+    "zone": [
+      26.908,
+      28.106
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 27.223605,
+      "entry_bar_end": "2026-08-21 09:35:00",
+      "signal_time": null,
+      "net_return": -0.05710920291362587,
+      "net_rr": 0.8461144834391335,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-08-24 09:50:00",
+          "weight": 1.0,
+          "price": 25.697145000000003,
+          "reason": "structural_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.05633364868466162,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": true,
+      "status": "not_touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 0.8461144834391335
+  },
+  {
+    "id": "20260813_603912.SH",
+    "code": "603912.SH",
+    "name": "佳力图",
+    "date": "20260813",
+    "entry_date": "20260819",
+    "exit_deadline": "20260826",
+    "stop": 8.17,
+    "zone": [
+      8.314,
+      8.458
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 8.334165,
+      "entry_bar_end": "2026-08-19 09:35:00",
+      "signal_time": null,
+      "net_return": -0.03204710870644889,
+      "net_rr": 2.272273188412601,
+      "kd2r": true,
+      "legs": [
+        {
+          "time": "2026-08-20 09:35:00",
+          "weight": 1.0,
+          "price": 8.07596,
+          "reason": "deferred_or_gap_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.05569424171467696,
+      "entry_day_structure_break": true
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-08-25 10:00:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": true,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 2.272273188412601
+  },
+  {
+    "id": "20260817_001358.SZ",
+    "code": "001358.SZ",
+    "name": "兴欣新材",
+    "date": "20260817",
+    "entry_date": "20260820",
+    "exit_deadline": "20260827",
+    "stop": 25.3,
+    "zone": [
+      25.868000000000002,
+      26.436
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 26.31315,
+      "entry_bar_end": "2026-08-20 09:35:00",
+      "signal_time": null,
+      "net_return": -0.04004111034510105,
+      "net_rr": 1.2067828116258814,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-08-21 09:35:00",
+          "weight": 1.0,
+          "price": 25.287350000000004,
+          "reason": "structural_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.04382409555678435,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": true,
+      "status": "not_touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.2067828116258814
+  },
+  {
+    "id": "20260824_600403.SH",
+    "code": "600403.SH",
+    "name": "大有能源",
+    "date": "20260824",
+    "entry_date": "20260827",
+    "exit_deadline": "20260903",
+    "stop": 6.6,
+    "zone": [
+      6.739999999999999,
+      6.88
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 6.873435,
+      "entry_bar_end": "2026-08-27 09:35:00",
+      "signal_time": null,
+      "net_return": 0.05455138324344899,
+      "net_rr": 1.1695188960291085,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-08-28 09:35:00",
+          "weight": 1.0,
+          "price": 7.25637,
+          "reason": "gap_target"
+        }
+      ],
+      "mae_5min_proxy": -0.007774133311801101,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-08-28 09:35:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": true,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.1695188960291085
+  },
+  {
+    "id": "20260828_000925.SZ",
+    "code": "000925.SZ",
+    "name": "众合科技",
+    "date": "20260828",
+    "entry_date": "20260904",
+    "exit_deadline": "20260911",
+    "stop": 8.29,
+    "zone": [
+      8.508,
+      8.725999999999999
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 8.714355000000001,
+      "entry_bar_end": "2026-09-04 09:35:00",
+      "signal_time": null,
+      "net_return": 0.04832092372288321,
+      "net_rr": 0.962235873778312,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-09-09 09:45:00",
+          "weight": 1.0,
+          "price": 9.145497713625002,
+          "reason": "target_5pct"
+        }
+      ],
+      "mae_5min_proxy": -0.03607323777835547,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-09-09 09:45:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": true,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 0.962235873778312
+  },
+  {
+    "id": "20260828_603396.SH",
+    "code": "603396.SH",
+    "name": "金辰股份",
+    "date": "20260828",
+    "entry_date": "20260904",
+    "exit_deadline": "20260911",
+    "stop": 28.45,
+    "zone": [
+      29.14,
+      29.83
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 29.364675,
+      "entry_bar_end": "2026-09-04 09:35:00",
+      "signal_time": null,
+      "net_return": -0.03269813037292413,
+      "net_rr": 1.4777885821537866,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-09-09 10:15:00",
+          "weight": 1.0,
+          "price": 28.435775,
+          "reason": "structural_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.031148820819573153,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": true,
+      "status": "not_touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.4777885821537866
+  },
+  {
+    "id": "20260831_002141.SZ",
+    "code": "002141.SZ",
+    "name": "贤丰控股",
+    "date": "20260831",
+    "entry_date": "20260907",
+    "exit_deadline": "20260914",
+    "stop": 6.29,
+    "zone": [
+      6.452,
+      6.614
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 6.5032499999999995,
+      "entry_bar_end": "2026-09-07 09:35:00",
+      "signal_time": null,
+      "net_return": 0.04832092372288321,
+      "net_rr": 1.4072151055546407,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-09-08 10:25:00",
+          "weight": 1.0,
+          "price": 6.82499829375,
+          "reason": "target_5pct"
+        }
+      ],
+      "mae_5min_proxy": -0.008188213585514803,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-09-08 10:25:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": true,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.4072151055546407
+  },
+  {
+    "id": "20260831_002303.SZ",
+    "code": "002303.SZ",
+    "name": "美盈森",
+    "date": "20260831",
+    "entry_date": "20260904",
+    "exit_deadline": "20260911",
+    "stop": 5.1,
+    "zone": [
+      5.218,
+      5.336
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 5.3126549999999995,
+      "entry_bar_end": "2026-09-04 09:35:00",
+      "signal_time": null,
+      "net_return": 0.04832092372288321,
+      "net_rr": 1.1625913690927507,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-09-08 14:55:00",
+          "weight": 1.0,
+          "price": 5.575498606125,
+          "reason": "target_5pct"
+        }
+      ],
+      "mae_5min_proxy": -0.030616518482754707,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-09-08 14:55:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": true,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.1625913690927507
+  },
+  {
+    "id": "20260902_605006.SH",
+    "code": "605006.SH",
+    "name": "山东玻纤",
+    "date": "20260902",
+    "entry_date": "20260907",
+    "exit_deadline": "20260914",
+    "stop": 14.15,
+    "zone": [
+      14.512,
+      14.874
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 14.84742,
+      "entry_bar_end": "2026-09-07 09:35:00",
+      "signal_time": null,
+      "net_return": 0.0638011127471827,
+      "net_rr": 0.9963800968052903,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-09-08 09:35:00",
+          "weight": 1.0,
+          "price": 15.812090000000001,
+          "reason": "gap_target"
+        }
+      ],
+      "mae_5min_proxy": -0.01262306851964845,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-09-07 09:40:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": true,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 0.9963800968052903
+  },
+  {
+    "id": "20260907_301516.SZ",
+    "code": "301516.SZ",
+    "name": "中远通",
+    "date": "20260907",
+    "entry_date": "20260916",
+    "exit_deadline": "20260923",
+    "stop": 16.64,
+    "zone": [
+      17.308,
+      17.976
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 17.908949999999997,
+      "entry_bar_end": "2026-09-16 09:35:00",
+      "signal_time": null,
+      "net_return": 0.0703752532076265,
+      "net_rr": 0.6679562765159349,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-09-17 09:35:00",
+          "weight": 1.0,
+          "price": 19.1904,
+          "reason": "gap_target"
+        }
+      ],
+      "mae_5min_proxy": -0.01501763084937957,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-09-16 13:10:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": true,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 0.6679562765159349
+  },
+  {
+    "id": "20260908_601952.SH",
+    "code": "601952.SH",
+    "name": "苏垦农发",
+    "date": "20260908",
+    "entry_date": "20260911",
+    "exit_deadline": "20260918",
+    "stop": 9.66,
+    "zone": [
+      9.846,
+      10.032
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 9.974985,
+      "entry_bar_end": "2026-09-11 09:35:00",
+      "signal_time": null,
+      "net_return": -0.033126115152000146,
+      "net_rr": 1.4586957601626767,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-09-14 09:35:00",
+          "weight": 1.0,
+          "price": 9.65517,
+          "reason": "structural_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.05664018542383775,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-09-11 09:45:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": true,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.4586957601626767
+  },
+  {
+    "id": "20260911_603466.SH",
+    "code": "603466.SH",
+    "name": "风语筑",
+    "date": "20260911",
+    "entry_date": "20260916",
+    "exit_deadline": "20260923",
+    "stop": 11.83,
+    "zone": [
+      12.118,
+      12.406
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 12.2061,
+      "entry_bar_end": "2026-09-16 09:35:00",
+      "signal_time": null,
+      "net_return": 0.04832092372288321,
+      "net_rr": 1.493123440374714,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-09-17 09:35:00",
+          "weight": 1.0,
+          "price": 12.8099967975,
+          "reason": "target_5pct"
+        }
+      ],
+      "mae_5min_proxy": -0.006234587624220578,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-09-16 09:40:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": true,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.493123440374714
+  },
+  {
+    "id": "20260921_000566.SZ",
+    "code": "000566.SZ",
+    "name": "海南海药",
+    "date": "20260921",
+    "entry_date": "20260924",
+    "exit_deadline": "20261009",
+    "stop": 4.66,
+    "zone": [
+      4.742,
+      4.824
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 4.762379999999999,
+      "entry_bar_end": "2026-09-24 09:35:00",
+      "signal_time": null,
+      "net_return": -0.014676666969126284,
+      "net_rr": 2.09522552026059,
+      "kd2r": true,
+      "legs": [
+        {
+          "time": "2026-09-28 09:35:00",
+          "weight": 1.0,
+          "price": 4.69765,
+          "reason": "deferred_or_gap_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.023597444974991277,
+      "entry_day_structure_break": true
+    },
+    "path_issue": "data_cutoff:20260930",
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": false,
+      "status": "unknown",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": "minute_grid_missing:20261008"
+    },
+    "net_rr_before_entry": 2.09522552026059
+  },
+  {
+    "id": "20260701_000536.SZ",
+    "code": "000536.SZ",
+    "name": "华映科技",
+    "date": "20260701",
+    "entry_date": "20260709",
+    "exit_deadline": "20260716",
+    "stop": 3.26,
+    "zone": [
+      3.3459999999999996,
+      3.432
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 3.431715,
+      "entry_bar_end": "2026-07-09 09:35:00",
+      "signal_time": null,
+      "net_return": -0.05155676740649562,
+      "net_rr": 0.9372372659034336,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-07-13 10:00:00",
+          "weight": 1.0,
+          "price": 3.2583699999999998,
+          "reason": "structural_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.05003766338405147,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-07-09 09:35:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": true,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 0.9372372659034336
+  },
+  {
+    "id": "20260709_603666.SH",
+    "code": "603666.SH",
+    "name": "亿嘉和",
+    "date": "20260709",
+    "entry_date": "20260714",
+    "exit_deadline": "20260721",
+    "stop": 26.09,
+    "zone": [
+      26.562,
+      27.034
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 26.89344,
+      "entry_bar_end": "2026-07-14 09:35:00",
+      "signal_time": null,
+      "net_return": -0.056670832958008455,
+      "net_rr": 1.5375955463688318,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-07-15 09:35:00",
+          "weight": 1.0,
+          "price": 25.397295000000003,
+          "reason": "deferred_or_gap_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.07114894933485627,
+      "entry_day_structure_break": true
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": true,
+      "status": "not_touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.5375955463688318
+  },
+  {
+    "id": "20260714_603577.SH",
+    "code": "603577.SH",
+    "name": "汇金通",
+    "date": "20260714",
+    "entry_date": "20260721",
+    "exit_deadline": "20260728",
+    "stop": 8.88,
+    "zone": [
+      9.104000000000001,
+      9.328000000000001
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 9.294645,
+      "entry_bar_end": "2026-07-21 09:35:00",
+      "signal_time": null,
+      "net_return": -0.03754561014054092,
+      "net_rr": 1.0472912946275832,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-07-22 09:35:00",
+          "weight": 1.0,
+          "price": 8.955520000000002,
+          "reason": "deferred_or_gap_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.10916447050963218,
+      "entry_day_structure_break": true
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": true,
+      "status": "not_touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.0472912946275832
+  },
+  {
+    "id": "20260715_300149.SZ",
+    "code": "300149.SZ",
+    "name": "睿智医药",
+    "date": "20260715",
+    "entry_date": "20260722",
+    "exit_deadline": "20260729",
+    "stop": 8.67,
+    "zone": [
+      9.014,
+      9.358
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 9.354674999999999,
+      "entry_bar_end": "2026-07-22 09:35:00",
+      "signal_time": null,
+      "net_return": 0.048320923722883435,
+      "net_rr": 0.6471024466206217,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-07-23 09:35:00",
+          "weight": 1.0,
+          "price": 9.817497545625,
+          "reason": "target_5pct"
+        }
+      ],
+      "mae_5min_proxy": -0.005844671247263844,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-07-22 09:35:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": true,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 0.6471024466206217
+  },
+  {
+    "id": "20260715_603657.SH",
+    "code": "603657.SH",
+    "name": "春光科技",
+    "date": "20260715",
+    "entry_date": "20260720",
+    "exit_deadline": "20260727",
+    "stop": 21.71,
+    "zone": [
+      22.194,
+      22.678
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 22.641315,
+      "entry_bar_end": "2026-07-20 09:35:00",
+      "signal_time": null,
+      "net_return": -0.1180716493400853,
+      "net_rr": 1.1325187646990216,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-07-21 09:35:00",
+          "weight": 1.0,
+          "price": 19.990000000000002,
+          "reason": "deferred_or_gap_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.11665908097652455,
+      "entry_day_structure_break": true
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": true,
+      "status": "not_touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.1325187646990216
+  },
+  {
+    "id": "20260717_000722.SZ",
+    "code": "000722.SZ",
+    "name": "湖南发展",
+    "date": "20260717",
+    "entry_date": "20260728",
+    "exit_deadline": "20260804",
+    "stop": 12.05,
+    "zone": [
+      12.406,
+      12.762
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 12.656324999999999,
+      "entry_bar_end": "2026-07-28 09:35:00",
+      "signal_time": null,
+      "net_return": -0.05731794080460584,
+      "net_rr": 0.9775747924508182,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-07-31 09:35:00",
+          "weight": 1.0,
+          "price": 11.944025,
+          "reason": "deferred_or_gap_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.055808064347273034,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-08-04 09:35:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": true,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 0.9775747924508182
+  },
+  {
+    "id": "20260721_600846.SH",
+    "code": "600846.SH",
+    "name": "同济科技",
+    "date": "20260721",
+    "entry_date": "20260727",
+    "exit_deadline": "20260803",
+    "stop": 10.57,
+    "zone": [
+      10.812,
+      11.054
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 11.0055,
+      "entry_bar_end": "2026-07-27 09:35:00",
+      "signal_time": null,
+      "net_return": 0.04832092372288321,
+      "net_rr": 1.1754923757832947,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-07-28 09:40:00",
+          "weight": 1.0,
+          "price": 11.549997112500002,
+          "reason": "target_5pct"
+        }
+      ],
+      "mae_5min_proxy": -0.011403389214483584,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-07-28 09:40:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": true,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.1754923757832947
+  },
+  {
+    "id": "20260723_603318.SH",
+    "code": "603318.SH",
+    "name": "水发燃气",
+    "date": "20260723",
+    "entry_date": "20260731",
+    "exit_deadline": "20260807",
+    "stop": 7.98,
+    "zone": [
+      8.124,
+      8.268
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 8.204099999999999,
+      "entry_bar_end": "2026-07-31 09:35:00",
+      "signal_time": null,
+      "net_return": 0.05753265378366068,
+      "net_rr": 1.6736808688658775,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-08-04 09:35:00",
+          "weight": 1.0,
+          "price": 8.685655,
+          "reason": "gap_target"
+        }
+      ],
+      "mae_5min_proxy": -0.011469874818688108,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-08-04 09:35:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": true,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.6736808688658775
+  },
+  {
+    "id": "20260812_603466.SH",
+    "code": "603466.SH",
+    "name": "风语筑",
+    "date": "20260812",
+    "entry_date": "20260820",
+    "exit_deadline": "20260827",
+    "stop": 11.33,
+    "zone": [
+      11.558,
+      11.786
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 11.755875,
+      "entry_bar_end": "2026-08-20 09:35:00",
+      "signal_time": null,
+      "net_return": -0.0377677571929117,
+      "net_rr": 1.2794226428661786,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-08-21 09:35:00",
+          "weight": 1.0,
+          "price": 11.324335000000001,
+          "reason": "structural_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.04898614522525968,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": true,
+      "status": "not_touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.2794226428661786
+  },
+  {
+    "id": "20260817_001229.SZ",
+    "code": "001229.SZ",
+    "name": "魅视科技",
+    "date": "20260817",
+    "entry_date": "20260826",
+    "exit_deadline": "20260902",
+    "stop": 41.05,
+    "zone": [
+      41.966,
+      42.882
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 42.131054999999996,
+      "entry_bar_end": "2026-08-26 09:35:00",
+      "signal_time": null,
+      "net_return": -0.04072500411593105,
+      "net_rr": 1.775367115460021,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-08-27 09:35:00",
+          "weight": 1.0,
+          "price": 40.459759999999996,
+          "reason": "deferred_or_gap_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.043698288590209744,
+      "entry_day_structure_break": true
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": true,
+      "status": "not_touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.775367115460021
+  },
+  {
+    "id": "20260817_605162.SH",
+    "code": "605162.SH",
+    "name": "新中港",
+    "date": "20260817",
+    "entry_date": "20260824",
+    "exit_deadline": "20260831",
+    "stop": 8.4,
+    "zone": [
+      8.626,
+      8.852
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 8.634315,
+      "entry_bar_end": "2026-08-24 09:35:00",
+      "signal_time": null,
+      "net_return": 0.04832092372288321,
+      "net_rr": 1.6840448073304095,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-08-25 09:35:00",
+          "weight": 1.0,
+          "price": 9.061497734625002,
+          "reason": "target_5pct"
+        }
+      ],
+      "mae_5min_proxy": -0.02134680052789384,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-08-24 09:35:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": true,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.6840448073304095
+  },
+  {
+    "id": "20260820_002903.SZ",
+    "code": "002903.SZ",
+    "name": "宇环数控",
+    "date": "20260820",
+    "entry_date": "20260831",
+    "exit_deadline": "20260907",
+    "stop": 27.5,
+    "zone": [
+      28.134,
+      28.768
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 28.314149999999998,
+      "entry_bar_end": "2026-08-31 09:35:00",
+      "signal_time": null,
+      "net_return": 0.12096474613611785,
+      "net_rr": 1.5943651511895618,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-09-01 09:35:00",
+          "weight": 1.0,
+          "price": 31.774105000000002,
+          "reason": "gap_target"
+        }
+      ],
+      "mae_5min_proxy": -0.011095159134213772,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-08-31 09:45:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": true,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.5943651511895618
+  },
+  {
+    "id": "20260826_600468.SH",
+    "code": "600468.SH",
+    "name": "百利电气",
+    "date": "20260826",
+    "entry_date": "20260901",
+    "exit_deadline": "20260908",
+    "stop": 6.29,
+    "zone": [
+      6.346,
+      6.402
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 6.38319,
+      "entry_bar_end": "2026-09-01 09:35:00",
+      "signal_time": null,
+      "net_return": -0.016175057684333694,
+      "net_rr": 2.98737257485544,
+      "kd2r": true,
+      "legs": [
+        {
+          "time": "2026-09-03 10:30:00",
+          "weight": 1.0,
+          "price": 6.286855,
+          "reason": "structural_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.016165898242101462,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": true,
+      "status": "not_touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 2.98737257485544
+  },
+  {
+    "id": "20260907_603118.SH",
+    "code": "603118.SH",
+    "name": "共进股份",
+    "date": "20260907",
+    "entry_date": "20260910",
+    "exit_deadline": "20260917",
+    "stop": 17.0,
+    "zone": [
+      17.178,
+      17.356
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 17.258625,
+      "entry_bar_end": "2026-09-10 09:35:00",
+      "signal_time": null,
+      "net_return": -0.050113062583697965,
+      "net_rr": 2.9178565213994787,
+      "kd2r": true,
+      "legs": [
+        {
+          "time": "2026-09-11 09:35:00",
+          "weight": 1.0,
+          "price": 16.411790000000003,
+          "reason": "deferred_or_gap_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.04859164620588241,
+      "entry_day_structure_break": true
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": true,
+      "status": "not_touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 2.9178565213994787
+  },
+  {
+    "id": "20260907_603626.SH",
+    "code": "603626.SH",
+    "name": "科森科技",
+    "date": "20260907",
+    "entry_date": "20260911",
+    "exit_deadline": "20260918",
+    "stop": 18.29,
+    "zone": [
+      18.576,
+      18.862
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 18.799394999999997,
+      "entry_bar_end": "2026-09-11 09:35:00",
+      "signal_time": null,
+      "net_return": -0.009533210665668923,
+      "net_rr": 1.6864681880992693,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-09-14 09:35:00",
+          "weight": 1.0,
+          "price": 18.640674999999998,
+          "reason": "deferred_or_gap_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.04571397111449571,
+      "entry_day_structure_break": true
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-09-14 09:50:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": true,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.6864681880992693
+  },
+  {
+    "id": "20260922_002564.SZ",
+    "code": "002564.SZ",
+    "name": "天沃科技",
+    "date": "20260922",
+    "entry_date": "20260929",
+    "exit_deadline": "20261013",
+    "stop": 4.97,
+    "zone": [
+      5.066,
+      5.162
+    ],
+    "trade": {
+      "status": "censored",
+      "entry": 5.092544999999999,
+      "remaining": 1.0,
+      "legs": [],
+      "kd2r": false,
+      "cutoff_status": "open_at_asof",
+      "asof": "20260930",
+      "mark_to_market_net": 0.015546560125220488
+    },
+    "path_issue": "data_cutoff:20260930",
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": false,
+      "status": "unknown",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": "minute_grid_missing:20261008"
+    },
+    "net_rr_before_entry": 1.8857500443936015
+  },
+  {
+    "id": "20260703_002270.SZ",
+    "code": "002270.SZ",
+    "name": "华明装备",
+    "date": "20260703",
+    "entry_date": "20260708",
+    "exit_deadline": "20260715",
+    "stop": 18.61,
+    "zone": [
+      18.916,
+      19.222
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 19.139564999999997,
+      "entry_bar_end": "2026-07-08 09:35:00",
+      "signal_time": null,
+      "net_return": -0.05478395455603313,
+      "net_rr": 1.6534967601492705,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-07-09 09:35:00",
+          "weight": 1.0,
+          "price": 18.110940000000003,
+          "reason": "deferred_or_gap_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.05327001945968979,
+      "entry_day_structure_break": true
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": true,
+      "status": "not_touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.6534967601492705
+  },
+  {
+    "id": "20260714_600255.SH",
+    "code": "600255.SH",
+    "name": "鑫科材料",
+    "date": "20260714",
+    "entry_date": "20260721",
+    "exit_deadline": "20260728",
+    "stop": 2.88,
+    "zone": [
+      2.92,
+      2.96
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 2.951475,
+      "entry_bar_end": "2026-07-21 09:35:00",
+      "signal_time": null,
+      "net_return": 0.014815520784772884,
+      "net_rr": 1.8745678775151018,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-07-22 09:35:00",
+          "weight": 1.0,
+          "price": 2.9985,
+          "reason": "deferred_or_gap_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.051321796728754254,
+      "entry_day_structure_break": true
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-07-23 15:00:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": true,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.8745678775151018
+  },
+  {
+    "id": "20260715_603130.SH",
+    "code": "603130.SH",
+    "name": "云中马",
+    "date": "20260715",
+    "entry_date": "20260720",
+    "exit_deadline": "20260727",
+    "stop": 34.83,
+    "zone": [
+      35.608,
+      36.385999999999996
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 36.188085,
+      "entry_bar_end": "2026-07-20 09:35:00",
+      "signal_time": null,
+      "net_return": -0.07024343379579578,
+      "net_rr": 1.2368535256415862,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-07-21 09:35:00",
+          "weight": 1.0,
+          "price": 33.683150000000005,
+          "reason": "deferred_or_gap_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.06875425986205119,
+      "entry_day_structure_break": true
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": true,
+      "status": "not_touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.2368535256415862
+  },
+  {
+    "id": "20260722_002515.SZ",
+    "code": "002515.SZ",
+    "name": "金字火腿",
+    "date": "20260722",
+    "entry_date": "20260729",
+    "exit_deadline": "20260805",
+    "stop": 7.37,
+    "zone": [
+      7.532,
+      7.694
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 7.6738349999999995,
+      "entry_bar_end": "2026-07-29 09:35:00",
+      "signal_time": null,
+      "net_return": -0.09707439560944542,
+      "net_rr": 1.1748501016060582,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-07-30 09:35:00",
+          "weight": 1.0,
+          "price": 6.936530000000001,
+          "reason": "deferred_or_gap_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.09562819633208153,
+      "entry_day_structure_break": true
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": true,
+      "status": "not_touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.1748501016060582
+  },
+  {
+    "id": "20260727_000862.SZ",
+    "code": "000862.SZ",
+    "name": "银星能源",
+    "date": "20260727",
+    "entry_date": "20260730",
+    "exit_deadline": "20260806",
+    "stop": 5.37,
+    "zone": [
+      5.52,
+      5.67
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 5.6428199999999995,
+      "entry_bar_end": "2026-07-30 09:35:00",
+      "signal_time": null,
+      "net_return": -0.00032874156736373283,
+      "net_rr": 0.968938255096964,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-08-06 15:00:00",
+          "weight": 1.0,
+          "price": 5.647175000000001,
+          "reason": "time_exit"
+        }
+      ],
+      "mae_5min_proxy": -0.03948734852431934,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": true,
+      "status": "not_touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 0.968938255096964
+  },
+  {
+    "id": "20260727_603610.SH",
+    "code": "603610.SH",
+    "name": "麒盛科技",
+    "date": "20260727",
+    "entry_date": "20260731",
+    "exit_deadline": "20260807",
+    "stop": 12.47,
+    "zone": [
+      12.732000000000001,
+      12.994
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 12.786389999999999,
+      "entry_bar_end": "2026-07-31 09:35:00",
+      "signal_time": null,
+      "net_return": 0.04832092372288321,
+      "net_rr": 1.8370299536397554,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-08-03 09:40:00",
+          "weight": 1.0,
+          "price": 13.418996645250001,
+          "reason": "target_5pct"
+        }
+      ],
+      "mae_5min_proxy": -0.0004997501249375258,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-07-31 09:40:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": true,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.8370299536397554
+  },
+  {
+    "id": "20260804_002659.SZ",
+    "code": "002659.SZ",
+    "name": "凯文教育",
+    "date": "20260804",
+    "entry_date": "20260807",
+    "exit_deadline": "20260814",
+    "stop": 4.55,
+    "zone": [
+      4.654,
+      4.758
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 4.752375,
+      "entry_bar_end": "2026-08-07 09:35:00",
+      "signal_time": null,
+      "net_return": -0.021005686720822814,
+      "net_rr": 1.0953401268945515,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-08-10 09:35:00",
+          "weight": 1.0,
+          "price": 4.65767,
+          "reason": "deferred_or_gap_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.05731344853888831,
+      "entry_day_structure_break": true
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": true,
+      "status": "not_touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.0953401268945515
+  },
+  {
+    "id": "20260807_603567.SH",
+    "code": "603567.SH",
+    "name": "珍宝岛",
+    "date": "20260807",
+    "entry_date": "20260817",
+    "exit_deadline": "20260824",
+    "stop": 6.28,
+    "zone": [
+      6.44,
+      6.6000000000000005
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 6.563279999999999,
+      "entry_bar_end": "2026-08-17 09:35:00",
+      "signal_time": null,
+      "net_return": -0.011225223015852381,
+      "net_rr": 1.0812119049984095,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-08-18 09:35:00",
+          "weight": 1.0,
+          "price": 6.4967500000000005,
+          "reason": "deferred_or_gap_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.06753940103119149,
+      "entry_day_structure_break": true
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": true,
+      "status": "not_touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.0812119049984095
+  },
+  {
+    "id": "20260813_002921.SZ",
+    "code": "002921.SZ",
+    "name": "联诚精密",
+    "date": "20260813",
+    "entry_date": "20260818",
+    "exit_deadline": "20260825",
+    "stop": 22.27,
+    "zone": [
+      22.742,
+      23.214
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 22.97148,
+      "entry_bar_end": "2026-08-18 09:35:00",
+      "signal_time": null,
+      "net_return": -0.032087284244529224,
+      "net_rr": 1.5059212663384491,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-08-19 09:40:00",
+          "weight": 1.0,
+          "price": 22.258865,
+          "reason": "structural_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.03053699631020723,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": true,
+      "status": "not_touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.5059212663384491
+  },
+  {
+    "id": "20260821_603045.SH",
+    "code": "603045.SH",
+    "name": "福达合金",
+    "date": "20260821",
+    "entry_date": "20260827",
+    "exit_deadline": "20260903",
+    "stop": 51.36,
+    "zone": [
+      52.536,
+      53.712
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 53.52675,
+      "entry_bar_end": "2026-08-27 09:35:00",
+      "signal_time": null,
+      "net_return": 0.05441861744792198,
+      "net_rr": 1.1501107504736452,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-08-28 09:35:00",
+          "weight": 1.0,
+          "price": 56.501735000000004,
+          "reason": "gap_target"
+        }
+      ],
+      "mae_5min_proxy": -0.005917601946690221,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-08-27 11:00:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": true,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.1501107504736452
+  },
+  {
+    "id": "20260821_688328.SH",
+    "code": "688328.SH",
+    "name": "深科达",
+    "date": "20260821",
+    "entry_date": "20260831",
+    "exit_deadline": "20260907",
+    "stop": 76.01,
+    "zone": [
+      79.04,
+      82.07000000000001
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 79.989975,
+      "entry_bar_end": "2026-08-31 09:35:00",
+      "signal_time": null,
+      "net_return": 0.06093388299679736,
+      "net_rr": 0.9423788223287485,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-09-01 09:35:00",
+          "weight": 1.0,
+          "price": 84.95750000000001,
+          "reason": "gap_target"
+        }
+      ],
+      "mae_5min_proxy": -0.003500126109553192,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-08-31 09:45:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": true,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 0.9423788223287485
+  },
+  {
+    "id": "20260825_002713.SZ",
+    "code": "002713.SZ",
+    "name": "东易日盛",
+    "date": "20260825",
+    "entry_date": "20260902",
+    "exit_deadline": "20260909",
+    "stop": 8.87,
+    "zone": [
+      9.088,
+      9.306
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 9.30465,
+      "entry_bar_end": "2026-09-02 09:35:00",
+      "signal_time": null,
+      "net_return": 0.048320923722883435,
+      "net_rr": 1.0017268875294616,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-09-07 09:50:00",
+          "weight": 1.0,
+          "price": 9.764997558750002,
+          "reason": "target_5pct"
+        }
+      ],
+      "mae_5min_proxy": -0.023069110605987375,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-09-07 09:50:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": true,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.0017268875294616
+  },
+  {
+    "id": "20260831_002921.SZ",
+    "code": "002921.SZ",
+    "name": "联诚精密",
+    "date": "20260831",
+    "entry_date": "20260909",
+    "exit_deadline": "20260916",
+    "stop": 20.86,
+    "zone": [
+      21.332,
+      21.804
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 21.6108,
+      "entry_bar_end": "2026-09-09 09:35:00",
+      "signal_time": null,
+      "net_return": -0.03998138519093564,
+      "net_rr": 1.331688621687876,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-09-11 09:35:00",
+          "weight": 1.0,
+          "price": 20.769610000000004,
+          "reason": "deferred_or_gap_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.03844374109241677,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": true,
+      "status": "not_touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.331688621687876
+  },
+  {
+    "id": "20260831_603058.SH",
+    "code": "603058.SH",
+    "name": "永吉股份",
+    "date": "20260831",
+    "entry_date": "20260909",
+    "exit_deadline": "20260916",
+    "stop": 9.22,
+    "zone": [
+      9.440000000000001,
+      9.66
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 9.6048,
+      "entry_bar_end": "2026-09-09 09:35:00",
+      "signal_time": null,
+      "net_return": -0.041598355908852525,
+      "net_rr": 1.1616065747588853,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-09-10 10:15:00",
+          "weight": 1.0,
+          "price": 9.215390000000001,
+          "reason": "structural_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.04006330168249195,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": true,
+      "status": "not_touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.1616065747588853
+  },
+  {
+    "id": "20260831_603113.SH",
+    "code": "603113.SH",
+    "name": "金能科技",
+    "date": "20260831",
+    "entry_date": "20260904",
+    "exit_deadline": "20260911",
+    "stop": 5.42,
+    "zone": [
+      5.55,
+      5.68
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 5.612805,
+      "entry_bar_end": "2026-09-04 09:35:00",
+      "signal_time": null,
+      "net_return": -0.035895106249094866,
+      "net_rr": 1.346170238014038,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-09-07 09:35:00",
+          "weight": 1.0,
+          "price": 5.41729,
+          "reason": "structural_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.0379141979812232,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": true,
+      "status": "not_touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.346170238014038
+  },
+  {
+    "id": "20260831_603201.SH",
+    "code": "603201.SH",
+    "name": "常润股份",
+    "date": "20260831",
+    "entry_date": "20260907",
+    "exit_deadline": "20260914",
+    "stop": 15.0,
+    "zone": [
+      15.274000000000001,
+      15.548
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 15.50775,
+      "entry_bar_end": "2026-09-07 09:35:00",
+      "signal_time": null,
+      "net_return": -0.03428845602739339,
+      "net_rr": 1.4092475812932244,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-09-11 09:35:00",
+          "weight": 1.0,
+          "price": 14.992500000000001,
+          "reason": "structural_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.033386532540181535,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": true,
+      "status": "not_touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.4092475812932244
+  },
+  {
+    "id": "20260831_603297.SH",
+    "code": "603297.SH",
+    "name": "永新光学",
+    "date": "20260831",
+    "entry_date": "20260907",
+    "exit_deadline": "20260914",
+    "stop": 103.3,
+    "zone": [
+      105.812,
+      108.324
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 108.27411,
+      "entry_bar_end": "2026-09-07 09:35:00",
+      "signal_time": null,
+      "net_return": -0.047465632580706574,
+      "net_rr": 1.0180191666196037,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-09-10 13:30:00",
+          "weight": 1.0,
+          "price": 103.24835,
+          "reason": "structural_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.04871072133495247,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": true,
+      "status": "not_touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.0180191666196037
+  },
+  {
+    "id": "20260831_605287.SH",
+    "code": "605287.SH",
+    "name": "德才股份",
+    "date": "20260831",
+    "entry_date": "20260903",
+    "exit_deadline": "20260910",
+    "stop": 38.5,
+    "zone": [
+      39.116,
+      39.732
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 39.159569999999995,
+      "entry_bar_end": "2026-09-03 09:35:00",
+      "signal_time": null,
+      "net_return": -0.011531482409847804,
+      "net_rr": 2.623952005522992,
+      "kd2r": true,
+      "legs": [
+        {
+          "time": "2026-09-04 09:35:00",
+          "weight": 1.0,
+          "price": 38.750615,
+          "reason": "deferred_or_gap_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.0408474863232664,
+      "entry_day_structure_break": true
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": true,
+      "status": "not_touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 2.623952005522992
+  },
+  {
+    "id": "20260901_002349.SZ",
+    "code": "002349.SZ",
+    "name": "精华制药",
+    "date": "20260901",
+    "entry_date": "20260908",
+    "exit_deadline": "20260915",
+    "stop": 7.45,
+    "zone": [
+      7.632,
+      7.814
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 7.653825,
+      "entry_bar_end": "2026-09-08 09:35:00",
+      "signal_time": null,
+      "net_return": 0.14921777679459058,
+      "net_rr": 1.7142975715659992,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-09-09 09:35:00",
+          "weight": 1.0,
+          "price": 8.805595,
+          "reason": "gap_target"
+        }
+      ],
+      "mae_5min_proxy": -0.025323939337520862,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-09-08 11:25:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": true,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.7142975715659992
+  },
+  {
+    "id": "20260902_603216.SH",
+    "code": "603216.SH",
+    "name": "梦天家居",
+    "date": "20260902",
+    "entry_date": "20260907",
+    "exit_deadline": "20260914",
+    "stop": 21.47,
+    "zone": [
+      21.994,
+      22.518
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 22.000994999999996,
+      "entry_bar_end": "2026-09-07 09:35:00",
+      "signal_time": null,
+      "net_return": -0.025695570226091036,
+      "net_rr": 1.8805157191576396,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-09-09 09:35:00",
+          "weight": 1.0,
+          "price": 21.459265,
+          "reason": "structural_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.03595269213960528,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-09-09 14:25:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": true,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.8805157191576396
+  },
+  {
+    "id": "20260903_002328.SZ",
+    "code": "002328.SZ",
+    "name": "新朋股份",
+    "date": "20260903",
+    "entry_date": "20260908",
+    "exit_deadline": "20260915",
+    "stop": 9.19,
+    "zone": [
+      9.372,
+      9.554
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 9.50475,
+      "entry_bar_end": "2026-09-08 09:35:00",
+      "signal_time": null,
+      "net_return": -0.021005686720822814,
+      "net_rr": 1.3940931683454032,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-09-09 09:35:00",
+          "weight": 1.0,
+          "price": 9.31534,
+          "reason": "deferred_or_gap_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.040479760119940034,
+      "entry_day_structure_break": true
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": true,
+      "status": "not_touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.3940931683454032
+  },
+  {
+    "id": "20260903_002969.SZ",
+    "code": "002969.SZ",
+    "name": "嘉美包装",
+    "date": "20260903",
+    "entry_date": "20260908",
+    "exit_deadline": "20260915",
+    "stop": 12.27,
+    "zone": [
+      12.498,
+      12.725999999999999
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 12.546269999999998,
+      "entry_bar_end": "2026-09-08 09:35:00",
+      "signal_time": null,
+      "net_return": -0.02358399792434762,
+      "net_rr": 2.0488860233912125,
+      "kd2r": true,
+      "legs": [
+        {
+          "time": "2026-09-09 13:05:00",
+          "weight": 1.0,
+          "price": 12.263865000000001,
+          "reason": "structural_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.02520828899744687,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-09-08 09:35:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": true,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 2.0488860233912125
+  },
+  {
+    "id": "20260907_603009.SH",
+    "code": "603009.SH",
+    "name": "北特科技",
+    "date": "20260907",
+    "entry_date": "20260911",
+    "exit_deadline": "20260918",
+    "stop": 44.64,
+    "zone": [
+      45.480000000000004,
+      46.32
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 45.522749999999995,
+      "entry_bar_end": "2026-09-11 09:35:00",
+      "signal_time": null,
+      "net_return": -0.017450408594024913,
+      "net_rr": 2.3054410079762255,
+      "kd2r": true,
+      "legs": [
+        {
+          "time": "2026-09-14 09:35:00",
+          "weight": 1.0,
+          "price": 44.7776,
+          "reason": "deferred_or_gap_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.06486317280919973,
+      "entry_day_structure_break": true
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-09-18 09:35:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": true,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 2.3054410079762255
+  },
+  {
+    "id": "20260907_603608.SH",
+    "code": "603608.SH",
+    "name": "天创时尚",
+    "date": "20260907",
+    "entry_date": "20260911",
+    "exit_deadline": "20260918",
+    "stop": 20.95,
+    "zone": [
+      21.37,
+      21.79
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 21.580785,
+      "entry_bar_end": "2026-09-11 09:35:00",
+      "signal_time": null,
+      "net_return": -0.037258268996803956,
+      "net_rr": 1.5698096479718078,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-09-14 09:35:00",
+          "weight": 1.0,
+          "price": 20.799595,
+          "reason": "deferred_or_gap_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.05471464545891169,
+      "entry_day_structure_break": true
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": true,
+      "status": "not_touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.5698096479718078
+  },
+  {
+    "id": "20260908_600881.SH",
+    "code": "600881.SH",
+    "name": "亚泰集团",
+    "date": "20260908",
+    "entry_date": "20260911",
+    "exit_deadline": "20260918",
+    "stop": 1.88,
+    "zone": [
+      1.918,
+      1.956
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 1.9409699999999999,
+      "entry_bar_end": "2026-09-11 09:35:00",
+      "signal_time": null,
+      "net_return": -0.03296101747897762,
+      "net_rr": 1.4660021873930946,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-09-14 09:35:00",
+          "weight": 1.0,
+          "price": 1.87906,
+          "reason": "deferred_or_gap_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.046868318418110455,
+      "entry_day_structure_break": true
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": true,
+      "status": "not_touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 1.4660021873930946
+  },
+  {
+    "id": "20260908_603163.SH",
+    "code": "603163.SH",
+    "name": "圣晖集成",
+    "date": "20260908",
+    "entry_date": "20260914",
+    "exit_deadline": "20260921",
+    "stop": 77.0,
+    "zone": [
+      78.722,
+      80.444
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 79.29963000000001,
+      "entry_bar_end": "2026-09-14 09:35:00",
+      "signal_time": null,
+      "net_return": 0.04832092372288321,
+      "net_rr": 1.5815961125189892,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-09-17 09:40:00",
+          "weight": 1.0,
+          "price": 83.22297919425002,
+          "reason": "target_5pct"
+        }
+      ],
+      "mae_5min_proxy": -0.02773821264992049,
+      "entry_day_structure_break": false
+    },
+    "path_issue": "corporate_action:20260918",
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-09-17 09:40:00",
+      "full_window": false,
+      "status": "touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": true,
+      "path_issue": "corporate_action:20260918"
+    },
+    "net_rr_before_entry": 1.5815961125189892
+  },
+  {
+    "id": "20260914_002346.SZ",
+    "code": "002346.SZ",
+    "name": "柘中股份",
+    "date": "20260914",
+    "entry_date": "20260917",
+    "exit_deadline": "20260924",
+    "stop": 18.14,
+    "zone": [
+      18.476,
+      18.812
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 18.519255,
+      "entry_bar_end": "2026-09-17 09:35:00",
+      "signal_time": null,
+      "net_return": 0.04832092372288321,
+      "net_rr": 2.1918895836859327,
+      "kd2r": true,
+      "legs": [
+        {
+          "time": "2026-09-22 09:55:00",
+          "weight": 1.0,
+          "price": 19.435495141125003,
+          "reason": "target_5pct"
+        }
+      ],
+      "mae_5min_proxy": -0.010759342100964742,
+      "entry_day_structure_break": false
+    },
+    "path_issue": null,
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-09-22 09:55:00",
+      "full_window": true,
+      "status": "touched",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": true,
+      "path_issue": null
+    },
+    "net_rr_before_entry": 2.1918895836859327
+  },
+  {
+    "id": "20260921_603395.SH",
+    "code": "603395.SH",
+    "name": "红四方",
+    "date": "20260921",
+    "entry_date": "20260928",
+    "exit_deadline": "20261012",
+    "stop": 25.36,
+    "zone": [
+      25.916,
+      26.472
+    ],
+    "trade": {
+      "status": "closed",
+      "entry": 26.103044999999998,
+      "entry_bar_end": "2026-09-28 09:35:00",
+      "signal_time": null,
+      "net_return": -0.0437888762249008,
+      "net_rr": 1.6096546135779977,
+      "kd2r": false,
+      "legs": [
+        {
+          "time": "2026-09-29 09:35:00",
+          "weight": 1.0,
+          "price": 24.9875,
+          "reason": "deferred_or_gap_stop"
+        }
+      ],
+      "mae_5min_proxy": -0.049919271870388915,
+      "entry_day_structure_break": true
+    },
+    "path_issue": "data_cutoff:20260930",
+    "touch": {
+      "observed_touch": false,
+      "first_touch": null,
+      "full_window": false,
+      "status": "unknown",
+      "entry_day_touch": false,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": "minute_grid_missing:20261008"
+    },
+    "net_rr_before_entry": 1.6096546135779977
+  },
+  {
+    "id": "20260922_600403.SH",
+    "code": "600403.SH",
+    "name": "大有能源",
+    "date": "20260922",
+    "entry_date": "20260928",
+    "exit_deadline": "20261012",
+    "stop": 6.78,
+    "zone": [
+      6.944,
+      7.108
+    ],
+    "trade": {
+      "status": "censored",
+      "entry": 7.0335149999999995,
+      "remaining": 1.0,
+      "legs": [],
+      "kd2r": false,
+      "cutoff_status": "open_at_asof",
+      "asof": "20260930",
+      "mark_to_market_net": -0.0035175618808979126
+    },
+    "path_issue": "data_cutoff:20260930",
+    "touch": {
+      "observed_touch": true,
+      "first_touch": "2026-09-28 10:50:00",
+      "full_window": false,
+      "status": "touched",
+      "entry_day_touch": true,
+      "first_touch_after_exit": false,
+      "first_touch_same_exit_bar": false,
+      "path_issue": "minute_grid_missing:20261008"
+    },
+    "net_rr_before_entry": 1.2856322939094575
+  }
+]

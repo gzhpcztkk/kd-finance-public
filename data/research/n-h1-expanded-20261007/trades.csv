@@ -1,0 +1,80 @@
+﻿id,name,cohort,A_status,A_net,H1_status,H1_net,H1_signal_end,H1_fill_bar_end,H1_entry,H1_reason
+20260113_001330.SZ,博纳影业,expanded,closed,0.048320923722883435,no_trade,,,,,no_confirmed_fill
+20260113_002490.SZ,山东墨龙,expanded,closed,0.04832092372288321,no_trade,,,,,no_confirmed_fill
+20260122_603095.SH,越剑智能,expanded,closed,0.04832092372288321,no_trade,,,,,no_confirmed_fill
+20260122_605488.SH,福莱新材,expanded,closed,0.052891276468797654,closed,0.054652384936009435,2026-01-27 10:55:00,2026-01-27 11:00:00,41.870925,
+20260126_600589.SH,大位科技,expanded,closed,0.005698037590222027,no_trade,,,,,structure_broken_before_confirmation
+20260127_301396.SZ,宏景科技,expanded,closed,0.06408697678725916,closed,0.058288137676701934,2026-02-05 10:40:00,2026-02-05 10:45:00,88.12404,
+20260203_002165.SZ,红 宝 丽,expanded,closed,0.04145805348815079,no_trade,,,,,structure_broken_before_confirmation
+20260205_603655.SH,朗博科技,expanded,closed,-0.034617248868239914,closed,-0.039289963055712196,2026-02-13 10:05:00,2026-02-13 10:10:00,41.34066,
+20260206_002339.SZ,积成电子,expanded,closed,-0.035141181452534864,closed,-0.03354108390933852,2026-02-13 09:50:00,2026-02-13 09:55:00,12.06603,
+20260209_600477.SH,杭萧钢构,expanded,closed,-0.035361468854029576,no_trade,,,,,no_confirmed_fill
+20260212_603950.SH,长源东谷,expanded,closed,-0.043957240689988075,no_trade,,,,,structure_broken_before_confirmation
+20260213_603331.SH,百达精工,expanded,closed,-0.07234264547284808,no_trade,,,,,structure_broken_before_confirmation
+20260227_688118.SH,普元信息,expanded,closed,-0.03269917299990077,closed,-0.0449990926892756,2026-03-04 10:05:00,2026-03-04 10:10:00,33.046515,
+20260302_002629.SZ,仁智股份,expanded,closed,-0.04511108539950026,no_trade,,,,,structure_broken_before_confirmation
+20260306_688176.SH,亚虹医药-U,expanded,closed,-0.06604906265826826,no_trade,,,,,no_confirmed_fill
+20260309_688316.SH,青云科技-U,expanded,closed,-0.05057913659373303,no_trade,,,,,structure_broken_before_confirmation
+20260312_601015.SH,陕西黑猫,expanded,closed,0.04832092372288299,no_trade,,,,,no_confirmed_fill
+20260313_603607.SH,京华激光,expanded,closed,-0.044160174032446875,no_trade,,,,,no_confirmed_fill
+20260318_603316.SH,诚邦股份,expanded,closed,-0.040851544190314115,no_trade,,,,,structure_broken_before_confirmation
+20260318_603757.SH,大元泵业,expanded,closed,-0.04621857263043616,no_trade,,,,,structure_broken_before_confirmation
+20260324_600744.SH,华银电力,expanded,closed,-0.06781356409863748,no_trade,,,,,structure_broken_before_confirmation
+20260324_601858.SH,中国科传,expanded,closed,-0.028737903900111106,no_trade,,,,,structure_broken_before_confirmation
+20260326_000968.SZ,蓝焰控股,expanded,closed,0.04832092372288321,no_trade,,,,,no_confirmed_fill
+20260327_000546.SZ,金圆股份,expanded,closed,0.04832092372288321,closed,0.04832092372288321,2026-04-07 09:50:00,2026-04-07 09:55:00,6.183089999999999,
+20260327_002842.SZ,翔鹭钨业,expanded,closed,0.048320923722883435,closed,0.04832092372288299,2026-04-03 10:30:00,2026-04-03 10:35:00,30.735359999999996,
+20260327_600470.SH,六国化工,expanded,closed,-0.07151733583851139,no_trade,,,,,structure_broken_before_confirmation
+20260327_603978.SH,深圳新星,expanded,closed,0.048320923722883435,closed,0.048320923722883435,2026-04-07 13:30:00,2026-04-07 13:35:00,23.521755,
+20260401_601515.SH,衢州东峰,expanded,closed,0.05152749971035919,no_trade,,,,,no_confirmed_fill
+20260413_000010.SZ,美丽生态,expanded,closed,-0.030244023065456815,no_trade,,,,,structure_broken_before_confirmation
+20260413_301667.SZ,纳百川,expanded,closed,0.04832092372288321,no_trade,,,,,no_confirmed_fill
+20260507_600284.SH,浦东建设,expanded,closed,0.04832092372288321,no_trade,,,,,no_confirmed_fill
+20260508_002256.SZ,兆新股份,expanded,closed,0.004112936627118868,no_trade,,,,,structure_broken_before_confirmation
+20260512_002606.SZ,大连电瓷,expanded,closed,-0.03679124827157021,closed,-0.033737320713775554,2026-05-18 11:10:00,2026-05-18 11:15:00,15.777885,
+20260513_603093.SH,南华期货,expanded,closed,-0.009791646189358127,no_trade,,,,,structure_broken_before_confirmation
+20260518_002853.SZ,皮阿诺,expanded,closed,-0.06640730663803773,no_trade,,,,,structure_broken_before_confirmation
+20260521_603767.SH,中马传动,expanded,closed,-0.03890956460077355,no_trade,,,,,no_confirmed_fill
+20260522_002453.SZ,华软科技,expanded,closed,-0.035982686806292574,no_trade,,,,,structure_broken_before_confirmation
+20260522_688020.SH,方邦股份,expanded,closed,-0.07091658323801142,no_trade,,,,,structure_broken_before_confirmation
+20260525_300868.SZ,杰美特,expanded,closed,-0.019808979720920883,closed,-0.0113606577995915,2026-06-01 10:00:00,2026-06-01 10:05:00,105.63278999999999,
+20260526_600173.SH,卧龙新能,expanded,closed,0.04832092372288321,no_trade,,,,,no_confirmed_fill
+20260528_000720.SZ,新能泰山,expanded,closed,-0.0353614688540298,no_trade,,,,,no_confirmed_fill
+20260528_000859.SZ,国风新材,expanded,closed,0.048320923722883435,closed,0.048320923722883435,2026-06-04 10:15:00,2026-06-04 10:20:00,9.96498,
+20260528_002210.SZ,飞马国际,expanded,closed,-0.039333217824265465,no_trade,,,,,no_confirmed_fill
+20260601_603344.SH,星德胜,expanded,closed,-0.04463380973481301,closed,-0.04689083414650941,2026-06-08 14:25:00,2026-06-08 14:30:00,29.644814999999998,
+20260602_600936.SH,北投科技,expanded,closed,-0.07703209884669393,no_trade,,,,,structure_broken_before_confirmation
+20260603_002787.SZ,华源控股,expanded,closed,0.045694166739686404,no_trade,,,,,structure_broken_before_confirmation
+20260604_002072.SZ,凯瑞德,expanded,closed,0.048320923722883435,no_trade,,,,,no_confirmed_fill
+20260604_002395.SZ,双象股份,expanded,closed,-0.03667883113623649,closed,-0.04612315632117536,2026-06-10 11:10:00,2026-06-10 11:15:00,14.287139999999999,
+20260609_600611.SH,大众交通,expanded,closed,0.048320923722883435,no_trade,,,,,no_confirmed_fill
+20260609_600903.SH,贵州燃气,expanded,closed,-0.031057740261584144,no_trade,,,,,structure_broken_before_confirmation
+20260616_002700.SZ,万憬能源,expanded,closed,-0.05553491174783676,no_trade,,,,,structure_broken_before_confirmation
+20260630_603335.SH,迪生力,expanded,closed,-0.07557778569843121,no_trade,,,,,structure_broken_before_confirmation
+20260702_603135.SH,中重科技,development,closed,-0.12083975069601793,no_trade,,,,,structure_broken_before_confirmation
+20260703_002283.SZ,天润工业,development,closed,0.0021213872443008874,closed,0.001063180921973217,2026-07-09 10:20:00,2026-07-09 10:25:00,9.474735,
+20260703_600530.SH,交大昂立,development,closed,-0.0319977544873834,no_trade,,,,,structure_broken_before_confirmation
+20260706_000593.SZ,德龙汇能,development,closed,-0.05170780195914737,no_trade,,,,,no_confirmed_fill
+20260713_603313.SH,梦百合,development,closed,-0.05966933634975036,no_trade,,,,,structure_broken_before_confirmation
+20260727_002365.SZ,永安药业,development,closed,0.04832092372288321,no_trade,,,,,no_confirmed_fill
+20260807_000506.SZ,招金黄金,development,closed,0.054063470971521976,no_trade,,,,,no_confirmed_fill
+20260811_002235.SZ,安妮股份,development,closed,-0.026904672847489985,closed,-0.0356222121724844,2026-08-20 09:55:00,2026-08-20 10:00:00,8.934465,
+20260812_603191.SH,望变电气,development,closed,0.0315082480224238,closed,0.0315082480224238,2026-08-21 11:10:00,2026-08-21 11:15:00,14.557275,
+20260812_603696.SH,安记食品,development,closed,-0.05722691904156796,no_trade,,,,,no_confirmed_fill
+20260813_601026.SH,道生天合,development,closed,0.006880480830050439,no_trade,,,,,no_confirmed_fill
+20260814_002951.SZ,金时科技,development,closed,-0.047917062591109394,no_trade,,,,,structure_broken_before_confirmation
+20260814_002989.SZ,中天精装,development,closed,0.04095861097757858,no_trade,,,,,structure_broken_before_confirmation
+20260817_002258.SZ,利尔化学,development,closed,0.04832092372288321,closed,0.04832092372288321,2026-08-25 11:10:00,2026-08-25 11:15:00,14.137065,
+20260825_002880.SZ,卫光生物,development,closed,0.04832092372288321,closed,0.04832092372288321,2026-09-03 09:55:00,2026-09-03 10:00:00,21.710849999999997,
+20260827_603938.SH,三孚股份,development,closed,-0.04231877858876809,no_trade,,,,,structure_broken_before_confirmation
+20260902_603978.SH,深圳新星,development,closed,-0.041787352486271745,closed,-0.02704561944759909,2026-09-10 10:30:00,2026-09-10 10:35:00,20.8104,
+20260904_002124.SZ,天邦食品,development,closed,-0.04097736715447631,no_trade,,,,,structure_broken_before_confirmation
+20260907_002957.SZ,科瑞技术,development,closed,0.0015486599131198098,no_trade,,,,,structure_broken_before_confirmation
+20260908_000020.SZ,深华发Ａ,development,closed,-0.027202522266588258,no_trade,,,,,structure_broken_before_confirmation
+20260909_002040.SZ,南 京 港,development,closed,0.057559109296088096,no_trade,,,,,no_confirmed_fill
+20260910_600744.SH,华银电力,development,closed,-0.040185931105088724,no_trade,,,,,structure_broken_before_confirmation
+20260910_603105.SH,芯能科技,development,closed,0.048320923722883435,no_trade,,,,,no_confirmed_fill
+20260918_002300.SZ,太阳电缆,development,closed,-0.04255355482715906,no_trade,,,,,no_confirmed_fill
+20260918_603118.SH,共进股份,development,closed,-0.06633083905728876,no_trade,,,,,structure_broken_before_confirmation
+20260918_603138.SH,海量数据,development,closed,0.007354315106472553,no_trade,,,,,structure_broken_before_confirmation
+20260922_002313.SZ,日海智能,development,censored,,censored,,2026-09-29 10:00:00,2026-09-29 10:05:00,8.714355000000001,
