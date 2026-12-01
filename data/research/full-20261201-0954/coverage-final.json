@@ -1,0 +1,24 @@
+{
+  "roster": 5581,
+  "quotes": 5581,
+  "minute_codes": 5573,
+  "minute_missing": [
+    "600180.SH",
+    "603030.SH",
+    "688059.SH",
+    "688121.SH",
+    "688496.SH",
+    "300366.SZ",
+    "002717.SZ",
+    "300663.SZ"
+  ],
+  "history60": 5545,
+  "full18": 0,
+  "formal": 0,
+  "deep_complete": false,
+  "discovery": 57,
+  "finished": "2026-12-01 09:55:33.620054+08:00",
+  "explicit_reject": 1,
+  "pending": 5580,
+  "report_written_at": "2026-12-01T09:57:50.630398"
+}

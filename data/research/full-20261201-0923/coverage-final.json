@@ -1,0 +1,20 @@
+{
+  "roster": 5581,
+  "quotes": 5581,
+  "daily": 5578,
+  "history60": 5545,
+  "deep_complete": false,
+  "full18": 0,
+  "pending": 5581,
+  "discovery": 46,
+  "asof": "2026-12-01 09:23:48.219236+08:00",
+  "auction_quotes": 5581,
+  "auction_initial": 14,
+  "auction_up": 990,
+  "auction_down": 4072,
+  "auction_flat": 519,
+  "formal": 0,
+  "certified_reject": 0,
+  "unverified": 5581,
+  "publication_basis": "09:25:00-09:25:04 final auction; no post-open confirmation"
+}

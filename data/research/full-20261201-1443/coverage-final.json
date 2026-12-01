@@ -1,0 +1,24 @@
+{
+  "roster": 5581,
+  "quotes": 5581,
+  "daily": 5578,
+  "minutes": 5573,
+  "missing_minutes": [
+    "600180.SH",
+    "603030.SH",
+    "688059.SH",
+    "688121.SH",
+    "688496.SH",
+    "300366.SZ",
+    "002717.SZ",
+    "300663.SZ"
+  ],
+  "history60": 5545,
+  "full18": 0,
+  "formal": 0,
+  "pending": 5573,
+  "discovery": 3,
+  "deep_complete": false,
+  "time": "2026-12-01 14:45:51.967723+08:00",
+  "suspension_reject": 8
+}

@@ -1,0 +1,18 @@
+{
+  "roster": 5581,
+  "quote_returned": 5581,
+  "minute_complete42": 5573,
+  "suspension_reject": 8,
+  "other_pending": 5573,
+  "full18_completed": 0,
+  "formal_candidates": 0,
+  "history60": 5545,
+  "announcement_directory": 2301,
+  "announcement_mapped_stocks": 968,
+  "all8_modes_complete": 0,
+  "time": "2026-12-01 completed minutes14:30; final quotes14:37:33—14:38:53; incomplete deep scan",
+  "window_flow_response": 2935,
+  "window_flow1430": 2940,
+  "window_flow_missing": 2641,
+  "ended_at": "2026-12-01T14:40:39.208173+08:00"
+}

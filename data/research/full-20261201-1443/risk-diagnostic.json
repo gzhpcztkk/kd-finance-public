@@ -1,0 +1,32 @@
+[
+  {
+    "code": "000034.SZ",
+    "quote_time": "20261201144642",
+    "E_reference": 23.76,
+    "S_yesterday_low_reference": 22.99,
+    "T_optimistic_day_high": 24.91,
+    "cost_each_path": 0.04752000000000001,
+    "netR_diagnostic": 1.3485663959291447,
+    "approved_plan": false
+  },
+  {
+    "code": "002119.SZ",
+    "quote_time": "20261201144642",
+    "E_reference": 19.99,
+    "S_yesterday_low_reference": 19.26,
+    "T_optimistic_day_high": 20.87,
+    "cost_each_path": 0.039979999999999995,
+    "netR_diagnostic": 1.0909634016468037,
+    "approved_plan": false
+  },
+  {
+    "code": "603324.SH",
+    "quote_time": "20261201144643",
+    "E_reference": 38.73,
+    "S_yesterday_low_reference": 35.9,
+    "T_optimistic_day_high": 41.2,
+    "cost_each_path": 0.07746,
+    "netR_diagnostic": 0.8228969616091047,
+    "approved_plan": false
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "universe": 5581,
+  "quote_coverage": 5581,
+  "daily_history_coverage": 5543,
+  "daily_latest_verified": 5576,
+  "minutes_coverage": 5578,
+  "minutes24": 5578,
+  "full_18d_completed": 0,
+  "formal_candidates": 0,
+  "status_counts": {
+    "pending_deep_verification": 5578,
+    "rejected_suspension": 3
+  },
+  "numerical_research_queue": 0,
+  "numerical_queue_validity": "invalid_for_opportunity_conclusion: supply_and_mode_unverified",
+  "full_deep_scan_complete": false
+}

@@ -1,0 +1,12 @@
+{
+  "roster": 5581,
+  "quotes": 5581,
+  "minutes": 5268,
+  "missing_minutes": 313,
+  "deep_complete": 0,
+  "approved": 0,
+  "history_source": "data/research/full-deep-20261130-1228/historical-features.json",
+  "history_reuse": "未复权静态特征；未重新完成全市场历史/公司原文/18维审核",
+  "minute_cutoff": "2026-11-30 13:05:00 +08:00",
+  "status": "全市场深扫未完成"
+}
