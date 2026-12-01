@@ -1,0 +1,13 @@
+{
+  "说明": "历史日志摘录；18:59有后台活动记录，不代表18:50有记录。",
+  "来源": "/Users/local-user/.openclaw/agents/main/sessions/a90bb7b6-d17c-4bdd-b98d-7c9bd152e196.jsonl",
+  "记录": [
+    {
+      "原始UTC时间": "2026-09-04T10:59:03.109Z",
+      "北京时间": "2026-09-04T18:59:03.109000+08:00",
+      "类型": "message",
+      "角色": "user",
+      "原始内容": "[OpenClaw heartbeat poll]"
+    }
+  ]
+}

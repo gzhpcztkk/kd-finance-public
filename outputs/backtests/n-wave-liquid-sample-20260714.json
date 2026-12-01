@@ -1,0 +1,1102 @@
+{
+  "strategy": "N_wave_T_plus_1_conservative",
+  "results": {
+    "000063.SZ": {
+      "summary": {
+        "trades": 2,
+        "win_rate_percent": 50.0,
+        "average_net_return_percent": 0.1852,
+        "total_net_return_percent": 0.3705,
+        "profit_factor": 1.0713,
+        "max_drawdown_percent": 5.2,
+        "max_consecutive_losses": 1,
+        "qualified_for_simulation": false,
+        "qualification_reason": "样本少于30笔，只能研究观察"
+      },
+      "walk_forward": {
+        "qualified_for_simulation": false,
+        "qualification_reason": "总样本少于30笔，不能进行样本外验证",
+        "in_sample": {
+          "trades": 2,
+          "win_rate_percent": 50.0,
+          "average_net_return_percent": 0.1852,
+          "total_net_return_percent": 0.3705,
+          "profit_factor": 1.0713,
+          "max_drawdown_percent": 5.2,
+          "max_consecutive_losses": 1,
+          "qualified_for_simulation": false,
+          "qualification_reason": "样本少于30笔，只能研究观察"
+        },
+        "out_of_sample": {
+          "trades": 0,
+          "win_rate_percent": 0.0,
+          "average_net_return_percent": 0.0,
+          "profit_factor": 0.0,
+          "max_drawdown_percent": 0.0,
+          "max_consecutive_losses": 0,
+          "qualified_for_simulation": false,
+          "qualification_reason": "样本为0，不能验证策略"
+        }
+      },
+      "trades": [
+        {
+          "code": "000063.SZ",
+          "signal_date": "20241011",
+          "entry_date": "20241014",
+          "exit_date": "20241021",
+          "entry_price": 29.98,
+          "exit_price": 31.71,
+          "gross_return_percent": 5.7705,
+          "net_return_percent": 5.5705,
+          "exit_reason": "time_exit",
+          "holding_days": 5
+        },
+        {
+          "code": "000063.SZ",
+          "signal_date": "20251204",
+          "entry_date": "20251205",
+          "exit_date": "20251211",
+          "entry_price": 42.96,
+          "exit_price": 40.812,
+          "gross_return_percent": -5.0,
+          "net_return_percent": -5.2,
+          "exit_reason": "stop",
+          "holding_days": 4
+        }
+      ]
+    },
+    "000977.SZ": {
+      "summary": {
+        "trades": 1,
+        "win_rate_percent": 100.0,
+        "average_net_return_percent": 9.8,
+        "total_net_return_percent": 9.8,
+        "profit_factor": "inf",
+        "max_drawdown_percent": 0.0,
+        "max_consecutive_losses": 0,
+        "qualified_for_simulation": false,
+        "qualification_reason": "样本少于30笔，只能研究观察"
+      },
+      "walk_forward": {
+        "qualified_for_simulation": false,
+        "qualification_reason": "总样本少于30笔，不能进行样本外验证",
+        "in_sample": {
+          "trades": 1,
+          "win_rate_percent": 100.0,
+          "average_net_return_percent": 9.8,
+          "total_net_return_percent": 9.8,
+          "profit_factor": "inf",
+          "max_drawdown_percent": 0.0,
+          "max_consecutive_losses": 0,
+          "qualified_for_simulation": false,
+          "qualification_reason": "样本少于30笔，只能研究观察"
+        },
+        "out_of_sample": {
+          "trades": 0,
+          "win_rate_percent": 0.0,
+          "average_net_return_percent": 0.0,
+          "profit_factor": 0.0,
+          "max_drawdown_percent": 0.0,
+          "max_consecutive_losses": 0,
+          "qualified_for_simulation": false,
+          "qualification_reason": "样本为0，不能验证策略"
+        }
+      },
+      "trades": [
+        {
+          "code": "000977.SZ",
+          "signal_date": "20241011",
+          "entry_date": "20241014",
+          "exit_date": "20241015",
+          "entry_price": 39.62,
+          "exit_price": 43.582,
+          "gross_return_percent": 10.0,
+          "net_return_percent": 9.8,
+          "exit_reason": "target",
+          "holding_days": 1
+        }
+      ]
+    },
+    "000021.SZ": {
+      "summary": {
+        "trades": 2,
+        "win_rate_percent": 50.0,
+        "average_net_return_percent": 1.7589,
+        "total_net_return_percent": 3.5177,
+        "profit_factor": 1.5599,
+        "max_drawdown_percent": 6.2823,
+        "max_consecutive_losses": 1,
+        "qualified_for_simulation": false,
+        "qualification_reason": "样本少于30笔，只能研究观察"
+      },
+      "walk_forward": {
+        "qualified_for_simulation": false,
+        "qualification_reason": "总样本少于30笔，不能进行样本外验证",
+        "in_sample": {
+          "trades": 2,
+          "win_rate_percent": 50.0,
+          "average_net_return_percent": 1.7589,
+          "total_net_return_percent": 3.5177,
+          "profit_factor": 1.5599,
+          "max_drawdown_percent": 6.2823,
+          "max_consecutive_losses": 1,
+          "qualified_for_simulation": false,
+          "qualification_reason": "样本少于30笔，只能研究观察"
+        },
+        "out_of_sample": {
+          "trades": 0,
+          "win_rate_percent": 0.0,
+          "average_net_return_percent": 0.0,
+          "profit_factor": 0.0,
+          "max_drawdown_percent": 0.0,
+          "max_consecutive_losses": 0,
+          "qualified_for_simulation": false,
+          "qualification_reason": "样本为0，不能验证策略"
+        }
+      },
+      "trades": [
+        {
+          "code": "000021.SZ",
+          "signal_date": "20241011",
+          "entry_date": "20241014",
+          "exit_date": "20241021",
+          "entry_price": 15.73,
+          "exit_price": 17.303,
+          "gross_return_percent": 10.0,
+          "net_return_percent": 9.8,
+          "exit_reason": "target",
+          "holding_days": 5
+        },
+        {
+          "code": "000021.SZ",
+          "signal_date": "20260703",
+          "entry_date": "20260706",
+          "exit_date": "20260707",
+          "entry_price": 55.9,
+          "exit_price": 52.5,
+          "gross_return_percent": -6.0823,
+          "net_return_percent": -6.2823,
+          "exit_reason": "gap_stop",
+          "holding_days": 1
+        }
+      ]
+    },
+    "002156.SZ": {
+      "summary": {
+        "trades": 2,
+        "win_rate_percent": 50.0,
+        "average_net_return_percent": 2.0231,
+        "total_net_return_percent": 4.0462,
+        "profit_factor": 1.7032,
+        "max_drawdown_percent": 5.7538,
+        "max_consecutive_losses": 1,
+        "qualified_for_simulation": false,
+        "qualification_reason": "样本少于30笔，只能研究观察"
+      },
+      "walk_forward": {
+        "qualified_for_simulation": false,
+        "qualification_reason": "总样本少于30笔，不能进行样本外验证",
+        "in_sample": {
+          "trades": 2,
+          "win_rate_percent": 50.0,
+          "average_net_return_percent": 2.0231,
+          "total_net_return_percent": 4.0462,
+          "profit_factor": 1.7032,
+          "max_drawdown_percent": 5.7538,
+          "max_consecutive_losses": 1,
+          "qualified_for_simulation": false,
+          "qualification_reason": "样本少于30笔，只能研究观察"
+        },
+        "out_of_sample": {
+          "trades": 0,
+          "win_rate_percent": 0.0,
+          "average_net_return_percent": 0.0,
+          "profit_factor": 0.0,
+          "max_drawdown_percent": 0.0,
+          "max_consecutive_losses": 0,
+          "qualified_for_simulation": false,
+          "qualification_reason": "样本为0，不能验证策略"
+        }
+      },
+      "trades": [
+        {
+          "code": "002156.SZ",
+          "signal_date": "20241011",
+          "entry_date": "20241014",
+          "exit_date": "20241018",
+          "entry_price": 21.3,
+          "exit_price": 23.43,
+          "gross_return_percent": 10.0,
+          "net_return_percent": 9.8,
+          "exit_reason": "target",
+          "holding_days": 4
+        },
+        {
+          "code": "002156.SZ",
+          "signal_date": "20260529",
+          "entry_date": "20260601",
+          "exit_date": "20260602",
+          "entry_price": 65.0,
+          "exit_price": 61.39,
+          "gross_return_percent": -5.5538,
+          "net_return_percent": -5.7538,
+          "exit_reason": "gap_stop",
+          "holding_days": 1
+        }
+      ]
+    },
+    "002185.SZ": {
+      "summary": {
+        "trades": 0,
+        "win_rate_percent": 0.0,
+        "average_net_return_percent": 0.0,
+        "profit_factor": 0.0,
+        "max_drawdown_percent": 0.0,
+        "max_consecutive_losses": 0,
+        "qualified_for_simulation": false,
+        "qualification_reason": "样本为0，不能验证策略"
+      },
+      "walk_forward": {
+        "qualified_for_simulation": false,
+        "qualification_reason": "总样本少于30笔，不能进行样本外验证",
+        "in_sample": {
+          "trades": 0,
+          "win_rate_percent": 0.0,
+          "average_net_return_percent": 0.0,
+          "profit_factor": 0.0,
+          "max_drawdown_percent": 0.0,
+          "max_consecutive_losses": 0,
+          "qualified_for_simulation": false,
+          "qualification_reason": "样本为0，不能验证策略"
+        },
+        "out_of_sample": {
+          "trades": 0,
+          "win_rate_percent": 0.0,
+          "average_net_return_percent": 0.0,
+          "profit_factor": 0.0,
+          "max_drawdown_percent": 0.0,
+          "max_consecutive_losses": 0,
+          "qualified_for_simulation": false,
+          "qualification_reason": "样本为0，不能验证策略"
+        }
+      },
+      "trades": []
+    },
+    "002371.SZ": {
+      "summary": {
+        "trades": 0,
+        "win_rate_percent": 0.0,
+        "average_net_return_percent": 0.0,
+        "profit_factor": 0.0,
+        "max_drawdown_percent": 0.0,
+        "max_consecutive_losses": 0,
+        "qualified_for_simulation": false,
+        "qualification_reason": "样本为0，不能验证策略"
+      },
+      "walk_forward": {
+        "qualified_for_simulation": false,
+        "qualification_reason": "总样本少于30笔，不能进行样本外验证",
+        "in_sample": {
+          "trades": 0,
+          "win_rate_percent": 0.0,
+          "average_net_return_percent": 0.0,
+          "profit_factor": 0.0,
+          "max_drawdown_percent": 0.0,
+          "max_consecutive_losses": 0,
+          "qualified_for_simulation": false,
+          "qualification_reason": "样本为0，不能验证策略"
+        },
+        "out_of_sample": {
+          "trades": 0,
+          "win_rate_percent": 0.0,
+          "average_net_return_percent": 0.0,
+          "profit_factor": 0.0,
+          "max_drawdown_percent": 0.0,
+          "max_consecutive_losses": 0,
+          "qualified_for_simulation": false,
+          "qualification_reason": "样本为0，不能验证策略"
+        }
+      },
+      "trades": []
+    },
+    "002463.SZ": {
+      "summary": {
+        "trades": 2,
+        "win_rate_percent": 50.0,
+        "average_net_return_percent": -1.0248,
+        "total_net_return_percent": -2.0495,
+        "profit_factor": 0.6059,
+        "max_drawdown_percent": 5.2,
+        "max_consecutive_losses": 1,
+        "qualified_for_simulation": false,
+        "qualification_reason": "样本少于30笔，只能研究观察"
+      },
+      "walk_forward": {
+        "qualified_for_simulation": false,
+        "qualification_reason": "总样本少于30笔，不能进行样本外验证",
+        "in_sample": {
+          "trades": 2,
+          "win_rate_percent": 50.0,
+          "average_net_return_percent": -1.0248,
+          "total_net_return_percent": -2.0495,
+          "profit_factor": 0.6059,
+          "max_drawdown_percent": 5.2,
+          "max_consecutive_losses": 1,
+          "qualified_for_simulation": false,
+          "qualification_reason": "样本少于30笔，只能研究观察"
+        },
+        "out_of_sample": {
+          "trades": 0,
+          "win_rate_percent": 0.0,
+          "average_net_return_percent": 0.0,
+          "profit_factor": 0.0,
+          "max_drawdown_percent": 0.0,
+          "max_consecutive_losses": 0,
+          "qualified_for_simulation": false,
+          "qualification_reason": "样本为0，不能验证策略"
+        }
+      },
+      "trades": [
+        {
+          "code": "002463.SZ",
+          "signal_date": "20250623",
+          "entry_date": "20250624",
+          "exit_date": "20250701",
+          "entry_price": 42.68,
+          "exit_price": 44.11,
+          "gross_return_percent": 3.3505,
+          "net_return_percent": 3.1505,
+          "exit_reason": "time_exit",
+          "holding_days": 5
+        },
+        {
+          "code": "002463.SZ",
+          "signal_date": "20260303",
+          "entry_date": "20260304",
+          "exit_date": "20260309",
+          "entry_price": 75.55,
+          "exit_price": 71.7725,
+          "gross_return_percent": -5.0,
+          "net_return_percent": -5.2,
+          "exit_reason": "stop",
+          "holding_days": 3
+        }
+      ]
+    },
+    "002916.SZ": {
+      "summary": {
+        "trades": 2,
+        "win_rate_percent": 50.0,
+        "average_net_return_percent": 2.3,
+        "total_net_return_percent": 4.6,
+        "profit_factor": 1.8846,
+        "max_drawdown_percent": 5.2,
+        "max_consecutive_losses": 1,
+        "qualified_for_simulation": false,
+        "qualification_reason": "样本少于30笔，只能研究观察"
+      },
+      "walk_forward": {
+        "qualified_for_simulation": false,
+        "qualification_reason": "总样本少于30笔，不能进行样本外验证",
+        "in_sample": {
+          "trades": 2,
+          "win_rate_percent": 50.0,
+          "average_net_return_percent": 2.3,
+          "total_net_return_percent": 4.6,
+          "profit_factor": 1.8846,
+          "max_drawdown_percent": 5.2,
+          "max_consecutive_losses": 1,
+          "qualified_for_simulation": false,
+          "qualification_reason": "样本少于30笔，只能研究观察"
+        },
+        "out_of_sample": {
+          "trades": 0,
+          "win_rate_percent": 0.0,
+          "average_net_return_percent": 0.0,
+          "profit_factor": 0.0,
+          "max_drawdown_percent": 0.0,
+          "max_consecutive_losses": 0,
+          "qualified_for_simulation": false,
+          "qualification_reason": "样本为0，不能验证策略"
+        }
+      },
+      "trades": [
+        {
+          "code": "002916.SZ",
+          "signal_date": "20241011",
+          "entry_date": "20241014",
+          "exit_date": "20241016",
+          "entry_price": 108.4,
+          "exit_price": 102.98,
+          "gross_return_percent": -5.0,
+          "net_return_percent": -5.2,
+          "exit_reason": "stop",
+          "holding_days": 2
+        },
+        {
+          "code": "002916.SZ",
+          "signal_date": "20250926",
+          "entry_date": "20250929",
+          "exit_date": "20250930",
+          "entry_price": 206.61,
+          "exit_price": 227.271,
+          "gross_return_percent": 10.0,
+          "net_return_percent": 9.8,
+          "exit_reason": "target",
+          "holding_days": 1
+        }
+      ]
+    },
+    "300474.SZ": {
+      "summary": {
+        "trades": 2,
+        "win_rate_percent": 100.0,
+        "average_net_return_percent": 9.8,
+        "total_net_return_percent": 19.6,
+        "profit_factor": "inf",
+        "max_drawdown_percent": 0.0,
+        "max_consecutive_losses": 0,
+        "qualified_for_simulation": false,
+        "qualification_reason": "样本少于30笔，只能研究观察"
+      },
+      "walk_forward": {
+        "qualified_for_simulation": false,
+        "qualification_reason": "总样本少于30笔，不能进行样本外验证",
+        "in_sample": {
+          "trades": 2,
+          "win_rate_percent": 100.0,
+          "average_net_return_percent": 9.8,
+          "total_net_return_percent": 19.6,
+          "profit_factor": "inf",
+          "max_drawdown_percent": 0.0,
+          "max_consecutive_losses": 0,
+          "qualified_for_simulation": false,
+          "qualification_reason": "样本少于30笔，只能研究观察"
+        },
+        "out_of_sample": {
+          "trades": 0,
+          "win_rate_percent": 0.0,
+          "average_net_return_percent": 0.0,
+          "profit_factor": 0.0,
+          "max_drawdown_percent": 0.0,
+          "max_consecutive_losses": 0,
+          "qualified_for_simulation": false,
+          "qualification_reason": "样本为0，不能验证策略"
+        }
+      },
+      "trades": [
+        {
+          "code": "300474.SZ",
+          "signal_date": "20241011",
+          "entry_date": "20241014",
+          "exit_date": "20241015",
+          "entry_price": 78.32,
+          "exit_price": 86.152,
+          "gross_return_percent": 10.0,
+          "net_return_percent": 9.8,
+          "exit_reason": "target",
+          "holding_days": 1
+        },
+        {
+          "code": "300474.SZ",
+          "signal_date": "20260703",
+          "entry_date": "20260706",
+          "exit_date": "20260709",
+          "entry_price": 57.26,
+          "exit_price": 62.986,
+          "gross_return_percent": 10.0,
+          "net_return_percent": 9.8,
+          "exit_reason": "target",
+          "holding_days": 3
+        }
+      ]
+    },
+    "300308.SZ": {
+      "summary": {
+        "trades": 1,
+        "win_rate_percent": 0.0,
+        "average_net_return_percent": -5.2,
+        "total_net_return_percent": -5.2,
+        "profit_factor": 0.0,
+        "max_drawdown_percent": 5.2,
+        "max_consecutive_losses": 1,
+        "qualified_for_simulation": false,
+        "qualification_reason": "样本少于30笔，只能研究观察"
+      },
+      "walk_forward": {
+        "qualified_for_simulation": false,
+        "qualification_reason": "总样本少于30笔，不能进行样本外验证",
+        "in_sample": {
+          "trades": 1,
+          "win_rate_percent": 0.0,
+          "average_net_return_percent": -5.2,
+          "total_net_return_percent": -5.2,
+          "profit_factor": 0.0,
+          "max_drawdown_percent": 5.2,
+          "max_consecutive_losses": 1,
+          "qualified_for_simulation": false,
+          "qualification_reason": "样本少于30笔，只能研究观察"
+        },
+        "out_of_sample": {
+          "trades": 0,
+          "win_rate_percent": 0.0,
+          "average_net_return_percent": 0.0,
+          "profit_factor": 0.0,
+          "max_drawdown_percent": 0.0,
+          "max_consecutive_losses": 0,
+          "qualified_for_simulation": false,
+          "qualification_reason": "样本为0，不能验证策略"
+        }
+      },
+      "trades": [
+        {
+          "code": "300308.SZ",
+          "signal_date": "20241011",
+          "entry_date": "20241014",
+          "exit_date": "20241016",
+          "entry_price": 159.0,
+          "exit_price": 151.05,
+          "gross_return_percent": -5.0,
+          "net_return_percent": -5.2,
+          "exit_reason": "stop",
+          "holding_days": 2
+        }
+      ]
+    },
+    "300394.SZ": {
+      "summary": {
+        "trades": 3,
+        "win_rate_percent": 33.33,
+        "average_net_return_percent": -0.2,
+        "total_net_return_percent": -0.6,
+        "profit_factor": 0.9423,
+        "max_drawdown_percent": 10.1296,
+        "max_consecutive_losses": 2,
+        "qualified_for_simulation": false,
+        "qualification_reason": "样本少于30笔，只能研究观察"
+      },
+      "walk_forward": {
+        "qualified_for_simulation": false,
+        "qualification_reason": "总样本少于30笔，不能进行样本外验证",
+        "in_sample": {
+          "trades": 3,
+          "win_rate_percent": 33.33,
+          "average_net_return_percent": -0.2,
+          "total_net_return_percent": -0.6,
+          "profit_factor": 0.9423,
+          "max_drawdown_percent": 10.1296,
+          "max_consecutive_losses": 2,
+          "qualified_for_simulation": false,
+          "qualification_reason": "样本少于30笔，只能研究观察"
+        },
+        "out_of_sample": {
+          "trades": 0,
+          "win_rate_percent": 0.0,
+          "average_net_return_percent": 0.0,
+          "profit_factor": 0.0,
+          "max_drawdown_percent": 0.0,
+          "max_consecutive_losses": 0,
+          "qualified_for_simulation": false,
+          "qualification_reason": "样本为0，不能验证策略"
+        }
+      },
+      "trades": [
+        {
+          "code": "300394.SZ",
+          "signal_date": "20241011",
+          "entry_date": "20241014",
+          "exit_date": "20241021",
+          "entry_price": 100.1,
+          "exit_price": 110.11,
+          "gross_return_percent": 10.0,
+          "net_return_percent": 9.8,
+          "exit_reason": "target",
+          "holding_days": 5
+        },
+        {
+          "code": "300394.SZ",
+          "signal_date": "20251113",
+          "entry_date": "20251114",
+          "exit_date": "20251117",
+          "entry_price": 158.8,
+          "exit_price": 150.86,
+          "gross_return_percent": -5.0,
+          "net_return_percent": -5.2,
+          "exit_reason": "stop",
+          "holding_days": 1
+        },
+        {
+          "code": "300394.SZ",
+          "signal_date": "20251212",
+          "entry_date": "20251215",
+          "exit_date": "20251216",
+          "entry_price": 207.97,
+          "exit_price": 197.5715,
+          "gross_return_percent": -5.0,
+          "net_return_percent": -5.2,
+          "exit_reason": "stop",
+          "holding_days": 1
+        }
+      ]
+    },
+    "300502.SZ": {
+      "summary": {
+        "trades": 1,
+        "win_rate_percent": 100.0,
+        "average_net_return_percent": 3.1695,
+        "total_net_return_percent": 3.1695,
+        "profit_factor": "inf",
+        "max_drawdown_percent": 0.0,
+        "max_consecutive_losses": 0,
+        "qualified_for_simulation": false,
+        "qualification_reason": "样本少于30笔，只能研究观察"
+      },
+      "walk_forward": {
+        "qualified_for_simulation": false,
+        "qualification_reason": "总样本少于30笔，不能进行样本外验证",
+        "in_sample": {
+          "trades": 1,
+          "win_rate_percent": 100.0,
+          "average_net_return_percent": 3.1695,
+          "total_net_return_percent": 3.1695,
+          "profit_factor": "inf",
+          "max_drawdown_percent": 0.0,
+          "max_consecutive_losses": 0,
+          "qualified_for_simulation": false,
+          "qualification_reason": "样本少于30笔，只能研究观察"
+        },
+        "out_of_sample": {
+          "trades": 0,
+          "win_rate_percent": 0.0,
+          "average_net_return_percent": 0.0,
+          "profit_factor": 0.0,
+          "max_drawdown_percent": 0.0,
+          "max_consecutive_losses": 0,
+          "qualified_for_simulation": false,
+          "qualification_reason": "样本为0，不能验证策略"
+        }
+      },
+      "trades": [
+        {
+          "code": "300502.SZ",
+          "signal_date": "20250916",
+          "entry_date": "20250917",
+          "exit_date": "20250924",
+          "entry_price": 343.08,
+          "exit_price": 354.64,
+          "gross_return_percent": 3.3695,
+          "net_return_percent": 3.1695,
+          "exit_reason": "time_exit",
+          "holding_days": 5
+        }
+      ]
+    },
+    "300604.SZ": {
+      "summary": {
+        "trades": 1,
+        "win_rate_percent": 100.0,
+        "average_net_return_percent": 9.8,
+        "total_net_return_percent": 9.8,
+        "profit_factor": "inf",
+        "max_drawdown_percent": 0.0,
+        "max_consecutive_losses": 0,
+        "qualified_for_simulation": false,
+        "qualification_reason": "样本少于30笔，只能研究观察"
+      },
+      "walk_forward": {
+        "qualified_for_simulation": false,
+        "qualification_reason": "总样本少于30笔，不能进行样本外验证",
+        "in_sample": {
+          "trades": 1,
+          "win_rate_percent": 100.0,
+          "average_net_return_percent": 9.8,
+          "total_net_return_percent": 9.8,
+          "profit_factor": "inf",
+          "max_drawdown_percent": 0.0,
+          "max_consecutive_losses": 0,
+          "qualified_for_simulation": false,
+          "qualification_reason": "样本少于30笔，只能研究观察"
+        },
+        "out_of_sample": {
+          "trades": 0,
+          "win_rate_percent": 0.0,
+          "average_net_return_percent": 0.0,
+          "profit_factor": 0.0,
+          "max_drawdown_percent": 0.0,
+          "max_consecutive_losses": 0,
+          "qualified_for_simulation": false,
+          "qualification_reason": "样本为0，不能验证策略"
+        }
+      },
+      "trades": [
+        {
+          "code": "300604.SZ",
+          "signal_date": "20241011",
+          "entry_date": "20241014",
+          "exit_date": "20241015",
+          "entry_price": 38.21,
+          "exit_price": 42.031,
+          "gross_return_percent": 10.0,
+          "net_return_percent": 9.8,
+          "exit_reason": "target",
+          "holding_days": 1
+        }
+      ]
+    },
+    "300623.SZ": {
+      "summary": {
+        "trades": 0,
+        "win_rate_percent": 0.0,
+        "average_net_return_percent": 0.0,
+        "profit_factor": 0.0,
+        "max_drawdown_percent": 0.0,
+        "max_consecutive_losses": 0,
+        "qualified_for_simulation": false,
+        "qualification_reason": "样本为0，不能验证策略"
+      },
+      "walk_forward": {
+        "qualified_for_simulation": false,
+        "qualification_reason": "总样本少于30笔，不能进行样本外验证",
+        "in_sample": {
+          "trades": 0,
+          "win_rate_percent": 0.0,
+          "average_net_return_percent": 0.0,
+          "profit_factor": 0.0,
+          "max_drawdown_percent": 0.0,
+          "max_consecutive_losses": 0,
+          "qualified_for_simulation": false,
+          "qualification_reason": "样本为0，不能验证策略"
+        },
+        "out_of_sample": {
+          "trades": 0,
+          "win_rate_percent": 0.0,
+          "average_net_return_percent": 0.0,
+          "profit_factor": 0.0,
+          "max_drawdown_percent": 0.0,
+          "max_consecutive_losses": 0,
+          "qualified_for_simulation": false,
+          "qualification_reason": "样本为0，不能验证策略"
+        }
+      },
+      "trades": []
+    },
+    "300661.SZ": {
+      "summary": {
+        "trades": 1,
+        "win_rate_percent": 100.0,
+        "average_net_return_percent": 9.8,
+        "total_net_return_percent": 9.8,
+        "profit_factor": "inf",
+        "max_drawdown_percent": 0.0,
+        "max_consecutive_losses": 0,
+        "qualified_for_simulation": false,
+        "qualification_reason": "样本少于30笔，只能研究观察"
+      },
+      "walk_forward": {
+        "qualified_for_simulation": false,
+        "qualification_reason": "总样本少于30笔，不能进行样本外验证",
+        "in_sample": {
+          "trades": 1,
+          "win_rate_percent": 100.0,
+          "average_net_return_percent": 9.8,
+          "total_net_return_percent": 9.8,
+          "profit_factor": "inf",
+          "max_drawdown_percent": 0.0,
+          "max_consecutive_losses": 0,
+          "qualified_for_simulation": false,
+          "qualification_reason": "样本少于30笔，只能研究观察"
+        },
+        "out_of_sample": {
+          "trades": 0,
+          "win_rate_percent": 0.0,
+          "average_net_return_percent": 0.0,
+          "profit_factor": 0.0,
+          "max_drawdown_percent": 0.0,
+          "max_consecutive_losses": 0,
+          "qualified_for_simulation": false,
+          "qualification_reason": "样本为0，不能验证策略"
+        }
+      },
+      "trades": [
+        {
+          "code": "300661.SZ",
+          "signal_date": "20241011",
+          "entry_date": "20241014",
+          "exit_date": "20241018",
+          "entry_price": 89.31,
+          "exit_price": 98.241,
+          "gross_return_percent": 10.0,
+          "net_return_percent": 9.8,
+          "exit_reason": "target",
+          "holding_days": 4
+        }
+      ]
+    },
+    "688012.SH": {
+      "summary": {
+        "trades": 0,
+        "win_rate_percent": 0.0,
+        "average_net_return_percent": 0.0,
+        "profit_factor": 0.0,
+        "max_drawdown_percent": 0.0,
+        "max_consecutive_losses": 0,
+        "qualified_for_simulation": false,
+        "qualification_reason": "样本为0，不能验证策略"
+      },
+      "walk_forward": {
+        "qualified_for_simulation": false,
+        "qualification_reason": "总样本少于30笔，不能进行样本外验证",
+        "in_sample": {
+          "trades": 0,
+          "win_rate_percent": 0.0,
+          "average_net_return_percent": 0.0,
+          "profit_factor": 0.0,
+          "max_drawdown_percent": 0.0,
+          "max_consecutive_losses": 0,
+          "qualified_for_simulation": false,
+          "qualification_reason": "样本为0，不能验证策略"
+        },
+        "out_of_sample": {
+          "trades": 0,
+          "win_rate_percent": 0.0,
+          "average_net_return_percent": 0.0,
+          "profit_factor": 0.0,
+          "max_drawdown_percent": 0.0,
+          "max_consecutive_losses": 0,
+          "qualified_for_simulation": false,
+          "qualification_reason": "样本为0，不能验证策略"
+        }
+      },
+      "trades": []
+    },
+    "688041.SH": {
+      "summary": {
+        "trades": 3,
+        "win_rate_percent": 33.33,
+        "average_net_return_percent": -2.2642,
+        "total_net_return_percent": -6.7926,
+        "profit_factor": 0.4046,
+        "max_drawdown_percent": 11.0853,
+        "max_consecutive_losses": 2,
+        "qualified_for_simulation": false,
+        "qualification_reason": "样本少于30笔，只能研究观察"
+      },
+      "walk_forward": {
+        "qualified_for_simulation": false,
+        "qualification_reason": "总样本少于30笔，不能进行样本外验证",
+        "in_sample": {
+          "trades": 3,
+          "win_rate_percent": 33.33,
+          "average_net_return_percent": -2.2642,
+          "total_net_return_percent": -6.7926,
+          "profit_factor": 0.4046,
+          "max_drawdown_percent": 11.0853,
+          "max_consecutive_losses": 2,
+          "qualified_for_simulation": false,
+          "qualification_reason": "样本少于30笔，只能研究观察"
+        },
+        "out_of_sample": {
+          "trades": 0,
+          "win_rate_percent": 0.0,
+          "average_net_return_percent": 0.0,
+          "profit_factor": 0.0,
+          "max_drawdown_percent": 0.0,
+          "max_consecutive_losses": 0,
+          "qualified_for_simulation": false,
+          "qualification_reason": "样本为0，不能验证策略"
+        }
+      },
+      "trades": [
+        {
+          "code": "688041.SH",
+          "signal_date": "20241023",
+          "entry_date": "20241024",
+          "exit_date": "20241031",
+          "entry_price": 122.52,
+          "exit_price": 128.42,
+          "gross_return_percent": 4.8155,
+          "net_return_percent": 4.6155,
+          "exit_reason": "time_exit",
+          "holding_days": 5
+        },
+        {
+          "code": "688041.SH",
+          "signal_date": "20241231",
+          "entry_date": "20250102",
+          "exit_date": "20250103",
+          "entry_price": 148.3,
+          "exit_price": 139.39,
+          "gross_return_percent": -6.0081,
+          "net_return_percent": -6.2081,
+          "exit_reason": "gap_stop",
+          "holding_days": 1
+        },
+        {
+          "code": "688041.SH",
+          "signal_date": "20260127",
+          "entry_date": "20260128",
+          "exit_date": "20260129",
+          "entry_price": 276.31,
+          "exit_price": 262.4945,
+          "gross_return_percent": -5.0,
+          "net_return_percent": -5.2,
+          "exit_reason": "stop",
+          "holding_days": 1
+        }
+      ]
+    },
+    "688072.SH": {
+      "summary": {
+        "trades": 2,
+        "win_rate_percent": 50.0,
+        "average_net_return_percent": 2.2425,
+        "total_net_return_percent": 4.4849,
+        "profit_factor": 1.8438,
+        "max_drawdown_percent": 5.3151,
+        "max_consecutive_losses": 1,
+        "qualified_for_simulation": false,
+        "qualification_reason": "样本少于30笔，只能研究观察"
+      },
+      "walk_forward": {
+        "qualified_for_simulation": false,
+        "qualification_reason": "总样本少于30笔，不能进行样本外验证",
+        "in_sample": {
+          "trades": 2,
+          "win_rate_percent": 50.0,
+          "average_net_return_percent": 2.2425,
+          "total_net_return_percent": 4.4849,
+          "profit_factor": 1.8438,
+          "max_drawdown_percent": 5.3151,
+          "max_consecutive_losses": 1,
+          "qualified_for_simulation": false,
+          "qualification_reason": "样本少于30笔，只能研究观察"
+        },
+        "out_of_sample": {
+          "trades": 0,
+          "win_rate_percent": 0.0,
+          "average_net_return_percent": 0.0,
+          "profit_factor": 0.0,
+          "max_drawdown_percent": 0.0,
+          "max_consecutive_losses": 0,
+          "qualified_for_simulation": false,
+          "qualification_reason": "样本为0，不能验证策略"
+        }
+      },
+      "trades": [
+        {
+          "code": "688072.SH",
+          "signal_date": "20241011",
+          "entry_date": "20241014",
+          "exit_date": "20241016",
+          "entry_price": 140.76,
+          "exit_price": 133.56,
+          "gross_return_percent": -5.1151,
+          "net_return_percent": -5.3151,
+          "exit_reason": "gap_stop",
+          "holding_days": 2
+        },
+        {
+          "code": "688072.SH",
+          "signal_date": "20251226",
+          "entry_date": "20251229",
+          "exit_date": "20260106",
+          "entry_price": 343.0,
+          "exit_price": 377.3,
+          "gross_return_percent": 10.0,
+          "net_return_percent": 9.8,
+          "exit_reason": "target",
+          "holding_days": 4
+        }
+      ]
+    },
+    "688120.SH": {
+      "summary": {
+        "trades": 1,
+        "win_rate_percent": 0.0,
+        "average_net_return_percent": -5.4879,
+        "total_net_return_percent": -5.4879,
+        "profit_factor": 0.0,
+        "max_drawdown_percent": 5.4879,
+        "max_consecutive_losses": 1,
+        "qualified_for_simulation": false,
+        "qualification_reason": "样本少于30笔，只能研究观察"
+      },
+      "walk_forward": {
+        "qualified_for_simulation": false,
+        "qualification_reason": "总样本少于30笔，不能进行样本外验证",
+        "in_sample": {
+          "trades": 1,
+          "win_rate_percent": 0.0,
+          "average_net_return_percent": -5.4879,
+          "total_net_return_percent": -5.4879,
+          "profit_factor": 0.0,
+          "max_drawdown_percent": 5.4879,
+          "max_consecutive_losses": 1,
+          "qualified_for_simulation": false,
+          "qualification_reason": "样本少于30笔，只能研究观察"
+        },
+        "out_of_sample": {
+          "trades": 0,
+          "win_rate_percent": 0.0,
+          "average_net_return_percent": 0.0,
+          "profit_factor": 0.0,
+          "max_drawdown_percent": 0.0,
+          "max_consecutive_losses": 0,
+          "qualified_for_simulation": false,
+          "qualification_reason": "样本为0，不能验证策略"
+        }
+      },
+      "trades": [
+        {
+          "code": "688120.SH",
+          "signal_date": "20241011",
+          "entry_date": "20241014",
+          "exit_date": "20241016",
+          "entry_price": 159.42,
+          "exit_price": 150.99,
+          "gross_return_percent": -5.2879,
+          "net_return_percent": -5.4879,
+          "exit_reason": "gap_stop",
+          "holding_days": 2
+        }
+      ]
+    },
+    "688256.SH": {
+      "summary": {
+        "trades": 0,
+        "win_rate_percent": 0.0,
+        "average_net_return_percent": 0.0,
+        "profit_factor": 0.0,
+        "max_drawdown_percent": 0.0,
+        "max_consecutive_losses": 0,
+        "qualified_for_simulation": false,
+        "qualification_reason": "样本为0，不能验证策略"
+      },
+      "walk_forward": {
+        "qualified_for_simulation": false,
+        "qualification_reason": "总样本少于30笔，不能进行样本外验证",
+        "in_sample": {
+          "trades": 0,
+          "win_rate_percent": 0.0,
+          "average_net_return_percent": 0.0,
+          "profit_factor": 0.0,
+          "max_drawdown_percent": 0.0,
+          "max_consecutive_losses": 0,
+          "qualified_for_simulation": false,
+          "qualification_reason": "样本为0，不能验证策略"
+        },
+        "out_of_sample": {
+          "trades": 0,
+          "win_rate_percent": 0.0,
+          "average_net_return_percent": 0.0,
+          "profit_factor": 0.0,
+          "max_drawdown_percent": 0.0,
+          "max_consecutive_losses": 0,
+          "qualified_for_simulation": false,
+          "qualification_reason": "样本为0，不能验证策略"
+        }
+      },
+      "trades": []
+    }
+  }
+}

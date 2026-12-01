@@ -1,0 +1,57 @@
+[
+  {
+    "code": "300133",
+    "entry_reference": 9.76,
+    "structure_reference": 9.35,
+    "first_supply": 9.9,
+    "cost_stress": 0.01952,
+    "net_R": 0.2804991618550953,
+    "fund_source_time": "2026-11-02T13:55:45+08:00",
+    "fund_net_yuan": 36806700.0,
+    "fund_ratio_error_pp": 0.004937484544383253
+  },
+  {
+    "code": "300624",
+    "entry_reference": 46.17,
+    "structure_reference": 44.13,
+    "first_supply": 46.98,
+    "cost_stress": 0.09234,
+    "net_R": 0.33655983567348335,
+    "fund_source_time": "2026-11-02T13:55:45+08:00",
+    "fund_net_yuan": 3834839.0,
+    "fund_ratio_error_pp": 0.002984890136761953
+  },
+  {
+    "code": "300369",
+    "entry_reference": 10.57,
+    "structure_reference": 9.89,
+    "first_supply": 11.06,
+    "cost_stress": 0.021140000000000003,
+    "net_R": 0.6687109564423658,
+    "fund_source_time": "2026-11-02T13:55:45+08:00",
+    "fund_net_yuan": 20782322.0,
+    "fund_ratio_error_pp": 0.0028039260212637807
+  },
+  {
+    "code": "300229",
+    "entry_reference": 12.96,
+    "structure_reference": 12.42,
+    "first_supply": 13.36,
+    "cost_stress": 0.025920000000000002,
+    "net_R": 0.6610121571953597,
+    "fund_source_time": "2026-11-02T13:55:45+08:00",
+    "fund_net_yuan": 1525309.0,
+    "fund_ratio_error_pp": 0.0028778387281687134
+  },
+  {
+    "code": "002230",
+    "entry_reference": 37.51,
+    "structure_reference": 37.13,
+    "first_supply": 37.68,
+    "cost_stress": 0.07502,
+    "net_R": 0.208738077447151,
+    "fund_source_time": "2026-11-02T13:55:45+08:00",
+    "fund_net_yuan": 13455100.0,
+    "fund_ratio_error_pp": 0.001941952660561741
+  }
+]
